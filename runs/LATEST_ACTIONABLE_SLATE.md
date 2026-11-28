@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261128T205825Z-7dca56` · generated 2026-11-28T20:58:25.271562Z · trigger `kickoff_chain:T-120` · mode `reprice_only`
+slate `slate-20261128T211329Z-acaa80` · generated 2026-11-28T21:13:29.650834Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
 
-**Kalshi prices observed 2026-11-28T20:54:37.291463Z (CURRENT at publish; CURRENT until 2026-11-28T21:14:37.291463Z, STALE after 2026-11-28T21:24:37.291463Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-28T21:09:37.331564Z (CURRENT at publish; CURRENT until 2026-11-28T21:29:37.331564Z, STALE after 2026-11-28T21:39:37.331564Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-11-28T15:43:46.092588Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.52s
+model board generated 2026-11-28T21:13:19.306146Z · simulations this update: 17 · Odds API calls this update: 0 (credits 0) · reprice 0.52s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -22,14 +22,17 @@ model board generated 2026-11-28T15:43:46.092588Z · simulations this update: 0 
 | 2026-11-29T12:00:00Z | Celta Vigo vs Villarreal (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T12:00:00Z | Deportivo La Coruña vs FC Barcelona (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T12:00:00Z | Elche vs Atlético Madrid (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
+| 2026-11-29T12:00:00Z | Espanyol vs Getafe (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T12:00:00Z | Málaga vs Athletic Club (esp.la_liga) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T12:00:00Z | Real Betis vs Rayo Vallecano (esp.la_liga) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T12:00:00Z | Real Madrid vs Deportivo Alavés (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T12:00:00Z | Real Sociedad vs Sevilla (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T12:00:00Z | Valencia vs Osasuna (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
+| 2026-11-29T12:00:00Z | Cagliari vs AC Milan (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T12:00:00Z | Como vs Juventus (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T12:00:00Z | Frosinone vs Parma (ita.serie_a) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T12:00:00Z | Inter Milan vs Genoa (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
+| 2026-11-29T12:00:00Z | Lecce vs Atalanta (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T12:00:00Z | AS Roma vs Monza (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T12:00:00Z | Sassuolo vs Napoli (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T12:00:00Z | Torino vs Lazio (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
@@ -49,14 +52,16 @@ model board generated 2026-11-28T15:43:46.092588Z · simulations this update: 0 
 | 2026-11-30T01:07:00Z | Guadalajara vs Pachuca (mex.liga_mx) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-11-30T03:00:00Z | Cruz Azul vs León (mex.liga_mx) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 79 | 1 |
 
-## Candidates on CURRENT prices (25; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (28; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Inter Milan vs Genoa | Result: home | no | 0.0100 | 0.284 [0.124, 0.462] | +0.274 | +0.155 | 0.15 | - | * | RESEARCH_CANDIDATE |
+| Cagliari vs AC Milan | Result: away | no | 0.4400 | 0.654 [0.482, 0.800] | +0.197 | +0.099 | 0.53 | - | * | RESEARCH_CANDIDATE |
 | Inter Milan vs Genoa | Result: draw | yes | 0.0100 | 0.161 [0.082, 0.236] | +0.150 | +0.097 | 0.1 | - |  | RESEARCH_CANDIDATE |
 | Deportivo La Coruña vs FC Barcelona | Result: away | no | 0.2000 | 0.445 [0.204, 0.685] | +0.234 | +0.076 | 0.27 | - | * | RESEARCH_CANDIDATE |
 | Sassuolo vs Napoli | Result: away | no | 0.4200 | 0.621 [0.432, 0.795] | +0.184 | +0.063 | 0.48 | - | * | RESEARCH_CANDIDATE |
+| Cagliari vs AC Milan | Result: home | yes | 0.1900 | 0.363 [0.205, 0.533] | +0.163 | +0.049 | 0.23 | - |  | RESEARCH_CANDIDATE |
 | Inter Milan vs Genoa | Result: away | yes | 0.0100 | 0.124 [0.040, 0.227] | +0.113 | +0.046 | 0.05 | - |  | RESEARCH_CANDIDATE |
 | Udinese vs Fiorentina | Result: home | yes | 0.3000 | 0.481 [0.300, 0.687] | +0.166 | +0.040 | 0.33 | - | * | RESEARCH_CANDIDATE |
 | Udinese vs Fiorentina | Result: away | no | 0.5800 | 0.724 [0.560, 0.874] | +0.127 | +0.035 | 0.61 | - |  | RESEARCH_CANDIDATE |
@@ -69,6 +74,7 @@ model board generated 2026-11-28T15:43:46.092588Z · simulations this update: 0 
 | Atlético Mineiro vs Vasco da Gama | btts | no | 0.4300 | 0.542 [0.420, 0.652] | +0.095 | +0.021 | 0.45 | - | * | RESEARCH_CANDIDATE |
 | Atlético Mineiro vs Vasco da Gama | Result: away | no | 0.6450 | 0.750 [0.636, 0.859] | +0.088 | +0.021 | 0.66 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | Total goals over 2.5 | no | 0.4400 | 0.573 [0.409, 0.716] | +0.116 | +0.018 | 0.45 | - | * | RESEARCH_CANDIDATE |
+| Lecce vs Atalanta | Result: away | no | 0.4700 | 0.606 [0.435, 0.778] | +0.118 | +0.012 | 0.48 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | Total goals over 3.5 | no | 0.6700 | 0.772 [0.633, 0.882] | +0.087 | +0.012 | 0.68 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Result: home | yes | 0.5800 | 0.696 [0.552, 0.831] | +0.099 | +0.011 | 0.59 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Result: away | no | 0.8000 | 0.869 [0.781, 0.942] | +0.058 | +0.008 | 0.8 | - |  | RESEARCH_CANDIDATE |
@@ -82,12 +88,12 @@ model board generated 2026-11-28T15:43:46.092588Z · simulations this update: 0 
 ## Counts
 
 ```
-action_MODEL_STALE: 598
-action_NO_EDGE: 386
-action_NO_QUOTE: 151
-action_RESEARCH_CANDIDATE: 25
-contract_sides: 1160
-fixtures: 36
+action_MODEL_STALE: 600
+action_NO_EDGE: 400
+action_NO_QUOTE: 150
+action_RESEARCH_CANDIDATE: 28
+contract_sides: 1178
+fixtures: 39
 fixtures_model_invalidated: 0
 fixtures_model_missing: 0
 ```
