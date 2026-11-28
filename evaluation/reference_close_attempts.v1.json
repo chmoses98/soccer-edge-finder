@@ -1,11 +1,11 @@
 {
  "counts": {
-  "PINNACLE_VALID_CLOSE": 163,
-  "DISPATCHER_CLOSE_NO_ATTEMPT": 721,
-  "MISSED_DISPATCHER_CLOSE": 118,
+  "DISPATCHER_CLOSE_NO_ATTEMPT": 722,
   "CLOSE_BLOCKED_BUDGET": 41,
-  "NO_SPORT_KEY": 39,
-  "PINNACLE_QUOTED_NOTHING": 3
+  "MISSED_DISPATCHER_CLOSE": 125,
+  "PINNACLE_VALID_CLOSE": 163,
+  "PINNACLE_QUOTED_NOTHING": 3,
+  "NO_SPORT_KEY": 39
  },
  "fixtures": {
   "fx:arg.primera:2026:arg.aldosivi:arg.belgrano": {
@@ -444,6 +444,11 @@
    "batch_id": "kd-20261120T225057Z"
   },
   "fx:arg.primera:2026:arg.velez:arg.gimnasia_mendoza": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:arg.primera:2026:arg.velez:arg.independiente": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
    "batch_id": null
@@ -2148,6 +2153,11 @@
    "close_horizon_delivered": true,
    "batch_id": null
   },
+  "fx:esp.la_liga:2026-27:esp.real_madrid:esp.alaves": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
+   "batch_id": null
+  },
   "fx:esp.la_liga:2026-27:esp.real_madrid:esp.celta_vigo": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
@@ -2523,6 +2533,16 @@
    "close_horizon_delivered": false,
    "batch_id": null
   },
+  "fx:fra.ligue_1:2026-27:fra.le_havre:fra.strasbourg": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
+   "batch_id": null
+  },
+  "fx:fra.ligue_1:2026-27:fra.le_mans:fra.lille": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
+   "batch_id": null
+  },
   "fx:fra.ligue_1:2026-27:fra.le_mans:fra.monaco": {
    "state": "MISSED_DISPATCHER_CLOSE",
    "close_horizon_delivered": false,
@@ -2733,6 +2753,11 @@
    "close_horizon_delivered": true,
    "batch_id": null
   },
+  "fx:fra.ligue_1:2026-27:fra.nice:fra.troyes": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
+   "batch_id": null
+  },
   "fx:fra.ligue_1:2026-27:fra.paris_fc:fra.angers": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
@@ -2766,6 +2791,11 @@
   "fx:fra.ligue_1:2026-27:fra.psg:fra.le_mans:matchday_6": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:fra.ligue_1:2026-27:fra.psg:fra.lorient": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
    "batch_id": null
   },
   "fx:fra.ligue_1:2026-27:fra.psg:fra.lyon": {
@@ -3711,6 +3741,11 @@
   "fx:ita.serie_a:2026-27:ita.inter:ita.fiorentina:matchday_8": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:ita.serie_a:2026-27:ita.inter:ita.genoa": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
    "batch_id": null
   },
   "fx:ita.serie_a:2026-27:ita.inter:ita.parma": {
@@ -5099,6 +5134,11 @@
    "batch_id": null
   },
   "fx:usa.mls:2026:usa.houston_dynamo:usa.minnesota_united": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
+   "batch_id": null
+  },
+  "fx:usa.mls:2026:usa.houston_dynamo:usa.san_jose_earthquakes": {
    "state": "MISSED_DISPATCHER_CLOSE",
    "close_horizon_delivered": false,
    "batch_id": null
