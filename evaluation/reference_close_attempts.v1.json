@@ -1,10 +1,10 @@
 {
  "counts": {
-  "DISPATCHER_CLOSE_NO_ATTEMPT": 717,
   "PINNACLE_VALID_CLOSE": 163,
+  "DISPATCHER_CLOSE_NO_ATTEMPT": 721,
   "MISSED_DISPATCHER_CLOSE": 118,
+  "CLOSE_BLOCKED_BUDGET": 41,
   "NO_SPORT_KEY": 39,
-  "CLOSE_BLOCKED_BUDGET": 39,
   "PINNACLE_QUOTED_NOTHING": 3
  },
  "fixtures": {
@@ -1498,6 +1498,11 @@
    "close_horizon_delivered": true,
    "batch_id": null
   },
+  "fx:eng.premier_league:2026-27:eng.ipswich:eng.aston_villa": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
   "fx:eng.premier_league:2026-27:eng.ipswich:eng.aston_villa:matchday_12": {
    "state": "CLOSE_BLOCKED_BUDGET",
    "close_horizon_delivered": true,
@@ -1919,6 +1924,11 @@
    "batch_id": null
   },
   "fx:esp.la_liga:2026-27:esp.deportivo:esp.osasuna": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:esp.la_liga:2026-27:esp.elche:esp.atletico_madrid": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
    "batch_id": null
@@ -3353,6 +3363,16 @@
    "close_horizon_delivered": true,
    "batch_id": null
   },
+  "fx:ger.bundesliga:2026-27:ger.stuttgart:ger.frankfurt": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:ger.bundesliga:2026-27:ger.stuttgart:ger.frankfurt:matchday_11": {
+   "state": "CLOSE_BLOCKED_BUDGET",
+   "close_horizon_delivered": true,
+   "batch_id": "kd-20261128T171502Z"
+  },
   "fx:ger.bundesliga:2026-27:ger.stuttgart:ger.gladbach": {
    "state": "MISSED_DISPATCHER_CLOSE",
    "close_horizon_delivered": false,
@@ -3999,6 +4019,11 @@
    "batch_id": null
   },
   "fx:ita.serie_a:2026-27:ita.torino:ita.como:matchday_9": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:ita.serie_a:2026-27:ita.torino:ita.lazio": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
    "batch_id": null
@@ -4927,6 +4952,11 @@
    "state": "MISSED_DISPATCHER_CLOSE",
    "close_horizon_delivered": false,
    "batch_id": null
+  },
+  "fx:usa.mls:2026:usa.charlotte:usa.chicago_fire": {
+   "state": "CLOSE_BLOCKED_BUDGET",
+   "close_horizon_delivered": true,
+   "batch_id": "kd-20261128T171502Z"
   },
   "fx:usa.mls:2026:usa.charlotte:usa.fc_dallas": {
    "state": "MISSED_DISPATCHER_CLOSE",
