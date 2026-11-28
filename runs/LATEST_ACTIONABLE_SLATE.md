@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261128T215814Z-a6ce8f` · generated 2026-11-28T21:58:14.613717Z · trigger `kickoff_chain:T-120/T-60` · mode `reprice_only`
+slate `slate-20261128T221309Z-d4b25f` · generated 2026-11-28T22:13:09.919379Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-28T21:54:33.178257Z (CURRENT at publish; CURRENT until 2026-11-28T22:14:33.178257Z, STALE after 2026-11-28T22:24:33.178257Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-28T22:09:31.792639Z (CURRENT at publish; CURRENT until 2026-11-28T22:29:31.792639Z, STALE after 2026-11-28T22:39:31.792639Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-11-28T21:13:19.306146Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.47s
+model board generated 2026-11-28T21:13:19.306146Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.50s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -51,14 +51,11 @@ model board generated 2026-11-28T21:13:19.306146Z · simulations this update: 0 
 | 2026-11-30T01:07:00Z | Guadalajara vs Pachuca (mex.liga_mx) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-11-30T03:00:00Z | Cruz Azul vs León (mex.liga_mx) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 79 | 1 |
 
-## Candidates on CURRENT prices (28; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (25; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Real Madrid vs Deportivo Alavés | Result: away | no | 0.0400 | 0.851 [0.740, 0.943] | +0.808 | +0.745 | 0.77 | - | * | RESEARCH_CANDIDATE |
-| Real Madrid vs Deportivo Alavés | Result: home | yes | 0.0100 | 0.664 [0.486, 0.831] | +0.653 | +0.541 | 0.53 | - |  | RESEARCH_CANDIDATE |
-| Cagliari vs AC Milan | Result: away | no | 0.4400 | 0.654 [0.482, 0.800] | +0.197 | +0.099 | 0.53 | - | * | RESEARCH_CANDIDATE |
-| Real Madrid vs Deportivo Alavés | Result: draw | yes | 0.0400 | 0.187 [0.107, 0.263] | +0.145 | +0.095 | 0.13 | - |  | RESEARCH_CANDIDATE |
+| Cagliari vs AC Milan | Result: away | no | 0.4300 | 0.654 [0.482, 0.800] | +0.207 | +0.109 | 0.53 | - | * | RESEARCH_CANDIDATE |
 | Deportivo La Coruña vs FC Barcelona | Result: away | no | 0.2000 | 0.445 [0.204, 0.685] | +0.234 | +0.076 | 0.27 | - | * | RESEARCH_CANDIDATE |
 | Sassuolo vs Napoli | Result: away | no | 0.4200 | 0.621 [0.432, 0.795] | +0.184 | +0.063 | 0.48 | - | * | RESEARCH_CANDIDATE |
 | Cagliari vs AC Milan | Result: home | yes | 0.1900 | 0.363 [0.205, 0.533] | +0.163 | +0.049 | 0.23 | - |  | RESEARCH_CANDIDATE |
@@ -69,7 +66,6 @@ model board generated 2026-11-28T21:13:19.306146Z · simulations this update: 0 
 | Sassuolo vs Napoli | Result: home | yes | 0.2000 | 0.366 [0.196, 0.558] | +0.155 | +0.029 | 0.22 | - |  | RESEARCH_CANDIDATE |
 | Deportivo La Coruña vs FC Barcelona | Result: draw | yes | 0.1200 | 0.207 [0.123, 0.283] | +0.079 | +0.027 | 0.14 | - |  | RESEARCH_CANDIDATE |
 | SC Freiburg vs RB Leipzig | Result: home | yes | 0.3500 | 0.531 [0.320, 0.747] | +0.165 | +0.026 | 0.37 | - |  | RESEARCH_CANDIDATE |
-| Cruz Azul vs León | home wins by more than 1.5 | yes | 0.3300 | 0.480 [0.310, 0.658] | +0.135 | +0.022 | 0.35 | - | * | RESEARCH_CANDIDATE |
 | Atlético Mineiro vs Vasco da Gama | btts | no | 0.4300 | 0.542 [0.420, 0.652] | +0.095 | +0.021 | 0.45 | - | * | RESEARCH_CANDIDATE |
 | Atlético Mineiro vs Vasco da Gama | Result: away | no | 0.6450 | 0.750 [0.636, 0.859] | +0.088 | +0.021 | 0.66 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | Total goals over 2.5 | no | 0.4400 | 0.573 [0.409, 0.716] | +0.116 | +0.018 | 0.45 | - | * | RESEARCH_CANDIDATE |
@@ -80,6 +76,7 @@ model board generated 2026-11-28T21:13:19.306146Z · simulations this update: 0 
 | Borussia Dortmund vs Bayer Leverkusen | Result: away | no | 0.7000 | 0.802 [0.650, 0.931] | +0.088 | +0.006 | 0.7 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | Result: home | no | 0.4200 | 0.529 [0.381, 0.668] | +0.092 | +0.005 | 0.42 | - | * | RESEARCH_CANDIDATE |
 | Vitória vs Santos | Result: away | no | 0.5750 | 0.682 [0.540, 0.814] | +0.090 | +0.003 | 0.57 | - | * | RESEARCH_CANDIDATE |
+| Cruz Azul vs León | home wins by more than 1.5 | yes | 0.3500 | 0.480 [0.310, 0.658] | +0.114 | +0.001 | 0.35 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | btts | no | 0.4500 | 0.543 [0.425, 0.652] | +0.076 | +0.001 | 0.45 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | home wins by more than 2.5 | yes | 0.1700 | 0.285 [0.139, 0.456] | +0.105 | +0.001 | 0.17 | - |  | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | Total goals over 1.5 | no | 0.2200 | 0.319 [0.188, 0.442] | +0.087 | +0.000 | 0.22 | - |  | RESEARCH_CANDIDATE |
@@ -87,10 +84,10 @@ model board generated 2026-11-28T21:13:19.306146Z · simulations this update: 0 
 ## Counts
 
 ```
-action_MODEL_STALE: 495
-action_NO_EDGE: 396
-action_NO_QUOTE: 137
-action_RESEARCH_CANDIDATE: 28
+action_MODEL_STALE: 496
+action_NO_EDGE: 394
+action_NO_QUOTE: 141
+action_RESEARCH_CANDIDATE: 25
 contract_sides: 1056
 fixtures: 38
 fixtures_model_invalidated: 0
