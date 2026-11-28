@@ -4898,13 +4898,13 @@
       "fixture_id": "fx:bra.serie_a:2026:bra.botafogo:bra.bahia",
       "fixtures_observed_at": "2026-11-28T21:48:05.820291Z",
       "home": "bra.botafogo",
-      "input_fingerprint": "sha256:ffa6640ad104051a8cef20db4bde22d667748ef593080390817b304025295d71",
+      "input_fingerprint": "sha256:adc8426ff33924ca765d6a26c66a313b3f60fedfbee3811f1af1e803f98db1d5",
       "inputs": {
         "competition_id": "bra.serie_a",
         "draws_per_world": 100,
         "engine_version": "world_sim_v2",
         "kickoff_utc": "2026-11-29T00:00:00Z",
-        "lineup_key": "none",
+        "lineup_key": "sha256:aec382000c6c81d7a450290cda7768375d94476a486917316135313df190a17c",
         "model_family": "data_only.world_sim_v2",
         "model_version": "dc_laplace_v1",
         "n_worlds": 1000,
@@ -4915,11 +4915,41 @@
         "worlds_version": "worlds_v1"
       },
       "lineup": {
-        "checked_at": "2026-11-28T23:03:09.281569Z",
-        "key": "none",
-        "last_change_at": "2026-11-28T13:14:22.526813Z",
-        "state": "unconfirmed"
+        "checked_at": "2026-11-28T23:32:22.965681Z",
+        "key": "sha256:aec382000c6c81d7a450290cda7768375d94476a486917316135313df190a17c",
+        "last_change_at": "2026-11-28T23:32:22.965681Z",
+        "state": "confirmed"
       },
+      "lineup_history": [
+        {
+          "lineup_key": "none",
+          "lineup_state": "unconfirmed",
+          "model_generated_at": "2026-11-28T23:03:13.845292Z",
+          "scripts": {
+            "primary": "TIGHT_LOW_EVENT",
+            "secondary": "HOME_CONTROL",
+            "shares": [
+              0.2056,
+              0.09959,
+              0.30396,
+              0.11942,
+              0.09589,
+              0.17553
+            ],
+            "taxonomy_version": "soccer_scripts_v1"
+          },
+          "sim_key": "sha256:bf4c8059f22d90614f5bff92bd01c8e5b15285d44677b2f3604d1182275e4628",
+          "summary": {
+            "mean_away_goals": 1.19073,
+            "mean_home_goals": 1.27857,
+            "p_away": 0.34346,
+            "p_btts": 0.48435,
+            "p_draw": 0.27379,
+            "p_home": 0.38275,
+            "p_over_2_5": 0.44514
+          }
+        }
+      ],
       "match_context": {
         "aggregate": {
           "source": "no aggregate (not a second leg)",
@@ -5145,8 +5175,8 @@
         "source": "production posterior (dc_laplace_v1) that priced this fixture",
         "version": "dc_matchup_v1"
       },
-      "model_fitted_at": "2026-11-28T23:03:12.383667Z",
-      "model_generated_at": "2026-11-28T23:03:13.845292Z",
+      "model_fitted_at": "2026-11-28T23:32:25.703920Z",
+      "model_generated_at": "2026-11-28T23:32:27.045633Z",
       "results_observed_at": "2026-11-28T20:58:15.502388Z",
       "scripts": {
         "contract_gaps": {},
@@ -5764,8 +5794,8 @@
           }
         }
       },
-      "sim_key": "sha256:bf4c8059f22d90614f5bff92bd01c8e5b15285d44677b2f3604d1182275e4628",
-      "source_run_id": "run-20261128T230313Z-e6e2bb",
+      "sim_key": "sha256:31172e54810a2852183e1ca2c858a333af1d3dd0f7277f8ac452a5f3bb4896a9",
+      "source_run_id": "run-20261128T233227Z-3fb963",
       "summary": {
         "mean_away_goals": 1.19073,
         "mean_home_goals": 1.27857,
@@ -109219,6 +109249,6 @@
       }
     }
   },
-  "generated_at": "2026-11-28T23:03:13.845292Z",
+  "generated_at": "2026-11-28T23:32:27.045633Z",
   "quantile_levels": "(i + 0.5) / 100, i = 0..99"
 }
