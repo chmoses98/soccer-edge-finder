@@ -3,37 +3,37 @@
   "commit_sha": "411614d70959",
   "components": {
     "dispatch": {
-      "age_seconds": 621.3,
-      "as_of": "2026-11-29T01:59:21Z",
+      "age_seconds": 2883.5,
+      "as_of": "2026-11-29T02:23:01Z",
       "detail": "kickoff dispatcher heartbeat",
       "status": "OK"
     },
     "espn_fixtures": {
-      "age_seconds": 2635.4,
+      "age_seconds": 6317.6,
       "as_of": "2026-11-29T01:25:46Z",
       "detail": "ESPN fixture/lineup sync (STATUS.json)",
       "status": "OK"
     },
     "export": {
-      "age_seconds": 2635.3,
+      "age_seconds": 6317.5,
       "as_of": "2026-11-29T01:25:47Z",
       "detail": null,
       "status": "OK"
     },
     "kalshi_sweep": {
-      "age_seconds": 2638.6,
+      "age_seconds": 6320.8,
       "as_of": "2026-11-29T01:25:43Z",
       "detail": "exhaustive Kalshi soccer sweep (snapshots/STATUS.json)",
-      "status": "OK"
+      "status": "STALE"
     },
     "market_data": {
-      "age_seconds": 2849.4,
+      "age_seconds": 6531.6,
       "as_of": "2026-11-29T01:22:12Z",
       "detail": null,
-      "status": "OK"
+      "status": "STALE"
     },
     "model": {
-      "age_seconds": 6057.0,
+      "age_seconds": 9739.2,
       "as_of": "2026-11-29T00:28:45Z",
       "detail": null,
       "status": "OK"
@@ -51,19 +51,19 @@
       "status": "UNKNOWN"
     }
   },
-  "data_age_seconds": 6057.0,
+  "data_age_seconds": 9739.2,
   "errors": [],
-  "freshness_status": "AGING",
-  "generated_at": "2026-11-29T02:09:42Z",
+  "freshness_status": "STALE",
+  "generated_at": "2026-11-29T03:11:04Z",
   "kind": "health",
-  "last_export_attempt": "2026-11-29T02:09:42Z",
+  "last_export_attempt": "2026-11-29T03:11:04Z",
   "last_market_capture": "2026-11-29T01:22:12Z",
   "last_model_generated": "2026-11-29T00:28:45Z",
   "last_successful_run": "2026-11-29T01:25:47Z",
-  "market_data_status": "OK",
+  "market_data_status": "STALE",
   "model_status": "OK",
-  "next_scheduled_run": "2026-11-29T02:24:03Z",
-  "overall_status": "RESEARCH_ONLY",
+  "next_scheduled_run": null,
+  "overall_status": "STALE",
   "payload_run_id": "run_0600b4678cd9515d0b8e",
   "router_status": "UNKNOWN",
   "run_id": "run_0600b4678cd9515d0b8e",
