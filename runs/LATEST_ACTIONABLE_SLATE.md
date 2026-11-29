@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261128T234726Z-4937dd` · generated 2026-11-28T23:47:26.921207Z · trigger `kickoff_chain:T-15` · mode `reprice_only`
+slate `slate-20261128T235857Z-11c6a9` · generated 2026-11-28T23:58:57.511227Z · trigger `kickoff_chain:T-60/T-5` · mode `model_refresh_and_reprice`
 
-**Kalshi prices observed 2026-11-28T23:43:46.278228Z (CURRENT at publish; CURRENT until 2026-11-29T00:03:46.278228Z, STALE after 2026-11-29T00:13:46.278228Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-28T23:55:00.126726Z (CURRENT at publish; CURRENT until 2026-11-29T00:15:00.126726Z, STALE after 2026-11-29T00:25:00.126726Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-11-28T23:32:27.045633Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.46s
+model board generated 2026-11-28T23:58:43.458031Z · simulations this update: 1 · Odds API calls this update: 0 (credits 0) · reprice 0.52s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -13,9 +13,9 @@ model board generated 2026-11-28T23:32:27.045633Z · simulations this update: 0 
 | kickoff | fixture | model | lineup | reference | context | priced | no model |
 |---|---|---|---|---|---|---|---|
 | 2026-11-29T00:00:00Z | Botafogo vs Bahia (bra.serie_a) | VALID (CURRENT) | confirmed (CURRENT) | UNAVAILABLE | CURRENT | 14 | 0 |
-| 2026-11-29T01:00:00Z | Atlas vs Toluca (mex.liga_mx) | VALID (STALE) | unconfirmed (AGING) | UNAVAILABLE | CURRENT | 79 | 1 |
+| 2026-11-29T01:00:00Z | Atlas vs Toluca (mex.liga_mx) | VALID (CURRENT) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 79 | 1 |
 | 2026-11-29T01:30:00Z | Los Angeles FC vs St. Louis City SC (usa.mls) | VALID (STALE) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
-| 2026-11-29T03:10:00Z | Club América vs Monterrey (mex.liga_mx) | VALID (STALE) | unconfirmed (AGING) | UNAVAILABLE | CURRENT | 79 | 1 |
+| 2026-11-29T03:10:00Z | Club América vs Monterrey (mex.liga_mx) | VALID (STALE) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 79 | 1 |
 | 2026-11-29T03:30:00Z | Portland Timbers vs FC Dallas (usa.mls) | VALID (STALE) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 79 | 1 |
 | 2026-11-29T12:00:00Z | Celta Vigo vs Villarreal (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T12:00:00Z | Deportivo La Coruña vs FC Barcelona (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
@@ -50,18 +50,18 @@ model board generated 2026-11-28T23:32:27.045633Z · simulations this update: 0 
 | 2026-11-30T01:07:00Z | Guadalajara vs Pachuca (mex.liga_mx) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-11-30T03:00:00Z | Cruz Azul vs León (mex.liga_mx) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 79 | 1 |
 
-## Candidates on CURRENT prices (34; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (35; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Cagliari vs AC Milan | Result: away | no | 0.4300 | 0.654 [0.482, 0.800] | +0.207 | +0.109 | 0.53 | - | * | RESEARCH_CANDIDATE |
 | Deportivo La Coruña vs FC Barcelona | Result: away | no | 0.2000 | 0.445 [0.204, 0.685] | +0.234 | +0.076 | 0.27 | - | * | RESEARCH_CANDIDATE |
-| Botafogo vs Bahia | Total goals over 3.5 | no | 0.6100 | 0.761 [0.628, 0.872] | +0.134 | +0.055 | 0.66 | - | * | RESEARCH_CANDIDATE |
 | Sassuolo vs Napoli | Result: away | no | 0.4300 | 0.621 [0.432, 0.795] | +0.174 | +0.053 | 0.48 | - | * | RESEARCH_CANDIDATE |
 | Cagliari vs AC Milan | Result: home | yes | 0.1900 | 0.363 [0.205, 0.533] | +0.163 | +0.049 | 0.23 | - |  | RESEARCH_CANDIDATE |
-| Botafogo vs Bahia | btts | no | 0.3700 | 0.515 [0.393, 0.629] | +0.129 | +0.049 | 0.41 | - | * | RESEARCH_CANDIDATE |
+| Botafogo vs Bahia | Total goals over 3.5 | no | 0.6200 | 0.761 [0.628, 0.872] | +0.124 | +0.045 | 0.66 | - | * | RESEARCH_CANDIDATE |
 | Botafogo vs Bahia | Total goals over 2.5 | no | 0.4000 | 0.558 [0.405, 0.699] | +0.141 | +0.042 | 0.44 | - |  | RESEARCH_CANDIDATE |
 | Udinese vs Fiorentina | Result: home | yes | 0.3000 | 0.481 [0.300, 0.687] | +0.166 | +0.040 | 0.33 | - | * | RESEARCH_CANDIDATE |
+| Botafogo vs Bahia | btts | no | 0.3800 | 0.515 [0.393, 0.629] | +0.119 | +0.039 | 0.41 | - | * | RESEARCH_CANDIDATE |
 | Udinese vs Fiorentina | Result: away | no | 0.5800 | 0.724 [0.560, 0.874] | +0.127 | +0.035 | 0.61 | - |  | RESEARCH_CANDIDATE |
 | Deportivo La Coruña vs FC Barcelona | Result: home | yes | 0.0800 | 0.239 [0.078, 0.435] | +0.154 | +0.034 | 0.11 | - |  | RESEARCH_CANDIDATE |
 | SC Freiburg vs RB Leipzig | Result: away | no | 0.6000 | 0.749 [0.572, 0.898] | +0.132 | +0.033 | 0.63 | - | * | RESEARCH_CANDIDATE |
@@ -86,16 +86,17 @@ model board generated 2026-11-28T23:32:27.045633Z · simulations this update: 0 
 | Guadalajara vs Pachuca | Result: home | no | 0.4200 | 0.529 [0.381, 0.668] | +0.092 | +0.005 | 0.42 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | Total goals over 3.5 | no | 0.6800 | 0.772 [0.633, 0.882] | +0.077 | +0.002 | 0.68 | - |  | RESEARCH_CANDIDATE |
 | Botafogo vs Bahia | home wins by more than 1.5 | no | 0.7500 | 0.822 [0.710, 0.913] | +0.059 | +0.002 | 0.75 | - |  | RESEARCH_CANDIDATE |
+| Cruz Azul vs León | First half: home wins by more than 1.5 | yes | 0.1400 | 0.226 [0.118, 0.342] | +0.078 | +0.002 | 0.14 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | btts | no | 0.4500 | 0.543 [0.425, 0.652] | +0.076 | +0.001 | 0.45 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | home wins by more than 2.5 | yes | 0.1700 | 0.285 [0.139, 0.456] | +0.105 | +0.001 | 0.17 | - |  | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_MODEL_STALE: 441
-action_NO_EDGE: 413
-action_NO_QUOTE: 140
-action_RESEARCH_CANDIDATE: 34
+action_MODEL_STALE: 303
+action_NO_EDGE: 553
+action_NO_QUOTE: 137
+action_RESEARCH_CANDIDATE: 35
 contract_sides: 1028
 fixtures: 37
 fixtures_model_invalidated: 0
