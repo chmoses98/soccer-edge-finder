@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261129T231833Z-b75722` · generated 2026-11-29T23:18:33.091029Z · trigger `kickoff_chain:T-15` · mode `model_refresh_and_reprice`
+slate `slate-20261129T232750Z-fe8b1c` · generated 2026-11-29T23:27:50.945321Z · trigger `kickoff_chain:T-5` · mode `model_refresh_and_reprice`
 
-**Kalshi prices observed 2026-11-29T23:15:00.146600Z (CURRENT at publish; CURRENT until 2026-11-29T23:35:00.146600Z, STALE after 2026-11-29T23:45:00.146600Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-29T23:24:22.620420Z (CURRENT at publish; CURRENT until 2026-11-29T23:44:22.620420Z, STALE after 2026-11-29T23:54:22.620420Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-11-29T22:16:51.081951Z · simulations this update: 0 · Odds API calls this update: 1 (credits 3) · reprice 0.21s
+model board generated 2026-11-29T22:16:51.081951Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.17s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -16,7 +16,7 @@ model board generated 2026-11-29T22:16:51.081951Z · simulations this update: 0 
 | 2026-11-30T01:07:00Z | Guadalajara vs Pachuca (mex.liga_mx) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 81 | 1 |
 | 2026-11-30T03:00:00Z | Cruz Azul vs León (mex.liga_mx) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 81 | 1 |
 
-## Candidates on CURRENT prices (18; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (19; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -31,6 +31,7 @@ model board generated 2026-11-29T22:16:51.081951Z · simulations this update: 0 
 | Guadalajara vs Pachuca | First team to score: home | no | 0.3600 | 0.465 [0.338, 0.592] | +0.089 | +0.012 | 0.37 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | away wins by more than 1.5 | no | 0.9200 | 0.956 [0.915, 0.985] | +0.030 | +0.011 | 0.93 | - |  | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | home team total over 0.5 | no | 0.1600 | 0.255 [0.140, 0.368] | +0.086 | +0.010 | 0.16 | - |  | RESEARCH_CANDIDATE |
+| Cruz Azul vs León | Exact score 3-0 (home-away) | yes | 0.0500 | 0.080 [0.052, 0.108] | +0.027 | +0.009 | 0.05 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | home team total over 2.5 | no | 0.7300 | 0.819 [0.685, 0.920] | +0.075 | +0.008 | 0.73 | - |  | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | home wins by more than 2.5 | no | 0.8500 | 0.901 [0.816, 0.963] | +0.043 | +0.005 | 0.85 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | First team to score: home | yes | 0.6000 | 0.694 [0.578, 0.802] | +0.077 | +0.003 | 0.6 | - |  | RESEARCH_CANDIDATE |
@@ -42,9 +43,9 @@ model board generated 2026-11-29T22:16:51.081951Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 260
+action_NO_EDGE: 259
 action_NO_QUOTE: 74
-action_RESEARCH_CANDIDATE: 18
+action_RESEARCH_CANDIDATE: 19
 contract_sides: 352
 fixtures: 3
 fixtures_model_invalidated: 1
