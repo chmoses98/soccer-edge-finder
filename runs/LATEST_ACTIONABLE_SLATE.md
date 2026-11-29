@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261129T003606Z-5348c9` · generated 2026-11-29T00:36:06.990641Z · trigger `kickoff_chain:T-30` · mode `reprice_only`
+slate `slate-20261129T004842Z-e9101d` · generated 2026-11-29T00:48:42.604210Z · trigger `kickoff_chain:T-15` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-29T00:32:26.872939Z (CURRENT at publish; CURRENT until 2026-11-29T00:52:26.872939Z, STALE after 2026-11-29T01:02:26.872939Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-29T00:45:02.704753Z (CURRENT at publish; CURRENT until 2026-11-29T01:05:02.704753Z, STALE after 2026-11-29T01:15:02.704753Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-11-29T00:28:45.281238Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.50s
 
@@ -49,7 +49,7 @@ model board generated 2026-11-29T00:28:45.281238Z · simulations this update: 0 
 | 2026-11-30T01:07:00Z | Guadalajara vs Pachuca (mex.liga_mx) | VALID (AGING) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-11-30T03:00:00Z | Cruz Azul vs León (mex.liga_mx) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 79 | 1 |
 
-## Candidates on CURRENT prices (27; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (26; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -62,12 +62,12 @@ model board generated 2026-11-29T00:28:45.281238Z · simulations this update: 0 
 | Udinese vs Fiorentina | Result: away | no | 0.5800 | 0.724 [0.560, 0.874] | +0.127 | +0.035 | 0.61 | - |  | RESEARCH_CANDIDATE |
 | Deportivo La Coruña vs FC Barcelona | Result: home | yes | 0.0800 | 0.239 [0.078, 0.435] | +0.154 | +0.034 | 0.11 | - |  | RESEARCH_CANDIDATE |
 | SC Freiburg vs RB Leipzig | Result: away | no | 0.6000 | 0.749 [0.572, 0.898] | +0.132 | +0.033 | 0.63 | - | * | RESEARCH_CANDIDATE |
+| Sassuolo vs Napoli | Result: home | yes | 0.2000 | 0.366 [0.196, 0.558] | +0.155 | +0.029 | 0.22 | - |  | RESEARCH_CANDIDATE |
 | Deportivo La Coruña vs FC Barcelona | Result: draw | yes | 0.1200 | 0.207 [0.123, 0.283] | +0.079 | +0.027 | 0.14 | - |  | RESEARCH_CANDIDATE |
 | SC Freiburg vs RB Leipzig | Result: home | yes | 0.3500 | 0.531 [0.320, 0.747] | +0.165 | +0.026 | 0.37 | - |  | RESEARCH_CANDIDATE |
+| Cruz Azul vs León | home wins by more than 1.5 | yes | 0.3300 | 0.480 [0.310, 0.658] | +0.135 | +0.022 | 0.35 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | Total goals over 2.5 | no | 0.4400 | 0.573 [0.409, 0.716] | +0.116 | +0.018 | 0.45 | - | * | RESEARCH_CANDIDATE |
-| Sassuolo vs Napoli | Result: home | yes | 0.2100 | 0.366 [0.196, 0.558] | +0.145 | +0.018 | 0.22 | - |  | RESEARCH_CANDIDATE |
 | Lecce vs Atalanta | Result: away | no | 0.4700 | 0.606 [0.435, 0.778] | +0.118 | +0.012 | 0.48 | - | * | RESEARCH_CANDIDATE |
-| Cruz Azul vs León | home wins by more than 1.5 | yes | 0.3400 | 0.480 [0.310, 0.658] | +0.125 | +0.012 | 0.35 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Result: home | yes | 0.5800 | 0.696 [0.552, 0.831] | +0.099 | +0.011 | 0.59 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Result: away | no | 0.8000 | 0.869 [0.781, 0.942] | +0.058 | +0.008 | 0.8 | - |  | RESEARCH_CANDIDATE |
 | Atlético Mineiro vs Vasco da Gama | away wins by more than 1.5 | no | 0.8600 | 0.906 [0.842, 0.961] | +0.037 | +0.007 | 0.86 | - | * | RESEARCH_CANDIDATE |
@@ -79,15 +79,14 @@ model board generated 2026-11-29T00:28:45.281238Z · simulations this update: 0 
 | Guadalajara vs Pachuca | Total goals over 3.5 | no | 0.6800 | 0.772 [0.633, 0.882] | +0.077 | +0.002 | 0.68 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | First half: home wins by more than 1.5 | yes | 0.1400 | 0.226 [0.118, 0.342] | +0.078 | +0.002 | 0.14 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | btts | no | 0.4500 | 0.543 [0.425, 0.652] | +0.076 | +0.001 | 0.45 | - | * | RESEARCH_CANDIDATE |
-| Cruz Azul vs León | home wins by more than 2.5 | yes | 0.1700 | 0.285 [0.139, 0.456] | +0.105 | +0.001 | 0.17 | - |  | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_MODEL_STALE: 274
-action_NO_EDGE: 596
+action_MODEL_STALE: 273
+action_NO_EDGE: 598
 action_NO_QUOTE: 139
-action_RESEARCH_CANDIDATE: 27
+action_RESEARCH_CANDIDATE: 26
 contract_sides: 1036
 fixtures: 36
 fixtures_model_invalidated: 0
