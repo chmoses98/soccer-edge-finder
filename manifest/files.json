@@ -20496,16 +20496,16 @@
       "sha256_prefix": "43f405c209866657b271de8b50625f9fe38b45b40ed391891f0fcadcff7dee93"
     },
     "dispatch/horizons.jsonl": {
-      "byte_length": 2606161,
+      "byte_length": 2606642,
       "closed": false,
       "day": null,
       "first_manifested_at": "2026-09-28T20:29:36.243164Z",
       "immutable": false,
-      "line_count": 5528,
+      "line_count": 5529,
       "record_level": false,
       "record_type": "horizon_log",
       "recovery_id": null,
-      "sha256_prefix": "2ef2a9fd0d7dcd80fd1dd7dee3f809d0949ebae32e69ac455dc77fcefea0473a"
+      "sha256_prefix": "0daf62a1fcd250b7899e3d38b80b524bc67e78f46ff14fdbaa5ccae77ccd0305"
     },
     "dispatch/settle_runs.jsonl": {
       "byte_length": 1176748,
@@ -21310,16 +21310,16 @@
       "sha256_prefix": "c8513ec66a65f195b6198b27e14078f4a8123e0cbe3c6d109a64fe4dee5e49fb"
     },
     "dispatch/slate_log/2026-11-29.jsonl": {
-      "byte_length": 13141,
+      "byte_length": 15747,
       "closed": false,
       "day": "2026-11-29",
       "first_manifested_at": "2026-11-29T00:16:06.302838Z",
       "immutable": false,
-      "line_count": 5,
+      "line_count": 6,
       "record_level": false,
       "record_type": "slate_reprice_log",
       "recovery_id": null,
-      "sha256_prefix": "00d283965ba1b45f3da6140b930ab974f9b8d6ac26ce5a9f90b9675a4c533224"
+      "sha256_prefix": "1883ef05b8213823d41f6bc5d7c854fa1b712451e3e8fa1faec90c96de0dec93"
     },
     "fixtures/espn/2026-09-28/espn-034707.json": {
       "byte_length": 157757,
@@ -179466,6 +179466,18 @@
       "recovery_id": null,
       "sha256_prefix": "245946635a999c743612c61428038c1aa22aaf3eb38b9ab9a1673902a29def72"
     },
+    "snapshots/2026-11-29/cap-20261129T010542Z.jsonl": {
+      "byte_length": 694451,
+      "closed": false,
+      "day": "2026-11-29",
+      "first_manifested_at": "2026-11-29T01:08:18.241499Z",
+      "immutable": false,
+      "line_count": 853,
+      "record_level": false,
+      "record_type": "kalshi_snapshot",
+      "recovery_id": null,
+      "sha256_prefix": "cc2ba3a1eb51c1c02bcf941c922830ae2b0f3ec7cea4779fa220628535f87706"
+    },
     "weather/2026-09-28.jsonl": {
       "byte_length": 42237,
       "closed": true,
@@ -180338,5 +180350,5 @@
     }
   },
   "manifest_version": 1,
-  "updated_at": "2026-11-29T01:01:10.263586Z"
+  "updated_at": "2026-11-29T01:08:18.243281Z"
 }
