@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261129T162620Z-cd6ac5` · generated 2026-11-29T16:26:20.190046Z · trigger `kickoff_chain:T-120` · mode `reprice_only`
+slate `slate-20261129T163314Z-05744d` · generated 2026-11-29T16:33:14.235025Z · trigger `kickoff_chain:T-60/T-30/T-5` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-29T16:22:52.470961Z (CURRENT at publish; CURRENT until 2026-11-29T16:42:52.470961Z, STALE after 2026-11-29T16:52:52.470961Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-29T16:29:44.409526Z (CURRENT at publish; CURRENT until 2026-11-29T16:49:44.409526Z, STALE after 2026-11-29T16:59:44.409526Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-11-29T15:43:33.902139Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.21s
 
@@ -12,7 +12,6 @@ model board generated 2026-11-29T15:43:33.902139Z · simulations this update: 0 
 
 | kickoff | fixture | model | lineup | reference | context | priced | no model |
 |---|---|---|---|---|---|---|---|
-| 2026-11-29T16:30:00Z | TSG Hoffenheim vs FC Augsburg (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T18:30:00Z | Borussia Dortmund vs Bayer Leverkusen (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T19:00:00Z | Coritiba vs Flamengo (bra.serie_a) | VALID (STALE) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-11-29T19:00:00Z | Vitória vs Santos (bra.serie_a) | VALID (STALE) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
@@ -33,14 +32,14 @@ model board generated 2026-11-29T15:43:33.902139Z · simulations this update: 0 
 
 ```
 action_MODEL_STALE: 329
-action_NO_EDGE: 18
+action_NO_EDGE: 12
 action_NO_QUOTE: 25
-contract_sides: 372
-fixtures: 11
+contract_sides: 366
+fixtures: 10
 fixtures_model_invalidated: 0
 fixtures_model_missing: 0
 ```
 
-Removed (kicked off): 1
+Removed (kicked off): 2
 
 Each input has its own timestamp and freshness (model, kalshi, reference, lineup, context). Recompute at READ time: a price is CURRENT only before its `action_valid_until` (= kalshi.current_until); after that treat it as STALE_PRICE / NO ACTION and run REFRESH SOCCER SLATE. Only action == ACTIONABLE permits a bet (bet_permitted). Every model family is RESEARCH_ONLY, so RESEARCH_CANDIDATE is analysis only. Never pair a probability from this file with a price from another file or another time.
