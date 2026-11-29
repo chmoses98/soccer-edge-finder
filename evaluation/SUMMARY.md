@@ -1,6 +1,6 @@
-# settle-evaluate 2026-11-28 23:04Z
+# settle-evaluate 2026-11-29 02:01Z
 
-- newly settled: 994
+- newly settled: 61
 - cells evaluated: 271
 - authority proposals: 68
 
@@ -9,24 +9,24 @@
 | data_only.world_sim_v2 | btts | T-10m | 7 | 0.68831 | None | 0.215 | None | -0.0057 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | btts | T-12h | 59 | 0.70427 | 0.69944 | 0.1302 | 0.441 | -0.0003 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | btts | T-15m | 48 | 0.7037 | 0.74818 | 0.0791 | 0.896 | -0.003 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | btts | T-24h | 269 | 0.69646 | 0.71648 | 0.0313 | 0.877 | 0.0012 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | btts | T-24h | 270 | 0.69646 | 0.71563 | 0.0293 | 0.878 | 0.0012 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | btts | T-2h | 57 | 0.69338 | 0.71183 | 0.0824 | 0.912 | -0.01 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | btts | T-30m | 57 | 0.69653 | 0.7781 | 0.1047 | 0.368 | -0.0052 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | btts | T-60m | 46 | 0.73786 | 0.68807 | 0.1215 | 0.826 | -0.0039 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | btts | T-6h | 50 | 0.72209 | 0.70583 | 0.0672 | 0.94 | -0.0072 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | btts | T-90m | 7 | 0.66209 | None | 0.3514 | None | 0.0033 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | btts | any | 606 | 0.70282 | 0.72189 | 0.0239 | 0.959 | -0.0025 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | btts | any | 607 | 0.70281 | 0.7215 | 0.0246 | 0.959 | -0.0025 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | btts | close | 6 | 0.75154 | None | 0.3652 | None | 0.0 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | exact_score | T-10m | 120 | 0.12133 | 0.19086 | 0.0184 | 0.925 | -0.0007 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | exact_score | T-12h | 868 | 0.12285 | 0.20578 | 0.0008 | 1.0 | 0.002 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | exact_score | T-15m | 750 | 0.13155 | 0.18447 | 0.0058 | 0.945 | -0.0002 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | exact_score | T-24h | 4403 | 0.13338 | 0.22823 | 0.0052 | 1.0 | 0.0374 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | exact_score | T-24h | 4433 | 0.13339 | 0.22982 | 0.0052 | 1.0 | 0.0402 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | exact_score | T-2h | 1025 | 0.13243 | 0.19352 | 0.0043 | 1.0 | -0.0007 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | exact_score | T-30m | 1140 | 0.1286 | 0.18876 | 0.0034 | 1.0 | -0.0004 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | exact_score | T-60m | 780 | 0.13179 | 0.19809 | 0.0098 | 0.941 | -0.0004 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | exact_score | T-6h | 810 | 0.13382 | 0.19834 | 0.0076 | 0.94 | -0.0008 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | exact_score | T-90m | 120 | 0.10839 | 0.18834 | 0.0224 | 0.958 | 0.0005 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | exact_score | any | 10196 | 0.13114 | 0.20684 | 0.0048 | 1.0 | 0.0103 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | exact_score | any | 10226 | 0.13115 | 0.20747 | 0.0049 | 1.0 | 0.0112 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | exact_score | close | 180 | 0.13024 | 0.20028 | 0.005 | 1.0 | 0.0 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_half_btts | T-10m | 4 | 0.20718 | None | 0.186 | None | -0.0062 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_half_btts | T-12h | 48 | 0.49359 | 0.48885 | 0.023 | 1.0 | 0.03 | RESEARCH_ONLY |
@@ -42,13 +42,13 @@
 | data_only.world_sim_v2 | first_half_exact_score | T-10m | 60 | 0.16163 | 0.26499 | 0.0423 | 0.767 | -0.0012 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_half_exact_score | T-12h | 378 | 0.181 | 0.41013 | 0.0324 | 0.897 | 0.006 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_half_exact_score | T-15m | 285 | 0.2066 | 0.28326 | 0.0163 | 1.0 | -0.0005 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | first_half_exact_score | T-24h | 1748 | 0.1968 | 0.43131 | 0.009 | 0.999 | 0.001 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | first_half_exact_score | T-24h | 1763 | 0.19689 | 0.43131 | 0.0089 | 0.999 | 0.001 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_half_exact_score | T-2h | 405 | 0.21068 | 0.32186 | 0.0248 | 0.891 | -0.0006 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_half_exact_score | T-30m | 450 | 0.18233 | 0.27801 | 0.0239 | 0.827 | -0.001 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_half_exact_score | T-60m | 300 | 0.19587 | 0.32616 | 0.0347 | 0.833 | -0.0007 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_half_exact_score | T-6h | 300 | 0.19578 | 0.33344 | 0.0158 | 1.0 | -0.0012 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_half_exact_score | T-90m | 30 | 0.16583 | 0.34232 | 0.0614 | 0.0 | None | RESEARCH_ONLY |
-| data_only.world_sim_v2 | first_half_exact_score | any | 4001 | 0.19474 | 0.3519 | 0.0137 | 1.0 | -0.0004 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | first_half_exact_score | any | 4016 | 0.19479 | 0.3519 | 0.0135 | 1.0 | -0.0004 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_half_exact_score | close | 45 | 0.18439 | 0.26116 | 0.0291 | 0.911 | 0.0 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_half_handicap | T-10m | 8 | 0.38664 | None | 0.1099 | None | 0.0 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_half_handicap | T-12h | 96 | 0.26216 | 0.27559 | 0.0344 | 0.99 | -0.0025 | RESEARCH_ONLY |
@@ -86,33 +86,33 @@
 | data_only.world_sim_v2 | first_to_score | T-10m | 2 | 0.57179 | None | 0.4343 | None | -0.0075 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_to_score | T-12h | 4 | 0.71569 | None | 0.0377 | None | -0.0075 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_to_score | T-15m | 2 | 0.5487 | None | 0.4213 | None | -0.0025 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | first_to_score | T-24h | 88 | 0.72126 | 0.78066 | 0.0926 | 0.955 | 0.1093 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | first_to_score | T-24h | 90 | 0.72947 | 0.78066 | 0.0836 | 0.956 | 0.1093 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_to_score | T-2h | 2 | 0.48343 | None | 0.3825 | None | None | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_to_score | T-30m | 18 | 0.6269 | 0.62023 | 0.1916 | None | 0.0046 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_to_score | T-60m | 10 | 0.6557 | 0.60959 | 0.1361 | None | -0.009 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | first_to_score | T-6h | 8 | 0.63207 | None | 0.2257 | None | -0.0069 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | first_to_score | any | 134 | 0.68984 | 0.7146 | 0.126 | 0.53 | 0.0369 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | first_to_score | any | 136 | 0.69574 | 0.7146 | 0.1144 | 0.765 | 0.0369 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | T-10m | 28 | 0.49053 | 0.45607 | 0.1064 | None | 0.0018 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | T-12h | 238 | 0.34048 | 0.29263 | 0.0183 | 0.996 | -0.0064 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | T-15m | 192 | 0.4085 | 0.36963 | 0.0493 | 0.979 | 0.0004 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | handicap | T-24h | 1076 | 0.40406 | 0.38777 | 0.0363 | 0.977 | -0.0023 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | handicap | T-24h | 1080 | 0.40325 | 0.38739 | 0.0366 | 0.977 | -0.0021 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | T-2h | 228 | 0.34174 | 0.33884 | 0.0467 | 0.974 | 0.0001 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | T-30m | 228 | 0.37606 | 0.35445 | 0.026 | 1.0 | 0.001 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | T-60m | 184 | 0.32084 | 0.30081 | 0.035 | 1.0 | 0.0023 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | T-6h | 200 | 0.32654 | 0.30801 | 0.0225 | 0.985 | -0.0014 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | T-90m | 28 | 0.54894 | 0.42416 | 0.115 | None | 0.0045 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | handicap | any | 2426 | 0.37947 | 0.35692 | 0.032 | 0.998 | -0.0009 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | handicap | any | 2430 | 0.37915 | 0.3568 | 0.0322 | 0.998 | -0.0008 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | close | 24 | 0.38585 | 0.37361 | 0.1372 | None | 0.0 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-10m | 21 | 0.58481 | 0.55907 | 0.1857 | None | 0.0014 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-12h | 1008 | 0.56681 | 0.52941 | 0.0476 | 0.999 | -0.0013 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-15m | 153 | 0.56042 | 0.51644 | 0.0978 | 0.399 | -0.0001 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | match_result_3way | T-24h | 2763 | 0.5716 | 0.53799 | 0.0439 | 0.985 | 0.0012 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | match_result_3way | T-24h | 2766 | 0.57201 | 0.53844 | 0.0434 | 0.985 | 0.0012 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-2h | 402 | 0.56641 | 0.54179 | 0.0399 | 0.945 | 0.0045 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-30m | 276 | 0.57804 | 0.53115 | 0.0636 | 0.996 | 0.001 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-60m | 324 | 0.59281 | 0.55882 | 0.0283 | 0.975 | -0.0061 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-6h | 537 | 0.58549 | 0.54935 | 0.044 | 0.981 | 0.0023 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-90m | 51 | 0.55005 | 0.45709 | 0.1689 | 0.49 | 0.0024 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | match_result_3way | any | 5556 | 0.57219 | 0.53681 | 0.0445 | 0.986 | 0.0006 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | match_result_3way | any | 5559 | 0.5724 | 0.53703 | 0.0443 | 0.986 | 0.0006 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | close | 21 | 0.41188 | 0.37361 | 0.2409 | None | -0.0005 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_winner_2way | T-12h | 2 | 0.5435 | None | 0.4041 | None | None | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_winner_2way | T-24h | 10 | 0.53414 | 0.5716 | 0.3979 | None | None | RESEARCH_ONLY |
@@ -145,13 +145,13 @@
 | data_only.world_sim_v2 | total_goals | T-10m | 42 | 0.42961 | 0.43614 | 0.1222 | 0.381 | -0.003 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | total_goals | T-12h | 355 | 0.43632 | 0.44023 | 0.0709 | 0.848 | 0.0067 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | total_goals | T-15m | 288 | 0.44115 | 0.43389 | 0.051 | 0.788 | -0.0012 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | total_goals | T-24h | 1614 | 0.47302 | 0.46212 | 0.0269 | 1.0 | 0.001 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | total_goals | T-24h | 1620 | 0.47227 | 0.46139 | 0.0268 | 1.0 | 0.0011 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | total_goals | T-2h | 342 | 0.43772 | 0.43757 | 0.0479 | 0.798 | -0.0053 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | total_goals | T-30m | 342 | 0.42314 | 0.44351 | 0.0411 | 0.766 | -0.0038 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | total_goals | T-60m | 276 | 0.4743 | 0.4491 | 0.0355 | 0.931 | -0.0011 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | total_goals | T-6h | 300 | 0.46106 | 0.44761 | 0.0414 | 0.923 | -0.0044 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | total_goals | T-90m | 42 | 0.37541 | 0.45064 | 0.1533 | 0.214 | 0.0058 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | total_goals | any | 3637 | 0.45569 | 0.45044 | 0.0251 | 1.0 | -0.0009 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | total_goals | any | 3643 | 0.45538 | 0.45013 | 0.0249 | 1.0 | -0.0009 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | total_goals | close | 36 | 0.40229 | 0.39859 | 0.1166 | 0.361 | 0.0 | RESEARCH_ONLY |
 | data_only.world_sim_v2.intl_pool | btts | T-10m | 13 | 0.68418 | 0.72369 | 0.1543 | None | -0.0046 | RESEARCH_ONLY |
 | data_only.world_sim_v2.intl_pool | btts | T-12h | 91 | 0.68595 | 0.67439 | 0.0866 | 1.0 | -0.0079 | RESEARCH_ONLY |

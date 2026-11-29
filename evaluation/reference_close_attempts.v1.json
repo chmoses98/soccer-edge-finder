@@ -1,11 +1,11 @@
 {
  "counts": {
-  "DISPATCHER_CLOSE_NO_ATTEMPT": 722,
-  "CLOSE_BLOCKED_BUDGET": 41,
-  "MISSED_DISPATCHER_CLOSE": 125,
+  "DISPATCHER_CLOSE_NO_ATTEMPT": 726,
   "PINNACLE_VALID_CLOSE": 163,
-  "PINNACLE_QUOTED_NOTHING": 3,
-  "NO_SPORT_KEY": 39
+  "MISSED_DISPATCHER_CLOSE": 125,
+  "CLOSE_BLOCKED_BUDGET": 41,
+  "NO_SPORT_KEY": 39,
+  "PINNACLE_QUOTED_NOTHING": 3
  },
  "fixtures": {
   "fx:arg.primera:2026:arg.aldosivi:arg.belgrano": {
@@ -273,6 +273,11 @@
    "close_horizon_delivered": true,
    "batch_id": "kd-20261108T004501Z"
   },
+  "fx:arg.primera:2026:arg.instituto:arg.river_plate": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
   "fx:arg.primera:2026:arg.lanus:arg.gimnasia_mendoza": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
@@ -526,6 +531,11 @@
   "fx:bra.serie_a:2026:bra.botafogo:bra.atletico_mineiro": {
    "state": "MISSED_DISPATCHER_CLOSE",
    "close_horizon_delivered": false,
+   "batch_id": null
+  },
+  "fx:bra.serie_a:2026:bra.botafogo:bra.bahia": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
    "batch_id": null
   },
   "fx:bra.serie_a:2026:bra.botafogo:bra.chapecoense": {
@@ -4203,6 +4213,11 @@
    "close_horizon_delivered": true,
    "batch_id": null
   },
+  "fx:mex.liga_mx:2026:mex.atlas:mex.toluca": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
   "fx:mex.liga_mx:2026:mex.cruz_azul:mex.juarez": {
    "state": "MISSED_DISPATCHER_CLOSE",
    "close_horizon_delivered": false,
@@ -5189,6 +5204,11 @@
    "batch_id": null
   },
   "fx:usa.mls:2026:usa.lafc:usa.la_galaxy": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:usa.mls:2026:usa.lafc:usa.st_louis_city": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
    "batch_id": null
