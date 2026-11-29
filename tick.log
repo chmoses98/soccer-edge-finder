@@ -82,3 +82,228 @@ These pass the robust-edge bar but their model family is RESEARCH_ONLY or SHADOW
 - AJ Auxerre vs Marseille (Ligue 1) 2026-11-29T14:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.50-1.37 · 1X2 40%/24%/35%
 - Toulouse vs Rennes (Ligue 1) 2026-11-29T16:15:00Z · markets 3/3 evaluated · lineups unknown · xG 1.75-1.44 · 1X2 44%/23%/33%
 - Lyon vs AS Monaco (Ligue 1) 2026-11-29T19:45:00Z · markets 3/3 evaluated · lineups unknown · xG 1.68-1.15 · 1X2 49%/24%/27%
+
+{
+  "outputs": {
+    "json": "work/runs/_pending/run_output.v1.json",
+    "md": "work/runs/_pending/RUN_SOCCER.md",
+    "contracts": "work/runs/_pending/priced_contracts.json",
+    "coverage": "work/runs/_pending/coverage.json",
+    "diagnostics": "work/runs/_pending/coverage_diagnostics.json"
+  },
+  "simulated": [],
+  "repriced": [
+    "fx:ger.bundesliga:2026-27:ger.freiburg:ger.leipzig:matchday_11",
+    "fx:ger.bundesliga:2026-27:ger.hoffenheim:ger.augsburg:matchday_11",
+    "fx:ger.bundesliga:2026-27:ger.dortmund:ger.leverkusen:matchday_11",
+    "fx:esp.la_liga:2026-27:esp.espanyol:esp.getafe:matchday_14",
+    "fx:esp.la_liga:2026-27:esp.valencia:esp.osasuna:matchday_14",
+    "fx:esp.la_liga:2026-27:esp.deportivo:esp.barcelona:matchday_14",
+    "fx:esp.la_liga:2026-27:esp.celta_vigo:esp.villarreal:matchday_14",
+    "fx:esp.la_liga:2026-27:esp.real_sociedad:esp.sevilla:matchday_14",
+    "fx:ita.serie_a:2026-27:ita.lecce:ita.atalanta:matchday_13",
+    "fx:ita.serie_a:2026-27:ita.cagliari:ita.milan:matchday_13",
+    "fx:ita.serie_a:2026-27:ita.udinese:ita.fiorentina:matchday_13",
+    "fx:ita.serie_a:2026-27:ita.sassuolo:ita.napoli:matchday_13",
+    "fx:ita.serie_a:2026-27:ita.roma:ita.monza:matchday_13",
+    "fx:ita.serie_a:2026-27:ita.como:ita.juventus:matchday_13",
+    "fx:fra.ligue_1:2026-27:fra.auxerre:fra.marseille:matchday_12",
+    "fx:fra.ligue_1:2026-27:fra.toulouse:fra.rennes:matchday_12",
+    "fx:fra.ligue_1:2026-27:fra.lyon:fra.monaco:matchday_12"
+  ],
+  "archived_records": 51
+}
+[dispatch] holding 7.7 min (next window opens in 19.6 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261129T091133Z",
+  "complete": true,
+  "discovered": 4615,
+  "written": 986,
+  "path": "work/snapshots/2026-11-29/cap-20261129T091133Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261129T091134Z-a86023", "mode": "reprice_only", "fixtures": 32, "contract_sides": 498, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.308, "price_changes_vs_previous": 17}
+[dispatch] holding 8.1 min (next window opens in 5.0 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261129T092634Z",
+  "complete": true,
+  "discovered": 4615,
+  "written": 952,
+  "path": "work/snapshots/2026-11-29/cap-20261129T092634Z.jsonl"
+}
+{
+  "reference_probabilities": 230,
+  "observed_at": "2026-11-29 08:56:43.636021+00:00",
+  "groups": 450,
+  "unmapped_fixture_groups": 220,
+  "incomplete_groups": 0,
+  "snapshots": 828,
+  "provider_notes": [
+    "175 rows, 85 skipped (unmapped division/team)",
+    "skipped_by_division={'B1': 9, 'D2': 9, 'E2': 12, 'E3': 12, 'EC': 12, 'G1': 7, 'I2': 10, 'N1': 2, 'SP2': 11, 'T1': 1}",
+    "unknown_teams={'N1:For Sittard': 1, 'N1:Nijmegen': 1, 'T1:Goztep': 1}",
+    "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"
+  ],
+  "written": 0
+}
+[odds_api] {"captured_at": "2026-11-29T09:26:37.488014Z", "batch_id": "kd-20261129T092305Z", "credits_charged": 0, "paid_calls": 0, "snapshots": 0, "no_sport_key": [], "eligible_fixtures": 0, "status": "NOTHING_ELIGIBLE"}
+{
+ "as_of": "2026-11-29T09:26:37.513577+00:00",
+ "leagues": [
+  "ita.1"
+ ],
+ "events": 4,
+ "fixtures_mapped": 4,
+ "events_skipped_unmapped": 0,
+ "unmapped_leagues": [],
+ "scoreboard_queries": 1,
+ "scoreboard_failures_n": 0,
+ "scoreboard_failures": [],
+ "lineups": {
+  "events": 4,
+  "captured": 0,
+  "unchanged": 4,
+  "published_pre_kickoff": 0,
+  "published_post": 0,
+  "unpublished": 4,
+  "failures": []
+ },
+ "results_appended": 0,
+ "weather": {
+  "events": 4,
+  "captured": 4,
+  "no_venue": 0,
+  "geocode_miss": 0,
+  "forecast_miss": 0,
+  "failures": [],
+  "skipped": 0,
+  "stopped": null
+ },
+ "map_version": "4",
+ "health": {
+  "state": "HEALTHY",
+  "reasons": []
+ }
+}
+unmapped teams: 0 | proposals: {}
+[slate] {"slate_id": "slate-20261129T092640Z-e14c3f", "mode": "reprice_only", "fixtures": 32, "contract_sides": 498, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.312, "price_changes_vs_previous": 12}
+[dispatch] holding 7.9 min (next window opens in 19.8 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261129T094129Z",
+  "complete": true,
+  "discovered": 4615,
+  "written": 828,
+  "path": "work/snapshots/2026-11-29/cap-20261129T094129Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261129T094130Z-55e4f5", "mode": "reprice_only", "fixtures": 32, "contract_sides": 498, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.311, "price_changes_vs_previous": 13}
+[dispatch] holding 7.3 min (next window opens in 4.2 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261129T095631Z",
+  "complete": true,
+  "discovered": 4615,
+  "written": 739,
+  "path": "work/snapshots/2026-11-29/cap-20261129T095631Z.jsonl"
+}
+{
+  "reference_probabilities": 230,
+  "observed_at": "2026-11-29 08:56:43.636021+00:00",
+  "groups": 450,
+  "unmapped_fixture_groups": 220,
+  "incomplete_groups": 0,
+  "snapshots": 828,
+  "provider_notes": [
+    "175 rows, 85 skipped (unmapped division/team)",
+    "skipped_by_division={'B1': 9, 'D2': 9, 'E2': 12, 'E3': 12, 'EC': 12, 'G1': 7, 'I2': 10, 'N1': 2, 'SP2': 11, 'T1': 1}",
+    "unknown_teams={'N1:For Sittard': 1, 'N1:Nijmegen': 1, 'T1:Goztep': 1}",
+    "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"
+  ],
+  "written": 0
+}
+[odds_api] {"captured_at": "2026-11-29T09:56:34.759805Z", "batch_id": "kd-20261129T095305Z", "credits_charged": 0, "paid_calls": 0, "snapshots": 0, "no_sport_key": [], "eligible_fixtures": 0, "status": "NOTHING_ELIGIBLE"}
+{
+ "as_of": "2026-11-29T09:56:34.790523+00:00",
+ "leagues": [
+  "eng.1"
+ ],
+ "events": 6,
+ "fixtures_mapped": 6,
+ "events_skipped_unmapped": 0,
+ "unmapped_leagues": [],
+ "scoreboard_queries": 1,
+ "scoreboard_failures_n": 0,
+ "scoreboard_failures": [],
+ "lineups": {
+  "events": 6,
+  "captured": 0,
+  "unchanged": 6,
+  "published_pre_kickoff": 0,
+  "published_post": 0,
+  "unpublished": 6,
+  "failures": []
+ },
+ "results_appended": 0,
+ "weather": {
+  "events": 6,
+  "captured": 6,
+  "no_venue": 0,
+  "geocode_miss": 0,
+  "forecast_miss": 0,
+  "failures": [],
+  "skipped": 0,
+  "stopped": null
+ },
+ "map_version": "4",
+ "health": {
+  "state": "HEALTHY",
+  "reasons": []
+ }
+}
+unmapped teams: 0 | proposals: {}
+[slate] {"slate_id": "slate-20261129T095637Z-3b94cc", "mode": "reprice_only", "fixtures": 32, "contract_sides": 498, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.288, "price_changes_vs_previous": 7}
+[dispatch] holding 7.9 min (next window opens in 23.9 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261129T101130Z",
+  "complete": true,
+  "discovered": 4615,
+  "written": 1292,
+  "path": "work/snapshots/2026-11-29/cap-20261129T101130Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261129T101130Z-ba8b7f", "mode": "reprice_only", "fixtures": 32, "contract_sides": 498, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.295, "price_changes_vs_previous": 34}
+[dispatch] holding 8.1 min (next window opens in 9.0 min)
+[dispatch] holding 0.5 min (next window opens in 0.9 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261129T102701Z",
+  "complete": true,
+  "discovered": 4615,
+  "written": 1089,
+  "path": "work/snapshots/2026-11-29/cap-20261129T102701Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261129T102702Z-55f27f", "mode": "reprice_only", "fixtures": 32, "contract_sides": 498, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.303, "price_changes_vs_previous": 22}
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261129T103402Z",
+  "complete": true,
+  "discovered": 4615,
+  "written": 674,
+  "path": "work/snapshots/2026-11-29/cap-20261129T103402Z.jsonl"
+}
+{
+  "reference_probabilities": 230,
+  "observed_at": "2026-11-29 08:56:43.636021+00:00",
+  "groups": 450,
+  "unmapped_fixture_groups": 220,
+  "incomplete_groups": 0,
+  "snapshots": 828,
+  "provider_notes": [
+    "175 rows, 85 skipped (unmapped division/team)",
+    "skipped_by_division={'B1': 9, 'D2': 9, 'E2': 12, 'E3': 12, 'EC': 12, 'G1': 7, 'I2': 10, 'N1': 2, 'SP2': 11, 'T1': 1}",
+    "unknown_teams={'N1:For Sittard': 1, 'N1:Nijmegen': 1, 'T1:Goztep': 1}",
+    "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"
+  ],
+  "written": 0
+}
