@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261129T101130Z-ba8b7f` · generated 2026-11-29T10:11:30.860128Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261129T102702Z-55f27f` · generated 2026-11-29T10:27:02.328323Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-29T10:08:05.371106Z (CURRENT at publish; CURRENT until 2026-11-29T10:28:05.371106Z, STALE after 2026-11-29T10:38:05.371106Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-29T10:23:36.705507Z (CURRENT at publish; CURRENT until 2026-11-29T10:43:36.705507Z, STALE after 2026-11-29T10:53:36.705507Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.29s
+model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.30s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -57,7 +57,7 @@ model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 
 | Deportivo La Coruña vs FC Barcelona | Result: home | yes | 0.0800 | 0.239 [0.077, 0.437] | +0.154 | +0.034 | 0.11 | - |  | RESEARCH_CANDIDATE |
 | Sassuolo vs Napoli | Result: away | no | 0.4500 | 0.621 [0.432, 0.795] | +0.154 | +0.033 | 0.48 | - | * | RESEARCH_CANDIDATE |
 | Atlético Mineiro vs Vasco da Gama | btts | no | 0.4200 | 0.542 [0.420, 0.652] | +0.105 | +0.031 | 0.45 | - | * | RESEARCH_CANDIDATE |
-| Deportivo La Coruña vs FC Barcelona | Result: draw | yes | 0.1200 | 0.207 [0.123, 0.284] | +0.079 | +0.027 | 0.14 | - |  | RESEARCH_CANDIDATE |
+| Deportivo La Coruña vs FC Barcelona | Result: draw | yes | 0.1300 | 0.207 [0.123, 0.284] | +0.069 | +0.016 | 0.14 | - |  | RESEARCH_CANDIDATE |
 | Lecce vs Atalanta | Result: away | no | 0.4700 | 0.606 [0.435, 0.777] | +0.119 | +0.012 | 0.48 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | home wins by more than 1.5 | yes | 0.3400 | 0.480 [0.310, 0.658] | +0.125 | +0.012 | 0.35 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | home wins by more than 2.5 | yes | 0.1600 | 0.285 [0.139, 0.456] | +0.116 | +0.011 | 0.17 | - |  | RESEARCH_CANDIDATE |
