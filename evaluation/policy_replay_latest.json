@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T02:07:03.648665+00:00",
+  "generated_at": "2026-11-29T03:38:56.933129+00:00",
   "model": {
     "families": [
       "data_only.world_sim_v2",
       "data_only.world_sim_v2.intl_pool"
     ],
-    "parameter_hash_count": 167
+    "parameter_hash_count": 168
   },
-  "n_records": 59235,
-  "n_settled_records": 53932,
+  "n_records": 59314,
+  "n_settled_records": 54001,
   "note": "flat 1-contract taker accounting for comparison only; staking is DISABLED in production; no historical record was modified",
   "policies": {
     "selection_v1": {
@@ -17,16 +17,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 96,
-          "n_selected": 13,
+          "n_candidates": 92,
+          "n_selected": 10,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 60,
-            "p_edge_positive_below_min": 83,
-            "worst_case_not_positive": 83
+            "fee_adjusted_edge_below_min": 58,
+            "p_edge_positive_below_min": 82,
+            "worst_case_not_positive": 82
           },
           "roi": null
         },
@@ -65,38 +65,38 @@
           "roi": 0.0986
         },
         "btts|T-15m": {
-          "clv_mean_prob_points": -0.00922,
-          "clv_n": 45,
-          "hit_rate": 0.5333,
-          "n_candidates": 194,
-          "n_selected": 45,
-          "n_settled": 45,
+          "clv_mean_prob_points": -0.00902,
+          "clv_n": 46,
+          "hit_rate": 0.5217,
+          "n_candidates": 196,
+          "n_selected": 46,
+          "n_settled": 46,
           "n_void": 0,
           "n_won": 24,
-          "pnl_units": 6.2469,
+          "pnl_units": 5.8605,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 118,
-            "p_edge_positive_below_min": 149,
-            "worst_case_not_positive": 149
+            "fee_adjusted_edge_below_min": 119,
+            "p_edge_positive_below_min": 150,
+            "worst_case_not_positive": 150
           },
-          "roi": 0.3519
+          "roi": 0.3231
         },
         "btts|T-24h": {
-          "clv_mean_prob_points": -0.01128,
-          "clv_n": 98,
-          "hit_rate": 0.5545,
-          "n_candidates": 930,
-          "n_selected": 110,
-          "n_settled": 110,
+          "clv_mean_prob_points": -0.01126,
+          "clv_n": 99,
+          "hit_rate": 0.5495,
+          "n_candidates": 932,
+          "n_selected": 111,
+          "n_settled": 111,
           "n_void": 0,
           "n_won": 61,
-          "pnl_units": 14.6443,
+          "pnl_units": 14.2478,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 632,
-            "p_edge_positive_below_min": 818,
-            "worst_case_not_positive": 820
+            "fee_adjusted_edge_below_min": 633,
+            "p_edge_positive_below_min": 819,
+            "worst_case_not_positive": 821
           },
-          "roi": 0.3159
+          "roi": 0.3048
         },
         "btts|T-2h": {
           "clv_mean_prob_points": -0.01816,
@@ -116,21 +116,21 @@
           "roi": 0.1154
         },
         "btts|T-30m": {
-          "clv_mean_prob_points": -0.01302,
-          "clv_n": 48,
-          "hit_rate": 0.5833,
-          "n_candidates": 236,
-          "n_selected": 48,
-          "n_settled": 48,
+          "clv_mean_prob_points": -0.01276,
+          "clv_n": 49,
+          "hit_rate": 0.5714,
+          "n_candidates": 238,
+          "n_selected": 49,
+          "n_settled": 49,
           "n_void": 0,
           "n_won": 28,
-          "pnl_units": 8.9013,
+          "pnl_units": 8.515,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 140,
-            "p_edge_positive_below_min": 188,
-            "worst_case_not_positive": 188
+            "fee_adjusted_edge_below_min": 141,
+            "p_edge_positive_below_min": 189,
+            "worst_case_not_positive": 189
           },
-          "roi": 0.4661
+          "roi": 0.437
         },
         "btts|T-60m": {
           "clv_mean_prob_points": -0.00696,
@@ -204,16 +204,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1159,
+          "n_candidates": 1206,
           "n_selected": 11,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1147,
-            "p_edge_positive_below_min": 1114,
-            "worst_case_not_positive": 1114
+            "fee_adjusted_edge_below_min": 1194,
+            "p_edge_positive_below_min": 1161,
+            "worst_case_not_positive": 1161
           },
           "roi": null
         },
@@ -391,16 +391,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 321,
+          "n_candidates": 323,
           "n_selected": 29,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 249,
-            "p_edge_positive_below_min": 292,
-            "worst_case_not_positive": 292
+            "fee_adjusted_edge_below_min": 250,
+            "p_edge_positive_below_min": 294,
+            "worst_case_not_positive": 294
           },
           "roi": null
         },
@@ -578,16 +578,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1845,
+          "n_candidates": 1869,
           "n_selected": 27,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1763,
-            "p_edge_positive_below_min": 1816,
-            "worst_case_not_positive": 1816
+            "fee_adjusted_edge_below_min": 1786,
+            "p_edge_positive_below_min": 1840,
+            "worst_case_not_positive": 1840
           },
           "roi": null
         },
@@ -765,16 +765,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 581,
+          "n_candidates": 585,
           "n_selected": 48,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 483,
-            "p_edge_positive_below_min": 530,
-            "worst_case_not_positive": 530
+            "fee_adjusted_edge_below_min": 487,
+            "p_edge_positive_below_min": 534,
+            "worst_case_not_positive": 534
           },
           "roi": null
         },
@@ -952,16 +952,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 972,
+          "n_candidates": 978,
           "n_selected": 87,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 722,
-            "p_edge_positive_below_min": 885,
-            "worst_case_not_positive": 885
+            "fee_adjusted_edge_below_min": 727,
+            "p_edge_positive_below_min": 891,
+            "worst_case_not_positive": 891
           },
           "roi": null
         },
@@ -1139,16 +1139,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 955,
+          "n_candidates": 961,
           "n_selected": 102,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 683,
-            "p_edge_positive_below_min": 853,
-            "worst_case_not_positive": 853
+            "fee_adjusted_edge_below_min": 687,
+            "p_edge_positive_below_min": 859,
+            "worst_case_not_positive": 859
           },
           "roi": null
         },
@@ -1326,16 +1326,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 379,
+          "n_candidates": 383,
           "n_selected": 19,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 297,
-            "p_edge_positive_below_min": 360,
-            "worst_case_not_positive": 360
+            "fee_adjusted_edge_below_min": 300,
+            "p_edge_positive_below_min": 364,
+            "worst_case_not_positive": 364
           },
           "roi": null
         },
@@ -1496,16 +1496,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 376,
+          "n_candidates": 360,
           "n_selected": 44,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 287,
-            "p_edge_positive_below_min": 329,
-            "worst_case_not_positive": 329
+            "fee_adjusted_edge_below_min": 276,
+            "p_edge_positive_below_min": 313,
+            "worst_case_not_positive": 313
           },
           "roi": null
         },
@@ -1547,16 +1547,16 @@
           "clv_mean_prob_points": -0.00216,
           "clv_n": 102,
           "hit_rate": 0.4364,
-          "n_candidates": 738,
+          "n_candidates": 746,
           "n_selected": 110,
           "n_settled": 110,
           "n_void": 0,
           "n_won": 48,
           "pnl_units": -10.6876,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 510,
-            "p_edge_positive_below_min": 618,
-            "worst_case_not_positive": 618
+            "fee_adjusted_edge_below_min": 515,
+            "p_edge_positive_below_min": 626,
+            "worst_case_not_positive": 626
           },
           "roi": -0.1821
         },
@@ -1564,16 +1564,16 @@
           "clv_mean_prob_points": -0.02146,
           "clv_n": 229,
           "hit_rate": 0.5347,
-          "n_candidates": 3527,
+          "n_candidates": 3535,
           "n_selected": 288,
           "n_settled": 288,
           "n_void": 0,
           "n_won": 154,
           "pnl_units": -8.3745,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 2719,
-            "p_edge_positive_below_min": 3229,
-            "worst_case_not_positive": 3229
+            "fee_adjusted_edge_below_min": 2726,
+            "p_edge_positive_below_min": 3237,
+            "worst_case_not_positive": 3237
           },
           "roi": -0.0516
         },
@@ -1598,16 +1598,16 @@
           "clv_mean_prob_points": -0.00928,
           "clv_n": 111,
           "hit_rate": 0.5574,
-          "n_candidates": 904,
+          "n_candidates": 912,
           "n_selected": 122,
           "n_settled": 122,
           "n_void": 0,
           "n_won": 68,
           "pnl_units": 2.1393,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 641,
-            "p_edge_positive_below_min": 775,
-            "worst_case_not_positive": 775
+            "fee_adjusted_edge_below_min": 647,
+            "p_edge_positive_below_min": 783,
+            "worst_case_not_positive": 783
           },
           "roi": 0.0325
         },
@@ -1683,16 +1683,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1296,
+          "n_candidates": 1230,
           "n_selected": 168,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 916,
-            "p_edge_positive_below_min": 1128,
-            "worst_case_not_positive": 1128
+            "fee_adjusted_edge_below_min": 872,
+            "p_edge_positive_below_min": 1062,
+            "worst_case_not_positive": 1062
           },
           "roi": null
         },
@@ -1717,16 +1717,16 @@
           "clv_mean_prob_points": -0.01561,
           "clv_n": 244,
           "hit_rate": 0.1776,
-          "n_candidates": 2428,
+          "n_candidates": 2446,
           "n_selected": 259,
           "n_settled": 259,
           "n_void": 0,
           "n_won": 46,
           "pnl_units": -24.9131,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1682,
-            "p_edge_positive_below_min": 2169,
-            "worst_case_not_positive": 2169
+            "fee_adjusted_edge_below_min": 1694,
+            "p_edge_positive_below_min": 2187,
+            "worst_case_not_positive": 2187
           },
           "roi": -0.3513
         },
@@ -1734,16 +1734,16 @@
           "clv_mean_prob_points": -0.00391,
           "clv_n": 94,
           "hit_rate": 0.1915,
-          "n_candidates": 594,
+          "n_candidates": 600,
           "n_selected": 94,
           "n_settled": 94,
           "n_void": 0,
           "n_won": 18,
           "pnl_units": -10.9496,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 400,
-            "p_edge_positive_below_min": 500,
-            "worst_case_not_positive": 500
+            "fee_adjusted_edge_below_min": 404,
+            "p_edge_positive_below_min": 506,
+            "worst_case_not_positive": 506
           },
           "roi": -0.3782
         },
@@ -1751,16 +1751,16 @@
           "clv_mean_prob_points": -0.0152,
           "clv_n": 623,
           "hit_rate": 0.1791,
-          "n_candidates": 5976,
+          "n_candidates": 6012,
           "n_selected": 670,
           "n_settled": 670,
           "n_void": 0,
           "n_won": 120,
           "pnl_units": -70.1981,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 4205,
-            "p_edge_positive_below_min": 5305,
-            "worst_case_not_positive": 5306
+            "fee_adjusted_edge_below_min": 4229,
+            "p_edge_positive_below_min": 5341,
+            "worst_case_not_positive": 5342
           },
           "roi": -0.3691
         },
@@ -1768,16 +1768,16 @@
           "clv_mean_prob_points": -0.00874,
           "clv_n": 123,
           "hit_rate": 0.2171,
-          "n_candidates": 1092,
+          "n_candidates": 1098,
           "n_selected": 129,
           "n_settled": 129,
           "n_void": 0,
           "n_won": 28,
           "pnl_units": -8.5795,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 752,
-            "p_edge_positive_below_min": 962,
-            "worst_case_not_positive": 963
+            "fee_adjusted_edge_below_min": 756,
+            "p_edge_positive_below_min": 968,
+            "worst_case_not_positive": 969
           },
           "roi": -0.2345
         },
@@ -1785,16 +1785,16 @@
           "clv_mean_prob_points": -0.00608,
           "clv_n": 123,
           "hit_rate": 0.1707,
-          "n_candidates": 912,
+          "n_candidates": 918,
           "n_selected": 123,
           "n_settled": 123,
           "n_void": 0,
           "n_won": 21,
           "pnl_units": -15.6757,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 633,
-            "p_edge_positive_below_min": 788,
-            "worst_case_not_positive": 789
+            "fee_adjusted_edge_below_min": 637,
+            "p_edge_positive_below_min": 794,
+            "worst_case_not_positive": 795
           },
           "roi": -0.4274
         },
@@ -2019,16 +2019,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 532,
+          "n_candidates": 538,
           "n_selected": 17,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 478,
-            "p_edge_positive_below_min": 515,
-            "worst_case_not_positive": 515
+            "fee_adjusted_edge_below_min": 484,
+            "p_edge_positive_below_min": 521,
+            "worst_case_not_positive": 521
           },
           "roi": null
         },
@@ -2206,16 +2206,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 308,
+          "n_candidates": 320,
           "n_selected": 35,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 240,
-            "p_edge_positive_below_min": 273,
-            "worst_case_not_positive": 273
+            "fee_adjusted_edge_below_min": 249,
+            "p_edge_positive_below_min": 285,
+            "worst_case_not_positive": 285
           },
           "roi": null
         },
@@ -2393,16 +2393,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 576,
-          "n_selected": 40,
+          "n_candidates": 552,
+          "n_selected": 24,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 451,
-            "p_edge_positive_below_min": 533,
-            "worst_case_not_positive": 533
+            "fee_adjusted_edge_below_min": 439,
+            "p_edge_positive_below_min": 525,
+            "worst_case_not_positive": 525
           },
           "roi": null
         },
@@ -2441,38 +2441,38 @@
           "roi": -0.1904
         },
         "total_goals|T-15m": {
-          "clv_mean_prob_points": -0.00083,
-          "clv_n": 169,
-          "hit_rate": 0.4035,
-          "n_candidates": 1165,
-          "n_selected": 171,
-          "n_settled": 171,
+          "clv_mean_prob_points": -0.00086,
+          "clv_n": 175,
+          "hit_rate": 0.4068,
+          "n_candidates": 1177,
+          "n_selected": 177,
+          "n_settled": 177,
           "n_void": 0,
-          "n_won": 69,
-          "pnl_units": -10.5887,
+          "n_won": 72,
+          "pnl_units": -10.5931,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 755,
-            "p_edge_positive_below_min": 991,
-            "worst_case_not_positive": 991
+            "fee_adjusted_edge_below_min": 761,
+            "p_edge_positive_below_min": 997,
+            "worst_case_not_positive": 997
           },
-          "roi": -0.133
+          "roi": -0.1283
         },
         "total_goals|T-24h": {
-          "clv_mean_prob_points": 0.00109,
-          "clv_n": 321,
-          "hit_rate": 0.5256,
-          "n_candidates": 5484,
-          "n_selected": 390,
-          "n_settled": 390,
+          "clv_mean_prob_points": 0.00086,
+          "clv_n": 325,
+          "hit_rate": 0.5254,
+          "n_candidates": 5496,
+          "n_selected": 394,
+          "n_settled": 394,
           "n_void": 0,
-          "n_won": 205,
-          "pnl_units": 8.1264,
+          "n_won": 207,
+          "pnl_units": 8.0215,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 4145,
-            "p_edge_positive_below_min": 5090,
-            "worst_case_not_positive": 5090
+            "fee_adjusted_edge_below_min": 4153,
+            "p_edge_positive_below_min": 5098,
+            "worst_case_not_positive": 5098
           },
-          "roi": 0.0413
+          "roi": 0.0403
         },
         "total_goals|T-2h": {
           "clv_mean_prob_points": -0.00833,
@@ -2492,21 +2492,21 @@
           "roi": -0.1503
         },
         "total_goals|T-30m": {
-          "clv_mean_prob_points": -0.01254,
-          "clv_n": 167,
-          "hit_rate": 0.485,
-          "n_candidates": 1416,
-          "n_selected": 167,
-          "n_settled": 167,
+          "clv_mean_prob_points": -0.01217,
+          "clv_n": 173,
+          "hit_rate": 0.4855,
+          "n_candidates": 1428,
+          "n_selected": 173,
+          "n_settled": 173,
           "n_void": 0,
-          "n_won": 81,
-          "pnl_units": 3.1031,
+          "n_won": 84,
+          "pnl_units": 3.0986,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 953,
-            "p_edge_positive_below_min": 1247,
-            "worst_case_not_positive": 1247
+            "fee_adjusted_edge_below_min": 959,
+            "p_edge_positive_below_min": 1253,
+            "worst_case_not_positive": 1253
           },
-          "roi": 0.0398
+          "roi": 0.0383
         },
         "total_goals|T-60m": {
           "clv_mean_prob_points": -0.00201,
@@ -2580,21 +2580,21 @@
       "description": "Mission-1 production: fee-adjusted edge >= 2pt, P(edge>0) >= 0.80, worst-case > 0",
       "hash": "cc30aa8081cec609",
       "total": {
-        "clv_mean_prob_points": -0.01058,
-        "clv_n": 6328,
-        "hit_rate": 0.3811,
-        "n_candidates": 104872,
+        "clv_mean_prob_points": -0.01056,
+        "clv_n": 6347,
+        "hit_rate": 0.3812,
+        "n_candidates": 105011,
         "n_selected": 7816,
-        "n_settled": 7161,
+        "n_settled": 7180,
         "n_void": 0,
-        "n_won": 2729,
-        "pnl_units": -321.1115,
+        "n_won": 2737,
+        "pnl_units": -322.3945,
         "rejection_reasons": {
-          "fee_adjusted_edge_below_min": 84284,
-          "p_edge_positive_below_min": 96429,
-          "worst_case_not_positive": 96442
+          "fee_adjusted_edge_below_min": 84406,
+          "p_edge_positive_below_min": 96568,
+          "worst_case_not_positive": 96581
         },
-        "roi": -0.1053
+        "roi": -0.1054
       }
     },
     "selection_v1_3way_only": {
@@ -2603,17 +2603,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 96,
+          "n_candidates": 92,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 96,
-            "fee_adjusted_edge_below_min": 60,
-            "p_edge_positive_below_min": 83,
-            "worst_case_not_positive": 83
+            "family_excluded": 92,
+            "fee_adjusted_edge_below_min": 58,
+            "p_edge_positive_below_min": 82,
+            "worst_case_not_positive": 82
           },
           "roi": null
         },
@@ -2657,17 +2657,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 194,
+          "n_candidates": 196,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 194,
-            "fee_adjusted_edge_below_min": 118,
-            "p_edge_positive_below_min": 149,
-            "worst_case_not_positive": 149
+            "family_excluded": 196,
+            "fee_adjusted_edge_below_min": 119,
+            "p_edge_positive_below_min": 150,
+            "worst_case_not_positive": 150
           },
           "roi": null
         },
@@ -2675,17 +2675,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 930,
+          "n_candidates": 932,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 930,
-            "fee_adjusted_edge_below_min": 632,
-            "p_edge_positive_below_min": 818,
-            "worst_case_not_positive": 820
+            "family_excluded": 932,
+            "fee_adjusted_edge_below_min": 633,
+            "p_edge_positive_below_min": 819,
+            "worst_case_not_positive": 821
           },
           "roi": null
         },
@@ -2711,17 +2711,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 236,
+          "n_candidates": 238,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 236,
-            "fee_adjusted_edge_below_min": 140,
-            "p_edge_positive_below_min": 188,
-            "worst_case_not_positive": 188
+            "family_excluded": 238,
+            "fee_adjusted_edge_below_min": 141,
+            "p_edge_positive_below_min": 189,
+            "worst_case_not_positive": 189
           },
           "roi": null
         },
@@ -2801,17 +2801,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1159,
+          "n_candidates": 1206,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 1159,
-            "fee_adjusted_edge_below_min": 1147,
-            "p_edge_positive_below_min": 1114,
-            "worst_case_not_positive": 1114
+            "family_excluded": 1206,
+            "fee_adjusted_edge_below_min": 1194,
+            "p_edge_positive_below_min": 1161,
+            "worst_case_not_positive": 1161
           },
           "roi": null
         },
@@ -2999,17 +2999,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 321,
+          "n_candidates": 323,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 321,
-            "fee_adjusted_edge_below_min": 249,
-            "p_edge_positive_below_min": 292,
-            "worst_case_not_positive": 292
+            "family_excluded": 323,
+            "fee_adjusted_edge_below_min": 250,
+            "p_edge_positive_below_min": 294,
+            "worst_case_not_positive": 294
           },
           "roi": null
         },
@@ -3197,17 +3197,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1845,
+          "n_candidates": 1869,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 1845,
-            "fee_adjusted_edge_below_min": 1763,
-            "p_edge_positive_below_min": 1816,
-            "worst_case_not_positive": 1816
+            "family_excluded": 1869,
+            "fee_adjusted_edge_below_min": 1786,
+            "p_edge_positive_below_min": 1840,
+            "worst_case_not_positive": 1840
           },
           "roi": null
         },
@@ -3395,17 +3395,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 581,
+          "n_candidates": 585,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 581,
-            "fee_adjusted_edge_below_min": 483,
-            "p_edge_positive_below_min": 530,
-            "worst_case_not_positive": 530
+            "family_excluded": 585,
+            "fee_adjusted_edge_below_min": 487,
+            "p_edge_positive_below_min": 534,
+            "worst_case_not_positive": 534
           },
           "roi": null
         },
@@ -3593,17 +3593,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 972,
+          "n_candidates": 978,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 972,
-            "fee_adjusted_edge_below_min": 722,
-            "p_edge_positive_below_min": 885,
-            "worst_case_not_positive": 885
+            "family_excluded": 978,
+            "fee_adjusted_edge_below_min": 727,
+            "p_edge_positive_below_min": 891,
+            "worst_case_not_positive": 891
           },
           "roi": null
         },
@@ -3791,17 +3791,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 955,
+          "n_candidates": 961,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 955,
-            "fee_adjusted_edge_below_min": 683,
-            "p_edge_positive_below_min": 853,
-            "worst_case_not_positive": 853
+            "family_excluded": 961,
+            "fee_adjusted_edge_below_min": 687,
+            "p_edge_positive_below_min": 859,
+            "worst_case_not_positive": 859
           },
           "roi": null
         },
@@ -3989,17 +3989,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 379,
+          "n_candidates": 383,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 379,
-            "fee_adjusted_edge_below_min": 297,
-            "p_edge_positive_below_min": 360,
-            "worst_case_not_positive": 360
+            "family_excluded": 383,
+            "fee_adjusted_edge_below_min": 300,
+            "p_edge_positive_below_min": 364,
+            "worst_case_not_positive": 364
           },
           "roi": null
         },
@@ -4169,17 +4169,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 376,
+          "n_candidates": 360,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 376,
-            "fee_adjusted_edge_below_min": 287,
-            "p_edge_positive_below_min": 329,
-            "worst_case_not_positive": 329
+            "family_excluded": 360,
+            "fee_adjusted_edge_below_min": 276,
+            "p_edge_positive_below_min": 313,
+            "worst_case_not_positive": 313
           },
           "roi": null
         },
@@ -4223,17 +4223,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 738,
+          "n_candidates": 746,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 738,
-            "fee_adjusted_edge_below_min": 510,
-            "p_edge_positive_below_min": 618,
-            "worst_case_not_positive": 618
+            "family_excluded": 746,
+            "fee_adjusted_edge_below_min": 515,
+            "p_edge_positive_below_min": 626,
+            "worst_case_not_positive": 626
           },
           "roi": null
         },
@@ -4241,17 +4241,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 3527,
+          "n_candidates": 3535,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 3527,
-            "fee_adjusted_edge_below_min": 2719,
-            "p_edge_positive_below_min": 3229,
-            "worst_case_not_positive": 3229
+            "family_excluded": 3535,
+            "fee_adjusted_edge_below_min": 2726,
+            "p_edge_positive_below_min": 3237,
+            "worst_case_not_positive": 3237
           },
           "roi": null
         },
@@ -4277,17 +4277,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 904,
+          "n_candidates": 912,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 904,
-            "fee_adjusted_edge_below_min": 641,
-            "p_edge_positive_below_min": 775,
-            "worst_case_not_positive": 775
+            "family_excluded": 912,
+            "fee_adjusted_edge_below_min": 647,
+            "p_edge_positive_below_min": 783,
+            "worst_case_not_positive": 783
           },
           "roi": null
         },
@@ -4367,16 +4367,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1296,
+          "n_candidates": 1230,
           "n_selected": 168,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 916,
-            "p_edge_positive_below_min": 1128,
-            "worst_case_not_positive": 1128
+            "fee_adjusted_edge_below_min": 872,
+            "p_edge_positive_below_min": 1062,
+            "worst_case_not_positive": 1062
           },
           "roi": null
         },
@@ -4401,16 +4401,16 @@
           "clv_mean_prob_points": -0.01561,
           "clv_n": 244,
           "hit_rate": 0.1776,
-          "n_candidates": 2428,
+          "n_candidates": 2446,
           "n_selected": 259,
           "n_settled": 259,
           "n_void": 0,
           "n_won": 46,
           "pnl_units": -24.9131,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1682,
-            "p_edge_positive_below_min": 2169,
-            "worst_case_not_positive": 2169
+            "fee_adjusted_edge_below_min": 1694,
+            "p_edge_positive_below_min": 2187,
+            "worst_case_not_positive": 2187
           },
           "roi": -0.3513
         },
@@ -4418,16 +4418,16 @@
           "clv_mean_prob_points": -0.00391,
           "clv_n": 94,
           "hit_rate": 0.1915,
-          "n_candidates": 594,
+          "n_candidates": 600,
           "n_selected": 94,
           "n_settled": 94,
           "n_void": 0,
           "n_won": 18,
           "pnl_units": -10.9496,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 400,
-            "p_edge_positive_below_min": 500,
-            "worst_case_not_positive": 500
+            "fee_adjusted_edge_below_min": 404,
+            "p_edge_positive_below_min": 506,
+            "worst_case_not_positive": 506
           },
           "roi": -0.3782
         },
@@ -4435,16 +4435,16 @@
           "clv_mean_prob_points": -0.0152,
           "clv_n": 623,
           "hit_rate": 0.1791,
-          "n_candidates": 5976,
+          "n_candidates": 6012,
           "n_selected": 670,
           "n_settled": 670,
           "n_void": 0,
           "n_won": 120,
           "pnl_units": -70.1981,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 4205,
-            "p_edge_positive_below_min": 5305,
-            "worst_case_not_positive": 5306
+            "fee_adjusted_edge_below_min": 4229,
+            "p_edge_positive_below_min": 5341,
+            "worst_case_not_positive": 5342
           },
           "roi": -0.3691
         },
@@ -4452,16 +4452,16 @@
           "clv_mean_prob_points": -0.00874,
           "clv_n": 123,
           "hit_rate": 0.2171,
-          "n_candidates": 1092,
+          "n_candidates": 1098,
           "n_selected": 129,
           "n_settled": 129,
           "n_void": 0,
           "n_won": 28,
           "pnl_units": -8.5795,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 752,
-            "p_edge_positive_below_min": 962,
-            "worst_case_not_positive": 963
+            "fee_adjusted_edge_below_min": 756,
+            "p_edge_positive_below_min": 968,
+            "worst_case_not_positive": 969
           },
           "roi": -0.2345
         },
@@ -4469,16 +4469,16 @@
           "clv_mean_prob_points": -0.00608,
           "clv_n": 123,
           "hit_rate": 0.1707,
-          "n_candidates": 912,
+          "n_candidates": 918,
           "n_selected": 123,
           "n_settled": 123,
           "n_void": 0,
           "n_won": 21,
           "pnl_units": -15.6757,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 633,
-            "p_edge_positive_below_min": 788,
-            "worst_case_not_positive": 789
+            "fee_adjusted_edge_below_min": 637,
+            "p_edge_positive_below_min": 794,
+            "worst_case_not_positive": 795
           },
           "roi": -0.4274
         },
@@ -4713,17 +4713,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 532,
+          "n_candidates": 538,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 532,
-            "fee_adjusted_edge_below_min": 478,
-            "p_edge_positive_below_min": 515,
-            "worst_case_not_positive": 515
+            "family_excluded": 538,
+            "fee_adjusted_edge_below_min": 484,
+            "p_edge_positive_below_min": 521,
+            "worst_case_not_positive": 521
           },
           "roi": null
         },
@@ -4911,17 +4911,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 308,
+          "n_candidates": 320,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 308,
-            "fee_adjusted_edge_below_min": 240,
-            "p_edge_positive_below_min": 273,
-            "worst_case_not_positive": 273
+            "family_excluded": 320,
+            "fee_adjusted_edge_below_min": 249,
+            "p_edge_positive_below_min": 285,
+            "worst_case_not_positive": 285
           },
           "roi": null
         },
@@ -5109,17 +5109,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 576,
+          "n_candidates": 552,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 576,
-            "fee_adjusted_edge_below_min": 451,
-            "p_edge_positive_below_min": 533,
-            "worst_case_not_positive": 533
+            "family_excluded": 552,
+            "fee_adjusted_edge_below_min": 439,
+            "p_edge_positive_below_min": 525,
+            "worst_case_not_positive": 525
           },
           "roi": null
         },
@@ -5163,17 +5163,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1165,
+          "n_candidates": 1177,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 1165,
-            "fee_adjusted_edge_below_min": 755,
-            "p_edge_positive_below_min": 991,
-            "worst_case_not_positive": 991
+            "family_excluded": 1177,
+            "fee_adjusted_edge_below_min": 761,
+            "p_edge_positive_below_min": 997,
+            "worst_case_not_positive": 997
           },
           "roi": null
         },
@@ -5181,17 +5181,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 5484,
+          "n_candidates": 5496,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 5484,
-            "fee_adjusted_edge_below_min": 4145,
-            "p_edge_positive_below_min": 5090,
-            "worst_case_not_positive": 5090
+            "family_excluded": 5496,
+            "fee_adjusted_edge_below_min": 4153,
+            "p_edge_positive_below_min": 5098,
+            "worst_case_not_positive": 5098
           },
           "roi": null
         },
@@ -5217,17 +5217,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1416,
+          "n_candidates": 1428,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 1416,
-            "fee_adjusted_edge_below_min": 953,
-            "p_edge_positive_below_min": 1247,
-            "worst_case_not_positive": 1247
+            "family_excluded": 1428,
+            "fee_adjusted_edge_below_min": 959,
+            "p_edge_positive_below_min": 1253,
+            "worst_case_not_positive": 1253
           },
           "roi": null
         },
@@ -5310,17 +5310,17 @@
         "clv_mean_prob_points": -0.01143,
         "clv_n": 1520,
         "hit_rate": 0.1884,
-        "n_candidates": 104872,
+        "n_candidates": 105011,
         "n_selected": 1766,
         "n_settled": 1598,
         "n_void": 0,
         "n_won": 301,
         "pnl_units": -157.4287,
         "rejection_reasons": {
-          "family_excluded": 90144,
-          "fee_adjusted_edge_below_min": 84284,
-          "p_edge_positive_below_min": 96429,
-          "worst_case_not_positive": 96442
+          "family_excluded": 90277,
+          "fee_adjusted_edge_below_min": 84406,
+          "p_edge_positive_below_min": 96568,
+          "worst_case_not_positive": 96581
         },
         "roi": -0.3434
       }
@@ -5331,15 +5331,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 96,
-          "n_selected": 36,
+          "n_candidates": 92,
+          "n_selected": 34,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 57,
-            "p_edge_positive_below_min": 60
+            "fee_adjusted_edge_below_min": 55,
+            "p_edge_positive_below_min": 58
           },
           "roi": null
         },
@@ -5376,36 +5376,36 @@
           "roi": 0.0125
         },
         "btts|T-15m": {
-          "clv_mean_prob_points": -0.01056,
-          "clv_n": 72,
-          "hit_rate": 0.4722,
-          "n_candidates": 194,
-          "n_selected": 72,
-          "n_settled": 72,
+          "clv_mean_prob_points": -0.01041,
+          "clv_n": 73,
+          "hit_rate": 0.4658,
+          "n_candidates": 196,
+          "n_selected": 73,
+          "n_settled": 73,
           "n_void": 0,
           "n_won": 34,
-          "pnl_units": 3.4365,
+          "pnl_units": 3.0502,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 111,
-            "p_edge_positive_below_min": 122
+            "fee_adjusted_edge_below_min": 112,
+            "p_edge_positive_below_min": 123
           },
-          "roi": 0.1124
+          "roi": 0.0986
         },
         "btts|T-24h": {
-          "clv_mean_prob_points": -0.01214,
-          "clv_n": 229,
-          "hit_rate": 0.4821,
-          "n_candidates": 930,
-          "n_selected": 280,
-          "n_settled": 280,
+          "clv_mean_prob_points": -0.01213,
+          "clv_n": 230,
+          "hit_rate": 0.4804,
+          "n_candidates": 932,
+          "n_selected": 281,
+          "n_settled": 281,
           "n_void": 0,
           "n_won": 135,
-          "pnl_units": 10.1045,
+          "pnl_units": 9.708,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 592,
-            "p_edge_positive_below_min": 650
+            "fee_adjusted_edge_below_min": 593,
+            "p_edge_positive_below_min": 651
           },
-          "roi": 0.0809
+          "roi": 0.0775
         },
         "btts|T-2h": {
           "clv_mean_prob_points": -0.01664,
@@ -5424,20 +5424,20 @@
           "roi": -0.0134
         },
         "btts|T-30m": {
-          "clv_mean_prob_points": -0.01063,
-          "clv_n": 87,
-          "hit_rate": 0.4607,
-          "n_candidates": 236,
-          "n_selected": 89,
-          "n_settled": 89,
+          "clv_mean_prob_points": -0.01051,
+          "clv_n": 88,
+          "hit_rate": 0.4556,
+          "n_candidates": 238,
+          "n_selected": 90,
+          "n_settled": 90,
           "n_void": 0,
           "n_won": 41,
-          "pnl_units": 2.591,
+          "pnl_units": 2.2047,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 138,
-            "p_edge_positive_below_min": 147
+            "fee_adjusted_edge_below_min": 139,
+            "p_edge_positive_below_min": 148
           },
-          "roi": 0.0675
+          "roi": 0.0568
         },
         "btts|T-60m": {
           "clv_mean_prob_points": -0.01009,
@@ -5507,15 +5507,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1159,
-          "n_selected": 50,
+          "n_candidates": 1206,
+          "n_selected": 52,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1108,
-            "p_edge_positive_below_min": 1033
+            "fee_adjusted_edge_below_min": 1153,
+            "p_edge_positive_below_min": 1077
           },
           "roi": null
         },
@@ -5683,15 +5683,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 321,
-          "n_selected": 78,
+          "n_candidates": 323,
+          "n_selected": 79,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 231,
-            "p_edge_positive_below_min": 237
+            "fee_adjusted_edge_below_min": 232,
+            "p_edge_positive_below_min": 238
           },
           "roi": null
         },
@@ -5859,15 +5859,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1845,
-          "n_selected": 117,
+          "n_candidates": 1869,
+          "n_selected": 118,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1712,
-            "p_edge_positive_below_min": 1715
+            "fee_adjusted_edge_below_min": 1735,
+            "p_edge_positive_below_min": 1738
           },
           "roi": null
         },
@@ -6035,15 +6035,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 581,
-          "n_selected": 120,
+          "n_candidates": 585,
+          "n_selected": 121,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 441,
-            "p_edge_positive_below_min": 425
+            "fee_adjusted_edge_below_min": 444,
+            "p_edge_positive_below_min": 428
           },
           "roi": null
         },
@@ -6211,15 +6211,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 972,
-          "n_selected": 254,
+          "n_candidates": 978,
+          "n_selected": 255,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 671,
-            "p_edge_positive_below_min": 718
+            "fee_adjusted_edge_below_min": 676,
+            "p_edge_positive_below_min": 723
           },
           "roi": null
         },
@@ -6387,15 +6387,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 955,
-          "n_selected": 266,
+          "n_candidates": 961,
+          "n_selected": 269,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 640,
-            "p_edge_positive_below_min": 673
+            "fee_adjusted_edge_below_min": 643,
+            "p_edge_positive_below_min": 676
           },
           "roi": null
         },
@@ -6563,15 +6563,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 379,
-          "n_selected": 71,
+          "n_candidates": 383,
+          "n_selected": 72,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 291,
-            "p_edge_positive_below_min": 308
+            "fee_adjusted_edge_below_min": 293,
+            "p_edge_positive_below_min": 311
           },
           "roi": null
         },
@@ -6723,15 +6723,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 376,
-          "n_selected": 94,
+          "n_candidates": 360,
+          "n_selected": 91,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 263,
-            "p_edge_positive_below_min": 275
+            "fee_adjusted_edge_below_min": 250,
+            "p_edge_positive_below_min": 263
           },
           "roi": null
         },
@@ -6768,36 +6768,36 @@
           "roi": -0.0975
         },
         "handicap|T-15m": {
-          "clv_mean_prob_points": -0.00363,
-          "clv_n": 204,
-          "hit_rate": 0.4384,
-          "n_candidates": 738,
-          "n_selected": 219,
-          "n_settled": 219,
+          "clv_mean_prob_points": -0.00374,
+          "clv_n": 206,
+          "hit_rate": 0.4434,
+          "n_candidates": 746,
+          "n_selected": 221,
+          "n_settled": 221,
           "n_void": 0,
-          "n_won": 96,
-          "pnl_units": -11.4876,
+          "n_won": 98,
+          "pnl_units": -11.1666,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 467,
-            "p_edge_positive_below_min": 497
+            "fee_adjusted_edge_below_min": 472,
+            "p_edge_positive_below_min": 503
           },
-          "roi": -0.1069
+          "roi": -0.1023
         },
         "handicap|T-24h": {
-          "clv_mean_prob_points": -0.02251,
-          "clv_n": 576,
-          "hit_rate": 0.4905,
-          "n_candidates": 3527,
-          "n_selected": 736,
-          "n_settled": 736,
+          "clv_mean_prob_points": -0.02253,
+          "clv_n": 577,
+          "hit_rate": 0.4912,
+          "n_candidates": 3535,
+          "n_selected": 737,
+          "n_settled": 737,
           "n_void": 0,
-          "n_won": 361,
-          "pnl_units": -12.9417,
+          "n_won": 362,
+          "pnl_units": -12.7338,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 2571,
-            "p_edge_positive_below_min": 2672
+            "fee_adjusted_edge_below_min": 2577,
+            "p_edge_positive_below_min": 2678
           },
-          "roi": -0.0346
+          "roi": -0.034
         },
         "handicap|T-2h": {
           "clv_mean_prob_points": -0.00775,
@@ -6816,20 +6816,20 @@
           "roi": 0.0278
         },
         "handicap|T-30m": {
-          "clv_mean_prob_points": -0.00703,
-          "clv_n": 236,
-          "hit_rate": 0.5,
-          "n_candidates": 904,
-          "n_selected": 258,
-          "n_settled": 258,
+          "clv_mean_prob_points": -0.00714,
+          "clv_n": 238,
+          "hit_rate": 0.5038,
+          "n_candidates": 912,
+          "n_selected": 260,
+          "n_settled": 260,
           "n_void": 0,
-          "n_won": 129,
-          "pnl_units": -0.1908,
+          "n_won": 131,
+          "pnl_units": 0.1205,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 579,
-            "p_edge_positive_below_min": 617
+            "fee_adjusted_edge_below_min": 585,
+            "p_edge_positive_below_min": 623
           },
-          "roi": -0.0015
+          "roi": 0.0009
         },
         "handicap|T-60m": {
           "clv_mean_prob_points": -0.0034,
@@ -6899,15 +6899,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1296,
-          "n_selected": 339,
+          "n_candidates": 1230,
+          "n_selected": 317,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 839,
-            "p_edge_positive_below_min": 956
+            "fee_adjusted_edge_below_min": 802,
+            "p_edge_positive_below_min": 912
           },
           "roi": null
         },
@@ -6928,84 +6928,84 @@
           "roi": -0.0879
         },
         "match_result_3way|T-12h": {
-          "clv_mean_prob_points": -0.01251,
-          "clv_n": 675,
-          "hit_rate": 0.2974,
-          "n_candidates": 2428,
-          "n_selected": 696,
-          "n_settled": 696,
+          "clv_mean_prob_points": -0.01249,
+          "clv_n": 682,
+          "hit_rate": 0.2987,
+          "n_candidates": 2446,
+          "n_selected": 703,
+          "n_settled": 703,
           "n_void": 0,
-          "n_won": 207,
-          "pnl_units": -47.049,
+          "n_won": 210,
+          "pnl_units": -47.8116,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1578,
-            "p_edge_positive_below_min": 1727
+            "fee_adjusted_edge_below_min": 1587,
+            "p_edge_positive_below_min": 1738
           },
-          "roi": -0.1852
+          "roi": -0.1855
         },
         "match_result_3way|T-15m": {
-          "clv_mean_prob_points": -0.00255,
-          "clv_n": 186,
-          "hit_rate": 0.2688,
-          "n_candidates": 594,
-          "n_selected": 186,
-          "n_settled": 186,
+          "clv_mean_prob_points": -0.00263,
+          "clv_n": 188,
+          "hit_rate": 0.2766,
+          "n_candidates": 600,
+          "n_selected": 188,
+          "n_settled": 188,
           "n_void": 0,
-          "n_won": 50,
-          "pnl_units": -14.6471,
+          "n_won": 52,
+          "pnl_units": -13.4936,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 387,
-            "p_edge_positive_below_min": 406
+            "fee_adjusted_edge_below_min": 391,
+            "p_edge_positive_below_min": 410
           },
-          "roi": -0.2266
+          "roi": -0.206
         },
         "match_result_3way|T-24h": {
-          "clv_mean_prob_points": -0.0096,
-          "clv_n": 1598,
-          "hit_rate": 0.3233,
-          "n_candidates": 5976,
-          "n_selected": 1695,
-          "n_settled": 1695,
+          "clv_mean_prob_points": -0.00962,
+          "clv_n": 1608,
+          "hit_rate": 0.3238,
+          "n_candidates": 6012,
+          "n_selected": 1705,
+          "n_settled": 1705,
           "n_void": 0,
-          "n_won": 548,
-          "pnl_units": -82.097,
+          "n_won": 552,
+          "pnl_units": -83.5913,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 3952,
-            "p_edge_positive_below_min": 4272
+            "fee_adjusted_edge_below_min": 3973,
+            "p_edge_positive_below_min": 4298
           },
-          "roi": -0.1303
+          "roi": -0.1315
         },
         "match_result_3way|T-2h": {
-          "clv_mean_prob_points": -0.00693,
-          "clv_n": 320,
-          "hit_rate": 0.3494,
-          "n_candidates": 1092,
-          "n_selected": 332,
-          "n_settled": 332,
+          "clv_mean_prob_points": -0.00691,
+          "clv_n": 323,
+          "hit_rate": 0.3493,
+          "n_candidates": 1098,
+          "n_selected": 335,
+          "n_settled": 335,
           "n_void": 0,
-          "n_won": 116,
-          "pnl_units": -8.6065,
+          "n_won": 117,
+          "pnl_units": -9.2319,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 709,
-            "p_edge_positive_below_min": 755
+            "fee_adjusted_edge_below_min": 712,
+            "p_edge_positive_below_min": 758
           },
-          "roi": -0.0691
+          "roi": -0.0731
         },
         "match_result_3way|T-30m": {
-          "clv_mean_prob_points": -0.00444,
-          "clv_n": 279,
-          "hit_rate": 0.3321,
-          "n_candidates": 912,
-          "n_selected": 280,
-          "n_settled": 280,
+          "clv_mean_prob_points": -0.00453,
+          "clv_n": 281,
+          "hit_rate": 0.3369,
+          "n_candidates": 918,
+          "n_selected": 282,
+          "n_settled": 282,
           "n_void": 0,
-          "n_won": 93,
-          "pnl_units": -15.4867,
+          "n_won": 95,
+          "pnl_units": -14.3483,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 594,
-            "p_edge_positive_below_min": 629
+            "fee_adjusted_edge_below_min": 598,
+            "p_edge_positive_below_min": 633
           },
-          "roi": -0.1428
+          "roi": -0.1312
         },
         "match_result_3way|T-60m": {
           "clv_mean_prob_points": -0.01006,
@@ -7216,15 +7216,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 532,
+          "n_candidates": 538,
           "n_selected": 56,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 466,
-            "p_edge_positive_below_min": 476
+            "fee_adjusted_edge_below_min": 471,
+            "p_edge_positive_below_min": 482
           },
           "roi": null
         },
@@ -7392,15 +7392,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 308,
-          "n_selected": 68,
+          "n_candidates": 320,
+          "n_selected": 71,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 227,
-            "p_edge_positive_below_min": 240
+            "fee_adjusted_edge_below_min": 235,
+            "p_edge_positive_below_min": 249
           },
           "roi": null
         },
@@ -7568,15 +7568,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 576,
-          "n_selected": 126,
+          "n_candidates": 552,
+          "n_selected": 114,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 406,
-            "p_edge_positive_below_min": 440
+            "fee_adjusted_edge_below_min": 395,
+            "p_edge_positive_below_min": 428
           },
           "roi": null
         },
@@ -7613,36 +7613,36 @@
           "roi": -0.0391
         },
         "total_goals|T-15m": {
-          "clv_mean_prob_points": -0.00345,
-          "clv_n": 371,
-          "hit_rate": 0.4427,
-          "n_candidates": 1165,
-          "n_selected": 375,
-          "n_settled": 375,
+          "clv_mean_prob_points": -0.00342,
+          "clv_n": 377,
+          "hit_rate": 0.4436,
+          "n_candidates": 1177,
+          "n_selected": 381,
+          "n_settled": 381,
           "n_void": 0,
-          "n_won": 166,
-          "pnl_units": -6.5431,
+          "n_won": 169,
+          "pnl_units": -6.5476,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 703,
-            "p_edge_positive_below_min": 760
+            "fee_adjusted_edge_below_min": 709,
+            "p_edge_positive_below_min": 766
           },
-          "roi": -0.0379
+          "roi": -0.0373
         },
         "total_goals|T-24h": {
-          "clv_mean_prob_points": -0.01253,
-          "clv_n": 1017,
-          "hit_rate": 0.4692,
-          "n_candidates": 5484,
-          "n_selected": 1202,
-          "n_settled": 1202,
+          "clv_mean_prob_points": -0.01256,
+          "clv_n": 1022,
+          "hit_rate": 0.4698,
+          "n_candidates": 5496,
+          "n_selected": 1207,
+          "n_settled": 1207,
           "n_void": 0,
-          "n_won": 564,
-          "pnl_units": -15.7118,
+          "n_won": 567,
+          "pnl_units": -15.7513,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 3850,
-            "p_edge_positive_below_min": 4163
+            "fee_adjusted_edge_below_min": 3856,
+            "p_edge_positive_below_min": 4170
           },
-          "roi": -0.0271
+          "roi": -0.027
         },
         "total_goals|T-2h": {
           "clv_mean_prob_points": -0.01312,
@@ -7661,18 +7661,18 @@
           "roi": -0.1017
         },
         "total_goals|T-30m": {
-          "clv_mean_prob_points": -0.00995,
-          "clv_n": 397,
-          "hit_rate": 0.4659,
-          "n_candidates": 1416,
-          "n_selected": 410,
-          "n_settled": 410,
+          "clv_mean_prob_points": -0.00983,
+          "clv_n": 403,
+          "hit_rate": 0.4663,
+          "n_candidates": 1428,
+          "n_selected": 416,
+          "n_settled": 416,
           "n_void": 0,
-          "n_won": 191,
-          "pnl_units": 0.6333,
+          "n_won": 194,
+          "pnl_units": 0.6289,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 883,
-            "p_edge_positive_below_min": 973
+            "fee_adjusted_edge_below_min": 889,
+            "p_edge_positive_below_min": 979
           },
           "roi": 0.0033
         },
@@ -7745,19 +7745,19 @@
       "hash": "040a6307636c3d8a",
       "total": {
         "clv_mean_prob_points": -0.01112,
-        "clv_n": 15994,
-        "hit_rate": 0.4154,
-        "n_candidates": 104872,
-        "n_selected": 20494,
-        "n_settled": 18797,
+        "clv_n": 16043,
+        "hit_rate": 0.4157,
+        "n_candidates": 105011,
+        "n_selected": 20517,
+        "n_settled": 18846,
         "n_void": 0,
-        "n_won": 7808,
-        "pnl_units": -597.5678,
+        "n_won": 7834,
+        "pnl_units": -598.5357,
         "rejection_reasons": {
-          "fee_adjusted_edge_below_min": 79711,
-          "p_edge_positive_below_min": 81922
+          "fee_adjusted_edge_below_min": 79822,
+          "p_edge_positive_below_min": 82037
         },
-        "roi": -0.0711
+        "roi": -0.071
       }
     },
     "selection_v1_no_favourites": {
@@ -7766,17 +7766,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 96,
-          "n_selected": 13,
+          "n_candidates": 92,
+          "n_selected": 10,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 60,
-            "p_edge_positive_below_min": 83,
+            "fee_adjusted_edge_below_min": 58,
+            "p_edge_positive_below_min": 82,
             "price_above_max": 8,
-            "worst_case_not_positive": 83
+            "worst_case_not_positive": 82
           },
           "roi": null
         },
@@ -7817,40 +7817,40 @@
           "roi": 0.0986
         },
         "btts|T-15m": {
-          "clv_mean_prob_points": -0.00922,
-          "clv_n": 45,
-          "hit_rate": 0.5333,
-          "n_candidates": 194,
-          "n_selected": 45,
-          "n_settled": 45,
+          "clv_mean_prob_points": -0.00902,
+          "clv_n": 46,
+          "hit_rate": 0.5217,
+          "n_candidates": 196,
+          "n_selected": 46,
+          "n_settled": 46,
           "n_void": 0,
           "n_won": 24,
-          "pnl_units": 6.2469,
+          "pnl_units": 5.8605,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 118,
-            "p_edge_positive_below_min": 149,
+            "fee_adjusted_edge_below_min": 119,
+            "p_edge_positive_below_min": 150,
             "price_above_max": 10,
-            "worst_case_not_positive": 149
+            "worst_case_not_positive": 150
           },
-          "roi": 0.3519
+          "roi": 0.3231
         },
         "btts|T-24h": {
-          "clv_mean_prob_points": -0.01128,
-          "clv_n": 98,
-          "hit_rate": 0.5545,
-          "n_candidates": 930,
-          "n_selected": 110,
-          "n_settled": 110,
+          "clv_mean_prob_points": -0.01126,
+          "clv_n": 99,
+          "hit_rate": 0.5495,
+          "n_candidates": 932,
+          "n_selected": 111,
+          "n_settled": 111,
           "n_void": 0,
           "n_won": 61,
-          "pnl_units": 14.6443,
+          "pnl_units": 14.2478,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 632,
-            "p_edge_positive_below_min": 818,
+            "fee_adjusted_edge_below_min": 633,
+            "p_edge_positive_below_min": 819,
             "price_above_max": 66,
-            "worst_case_not_positive": 820
+            "worst_case_not_positive": 821
           },
-          "roi": 0.3159
+          "roi": 0.3048
         },
         "btts|T-2h": {
           "clv_mean_prob_points": -0.01816,
@@ -7871,22 +7871,22 @@
           "roi": 0.1154
         },
         "btts|T-30m": {
-          "clv_mean_prob_points": -0.01302,
-          "clv_n": 48,
-          "hit_rate": 0.5833,
-          "n_candidates": 236,
-          "n_selected": 48,
-          "n_settled": 48,
+          "clv_mean_prob_points": -0.01276,
+          "clv_n": 49,
+          "hit_rate": 0.5714,
+          "n_candidates": 238,
+          "n_selected": 49,
+          "n_settled": 49,
           "n_void": 0,
           "n_won": 28,
-          "pnl_units": 8.9013,
+          "pnl_units": 8.515,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 140,
-            "p_edge_positive_below_min": 188,
+            "fee_adjusted_edge_below_min": 141,
+            "p_edge_positive_below_min": 189,
             "price_above_max": 12,
-            "worst_case_not_positive": 188
+            "worst_case_not_positive": 189
           },
-          "roi": 0.4661
+          "roi": 0.437
         },
         "btts|T-60m": {
           "clv_mean_prob_points": -0.00696,
@@ -7964,17 +7964,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1159,
+          "n_candidates": 1206,
           "n_selected": 11,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1147,
-            "p_edge_positive_below_min": 1114,
-            "price_above_max": 481,
-            "worst_case_not_positive": 1114
+            "fee_adjusted_edge_below_min": 1194,
+            "p_edge_positive_below_min": 1161,
+            "price_above_max": 498,
+            "worst_case_not_positive": 1161
           },
           "roi": null
         },
@@ -8162,17 +8162,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 321,
+          "n_candidates": 323,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 249,
-            "p_edge_positive_below_min": 292,
-            "price_above_max": 169,
-            "worst_case_not_positive": 292
+            "fee_adjusted_edge_below_min": 250,
+            "p_edge_positive_below_min": 294,
+            "price_above_max": 170,
+            "worst_case_not_positive": 294
           },
           "roi": null
         },
@@ -8360,17 +8360,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1845,
+          "n_candidates": 1869,
           "n_selected": 20,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1763,
-            "p_edge_positive_below_min": 1816,
-            "price_above_max": 741,
-            "worst_case_not_positive": 1816
+            "fee_adjusted_edge_below_min": 1786,
+            "p_edge_positive_below_min": 1840,
+            "price_above_max": 750,
+            "worst_case_not_positive": 1840
           },
           "roi": null
         },
@@ -8558,17 +8558,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 581,
+          "n_candidates": 585,
           "n_selected": 11,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 483,
-            "p_edge_positive_below_min": 530,
-            "price_above_max": 278,
-            "worst_case_not_positive": 530
+            "fee_adjusted_edge_below_min": 487,
+            "p_edge_positive_below_min": 534,
+            "price_above_max": 280,
+            "worst_case_not_positive": 534
           },
           "roi": null
         },
@@ -8756,17 +8756,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 972,
+          "n_candidates": 978,
           "n_selected": 76,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 722,
-            "p_edge_positive_below_min": 885,
-            "price_above_max": 217,
-            "worst_case_not_positive": 885
+            "fee_adjusted_edge_below_min": 727,
+            "p_edge_positive_below_min": 891,
+            "price_above_max": 218,
+            "worst_case_not_positive": 891
           },
           "roi": null
         },
@@ -8954,17 +8954,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 955,
+          "n_candidates": 961,
           "n_selected": 68,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 683,
-            "p_edge_positive_below_min": 853,
-            "price_above_max": 341,
-            "worst_case_not_positive": 853
+            "fee_adjusted_edge_below_min": 687,
+            "p_edge_positive_below_min": 859,
+            "price_above_max": 343,
+            "worst_case_not_positive": 859
           },
           "roi": null
         },
@@ -9152,17 +9152,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 379,
+          "n_candidates": 383,
           "n_selected": 19,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 297,
-            "p_edge_positive_below_min": 360,
+            "fee_adjusted_edge_below_min": 300,
+            "p_edge_positive_below_min": 364,
             "price_above_max": 101,
-            "worst_case_not_positive": 360
+            "worst_case_not_positive": 364
           },
           "roi": null
         },
@@ -9330,17 +9330,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 376,
+          "n_candidates": 360,
           "n_selected": 22,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 287,
-            "p_edge_positive_below_min": 329,
-            "price_above_max": 167,
-            "worst_case_not_positive": 329
+            "fee_adjusted_edge_below_min": 276,
+            "p_edge_positive_below_min": 313,
+            "price_above_max": 159,
+            "worst_case_not_positive": 313
           },
           "roi": null
         },
@@ -9384,17 +9384,17 @@
           "clv_mean_prob_points": 0.00178,
           "clv_n": 59,
           "hit_rate": 0.194,
-          "n_candidates": 738,
+          "n_candidates": 746,
           "n_selected": 67,
           "n_settled": 67,
           "n_void": 0,
           "n_won": 13,
           "pnl_units": -8.8444,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 510,
-            "p_edge_positive_below_min": 618,
-            "price_above_max": 288,
-            "worst_case_not_positive": 618
+            "fee_adjusted_edge_below_min": 515,
+            "p_edge_positive_below_min": 626,
+            "price_above_max": 292,
+            "worst_case_not_positive": 626
           },
           "roi": -0.4049
         },
@@ -9402,17 +9402,17 @@
           "clv_mean_prob_points": -0.01901,
           "clv_n": 142,
           "hit_rate": 0.3563,
-          "n_candidates": 3527,
+          "n_candidates": 3535,
           "n_selected": 174,
           "n_settled": 174,
           "n_void": 0,
           "n_won": 62,
           "pnl_units": -3.9571,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 2719,
-            "p_edge_positive_below_min": 3229,
-            "price_above_max": 1566,
-            "worst_case_not_positive": 3229
+            "fee_adjusted_edge_below_min": 2726,
+            "p_edge_positive_below_min": 3237,
+            "price_above_max": 1570,
+            "worst_case_not_positive": 3237
           },
           "roi": -0.06
         },
@@ -9438,17 +9438,17 @@
           "clv_mean_prob_points": -0.01008,
           "clv_n": 63,
           "hit_rate": 0.3699,
-          "n_candidates": 904,
+          "n_candidates": 912,
           "n_selected": 73,
           "n_settled": 73,
           "n_void": 0,
           "n_won": 27,
           "pnl_units": 2.99,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 641,
-            "p_edge_positive_below_min": 775,
-            "price_above_max": 361,
-            "worst_case_not_positive": 775
+            "fee_adjusted_edge_below_min": 647,
+            "p_edge_positive_below_min": 783,
+            "price_above_max": 365,
+            "worst_case_not_positive": 783
           },
           "roi": 0.1245
         },
@@ -9528,17 +9528,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1296,
+          "n_candidates": 1230,
           "n_selected": 161,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 916,
-            "p_edge_positive_below_min": 1128,
-            "price_above_max": 393,
-            "worst_case_not_positive": 1128
+            "fee_adjusted_edge_below_min": 872,
+            "p_edge_positive_below_min": 1062,
+            "price_above_max": 370,
+            "worst_case_not_positive": 1062
           },
           "roi": null
         },
@@ -9564,17 +9564,17 @@
           "clv_mean_prob_points": -0.01562,
           "clv_n": 241,
           "hit_rate": 0.168,
-          "n_candidates": 2428,
+          "n_candidates": 2446,
           "n_selected": 256,
           "n_settled": 256,
           "n_void": 0,
           "n_won": 43,
           "pnl_units": -25.4988,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1682,
-            "p_edge_positive_below_min": 2169,
-            "price_above_max": 791,
-            "worst_case_not_positive": 2169
+            "fee_adjusted_edge_below_min": 1694,
+            "p_edge_positive_below_min": 2187,
+            "price_above_max": 797,
+            "worst_case_not_positive": 2187
           },
           "roi": -0.3723
         },
@@ -9582,17 +9582,17 @@
           "clv_mean_prob_points": -0.00384,
           "clv_n": 88,
           "hit_rate": 0.1591,
-          "n_candidates": 594,
+          "n_candidates": 600,
           "n_selected": 88,
           "n_settled": 88,
           "n_void": 0,
           "n_won": 14,
           "pnl_units": -10.3663,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 400,
-            "p_edge_positive_below_min": 500,
-            "price_above_max": 195,
-            "worst_case_not_positive": 500
+            "fee_adjusted_edge_below_min": 404,
+            "p_edge_positive_below_min": 506,
+            "price_above_max": 197,
+            "worst_case_not_positive": 506
           },
           "roi": -0.4254
         },
@@ -9600,17 +9600,17 @@
           "clv_mean_prob_points": -0.01583,
           "clv_n": 608,
           "hit_rate": 0.1651,
-          "n_candidates": 5976,
+          "n_candidates": 6012,
           "n_selected": 654,
           "n_settled": 654,
           "n_void": 0,
           "n_won": 108,
           "pnl_units": -69.7973,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 4205,
-            "p_edge_positive_below_min": 5305,
-            "price_above_max": 1993,
-            "worst_case_not_positive": 5306
+            "fee_adjusted_edge_below_min": 4229,
+            "p_edge_positive_below_min": 5341,
+            "price_above_max": 2005,
+            "worst_case_not_positive": 5342
           },
           "roi": -0.3926
         },
@@ -9618,17 +9618,17 @@
           "clv_mean_prob_points": -0.00825,
           "clv_n": 117,
           "hit_rate": 0.187,
-          "n_candidates": 1092,
+          "n_candidates": 1098,
           "n_selected": 123,
           "n_settled": 123,
           "n_void": 0,
           "n_won": 23,
           "pnl_units": -8.7896,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 752,
-            "p_edge_positive_below_min": 962,
-            "price_above_max": 362,
-            "worst_case_not_positive": 963
+            "fee_adjusted_edge_below_min": 756,
+            "p_edge_positive_below_min": 968,
+            "price_above_max": 364,
+            "worst_case_not_positive": 969
           },
           "roi": -0.2765
         },
@@ -9636,17 +9636,17 @@
           "clv_mean_prob_points": -0.00615,
           "clv_n": 115,
           "hit_rate": 0.1478,
-          "n_candidates": 912,
+          "n_candidates": 918,
           "n_selected": 115,
           "n_settled": 115,
           "n_void": 0,
           "n_won": 17,
           "pnl_units": -13.634,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 633,
-            "p_edge_positive_below_min": 788,
-            "price_above_max": 284,
-            "worst_case_not_positive": 789
+            "fee_adjusted_edge_below_min": 637,
+            "p_edge_positive_below_min": 794,
+            "price_above_max": 286,
+            "worst_case_not_positive": 795
           },
           "roi": -0.4451
         },
@@ -9883,17 +9883,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 532,
+          "n_candidates": 538,
           "n_selected": 14,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 478,
-            "p_edge_positive_below_min": 515,
-            "price_above_max": 233,
-            "worst_case_not_positive": 515
+            "fee_adjusted_edge_below_min": 484,
+            "p_edge_positive_below_min": 521,
+            "price_above_max": 235,
+            "worst_case_not_positive": 521
           },
           "roi": null
         },
@@ -10081,17 +10081,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 308,
+          "n_candidates": 320,
           "n_selected": 27,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 240,
-            "p_edge_positive_below_min": 273,
-            "price_above_max": 111,
-            "worst_case_not_positive": 273
+            "fee_adjusted_edge_below_min": 249,
+            "p_edge_positive_below_min": 285,
+            "price_above_max": 115,
+            "worst_case_not_positive": 285
           },
           "roi": null
         },
@@ -10279,17 +10279,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 576,
-          "n_selected": 28,
+          "n_candidates": 552,
+          "n_selected": 17,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 451,
-            "p_edge_positive_below_min": 533,
-            "price_above_max": 201,
-            "worst_case_not_positive": 533
+            "fee_adjusted_edge_below_min": 439,
+            "p_edge_positive_below_min": 525,
+            "price_above_max": 193,
+            "worst_case_not_positive": 525
           },
           "roi": null
         },
@@ -10330,40 +10330,40 @@
           "roi": -0.3094
         },
         "total_goals|T-15m": {
-          "clv_mean_prob_points": 4e-05,
-          "clv_n": 123,
-          "hit_rate": 0.28,
-          "n_candidates": 1165,
-          "n_selected": 125,
-          "n_settled": 125,
+          "clv_mean_prob_points": -4e-05,
+          "clv_n": 127,
+          "hit_rate": 0.2791,
+          "n_candidates": 1177,
+          "n_selected": 129,
+          "n_settled": 129,
           "n_void": 0,
-          "n_won": 35,
-          "pnl_units": -5.252,
+          "n_won": 36,
+          "pnl_units": -5.5391,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 755,
-            "p_edge_positive_below_min": 991,
-            "price_above_max": 408,
-            "worst_case_not_positive": 991
+            "fee_adjusted_edge_below_min": 761,
+            "p_edge_positive_below_min": 997,
+            "price_above_max": 412,
+            "worst_case_not_positive": 997
           },
-          "roi": -0.1305
+          "roi": -0.1333
         },
         "total_goals|T-24h": {
-          "clv_mean_prob_points": 0.00336,
-          "clv_n": 223,
-          "hit_rate": 0.3926,
-          "n_candidates": 5484,
-          "n_selected": 270,
-          "n_settled": 270,
+          "clv_mean_prob_points": 0.00308,
+          "clv_n": 226,
+          "hit_rate": 0.3919,
+          "n_candidates": 5496,
+          "n_selected": 273,
+          "n_settled": 273,
           "n_void": 0,
-          "n_won": 106,
-          "pnl_units": 11.4866,
+          "n_won": 107,
+          "pnl_units": 11.2025,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 4145,
-            "p_edge_positive_below_min": 5090,
-            "price_above_max": 2132,
-            "worst_case_not_positive": 5090
+            "fee_adjusted_edge_below_min": 4153,
+            "p_edge_positive_below_min": 5098,
+            "price_above_max": 2136,
+            "worst_case_not_positive": 5098
           },
-          "roi": 0.1215
+          "roi": 0.1169
         },
         "total_goals|T-2h": {
           "clv_mean_prob_points": -0.00739,
@@ -10384,22 +10384,22 @@
           "roi": -0.2644
         },
         "total_goals|T-30m": {
-          "clv_mean_prob_points": -0.0122,
-          "clv_n": 118,
-          "hit_rate": 0.339,
-          "n_candidates": 1416,
-          "n_selected": 118,
-          "n_settled": 118,
+          "clv_mean_prob_points": -0.01189,
+          "clv_n": 122,
+          "hit_rate": 0.3361,
+          "n_candidates": 1428,
+          "n_selected": 122,
+          "n_settled": 122,
           "n_void": 0,
-          "n_won": 40,
-          "pnl_units": 3.0618,
+          "n_won": 41,
+          "pnl_units": 2.7747,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 953,
-            "p_edge_positive_below_min": 1247,
-            "price_above_max": 491,
-            "worst_case_not_positive": 1247
+            "fee_adjusted_edge_below_min": 959,
+            "p_edge_positive_below_min": 1253,
+            "price_above_max": 495,
+            "worst_case_not_positive": 1253
           },
-          "roi": 0.0829
+          "roi": 0.0726
         },
         "total_goals|T-60m": {
           "clv_mean_prob_points": -0.00065,
@@ -10477,22 +10477,22 @@
       "description": "v1 plus skip prices above 0.70 (fee drag)",
       "hash": "68d0cfc97d84fd61",
       "total": {
-        "clv_mean_prob_points": -0.0105,
-        "clv_n": 4947,
-        "hit_rate": 0.2537,
-        "n_candidates": 104872,
+        "clv_mean_prob_points": -0.01049,
+        "clv_n": 4961,
+        "hit_rate": 0.2536,
+        "n_candidates": 105011,
         "n_selected": 6091,
-        "n_settled": 5606,
+        "n_settled": 5620,
         "n_void": 0,
-        "n_won": 1422,
-        "pnl_units": -308.8057,
+        "n_won": 1425,
+        "pnl_units": -310.8332,
         "rejection_reasons": {
-          "fee_adjusted_edge_below_min": 84284,
-          "p_edge_positive_below_min": 96429,
-          "price_above_max": 36468,
-          "worst_case_not_positive": 96442
+          "fee_adjusted_edge_below_min": 84406,
+          "p_edge_positive_below_min": 96568,
+          "price_above_max": 36515,
+          "worst_case_not_positive": 96581
         },
-        "roi": -0.1784
+        "roi": -0.1791
       }
     },
     "selection_v1_strict": {
@@ -10501,16 +10501,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 96,
-          "n_selected": 7,
+          "n_candidates": 92,
+          "n_selected": 5,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 71,
-            "p_edge_positive_below_min": 89,
-            "worst_case_not_positive": 83
+            "fee_adjusted_edge_below_min": 69,
+            "p_edge_positive_below_min": 87,
+            "worst_case_not_positive": 82
           },
           "roi": null
         },
@@ -10549,36 +10549,36 @@
           "roi": 0.1958
         },
         "btts|T-15m": {
-          "clv_mean_prob_points": -0.00882,
-          "clv_n": 17,
-          "hit_rate": 0.5882,
-          "n_candidates": 194,
-          "n_selected": 17,
-          "n_settled": 17,
+          "clv_mean_prob_points": -0.00833,
+          "clv_n": 18,
+          "hit_rate": 0.5556,
+          "n_candidates": 196,
+          "n_selected": 18,
+          "n_settled": 18,
           "n_void": 0,
           "n_won": 10,
-          "pnl_units": 3.3777,
+          "pnl_units": 2.9914,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 124,
-            "p_edge_positive_below_min": 177,
-            "worst_case_not_positive": 149
+            "fee_adjusted_edge_below_min": 125,
+            "p_edge_positive_below_min": 178,
+            "worst_case_not_positive": 150
           },
-          "roi": 0.5101
+          "roi": 0.4268
         },
         "btts|T-24h": {
           "clv_mean_prob_points": -0.00439,
           "clv_n": 33,
           "hit_rate": 0.641,
-          "n_candidates": 930,
+          "n_candidates": 932,
           "n_selected": 39,
           "n_settled": 39,
           "n_void": 0,
           "n_won": 25,
           "pnl_units": 8.5355,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 666,
-            "p_edge_positive_below_min": 891,
-            "worst_case_not_positive": 820
+            "fee_adjusted_edge_below_min": 667,
+            "p_edge_positive_below_min": 893,
+            "worst_case_not_positive": 821
           },
           "roi": 0.5184
         },
@@ -10600,21 +10600,21 @@
           "roi": 0.374
         },
         "btts|T-30m": {
-          "clv_mean_prob_points": -0.01176,
-          "clv_n": 17,
-          "hit_rate": 0.6471,
-          "n_candidates": 236,
-          "n_selected": 17,
-          "n_settled": 17,
+          "clv_mean_prob_points": -0.01111,
+          "clv_n": 18,
+          "hit_rate": 0.6111,
+          "n_candidates": 238,
+          "n_selected": 18,
+          "n_settled": 18,
           "n_void": 0,
           "n_won": 11,
-          "pnl_units": 4.0902,
+          "pnl_units": 3.7039,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 159,
-            "p_edge_positive_below_min": 219,
-            "worst_case_not_positive": 188
+            "fee_adjusted_edge_below_min": 160,
+            "p_edge_positive_below_min": 220,
+            "worst_case_not_positive": 189
           },
-          "roi": 0.5919
+          "roi": 0.5077
         },
         "btts|T-60m": {
           "clv_mean_prob_points": -0.004,
@@ -10688,16 +10688,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1159,
+          "n_candidates": 1206,
           "n_selected": 2,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1155,
-            "p_edge_positive_below_min": 1155,
-            "worst_case_not_positive": 1114
+            "fee_adjusted_edge_below_min": 1202,
+            "p_edge_positive_below_min": 1202,
+            "worst_case_not_positive": 1161
           },
           "roi": null
         },
@@ -10875,16 +10875,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 321,
+          "n_candidates": 323,
           "n_selected": 4,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 278,
-            "p_edge_positive_below_min": 317,
-            "worst_case_not_positive": 292
+            "fee_adjusted_edge_below_min": 280,
+            "p_edge_positive_below_min": 319,
+            "worst_case_not_positive": 294
           },
           "roi": null
         },
@@ -11062,16 +11062,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1845,
+          "n_candidates": 1869,
           "n_selected": 3,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1797,
-            "p_edge_positive_below_min": 1838,
-            "worst_case_not_positive": 1816
+            "fee_adjusted_edge_below_min": 1821,
+            "p_edge_positive_below_min": 1862,
+            "worst_case_not_positive": 1840
           },
           "roi": null
         },
@@ -11249,16 +11249,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 581,
+          "n_candidates": 585,
           "n_selected": 22,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 525,
-            "p_edge_positive_below_min": 555,
-            "worst_case_not_positive": 530
+            "fee_adjusted_edge_below_min": 529,
+            "p_edge_positive_below_min": 559,
+            "worst_case_not_positive": 534
           },
           "roi": null
         },
@@ -11436,16 +11436,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 972,
+          "n_candidates": 978,
           "n_selected": 37,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 792,
-            "p_edge_positive_below_min": 935,
-            "worst_case_not_positive": 885
+            "fee_adjusted_edge_below_min": 798,
+            "p_edge_positive_below_min": 941,
+            "worst_case_not_positive": 891
           },
           "roi": null
         },
@@ -11623,16 +11623,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 955,
+          "n_candidates": 961,
           "n_selected": 15,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 755,
-            "p_edge_positive_below_min": 940,
-            "worst_case_not_positive": 853
+            "fee_adjusted_edge_below_min": 761,
+            "p_edge_positive_below_min": 946,
+            "worst_case_not_positive": 859
           },
           "roi": null
         },
@@ -11810,16 +11810,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 379,
+          "n_candidates": 383,
           "n_selected": 2,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 319,
-            "p_edge_positive_below_min": 377,
-            "worst_case_not_positive": 360
+            "fee_adjusted_edge_below_min": 323,
+            "p_edge_positive_below_min": 381,
+            "worst_case_not_positive": 364
           },
           "roi": null
         },
@@ -11980,16 +11980,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 376,
+          "n_candidates": 360,
           "n_selected": 30,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 314,
-            "p_edge_positive_below_min": 346,
-            "worst_case_not_positive": 329
+            "fee_adjusted_edge_below_min": 299,
+            "p_edge_positive_below_min": 330,
+            "worst_case_not_positive": 313
           },
           "roi": null
         },
@@ -12031,16 +12031,16 @@
           "clv_mean_prob_points": 0.00459,
           "clv_n": 37,
           "hit_rate": 0.375,
-          "n_candidates": 738,
+          "n_candidates": 746,
           "n_selected": 40,
           "n_settled": 40,
           "n_void": 0,
           "n_won": 15,
           "pnl_units": -5.1566,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 571,
-            "p_edge_positive_below_min": 694,
-            "worst_case_not_positive": 618
+            "fee_adjusted_edge_below_min": 578,
+            "p_edge_positive_below_min": 702,
+            "worst_case_not_positive": 626
           },
           "roi": -0.2558
         },
@@ -12048,16 +12048,16 @@
           "clv_mean_prob_points": -0.03039,
           "clv_n": 127,
           "hit_rate": 0.5986,
-          "n_candidates": 3527,
+          "n_candidates": 3535,
           "n_selected": 147,
           "n_settled": 147,
           "n_void": 0,
           "n_won": 88,
           "pnl_units": 7.4583,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 2957,
-            "p_edge_positive_below_min": 3372,
-            "worst_case_not_positive": 3229
+            "fee_adjusted_edge_below_min": 2965,
+            "p_edge_positive_below_min": 3380,
+            "worst_case_not_positive": 3237
           },
           "roi": 0.0926
         },
@@ -12082,16 +12082,16 @@
           "clv_mean_prob_points": -0.00709,
           "clv_n": 43,
           "hit_rate": 0.587,
-          "n_candidates": 904,
+          "n_candidates": 912,
           "n_selected": 46,
           "n_settled": 46,
           "n_void": 0,
           "n_won": 27,
           "pnl_units": 3.2947,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 720,
-            "p_edge_positive_below_min": 855,
-            "worst_case_not_positive": 775
+            "fee_adjusted_edge_below_min": 728,
+            "p_edge_positive_below_min": 863,
+            "worst_case_not_positive": 783
           },
           "roi": 0.139
         },
@@ -12167,16 +12167,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1296,
+          "n_candidates": 1230,
           "n_selected": 66,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1014,
-            "p_edge_positive_below_min": 1230,
-            "worst_case_not_positive": 1128
+            "fee_adjusted_edge_below_min": 961,
+            "p_edge_positive_below_min": 1164,
+            "worst_case_not_positive": 1062
           },
           "roi": null
         },
@@ -12201,16 +12201,16 @@
           "clv_mean_prob_points": -0.01968,
           "clv_n": 95,
           "hit_rate": 0.1495,
-          "n_candidates": 2428,
+          "n_candidates": 2446,
           "n_selected": 107,
           "n_settled": 107,
           "n_void": 0,
           "n_won": 16,
           "pnl_units": -7.2418,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1842,
-            "p_edge_positive_below_min": 2321,
-            "worst_case_not_positive": 2169
+            "fee_adjusted_edge_below_min": 1857,
+            "p_edge_positive_below_min": 2339,
+            "worst_case_not_positive": 2187
           },
           "roi": -0.3116
         },
@@ -12218,16 +12218,16 @@
           "clv_mean_prob_points": -0.00141,
           "clv_n": 39,
           "hit_rate": 0.0513,
-          "n_candidates": 594,
+          "n_candidates": 600,
           "n_selected": 39,
           "n_settled": 39,
           "n_void": 0,
           "n_won": 2,
           "pnl_units": -8.4538,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 430,
-            "p_edge_positive_below_min": 555,
-            "worst_case_not_positive": 500
+            "fee_adjusted_edge_below_min": 434,
+            "p_edge_positive_below_min": 561,
+            "worst_case_not_positive": 506
           },
           "roi": -0.8087
         },
@@ -12235,16 +12235,16 @@
           "clv_mean_prob_points": -0.0207,
           "clv_n": 253,
           "hit_rate": 0.1632,
-          "n_candidates": 5976,
+          "n_candidates": 6012,
           "n_selected": 288,
           "n_settled": 288,
           "n_void": 0,
           "n_won": 47,
           "pnl_units": -21.674,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 4563,
-            "p_edge_positive_below_min": 5688,
-            "worst_case_not_positive": 5306
+            "fee_adjusted_edge_below_min": 4593,
+            "p_edge_positive_below_min": 5724,
+            "worst_case_not_positive": 5342
           },
           "roi": -0.3156
         },
@@ -12252,16 +12252,16 @@
           "clv_mean_prob_points": -0.00583,
           "clv_n": 48,
           "hit_rate": 0.2353,
-          "n_candidates": 1092,
+          "n_candidates": 1098,
           "n_selected": 51,
           "n_settled": 51,
           "n_void": 0,
           "n_won": 12,
           "pnl_units": 0.3125,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 825,
-            "p_edge_positive_below_min": 1041,
-            "worst_case_not_positive": 963
+            "fee_adjusted_edge_below_min": 829,
+            "p_edge_positive_below_min": 1047,
+            "worst_case_not_positive": 969
           },
           "roi": 0.0267
         },
@@ -12269,16 +12269,16 @@
           "clv_mean_prob_points": -0.00333,
           "clv_n": 51,
           "hit_rate": 0.1569,
-          "n_candidates": 912,
+          "n_candidates": 918,
           "n_selected": 51,
           "n_settled": 51,
           "n_void": 0,
           "n_won": 8,
           "pnl_units": -4.9296,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 679,
-            "p_edge_positive_below_min": 861,
-            "worst_case_not_positive": 789
+            "fee_adjusted_edge_below_min": 684,
+            "p_edge_positive_below_min": 867,
+            "worst_case_not_positive": 795
           },
           "roi": -0.3813
         },
@@ -12505,16 +12505,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 532,
+          "n_candidates": 538,
           "n_selected": 5,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 495,
-            "p_edge_positive_below_min": 527,
-            "worst_case_not_positive": 515
+            "fee_adjusted_edge_below_min": 501,
+            "p_edge_positive_below_min": 533,
+            "worst_case_not_positive": 521
           },
           "roi": null
         },
@@ -12692,16 +12692,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 308,
+          "n_candidates": 320,
           "n_selected": 7,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 255,
-            "p_edge_positive_below_min": 301,
-            "worst_case_not_positive": 273
+            "fee_adjusted_edge_below_min": 264,
+            "p_edge_positive_below_min": 313,
+            "worst_case_not_positive": 285
           },
           "roi": null
         },
@@ -12879,16 +12879,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 576,
-          "n_selected": 4,
+          "n_candidates": 552,
+          "n_selected": 2,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 500,
-            "p_edge_positive_below_min": 572,
-            "worst_case_not_positive": 533
+            "fee_adjusted_edge_below_min": 487,
+            "p_edge_positive_below_min": 550,
+            "worst_case_not_positive": 525
           },
           "roi": null
         },
@@ -12927,36 +12927,36 @@
           "roi": -0.5099
         },
         "total_goals|T-15m": {
-          "clv_mean_prob_points": 0.00031,
-          "clv_n": 32,
-          "hit_rate": 0.3636,
-          "n_candidates": 1165,
-          "n_selected": 33,
-          "n_settled": 33,
+          "clv_mean_prob_points": 0.00045,
+          "clv_n": 33,
+          "hit_rate": 0.3824,
+          "n_candidates": 1177,
+          "n_selected": 34,
+          "n_settled": 34,
           "n_void": 0,
-          "n_won": 12,
-          "pnl_units": -1.4734,
+          "n_won": 13,
+          "pnl_units": -1.1,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 864,
-            "p_edge_positive_below_min": 1130,
-            "worst_case_not_positive": 991
+            "fee_adjusted_edge_below_min": 871,
+            "p_edge_positive_below_min": 1141,
+            "worst_case_not_positive": 997
           },
-          "roi": -0.1094
+          "roi": -0.078
         },
         "total_goals|T-24h": {
           "clv_mean_prob_points": 0.00364,
           "clv_n": 107,
           "hit_rate": 0.5118,
-          "n_candidates": 5484,
+          "n_candidates": 5496,
           "n_selected": 127,
           "n_settled": 127,
           "n_void": 0,
           "n_won": 65,
           "pnl_units": 1.7155,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 4530,
-            "p_edge_positive_below_min": 5356,
-            "worst_case_not_positive": 5090
+            "fee_adjusted_edge_below_min": 4538,
+            "p_edge_positive_below_min": 5368,
+            "worst_case_not_positive": 5098
           },
           "roi": 0.0271
         },
@@ -12978,21 +12978,21 @@
           "roi": -0.122
         },
         "total_goals|T-30m": {
-          "clv_mean_prob_points": -0.0089,
-          "clv_n": 41,
-          "hit_rate": 0.561,
-          "n_candidates": 1416,
-          "n_selected": 41,
-          "n_settled": 41,
+          "clv_mean_prob_points": -0.00857,
+          "clv_n": 42,
+          "hit_rate": 0.5714,
+          "n_candidates": 1428,
+          "n_selected": 42,
+          "n_settled": 42,
           "n_void": 0,
-          "n_won": 23,
-          "pnl_units": 4.5839,
+          "n_won": 24,
+          "pnl_units": 4.9572,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1089,
-            "p_edge_positive_below_min": 1374,
-            "worst_case_not_positive": 1247
+            "fee_adjusted_edge_below_min": 1096,
+            "p_edge_positive_below_min": 1385,
+            "worst_case_not_positive": 1253
           },
-          "roi": 0.2489
+          "roi": 0.2603
         },
         "total_goals|T-60m": {
           "clv_mean_prob_points": -0.00594,
@@ -13066,21 +13066,21 @@
       "description": "stricter thresholds",
       "hash": "e007372efb466218",
       "total": {
-        "clv_mean_prob_points": -0.01284,
-        "clv_n": 2363,
-        "hit_rate": 0.3592,
-        "n_candidates": 104872,
+        "clv_mean_prob_points": -0.01281,
+        "clv_n": 2367,
+        "hit_rate": 0.3594,
+        "n_candidates": 105011,
         "n_selected": 2910,
-        "n_settled": 2692,
+        "n_settled": 2696,
         "n_void": 0,
-        "n_won": 967,
-        "pnl_units": -97.7411,
+        "n_won": 969,
+        "pnl_units": -97.767,
         "rejection_reasons": {
-          "fee_adjusted_edge_below_min": 90114,
-          "p_edge_positive_below_min": 101699,
-          "worst_case_not_positive": 96442
+          "fee_adjusted_edge_below_min": 90245,
+          "p_edge_positive_below_min": 101838,
+          "worst_case_not_positive": 96581
         },
-        "roi": -0.0918
+        "roi": -0.0916
       }
     },
     "selection_v1_totals_only": {
@@ -13089,17 +13089,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 96,
+          "n_candidates": 92,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 96,
-            "fee_adjusted_edge_below_min": 60,
-            "p_edge_positive_below_min": 83,
-            "worst_case_not_positive": 83
+            "family_excluded": 92,
+            "fee_adjusted_edge_below_min": 58,
+            "p_edge_positive_below_min": 82,
+            "worst_case_not_positive": 82
           },
           "roi": null
         },
@@ -13143,17 +13143,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 194,
+          "n_candidates": 196,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 194,
-            "fee_adjusted_edge_below_min": 118,
-            "p_edge_positive_below_min": 149,
-            "worst_case_not_positive": 149
+            "family_excluded": 196,
+            "fee_adjusted_edge_below_min": 119,
+            "p_edge_positive_below_min": 150,
+            "worst_case_not_positive": 150
           },
           "roi": null
         },
@@ -13161,17 +13161,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 930,
+          "n_candidates": 932,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 930,
-            "fee_adjusted_edge_below_min": 632,
-            "p_edge_positive_below_min": 818,
-            "worst_case_not_positive": 820
+            "family_excluded": 932,
+            "fee_adjusted_edge_below_min": 633,
+            "p_edge_positive_below_min": 819,
+            "worst_case_not_positive": 821
           },
           "roi": null
         },
@@ -13197,17 +13197,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 236,
+          "n_candidates": 238,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 236,
-            "fee_adjusted_edge_below_min": 140,
-            "p_edge_positive_below_min": 188,
-            "worst_case_not_positive": 188
+            "family_excluded": 238,
+            "fee_adjusted_edge_below_min": 141,
+            "p_edge_positive_below_min": 189,
+            "worst_case_not_positive": 189
           },
           "roi": null
         },
@@ -13287,17 +13287,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1159,
+          "n_candidates": 1206,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 1159,
-            "fee_adjusted_edge_below_min": 1147,
-            "p_edge_positive_below_min": 1114,
-            "worst_case_not_positive": 1114
+            "family_excluded": 1206,
+            "fee_adjusted_edge_below_min": 1194,
+            "p_edge_positive_below_min": 1161,
+            "worst_case_not_positive": 1161
           },
           "roi": null
         },
@@ -13485,17 +13485,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 321,
+          "n_candidates": 323,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 321,
-            "fee_adjusted_edge_below_min": 249,
-            "p_edge_positive_below_min": 292,
-            "worst_case_not_positive": 292
+            "family_excluded": 323,
+            "fee_adjusted_edge_below_min": 250,
+            "p_edge_positive_below_min": 294,
+            "worst_case_not_positive": 294
           },
           "roi": null
         },
@@ -13683,17 +13683,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1845,
+          "n_candidates": 1869,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 1845,
-            "fee_adjusted_edge_below_min": 1763,
-            "p_edge_positive_below_min": 1816,
-            "worst_case_not_positive": 1816
+            "family_excluded": 1869,
+            "fee_adjusted_edge_below_min": 1786,
+            "p_edge_positive_below_min": 1840,
+            "worst_case_not_positive": 1840
           },
           "roi": null
         },
@@ -13881,17 +13881,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 581,
+          "n_candidates": 585,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 581,
-            "fee_adjusted_edge_below_min": 483,
-            "p_edge_positive_below_min": 530,
-            "worst_case_not_positive": 530
+            "family_excluded": 585,
+            "fee_adjusted_edge_below_min": 487,
+            "p_edge_positive_below_min": 534,
+            "worst_case_not_positive": 534
           },
           "roi": null
         },
@@ -14079,17 +14079,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 972,
+          "n_candidates": 978,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 972,
-            "fee_adjusted_edge_below_min": 722,
-            "p_edge_positive_below_min": 885,
-            "worst_case_not_positive": 885
+            "family_excluded": 978,
+            "fee_adjusted_edge_below_min": 727,
+            "p_edge_positive_below_min": 891,
+            "worst_case_not_positive": 891
           },
           "roi": null
         },
@@ -14277,17 +14277,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 955,
+          "n_candidates": 961,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 955,
-            "fee_adjusted_edge_below_min": 683,
-            "p_edge_positive_below_min": 853,
-            "worst_case_not_positive": 853
+            "family_excluded": 961,
+            "fee_adjusted_edge_below_min": 687,
+            "p_edge_positive_below_min": 859,
+            "worst_case_not_positive": 859
           },
           "roi": null
         },
@@ -14475,17 +14475,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 379,
+          "n_candidates": 383,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 379,
-            "fee_adjusted_edge_below_min": 297,
-            "p_edge_positive_below_min": 360,
-            "worst_case_not_positive": 360
+            "family_excluded": 383,
+            "fee_adjusted_edge_below_min": 300,
+            "p_edge_positive_below_min": 364,
+            "worst_case_not_positive": 364
           },
           "roi": null
         },
@@ -14655,17 +14655,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 376,
+          "n_candidates": 360,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 376,
-            "fee_adjusted_edge_below_min": 287,
-            "p_edge_positive_below_min": 329,
-            "worst_case_not_positive": 329
+            "family_excluded": 360,
+            "fee_adjusted_edge_below_min": 276,
+            "p_edge_positive_below_min": 313,
+            "worst_case_not_positive": 313
           },
           "roi": null
         },
@@ -14709,17 +14709,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 738,
+          "n_candidates": 746,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 738,
-            "fee_adjusted_edge_below_min": 510,
-            "p_edge_positive_below_min": 618,
-            "worst_case_not_positive": 618
+            "family_excluded": 746,
+            "fee_adjusted_edge_below_min": 515,
+            "p_edge_positive_below_min": 626,
+            "worst_case_not_positive": 626
           },
           "roi": null
         },
@@ -14727,17 +14727,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 3527,
+          "n_candidates": 3535,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 3527,
-            "fee_adjusted_edge_below_min": 2719,
-            "p_edge_positive_below_min": 3229,
-            "worst_case_not_positive": 3229
+            "family_excluded": 3535,
+            "fee_adjusted_edge_below_min": 2726,
+            "p_edge_positive_below_min": 3237,
+            "worst_case_not_positive": 3237
           },
           "roi": null
         },
@@ -14763,17 +14763,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 904,
+          "n_candidates": 912,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 904,
-            "fee_adjusted_edge_below_min": 641,
-            "p_edge_positive_below_min": 775,
-            "worst_case_not_positive": 775
+            "family_excluded": 912,
+            "fee_adjusted_edge_below_min": 647,
+            "p_edge_positive_below_min": 783,
+            "worst_case_not_positive": 783
           },
           "roi": null
         },
@@ -14853,17 +14853,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1296,
+          "n_candidates": 1230,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 1296,
-            "fee_adjusted_edge_below_min": 916,
-            "p_edge_positive_below_min": 1128,
-            "worst_case_not_positive": 1128
+            "family_excluded": 1230,
+            "fee_adjusted_edge_below_min": 872,
+            "p_edge_positive_below_min": 1062,
+            "worst_case_not_positive": 1062
           },
           "roi": null
         },
@@ -14889,17 +14889,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 2428,
+          "n_candidates": 2446,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 2428,
-            "fee_adjusted_edge_below_min": 1682,
-            "p_edge_positive_below_min": 2169,
-            "worst_case_not_positive": 2169
+            "family_excluded": 2446,
+            "fee_adjusted_edge_below_min": 1694,
+            "p_edge_positive_below_min": 2187,
+            "worst_case_not_positive": 2187
           },
           "roi": null
         },
@@ -14907,17 +14907,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 594,
+          "n_candidates": 600,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 594,
-            "fee_adjusted_edge_below_min": 400,
-            "p_edge_positive_below_min": 500,
-            "worst_case_not_positive": 500
+            "family_excluded": 600,
+            "fee_adjusted_edge_below_min": 404,
+            "p_edge_positive_below_min": 506,
+            "worst_case_not_positive": 506
           },
           "roi": null
         },
@@ -14925,17 +14925,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 5976,
+          "n_candidates": 6012,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 5976,
-            "fee_adjusted_edge_below_min": 4205,
-            "p_edge_positive_below_min": 5305,
-            "worst_case_not_positive": 5306
+            "family_excluded": 6012,
+            "fee_adjusted_edge_below_min": 4229,
+            "p_edge_positive_below_min": 5341,
+            "worst_case_not_positive": 5342
           },
           "roi": null
         },
@@ -14943,17 +14943,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1092,
+          "n_candidates": 1098,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 1092,
-            "fee_adjusted_edge_below_min": 752,
-            "p_edge_positive_below_min": 962,
-            "worst_case_not_positive": 963
+            "family_excluded": 1098,
+            "fee_adjusted_edge_below_min": 756,
+            "p_edge_positive_below_min": 968,
+            "worst_case_not_positive": 969
           },
           "roi": null
         },
@@ -14961,17 +14961,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 912,
+          "n_candidates": 918,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 912,
-            "fee_adjusted_edge_below_min": 633,
-            "p_edge_positive_below_min": 788,
-            "worst_case_not_positive": 789
+            "family_excluded": 918,
+            "fee_adjusted_edge_below_min": 637,
+            "p_edge_positive_below_min": 794,
+            "worst_case_not_positive": 795
           },
           "roi": null
         },
@@ -15210,17 +15210,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 532,
+          "n_candidates": 538,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 532,
-            "fee_adjusted_edge_below_min": 478,
-            "p_edge_positive_below_min": 515,
-            "worst_case_not_positive": 515
+            "family_excluded": 538,
+            "fee_adjusted_edge_below_min": 484,
+            "p_edge_positive_below_min": 521,
+            "worst_case_not_positive": 521
           },
           "roi": null
         },
@@ -15408,17 +15408,17 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 308,
+          "n_candidates": 320,
           "n_selected": 0,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "family_excluded": 308,
-            "fee_adjusted_edge_below_min": 240,
-            "p_edge_positive_below_min": 273,
-            "worst_case_not_positive": 273
+            "family_excluded": 320,
+            "fee_adjusted_edge_below_min": 249,
+            "p_edge_positive_below_min": 285,
+            "worst_case_not_positive": 285
           },
           "roi": null
         },
@@ -15606,16 +15606,16 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 576,
-          "n_selected": 40,
+          "n_candidates": 552,
+          "n_selected": 24,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 451,
-            "p_edge_positive_below_min": 533,
-            "worst_case_not_positive": 533
+            "fee_adjusted_edge_below_min": 439,
+            "p_edge_positive_below_min": 525,
+            "worst_case_not_positive": 525
           },
           "roi": null
         },
@@ -15654,38 +15654,38 @@
           "roi": -0.1904
         },
         "total_goals|T-15m": {
-          "clv_mean_prob_points": -0.00083,
-          "clv_n": 169,
-          "hit_rate": 0.4035,
-          "n_candidates": 1165,
-          "n_selected": 171,
-          "n_settled": 171,
+          "clv_mean_prob_points": -0.00086,
+          "clv_n": 175,
+          "hit_rate": 0.4068,
+          "n_candidates": 1177,
+          "n_selected": 177,
+          "n_settled": 177,
           "n_void": 0,
-          "n_won": 69,
-          "pnl_units": -10.5887,
+          "n_won": 72,
+          "pnl_units": -10.5931,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 755,
-            "p_edge_positive_below_min": 991,
-            "worst_case_not_positive": 991
+            "fee_adjusted_edge_below_min": 761,
+            "p_edge_positive_below_min": 997,
+            "worst_case_not_positive": 997
           },
-          "roi": -0.133
+          "roi": -0.1283
         },
         "total_goals|T-24h": {
-          "clv_mean_prob_points": 0.00109,
-          "clv_n": 321,
-          "hit_rate": 0.5256,
-          "n_candidates": 5484,
-          "n_selected": 390,
-          "n_settled": 390,
+          "clv_mean_prob_points": 0.00086,
+          "clv_n": 325,
+          "hit_rate": 0.5254,
+          "n_candidates": 5496,
+          "n_selected": 394,
+          "n_settled": 394,
           "n_void": 0,
-          "n_won": 205,
-          "pnl_units": 8.1264,
+          "n_won": 207,
+          "pnl_units": 8.0215,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 4145,
-            "p_edge_positive_below_min": 5090,
-            "worst_case_not_positive": 5090
+            "fee_adjusted_edge_below_min": 4153,
+            "p_edge_positive_below_min": 5098,
+            "worst_case_not_positive": 5098
           },
-          "roi": 0.0413
+          "roi": 0.0403
         },
         "total_goals|T-2h": {
           "clv_mean_prob_points": -0.00833,
@@ -15705,21 +15705,21 @@
           "roi": -0.1503
         },
         "total_goals|T-30m": {
-          "clv_mean_prob_points": -0.01254,
-          "clv_n": 167,
-          "hit_rate": 0.485,
-          "n_candidates": 1416,
-          "n_selected": 167,
-          "n_settled": 167,
+          "clv_mean_prob_points": -0.01217,
+          "clv_n": 173,
+          "hit_rate": 0.4855,
+          "n_candidates": 1428,
+          "n_selected": 173,
+          "n_settled": 173,
           "n_void": 0,
-          "n_won": 81,
-          "pnl_units": 3.1031,
+          "n_won": 84,
+          "pnl_units": 3.0986,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 953,
-            "p_edge_positive_below_min": 1247,
-            "worst_case_not_positive": 1247
+            "fee_adjusted_edge_below_min": 959,
+            "p_edge_positive_below_min": 1253,
+            "worst_case_not_positive": 1253
           },
-          "roi": 0.0398
+          "roi": 0.0383
         },
         "total_goals|T-60m": {
           "clv_mean_prob_points": -0.00201,
@@ -15793,22 +15793,22 @@
       "description": "v1 restricted to total goals",
       "hash": "a1c645d5a5db60f5",
       "total": {
-        "clv_mean_prob_points": -0.00487,
-        "clv_n": 1193,
-        "hit_rate": 0.4507,
-        "n_candidates": 104872,
+        "clv_mean_prob_points": -0.00488,
+        "clv_n": 1209,
+        "hit_rate": 0.4513,
+        "n_candidates": 105011,
         "n_selected": 1349,
-        "n_settled": 1309,
+        "n_settled": 1325,
         "n_void": 0,
-        "n_won": 590,
-        "pnl_units": -33.5495,
+        "n_won": 598,
+        "pnl_units": -33.6633,
         "rejection_reasons": {
-          "family_excluded": 90696,
-          "fee_adjusted_edge_below_min": 84284,
-          "p_edge_positive_below_min": 96429,
-          "worst_case_not_positive": 96442
+          "family_excluded": 90823,
+          "fee_adjusted_edge_below_min": 84406,
+          "p_edge_positive_below_min": 96568,
+          "worst_case_not_positive": 96581
         },
-        "roi": -0.0538
+        "roi": -0.0533
       }
     },
     "selection_v2": {
@@ -15817,15 +15817,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 96,
-          "n_selected": 13,
+          "n_candidates": 92,
+          "n_selected": 10,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 60,
-            "worst_case_not_positive": 83
+            "fee_adjusted_edge_below_min": 58,
+            "worst_case_not_positive": 82
           },
           "roi": null
         },
@@ -15862,36 +15862,36 @@
           "roi": 0.0986
         },
         "btts|T-15m": {
-          "clv_mean_prob_points": -0.00922,
-          "clv_n": 45,
-          "hit_rate": 0.5333,
-          "n_candidates": 194,
-          "n_selected": 45,
-          "n_settled": 45,
+          "clv_mean_prob_points": -0.00902,
+          "clv_n": 46,
+          "hit_rate": 0.5217,
+          "n_candidates": 196,
+          "n_selected": 46,
+          "n_settled": 46,
           "n_void": 0,
           "n_won": 24,
-          "pnl_units": 6.2469,
+          "pnl_units": 5.8605,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 118,
-            "worst_case_not_positive": 149
+            "fee_adjusted_edge_below_min": 119,
+            "worst_case_not_positive": 150
           },
-          "roi": 0.3519
+          "roi": 0.3231
         },
         "btts|T-24h": {
-          "clv_mean_prob_points": -0.01128,
-          "clv_n": 98,
-          "hit_rate": 0.5545,
-          "n_candidates": 930,
-          "n_selected": 110,
-          "n_settled": 110,
+          "clv_mean_prob_points": -0.01126,
+          "clv_n": 99,
+          "hit_rate": 0.5495,
+          "n_candidates": 932,
+          "n_selected": 111,
+          "n_settled": 111,
           "n_void": 0,
           "n_won": 61,
-          "pnl_units": 14.6443,
+          "pnl_units": 14.2478,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 632,
-            "worst_case_not_positive": 820
+            "fee_adjusted_edge_below_min": 633,
+            "worst_case_not_positive": 821
           },
-          "roi": 0.3159
+          "roi": 0.3048
         },
         "btts|T-2h": {
           "clv_mean_prob_points": -0.01816,
@@ -15910,20 +15910,20 @@
           "roi": 0.1154
         },
         "btts|T-30m": {
-          "clv_mean_prob_points": -0.01302,
-          "clv_n": 48,
-          "hit_rate": 0.5833,
-          "n_candidates": 236,
-          "n_selected": 48,
-          "n_settled": 48,
+          "clv_mean_prob_points": -0.01276,
+          "clv_n": 49,
+          "hit_rate": 0.5714,
+          "n_candidates": 238,
+          "n_selected": 49,
+          "n_settled": 49,
           "n_void": 0,
           "n_won": 28,
-          "pnl_units": 8.9013,
+          "pnl_units": 8.515,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 140,
-            "worst_case_not_positive": 188
+            "fee_adjusted_edge_below_min": 141,
+            "worst_case_not_positive": 189
           },
-          "roi": 0.4661
+          "roi": 0.437
         },
         "btts|T-60m": {
           "clv_mean_prob_points": -0.00696,
@@ -15993,15 +15993,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1159,
+          "n_candidates": 1206,
           "n_selected": 11,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1147,
-            "worst_case_not_positive": 1114
+            "fee_adjusted_edge_below_min": 1194,
+            "worst_case_not_positive": 1161
           },
           "roi": null
         },
@@ -16169,15 +16169,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 321,
+          "n_candidates": 323,
           "n_selected": 29,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 249,
-            "worst_case_not_positive": 292
+            "fee_adjusted_edge_below_min": 250,
+            "worst_case_not_positive": 294
           },
           "roi": null
         },
@@ -16345,15 +16345,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1845,
+          "n_candidates": 1869,
           "n_selected": 27,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1763,
-            "worst_case_not_positive": 1816
+            "fee_adjusted_edge_below_min": 1786,
+            "worst_case_not_positive": 1840
           },
           "roi": null
         },
@@ -16521,15 +16521,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 581,
+          "n_candidates": 585,
           "n_selected": 48,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 483,
-            "worst_case_not_positive": 530
+            "fee_adjusted_edge_below_min": 487,
+            "worst_case_not_positive": 534
           },
           "roi": null
         },
@@ -16697,15 +16697,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 972,
+          "n_candidates": 978,
           "n_selected": 87,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 722,
-            "worst_case_not_positive": 885
+            "fee_adjusted_edge_below_min": 727,
+            "worst_case_not_positive": 891
           },
           "roi": null
         },
@@ -16873,15 +16873,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 955,
+          "n_candidates": 961,
           "n_selected": 102,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 683,
-            "worst_case_not_positive": 853
+            "fee_adjusted_edge_below_min": 687,
+            "worst_case_not_positive": 859
           },
           "roi": null
         },
@@ -17049,15 +17049,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 379,
+          "n_candidates": 383,
           "n_selected": 19,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 297,
-            "worst_case_not_positive": 360
+            "fee_adjusted_edge_below_min": 300,
+            "worst_case_not_positive": 364
           },
           "roi": null
         },
@@ -17209,15 +17209,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 376,
+          "n_candidates": 360,
           "n_selected": 44,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 287,
-            "worst_case_not_positive": 329
+            "fee_adjusted_edge_below_min": 276,
+            "worst_case_not_positive": 313
           },
           "roi": null
         },
@@ -17257,15 +17257,15 @@
           "clv_mean_prob_points": -0.00216,
           "clv_n": 102,
           "hit_rate": 0.4364,
-          "n_candidates": 738,
+          "n_candidates": 746,
           "n_selected": 110,
           "n_settled": 110,
           "n_void": 0,
           "n_won": 48,
           "pnl_units": -10.6876,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 510,
-            "worst_case_not_positive": 618
+            "fee_adjusted_edge_below_min": 515,
+            "worst_case_not_positive": 626
           },
           "roi": -0.1821
         },
@@ -17273,15 +17273,15 @@
           "clv_mean_prob_points": -0.02146,
           "clv_n": 229,
           "hit_rate": 0.5347,
-          "n_candidates": 3527,
+          "n_candidates": 3535,
           "n_selected": 288,
           "n_settled": 288,
           "n_void": 0,
           "n_won": 154,
           "pnl_units": -8.3745,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 2719,
-            "worst_case_not_positive": 3229
+            "fee_adjusted_edge_below_min": 2726,
+            "worst_case_not_positive": 3237
           },
           "roi": -0.0516
         },
@@ -17305,15 +17305,15 @@
           "clv_mean_prob_points": -0.00928,
           "clv_n": 111,
           "hit_rate": 0.5574,
-          "n_candidates": 904,
+          "n_candidates": 912,
           "n_selected": 122,
           "n_settled": 122,
           "n_void": 0,
           "n_won": 68,
           "pnl_units": 2.1393,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 641,
-            "worst_case_not_positive": 775
+            "fee_adjusted_edge_below_min": 647,
+            "worst_case_not_positive": 783
           },
           "roi": 0.0325
         },
@@ -17385,15 +17385,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 1296,
+          "n_candidates": 1230,
           "n_selected": 168,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 916,
-            "worst_case_not_positive": 1128
+            "fee_adjusted_edge_below_min": 872,
+            "worst_case_not_positive": 1062
           },
           "roi": null
         },
@@ -17417,15 +17417,15 @@
           "clv_mean_prob_points": -0.01561,
           "clv_n": 244,
           "hit_rate": 0.1776,
-          "n_candidates": 2428,
+          "n_candidates": 2446,
           "n_selected": 259,
           "n_settled": 259,
           "n_void": 0,
           "n_won": 46,
           "pnl_units": -24.9131,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 1682,
-            "worst_case_not_positive": 2169
+            "fee_adjusted_edge_below_min": 1694,
+            "worst_case_not_positive": 2187
           },
           "roi": -0.3513
         },
@@ -17433,15 +17433,15 @@
           "clv_mean_prob_points": -0.00391,
           "clv_n": 94,
           "hit_rate": 0.1915,
-          "n_candidates": 594,
+          "n_candidates": 600,
           "n_selected": 94,
           "n_settled": 94,
           "n_void": 0,
           "n_won": 18,
           "pnl_units": -10.9496,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 400,
-            "worst_case_not_positive": 500
+            "fee_adjusted_edge_below_min": 404,
+            "worst_case_not_positive": 506
           },
           "roi": -0.3782
         },
@@ -17449,15 +17449,15 @@
           "clv_mean_prob_points": -0.0152,
           "clv_n": 623,
           "hit_rate": 0.1791,
-          "n_candidates": 5976,
+          "n_candidates": 6012,
           "n_selected": 670,
           "n_settled": 670,
           "n_void": 0,
           "n_won": 120,
           "pnl_units": -70.1981,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 4205,
-            "worst_case_not_positive": 5306
+            "fee_adjusted_edge_below_min": 4229,
+            "worst_case_not_positive": 5342
           },
           "roi": -0.3691
         },
@@ -17465,15 +17465,15 @@
           "clv_mean_prob_points": -0.00874,
           "clv_n": 123,
           "hit_rate": 0.2171,
-          "n_candidates": 1092,
+          "n_candidates": 1098,
           "n_selected": 129,
           "n_settled": 129,
           "n_void": 0,
           "n_won": 28,
           "pnl_units": -8.5795,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 752,
-            "worst_case_not_positive": 963
+            "fee_adjusted_edge_below_min": 756,
+            "worst_case_not_positive": 969
           },
           "roi": -0.2345
         },
@@ -17481,15 +17481,15 @@
           "clv_mean_prob_points": -0.00608,
           "clv_n": 123,
           "hit_rate": 0.1707,
-          "n_candidates": 912,
+          "n_candidates": 918,
           "n_selected": 123,
           "n_settled": 123,
           "n_void": 0,
           "n_won": 21,
           "pnl_units": -15.6757,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 633,
-            "worst_case_not_positive": 789
+            "fee_adjusted_edge_below_min": 637,
+            "worst_case_not_positive": 795
           },
           "roi": -0.4274
         },
@@ -17702,15 +17702,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 532,
+          "n_candidates": 538,
           "n_selected": 17,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 478,
-            "worst_case_not_positive": 515
+            "fee_adjusted_edge_below_min": 484,
+            "worst_case_not_positive": 521
           },
           "roi": null
         },
@@ -17878,15 +17878,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 308,
+          "n_candidates": 320,
           "n_selected": 35,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 240,
-            "worst_case_not_positive": 273
+            "fee_adjusted_edge_below_min": 249,
+            "worst_case_not_positive": 285
           },
           "roi": null
         },
@@ -18054,15 +18054,15 @@
           "clv_mean_prob_points": null,
           "clv_n": 0,
           "hit_rate": null,
-          "n_candidates": 576,
-          "n_selected": 40,
+          "n_candidates": 552,
+          "n_selected": 24,
           "n_settled": 0,
           "n_void": 0,
           "n_won": 0,
           "pnl_units": 0.0,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 451,
-            "worst_case_not_positive": 533
+            "fee_adjusted_edge_below_min": 439,
+            "worst_case_not_positive": 525
           },
           "roi": null
         },
@@ -18099,36 +18099,36 @@
           "roi": -0.1904
         },
         "total_goals|T-15m": {
-          "clv_mean_prob_points": -0.00083,
-          "clv_n": 169,
-          "hit_rate": 0.4035,
-          "n_candidates": 1165,
-          "n_selected": 171,
-          "n_settled": 171,
+          "clv_mean_prob_points": -0.00086,
+          "clv_n": 175,
+          "hit_rate": 0.4068,
+          "n_candidates": 1177,
+          "n_selected": 177,
+          "n_settled": 177,
           "n_void": 0,
-          "n_won": 69,
-          "pnl_units": -10.5887,
+          "n_won": 72,
+          "pnl_units": -10.5931,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 755,
-            "worst_case_not_positive": 991
+            "fee_adjusted_edge_below_min": 761,
+            "worst_case_not_positive": 997
           },
-          "roi": -0.133
+          "roi": -0.1283
         },
         "total_goals|T-24h": {
-          "clv_mean_prob_points": 0.00109,
-          "clv_n": 321,
-          "hit_rate": 0.5256,
-          "n_candidates": 5484,
-          "n_selected": 390,
-          "n_settled": 390,
+          "clv_mean_prob_points": 0.00086,
+          "clv_n": 325,
+          "hit_rate": 0.5254,
+          "n_candidates": 5496,
+          "n_selected": 394,
+          "n_settled": 394,
           "n_void": 0,
-          "n_won": 205,
-          "pnl_units": 8.1264,
+          "n_won": 207,
+          "pnl_units": 8.0215,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 4145,
-            "worst_case_not_positive": 5090
+            "fee_adjusted_edge_below_min": 4153,
+            "worst_case_not_positive": 5098
           },
-          "roi": 0.0413
+          "roi": 0.0403
         },
         "total_goals|T-2h": {
           "clv_mean_prob_points": -0.00833,
@@ -18147,20 +18147,20 @@
           "roi": -0.1503
         },
         "total_goals|T-30m": {
-          "clv_mean_prob_points": -0.01254,
-          "clv_n": 167,
-          "hit_rate": 0.485,
-          "n_candidates": 1416,
-          "n_selected": 167,
-          "n_settled": 167,
+          "clv_mean_prob_points": -0.01217,
+          "clv_n": 173,
+          "hit_rate": 0.4855,
+          "n_candidates": 1428,
+          "n_selected": 173,
+          "n_settled": 173,
           "n_void": 0,
-          "n_won": 81,
-          "pnl_units": 3.1031,
+          "n_won": 84,
+          "pnl_units": 3.0986,
           "rejection_reasons": {
-            "fee_adjusted_edge_below_min": 953,
-            "worst_case_not_positive": 1247
+            "fee_adjusted_edge_below_min": 959,
+            "worst_case_not_positive": 1253
           },
-          "roi": 0.0398
+          "roi": 0.0383
         },
         "total_goals|T-60m": {
           "clv_mean_prob_points": -0.00201,
@@ -18230,20 +18230,20 @@
       "description": "fee-adjusted edge >= 0.02 and worst-case (q0.20) edge > 0; no P(edge>0) criterion",
       "hash": "eaf55b7c62b51f64",
       "total": {
-        "clv_mean_prob_points": -0.01058,
-        "clv_n": 6328,
-        "hit_rate": 0.3811,
-        "n_candidates": 104872,
+        "clv_mean_prob_points": -0.01056,
+        "clv_n": 6347,
+        "hit_rate": 0.3812,
+        "n_candidates": 105011,
         "n_selected": 7816,
-        "n_settled": 7161,
+        "n_settled": 7180,
         "n_void": 0,
-        "n_won": 2729,
-        "pnl_units": -321.1115,
+        "n_won": 2737,
+        "pnl_units": -322.3945,
         "rejection_reasons": {
-          "fee_adjusted_edge_below_min": 84284,
-          "worst_case_not_positive": 96442
+          "fee_adjusted_edge_below_min": 84406,
+          "worst_case_not_positive": 96581
         },
-        "roi": -0.1053
+        "roi": -0.1054
       }
     }
   },

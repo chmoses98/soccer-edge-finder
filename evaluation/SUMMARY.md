@@ -1,6 +1,6 @@
-# settle-evaluate 2026-11-29 02:01Z
+# settle-evaluate 2026-11-29 03:33Z
 
-- newly settled: 61
+- newly settled: 69
 - cells evaluated: 271
 - authority proposals: 68
 
@@ -8,14 +8,14 @@
 |---|---|---|---|---|---|---|---|---|---|
 | data_only.world_sim_v2 | btts | T-10m | 7 | 0.68831 | None | 0.215 | None | -0.0057 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | btts | T-12h | 59 | 0.70427 | 0.69944 | 0.1302 | 0.441 | -0.0003 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | btts | T-15m | 48 | 0.7037 | 0.74818 | 0.0791 | 0.896 | -0.003 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | btts | T-24h | 270 | 0.69646 | 0.71563 | 0.0293 | 0.878 | 0.0012 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | btts | T-15m | 49 | 0.70411 | 0.74217 | 0.0729 | 0.898 | -0.0029 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | btts | T-24h | 271 | 0.69654 | 0.71466 | 0.0276 | 0.878 | 0.0013 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | btts | T-2h | 57 | 0.69338 | 0.71183 | 0.0824 | 0.912 | -0.01 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | btts | T-30m | 57 | 0.69653 | 0.7781 | 0.1047 | 0.368 | -0.0052 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | btts | T-30m | 58 | 0.697 | 0.77252 | 0.094 | 0.897 | -0.005 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | btts | T-60m | 46 | 0.73786 | 0.68807 | 0.1215 | 0.826 | -0.0039 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | btts | T-6h | 50 | 0.72209 | 0.70583 | 0.0672 | 0.94 | -0.0072 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | btts | T-90m | 7 | 0.66209 | None | 0.3514 | None | 0.0033 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | btts | any | 607 | 0.70281 | 0.7215 | 0.0246 | 0.959 | -0.0025 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | btts | any | 610 | 0.7029 | 0.72019 | 0.027 | 0.959 | -0.0024 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | btts | close | 6 | 0.75154 | None | 0.3652 | None | 0.0 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | exact_score | T-10m | 120 | 0.12133 | 0.19086 | 0.0184 | 0.925 | -0.0007 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | exact_score | T-12h | 868 | 0.12285 | 0.20578 | 0.0008 | 1.0 | 0.002 | RESEARCH_ONLY |
@@ -94,25 +94,25 @@
 | data_only.world_sim_v2 | first_to_score | any | 136 | 0.69574 | 0.7146 | 0.1144 | 0.765 | 0.0369 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | T-10m | 28 | 0.49053 | 0.45607 | 0.1064 | None | 0.0018 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | T-12h | 238 | 0.34048 | 0.29263 | 0.0183 | 0.996 | -0.0064 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | handicap | T-15m | 192 | 0.4085 | 0.36963 | 0.0493 | 0.979 | 0.0004 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | handicap | T-24h | 1080 | 0.40325 | 0.38739 | 0.0366 | 0.977 | -0.0021 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | handicap | T-15m | 196 | 0.4026 | 0.36477 | 0.0493 | 0.98 | 0.0003 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | handicap | T-24h | 1084 | 0.4022 | 0.38637 | 0.0367 | 0.977 | -0.0022 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | T-2h | 228 | 0.34174 | 0.33884 | 0.0467 | 0.974 | 0.0001 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | handicap | T-30m | 228 | 0.37606 | 0.35445 | 0.026 | 1.0 | 0.001 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | handicap | T-30m | 232 | 0.37163 | 0.35069 | 0.0264 | 1.0 | 0.0009 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | T-60m | 184 | 0.32084 | 0.30081 | 0.035 | 1.0 | 0.0023 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | T-6h | 200 | 0.32654 | 0.30801 | 0.0225 | 0.985 | -0.0014 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | T-90m | 28 | 0.54894 | 0.42416 | 0.115 | None | 0.0045 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | handicap | any | 2430 | 0.37915 | 0.3568 | 0.0322 | 0.998 | -0.0008 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | handicap | any | 2442 | 0.37788 | 0.35566 | 0.0323 | 0.998 | -0.0009 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | close | 24 | 0.38585 | 0.37361 | 0.1372 | None | 0.0 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-10m | 21 | 0.58481 | 0.55907 | 0.1857 | None | 0.0014 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | match_result_3way | T-12h | 1008 | 0.56681 | 0.52941 | 0.0476 | 0.999 | -0.0013 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | match_result_3way | T-15m | 153 | 0.56042 | 0.51644 | 0.0978 | 0.399 | -0.0001 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | match_result_3way | T-24h | 2766 | 0.57201 | 0.53844 | 0.0434 | 0.985 | 0.0012 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | match_result_3way | T-2h | 402 | 0.56641 | 0.54179 | 0.0399 | 0.945 | 0.0045 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | match_result_3way | T-30m | 276 | 0.57804 | 0.53115 | 0.0636 | 0.996 | 0.001 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | match_result_3way | T-12h | 1017 | 0.56685 | 0.52916 | 0.0486 | 0.999 | -0.0013 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | match_result_3way | T-15m | 156 | 0.56175 | 0.52068 | 0.0995 | 0.404 | -0.0002 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | match_result_3way | T-24h | 2784 | 0.57206 | 0.53844 | 0.0442 | 0.985 | 0.0012 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | match_result_3way | T-2h | 405 | 0.56645 | 0.5414 | 0.0408 | 0.946 | 0.0044 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | match_result_3way | T-30m | 279 | 0.5786 | 0.53323 | 0.0649 | 0.996 | 0.0009 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-60m | 324 | 0.59281 | 0.55882 | 0.0283 | 0.975 | -0.0061 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-6h | 537 | 0.58549 | 0.54935 | 0.044 | 0.981 | 0.0023 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-90m | 51 | 0.55005 | 0.45709 | 0.1689 | 0.49 | 0.0024 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | match_result_3way | any | 5559 | 0.5724 | 0.53703 | 0.0443 | 0.986 | 0.0006 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | match_result_3way | any | 5595 | 0.57248 | 0.53716 | 0.0451 | 0.986 | 0.0006 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | close | 21 | 0.41188 | 0.37361 | 0.2409 | None | -0.0005 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_winner_2way | T-12h | 2 | 0.5435 | None | 0.4041 | None | None | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_winner_2way | T-24h | 10 | 0.53414 | 0.5716 | 0.3979 | None | None | RESEARCH_ONLY |
@@ -144,14 +144,14 @@
 | data_only.world_sim_v2 | team_total | close | 36 | 0.55202 | 0.51178 | 0.1901 | 0.417 | 0.0 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | total_goals | T-10m | 42 | 0.42961 | 0.43614 | 0.1222 | 0.381 | -0.003 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | total_goals | T-12h | 355 | 0.43632 | 0.44023 | 0.0709 | 0.848 | 0.0067 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | total_goals | T-15m | 288 | 0.44115 | 0.43389 | 0.051 | 0.788 | -0.0012 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | total_goals | T-24h | 1620 | 0.47227 | 0.46139 | 0.0268 | 1.0 | 0.0011 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | total_goals | T-15m | 294 | 0.438 | 0.43042 | 0.0543 | 0.786 | -0.0011 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | total_goals | T-24h | 1626 | 0.47159 | 0.46065 | 0.0275 | 1.0 | 0.0011 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | total_goals | T-2h | 342 | 0.43772 | 0.43757 | 0.0479 | 0.798 | -0.0053 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | total_goals | T-30m | 342 | 0.42314 | 0.44351 | 0.0411 | 0.766 | -0.0038 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | total_goals | T-30m | 348 | 0.4208 | 0.44044 | 0.0425 | 0.764 | -0.0036 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | total_goals | T-60m | 276 | 0.4743 | 0.4491 | 0.0355 | 0.931 | -0.0011 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | total_goals | T-6h | 300 | 0.46106 | 0.44761 | 0.0414 | 0.923 | -0.0044 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | total_goals | T-90m | 42 | 0.37541 | 0.45064 | 0.1533 | 0.214 | 0.0058 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | total_goals | any | 3643 | 0.45538 | 0.45013 | 0.0249 | 1.0 | -0.0009 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | total_goals | any | 3661 | 0.45455 | 0.44921 | 0.0258 | 1.0 | -0.0008 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | total_goals | close | 36 | 0.40229 | 0.39859 | 0.1166 | 0.361 | 0.0 | RESEARCH_ONLY |
 | data_only.world_sim_v2.intl_pool | btts | T-10m | 13 | 0.68418 | 0.72369 | 0.1543 | None | -0.0046 | RESEARCH_ONLY |
 | data_only.world_sim_v2.intl_pool | btts | T-12h | 91 | 0.68595 | 0.67439 | 0.0866 | 1.0 | -0.0079 | RESEARCH_ONLY |
