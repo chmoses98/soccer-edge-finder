@@ -1,147 +1,63 @@
 {
   "by_horizon": {
     "120": {
-      "achieved_minutes_median": 122.51,
-      "achieved_minutes_p10": 118.0,
+      "achieved_minutes_median": 122.49,
+      "achieved_minutes_p10": 117.87,
       "achieved_minutes_p90": 126.39,
-      "delivered": 1069,
-      "delivery_rate": 0.9279513888888888,
+      "delivered": 1070,
+      "delivery_rate": 0.9248055315471045,
       "lateness_minutes_max": 64.28,
       "lateness_minutes_median": -2.51,
-      "missed": 83
+      "missed": 87
     },
     "15": {
       "achieved_minutes_median": 11.84,
       "achieved_minutes_p10": 9.62,
       "achieved_minutes_p90": 13.31,
       "delivered": 966,
-      "delivery_rate": 0.8671454219030521,
+      "delivery_rate": 0.8594306049822064,
       "lateness_minutes_max": 14.64,
       "lateness_minutes_median": 3.16,
-      "missed": 148
+      "missed": 158
     },
     "30": {
-      "achieved_minutes_median": 26.48,
+      "achieved_minutes_median": 26.52,
       "achieved_minutes_p10": 23.66,
       "achieved_minutes_p90": 28.71,
-      "delivered": 974,
-      "delivery_rate": 0.870420017873101,
+      "delivered": 975,
+      "delivery_rate": 0.8628318584070797,
       "lateness_minutes_max": 18.93,
       "lateness_minutes_median": 3.48,
-      "missed": 145
+      "missed": 155
     },
     "5": {
       "achieved_minutes_median": 1.94,
       "achieved_minutes_p10": -0.94,
       "achieved_minutes_p90": 2.57,
       "delivered": 945,
-      "delivery_rate": 0.8498201438848921,
+      "delivery_rate": 0.8422459893048129,
       "lateness_minutes_max": 9.28,
       "lateness_minutes_median": 3.06,
-      "missed": 167
+      "missed": 177
     },
     "60": {
       "achieved_minutes_median": 60.82,
       "achieved_minutes_p10": 55.52,
       "achieved_minutes_p90": 62.19,
-      "delivered": 1010,
-      "delivery_rate": 0.890652557319224,
+      "delivered": 1011,
+      "delivery_rate": 0.884514435695538,
       "lateness_minutes_max": 33.2,
       "lateness_minutes_median": -0.82,
-      "missed": 124
+      "missed": 132
     }
   },
-  "delivered_total": 4964,
-  "delivery_rate_total": 0.8815485704137809,
-  "fixtures_tracked": 1152,
-  "generated_at": "2026-11-29T18:05:40Z",
-  "missed_total": 667,
-  "n_pending_fixtures": 19,
+  "delivered_total": 4967,
+  "delivery_rate_total": 0.8750880902043693,
+  "fixtures_tracked": 1157,
+  "generated_at": "2026-11-29T22:02:03Z",
+  "missed_total": 709,
+  "n_pending_fixtures": 17,
   "pending_fixtures": [
-    {
-      "competition_id": "ger.bundesliga",
-      "fixture_id": "fx:ger.bundesliga:2026-27:ger.dortmund:ger.leverkusen:matchday_11",
-      "kickoff_utc": "2026-11-29T18:30:00Z",
-      "markets_discovered": 80,
-      "source": "run_output"
-    },
-    {
-      "competition_id": "ger.bundesliga",
-      "fixture_id": "fx:ger.bundesliga:2026-27:ger.dortmund:ger.leverkusen",
-      "kickoff_utc": "2026-11-29T18:30:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
-    },
-    {
-      "competition_id": "bra.serie_a",
-      "fixture_id": "fx:bra.serie_a:2026:bra.vitoria:bra.santos",
-      "kickoff_utc": "2026-11-29T19:00:00Z",
-      "markets_discovered": 29,
-      "source": "run_output"
-    },
-    {
-      "competition_id": "bra.serie_a",
-      "fixture_id": "fx:bra.serie_a:2026:bra.coritiba:bra.flamengo",
-      "kickoff_utc": "2026-11-29T19:00:00Z",
-      "markets_discovered": 29,
-      "source": "run_output"
-    },
-    {
-      "competition_id": "fra.ligue_1",
-      "fixture_id": "fx:fra.ligue_1:2026-27:fra.lyon:fra.monaco:matchday_12",
-      "kickoff_utc": "2026-11-29T19:45:00Z",
-      "markets_discovered": 32,
-      "source": "run_output"
-    },
-    {
-      "competition_id": "fra.ligue_1",
-      "fixture_id": "fx:fra.ligue_1:2026-27:fra.lyon:fra.monaco",
-      "kickoff_utc": "2026-11-29T19:45:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
-    },
-    {
-      "competition_id": "ita.serie_a",
-      "fixture_id": "fx:ita.serie_a:2026-27:ita.como:ita.juventus",
-      "kickoff_utc": "2026-11-29T19:45:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
-    },
-    {
-      "competition_id": "arg.primera",
-      "fixture_id": "fx:arg.primera:2026:arg.rosario_central:arg.barracas_central",
-      "kickoff_utc": "2026-11-29T20:00:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
-    },
-    {
-      "competition_id": "esp.la_liga",
-      "fixture_id": "fx:esp.la_liga:2026-27:esp.real_sociedad:esp.sevilla",
-      "kickoff_utc": "2026-11-29T20:00:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
-    },
-    {
-      "competition_id": "bra.serie_a",
-      "fixture_id": "fx:bra.serie_a:2026:bra.mirassol:bra.athletico_paranaense",
-      "kickoff_utc": "2026-11-29T21:30:00Z",
-      "markets_discovered": 29,
-      "source": "run_output"
-    },
-    {
-      "competition_id": "bra.serie_a",
-      "fixture_id": "fx:bra.serie_a:2026:bra.internacional:bra.bragantino",
-      "kickoff_utc": "2026-11-29T21:30:00Z",
-      "markets_discovered": 29,
-      "source": "run_output"
-    },
-    {
-      "competition_id": "bra.serie_a",
-      "fixture_id": "fx:bra.serie_a:2026:bra.corinthians:bra.gremio",
-      "kickoff_utc": "2026-11-29T21:30:00Z",
-      "markets_discovered": 29,
-      "source": "run_output"
-    },
     {
       "competition_id": "bra.serie_a",
       "fixture_id": "fx:bra.serie_a:2026:bra.atletico_mineiro:bra.vasco",
@@ -188,6 +104,76 @@
       "competition_id": "eng.premier_league",
       "fixture_id": "fx:eng.premier_league:2026-27:eng.coventry:eng.ipswich",
       "kickoff_utc": "2026-12-01T20:00:00Z",
+      "markets_discovered": 0,
+      "source": "espn"
+    },
+    {
+      "competition_id": "esp.la_liga",
+      "fixture_id": "fx:esp.la_liga:2026-27:esp.real_sociedad:esp.real_madrid",
+      "kickoff_utc": "2026-12-02T18:00:00Z",
+      "markets_discovered": 0,
+      "source": "espn"
+    },
+    {
+      "competition_id": "eng.premier_league",
+      "fixture_id": "fx:eng.premier_league:2026-27:eng.chelsea:eng.crystal_palace",
+      "kickoff_utc": "2026-12-02T19:30:00Z",
+      "markets_discovered": 0,
+      "source": "espn"
+    },
+    {
+      "competition_id": "eng.premier_league",
+      "fixture_id": "fx:eng.premier_league:2026-27:eng.hull:eng.nottm_forest",
+      "kickoff_utc": "2026-12-02T19:30:00Z",
+      "markets_discovered": 0,
+      "source": "espn"
+    },
+    {
+      "competition_id": "eng.premier_league",
+      "fixture_id": "fx:eng.premier_league:2026-27:eng.liverpool:eng.sunderland",
+      "kickoff_utc": "2026-12-02T19:30:00Z",
+      "markets_discovered": 0,
+      "source": "espn"
+    },
+    {
+      "competition_id": "eng.premier_league",
+      "fixture_id": "fx:eng.premier_league:2026-27:eng.man_city:eng.leeds",
+      "kickoff_utc": "2026-12-02T19:30:00Z",
+      "markets_discovered": 0,
+      "source": "espn"
+    },
+    {
+      "competition_id": "eng.premier_league",
+      "fixture_id": "fx:eng.premier_league:2026-27:eng.bournemouth:eng.brighton",
+      "kickoff_utc": "2026-12-02T20:15:00Z",
+      "markets_discovered": 0,
+      "source": "espn"
+    },
+    {
+      "competition_id": "eng.premier_league",
+      "fixture_id": "fx:eng.premier_league:2026-27:eng.aston_villa:eng.everton",
+      "kickoff_utc": "2026-12-02T20:15:00Z",
+      "markets_discovered": 0,
+      "source": "espn"
+    },
+    {
+      "competition_id": "eng.premier_league",
+      "fixture_id": "fx:eng.premier_league:2026-27:eng.brentford:eng.arsenal",
+      "kickoff_utc": "2026-12-02T20:15:00Z",
+      "markets_discovered": 0,
+      "source": "espn"
+    },
+    {
+      "competition_id": "eng.premier_league",
+      "fixture_id": "fx:eng.premier_league:2026-27:eng.newcastle:eng.man_united",
+      "kickoff_utc": "2026-12-02T20:15:00Z",
+      "markets_discovered": 0,
+      "source": "espn"
+    },
+    {
+      "competition_id": "esp.la_liga",
+      "fixture_id": "fx:esp.la_liga:2026-27:esp.barcelona:esp.atletico_madrid",
+      "kickoff_utc": "2026-12-02T20:30:00Z",
       "markets_discovered": 0,
       "source": "espn"
     }
