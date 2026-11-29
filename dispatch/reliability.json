@@ -4,14 +4,14 @@
   "github_backup_minutes": 60
  },
  "definition": "capture_success_rate = delivered / eligible horizons whose window closed in the span (NOT_APPLICABLE excluded); close_success_rate = fixtures with a T-15 or T-5 delivery / fixtures whose close windows closed in the span",
- "generated_at": "2026-11-29T03:12:56Z",
+ "generated_at": "2026-11-29T03:31:16Z",
  "last_24h": {
   "capture_runs": 4,
   "capture_runs_failed": 0,
-  "capture_success_rate": 0.8232558139534883,
-  "close_fixtures_delivered": 36,
-  "close_fixtures_eligible": 43,
-  "close_success_rate": 0.8372093023255814,
+  "capture_success_rate": 0.817351598173516,
+  "close_fixtures_delivered": 37,
+  "close_fixtures_eligible": 44,
+  "close_success_rate": 0.8409090909090909,
   "credits_spent": 0,
   "external_heartbeats_actual": 0,
   "external_heartbeats_expected": null,
@@ -20,32 +20,32 @@
   "github_backup_actual": 4,
   "github_backup_expected": 24,
   "github_backup_success": 0.16666666666666666,
-  "heartbeats_actual": 17,
+  "heartbeats_actual": 18,
   "heartbeats_by_source": {
    "chain": 4,
    "github-schedule-backup": 4,
-   "workflow-run": 9
+   "workflow-run": 10
   },
   "heartbeats_failed": 0,
   "heartbeats_no_work_due": 0,
   "horizon_states": {
-   "DELIVERED": 177,
-   "MISSED_BEFORE_WAKE": 29,
+   "DELIVERED": 179,
+   "MISSED_BEFORE_WAKE": 31,
    "MISSED_EXECUTION_FAILURE": 9
   },
-  "horizons_delivered": 177,
-  "horizons_eligible": 215,
-  "horizons_missed": 38,
+  "horizons_delivered": 179,
+  "horizons_eligible": 219,
+  "horizons_missed": 40,
   "paid_calls": 0,
   "span_hours": 24.0
  },
  "last_7d": {
-  "capture_runs": 29,
+  "capture_runs": 28,
   "capture_runs_failed": 1,
-  "capture_success_rate": 0.8346613545816733,
-  "close_fixtures_delivered": 85,
-  "close_fixtures_eligible": 100,
-  "close_success_rate": 0.85,
+  "capture_success_rate": 0.8320158102766798,
+  "close_fixtures_delivered": 86,
+  "close_fixtures_eligible": 101,
+  "close_success_rate": 0.8514851485148515,
   "credits_spent": 69,
   "external_heartbeats_actual": 0,
   "external_heartbeats_expected": null,
@@ -56,27 +56,27 @@
   "github_backup_success": 0.11904761904761904,
   "heartbeats_actual": 110,
   "heartbeats_by_source": {
-   "chain": 29,
+   "chain": 28,
    "github-schedule-backup": 20,
-   "workflow-run": 61
+   "workflow-run": 62
   },
   "heartbeats_failed": 0,
   "heartbeats_no_work_due": 0,
   "horizon_states": {
-   "DELIVERED": 419,
-   "MISSED_BEFORE_WAKE": 66,
+   "DELIVERED": 421,
+   "MISSED_BEFORE_WAKE": 68,
    "MISSED_EXECUTION_FAILURE": 17,
    "NOT_APPLICABLE": 6
   },
-  "horizons_delivered": 419,
-  "horizons_eligible": 502,
-  "horizons_missed": 83,
+  "horizons_delivered": 421,
+  "horizons_eligible": 506,
+  "horizons_missed": 85,
   "paid_calls": 23,
   "span_hours": 168.0
  },
  "last_wake": {
   "no_action_reason": null,
-  "started_at": "2026-11-29T03:12:56Z",
+  "started_at": "2026-11-29T03:31:16Z",
   "status": "OK",
   "trigger_source": "workflow-run"
  },
