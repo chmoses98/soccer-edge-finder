@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261129T145520Z-d91f08` · generated 2026-11-29T14:55:20.329005Z · trigger `kickoff_chain:T-120` · mode `reprice_only`
+slate `slate-20261129T150213Z-b063cc` · generated 2026-11-29T15:02:13.632240Z · trigger `kickoff_chain:T-15` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-29T14:51:50.881253Z (CURRENT at publish; CURRENT until 2026-11-29T15:11:50.881253Z, STALE after 2026-11-29T15:21:50.881253Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-29T14:58:45.678717Z (CURRENT at publish; CURRENT until 2026-11-29T15:18:45.678717Z, STALE after 2026-11-29T15:28:45.678717Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.34s
+model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.22s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -42,8 +42,8 @@ model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 
 
 ```
 action_MODEL_STALE: 193
-action_NO_EDGE: 150
-action_NO_QUOTE: 27
+action_NO_EDGE: 151
+action_NO_QUOTE: 26
 action_RESEARCH_CANDIDATE: 8
 contract_sides: 378
 fixtures: 12
@@ -51,6 +51,6 @@ fixtures_model_invalidated: 0
 fixtures_model_missing: 0
 ```
 
-Removed (kicked off): 2
+Removed (kicked off): 1
 
 Each input has its own timestamp and freshness (model, kalshi, reference, lineup, context). Recompute at READ time: a price is CURRENT only before its `action_valid_until` (= kalshi.current_until); after that treat it as STALE_PRICE / NO ACTION and run REFRESH SOCCER SLATE. Only action == ACTIONABLE permits a bet (bet_permitted). Every model family is RESEARCH_ONLY, so RESEARCH_CANDIDATE is analysis only. Never pair a probability from this file with a price from another file or another time.
