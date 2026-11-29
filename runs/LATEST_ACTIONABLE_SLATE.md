@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261129T011835Z-5be7bf` · generated 2026-11-29T01:18:35.846728Z · trigger `kickoff_chain:T-15` · mode `reprice_only`
+slate `slate-20261129T012547Z-86f7e8` · generated 2026-11-29T01:25:47.020653Z · trigger `kickoff_chain:T-120` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-29T01:15:01.620284Z (CURRENT at publish; CURRENT until 2026-11-29T01:35:01.620284Z, STALE after 2026-11-29T01:45:01.620284Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-29T01:22:12.893768Z (CURRENT at publish; CURRENT until 2026-11-29T01:42:12.893768Z, STALE after 2026-11-29T01:52:12.893768Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-11-29T00:28:45.281238Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.44s
+model board generated 2026-11-29T00:28:45.281238Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.45s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -48,7 +48,7 @@ model board generated 2026-11-29T00:28:45.281238Z · simulations this update: 0 
 | 2026-11-30T01:07:00Z | Guadalajara vs Pachuca (mex.liga_mx) | VALID (AGING) | unconfirmed (AGING) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-11-30T03:00:00Z | Cruz Azul vs León (mex.liga_mx) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 79 | 1 |
 
-## Candidates on CURRENT prices (29; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (30; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -71,10 +71,11 @@ model board generated 2026-11-29T00:28:45.281238Z · simulations this update: 0 
 | Lecce vs Atalanta | Result: away | no | 0.4700 | 0.606 [0.435, 0.778] | +0.118 | +0.012 | 0.48 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | Total goals over 4.5 | no | 0.8300 | 0.894 [0.804, 0.960] | +0.054 | +0.012 | 0.84 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Result: home | yes | 0.5800 | 0.696 [0.552, 0.831] | +0.099 | +0.011 | 0.59 | - | * | RESEARCH_CANDIDATE |
+| Atlético Mineiro vs Vasco da Gama | Result: away | no | 0.6550 | 0.750 [0.636, 0.859] | +0.079 | +0.011 | 0.66 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | Total goals over 1.5 | no | 0.2100 | 0.319 [0.188, 0.442] | +0.097 | +0.011 | 0.22 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Result: away | no | 0.8000 | 0.869 [0.781, 0.942] | +0.058 | +0.008 | 0.8 | - |  | RESEARCH_CANDIDATE |
+| Los Angeles FC vs St. Louis City SC | home team total over 0.5 | no | 0.1200 | 0.203 [0.103, 0.312] | +0.076 | +0.007 | 0.12 | - | * | RESEARCH_CANDIDATE |
 | Atlético Mineiro vs Vasco da Gama | away wins by more than 1.5 | no | 0.8600 | 0.906 [0.842, 0.961] | +0.037 | +0.007 | 0.86 | - | * | RESEARCH_CANDIDATE |
-| Atlético Mineiro vs Vasco da Gama | Result: away | no | 0.6600 | 0.750 [0.636, 0.859] | +0.074 | +0.006 | 0.66 | - | * | RESEARCH_CANDIDATE |
 | Borussia Dortmund vs Bayer Leverkusen | Result: away | no | 0.7000 | 0.802 [0.650, 0.931] | +0.088 | +0.006 | 0.7 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | home wins by more than 1.5 | no | 0.6700 | 0.762 [0.627, 0.873] | +0.077 | +0.006 | 0.67 | - |  | RESEARCH_CANDIDATE |
 | Vitória vs Santos | Result: away | no | 0.5750 | 0.682 [0.540, 0.814] | +0.090 | +0.003 | 0.57 | - | * | RESEARCH_CANDIDATE |
@@ -85,10 +86,10 @@ model board generated 2026-11-29T00:28:45.281238Z · simulations this update: 0 
 ## Counts
 
 ```
-action_MODEL_STALE: 275
-action_NO_EDGE: 455
-action_NO_QUOTE: 119
-action_RESEARCH_CANDIDATE: 29
+action_MODEL_STALE: 274
+action_NO_EDGE: 453
+action_NO_QUOTE: 121
+action_RESEARCH_CANDIDATE: 30
 contract_sides: 878
 fixtures: 35
 fixtures_model_invalidated: 0
