@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261129T104903Z-21b831` · generated 2026-11-29T10:49:03.241248Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261129T105651Z-b9dd05` · generated 2026-11-29T10:56:51.993874Z · trigger `kickoff_chain:T-120` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-29T10:45:37.721426Z (CURRENT at publish; CURRENT until 2026-11-29T11:05:37.721426Z, STALE after 2026-11-29T11:15:37.721426Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-29T10:53:21.262050Z (CURRENT at publish; CURRENT until 2026-11-29T11:13:21.262050Z, STALE after 2026-11-29T11:23:21.262050Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.30s
 
@@ -51,9 +51,9 @@ model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 
 |---|---|---|---|---|---|---|---|---|---|---|
 | Cagliari vs AC Milan | Result: away | no | 0.4400 | 0.654 [0.483, 0.800] | +0.197 | +0.099 | 0.53 | - | * | RESEARCH_CANDIDATE |
 | Deportivo La Coruña vs FC Barcelona | Result: away | no | 0.2100 | 0.446 [0.204, 0.685] | +0.224 | +0.065 | 0.27 | - | * | RESEARCH_CANDIDATE |
-| Udinese vs Fiorentina | Result: home | yes | 0.2900 | 0.481 [0.300, 0.687] | +0.177 | +0.051 | 0.33 | - | * | RESEARCH_CANDIDATE |
+| Udinese vs Fiorentina | Result: home | yes | 0.2800 | 0.481 [0.300, 0.687] | +0.187 | +0.061 | 0.33 | - | * | RESEARCH_CANDIDATE |
+| Udinese vs Fiorentina | Result: away | no | 0.5600 | 0.724 [0.559, 0.874] | +0.147 | +0.055 | 0.61 | - |  | RESEARCH_CANDIDATE |
 | Cagliari vs AC Milan | Result: home | yes | 0.1900 | 0.364 [0.205, 0.534] | +0.163 | +0.050 | 0.23 | - |  | RESEARCH_CANDIDATE |
-| Udinese vs Fiorentina | Result: away | no | 0.5700 | 0.724 [0.559, 0.874] | +0.137 | +0.045 | 0.61 | - |  | RESEARCH_CANDIDATE |
 | Deportivo La Coruña vs FC Barcelona | Result: home | yes | 0.0800 | 0.239 [0.077, 0.437] | +0.154 | +0.034 | 0.11 | - |  | RESEARCH_CANDIDATE |
 | Sassuolo vs Napoli | Result: away | no | 0.4500 | 0.621 [0.432, 0.795] | +0.154 | +0.033 | 0.48 | - | * | RESEARCH_CANDIDATE |
 | Atlético Mineiro vs Vasco da Gama | btts | no | 0.4200 | 0.542 [0.420, 0.652] | +0.105 | +0.031 | 0.45 | - | * | RESEARCH_CANDIDATE |
