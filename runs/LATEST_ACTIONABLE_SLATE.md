@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261129T113355Z-2ba30a` · generated 2026-11-29T11:33:55.678114Z · trigger `kickoff_chain:T-30` · mode `reprice_only`
+slate `slate-20261129T114828Z-62a878` · generated 2026-11-29T11:48:28.550819Z · trigger `kickoff_chain:T-15` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-29T11:30:26.684725Z (CURRENT at publish; CURRENT until 2026-11-29T11:50:26.684725Z, STALE after 2026-11-29T12:00:26.684725Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-29T11:45:00.141793Z (CURRENT at publish; CURRENT until 2026-11-29T12:05:00.141793Z, STALE after 2026-11-29T12:15:00.141793Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.28s
 
@@ -45,13 +45,11 @@ model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 
 | 2026-11-30T01:07:00Z | Guadalajara vs Pachuca (mex.liga_mx) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-11-30T03:00:00Z | Cruz Azul vs León (mex.liga_mx) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 79 | 1 |
 
-## Candidates on CURRENT prices (21; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (19; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Cagliari vs AC Milan | Result: away | no | 0.4400 | 0.654 [0.483, 0.800] | +0.197 | +0.099 | 0.53 | - | * | RESEARCH_CANDIDATE |
-| Udinese vs Fiorentina | Result: home | yes | 0.2600 | 0.481 [0.300, 0.687] | +0.207 | +0.082 | 0.33 | - | * | RESEARCH_CANDIDATE |
-| Udinese vs Fiorentina | Result: away | no | 0.5400 | 0.724 [0.559, 0.874] | +0.167 | +0.075 | 0.61 | - |  | RESEARCH_CANDIDATE |
 | Deportivo La Coruña vs FC Barcelona | Result: away | no | 0.2100 | 0.446 [0.204, 0.685] | +0.224 | +0.065 | 0.27 | - | * | RESEARCH_CANDIDATE |
 | Cagliari vs AC Milan | Result: home | yes | 0.1900 | 0.364 [0.205, 0.534] | +0.163 | +0.050 | 0.23 | - |  | RESEARCH_CANDIDATE |
 | Deportivo La Coruña vs FC Barcelona | Result: home | yes | 0.0800 | 0.239 [0.077, 0.437] | +0.154 | +0.034 | 0.11 | - |  | RESEARCH_CANDIDATE |
@@ -75,9 +73,9 @@ model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 
 
 ```
 action_MODEL_STALE: 165
-action_NO_EDGE: 244
+action_NO_EDGE: 246
 action_NO_QUOTE: 68
-action_RESEARCH_CANDIDATE: 21
+action_RESEARCH_CANDIDATE: 19
 contract_sides: 498
 fixtures: 32
 fixtures_model_invalidated: 0
