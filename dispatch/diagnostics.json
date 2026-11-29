@@ -1,11 +1,11 @@
 {
   "by_horizon": {
     "120": {
-      "achieved_minutes_median": 122.54,
-      "achieved_minutes_p10": 118.0,
+      "achieved_minutes_median": 122.53,
+      "achieved_minutes_p10": 117.87,
       "achieved_minutes_p90": 126.39,
-      "delivered": 1061,
-      "delivery_rate": 0.9274475524475524,
+      "delivered": 1062,
+      "delivery_rate": 0.9275109170305676,
       "lateness_minutes_max": 64.28,
       "lateness_minutes_median": -2.54,
       "missed": 83
@@ -51,12 +51,12 @@
       "missed": 124
     }
   },
-  "delivered_total": 4945,
-  "delivery_rate_total": 0.8811475409836066,
-  "fixtures_tracked": 1144,
-  "generated_at": "2026-11-29T16:33:14Z",
+  "delivered_total": 4946,
+  "delivery_rate_total": 0.881168715481917,
+  "fixtures_tracked": 1145,
+  "generated_at": "2026-11-29T16:42:52Z",
   "missed_total": 667,
-  "n_pending_fixtures": 19,
+  "n_pending_fixtures": 21,
   "pending_fixtures": [
     {
       "competition_id": "ita.serie_a",
@@ -74,6 +74,13 @@
     },
     {
       "competition_id": "ger.bundesliga",
+      "fixture_id": "fx:ger.bundesliga:2026-27:ger.dortmund:ger.leverkusen:matchday_11",
+      "kickoff_utc": "2026-11-29T18:30:00Z",
+      "markets_discovered": 80,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "ger.bundesliga",
       "fixture_id": "fx:ger.bundesliga:2026-27:ger.dortmund:ger.leverkusen",
       "kickoff_utc": "2026-11-29T18:30:00Z",
       "markets_discovered": 0,
@@ -81,17 +88,24 @@
     },
     {
       "competition_id": "bra.serie_a",
-      "fixture_id": "fx:bra.serie_a:2026:bra.coritiba:bra.flamengo",
+      "fixture_id": "fx:bra.serie_a:2026:bra.vitoria:bra.santos",
       "kickoff_utc": "2026-11-29T19:00:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
+      "markets_discovered": 29,
+      "source": "run_output"
     },
     {
       "competition_id": "bra.serie_a",
-      "fixture_id": "fx:bra.serie_a:2026:bra.vitoria:bra.santos",
+      "fixture_id": "fx:bra.serie_a:2026:bra.coritiba:bra.flamengo",
       "kickoff_utc": "2026-11-29T19:00:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
+      "markets_discovered": 29,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "fra.ligue_1",
+      "fixture_id": "fx:fra.ligue_1:2026-27:fra.lyon:fra.monaco:matchday_12",
+      "kickoff_utc": "2026-11-29T19:45:00Z",
+      "markets_discovered": 32,
+      "source": "run_output"
     },
     {
       "competition_id": "fra.ligue_1",
@@ -123,45 +137,45 @@
     },
     {
       "competition_id": "bra.serie_a",
-      "fixture_id": "fx:bra.serie_a:2026:bra.corinthians:bra.gremio",
+      "fixture_id": "fx:bra.serie_a:2026:bra.mirassol:bra.athletico_paranaense",
       "kickoff_utc": "2026-11-29T21:30:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
+      "markets_discovered": 29,
+      "source": "run_output"
     },
     {
       "competition_id": "bra.serie_a",
       "fixture_id": "fx:bra.serie_a:2026:bra.internacional:bra.bragantino",
       "kickoff_utc": "2026-11-29T21:30:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
+      "markets_discovered": 29,
+      "source": "run_output"
     },
     {
       "competition_id": "bra.serie_a",
-      "fixture_id": "fx:bra.serie_a:2026:bra.mirassol:bra.athletico_paranaense",
+      "fixture_id": "fx:bra.serie_a:2026:bra.corinthians:bra.gremio",
       "kickoff_utc": "2026-11-29T21:30:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
+      "markets_discovered": 29,
+      "source": "run_output"
     },
     {
       "competition_id": "bra.serie_a",
       "fixture_id": "fx:bra.serie_a:2026:bra.atletico_mineiro:bra.vasco",
       "kickoff_utc": "2026-11-29T22:30:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
+      "markets_discovered": 29,
+      "source": "run_output"
     },
     {
       "competition_id": "arg.primera",
       "fixture_id": "fx:arg.primera:2026:arg.boca_juniors:arg.gimnasia_la_plata",
       "kickoff_utc": "2026-11-29T23:30:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
+      "markets_discovered": 14,
+      "source": "run_output"
     },
     {
       "competition_id": "mex.liga_mx",
       "fixture_id": "fx:mex.liga_mx:2026:mex.guadalajara:mex.pachuca",
       "kickoff_utc": "2026-11-30T01:07:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
+      "markets_discovered": 82,
+      "source": "run_output"
     },
     {
       "competition_id": "ita.serie_a",
