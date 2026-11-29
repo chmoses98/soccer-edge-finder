@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261129T032753Z-7a1b5a` · generated 2026-11-29T03:27:53.286293Z · trigger `kalshi_capture` · mode `reprice_only`
+slate `slate-20261129T032834Z-b33f76` · generated 2026-11-29T03:28:34.287269Z · trigger `kickoff_chain:T-5` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-29T03:24:08.267658Z (CURRENT at publish; CURRENT until 2026-11-29T03:44:08.267658Z, STALE after 2026-11-29T03:54:08.267658Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-29T03:25:00.129524Z (CURRENT at publish; CURRENT until 2026-11-29T03:45:00.129524Z, STALE after 2026-11-29T03:55:00.129524Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-11-29T03:18:40.386798Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.30s
+model board generated 2026-11-29T03:18:40.386798Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.36s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -46,7 +46,7 @@ model board generated 2026-11-29T03:18:40.386798Z · simulations this update: 0 
 | 2026-11-30T01:07:00Z | Guadalajara vs Pachuca (mex.liga_mx) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-11-30T03:00:00Z | Cruz Azul vs León (mex.liga_mx) | VALID (AGING) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 79 | 1 |
 
-## Candidates on CURRENT prices (29; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (30; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -74,6 +74,7 @@ model board generated 2026-11-29T03:18:40.386798Z · simulations this update: 0 
 | Atlético Mineiro vs Vasco da Gama | Result: away | no | 0.6550 | 0.750 [0.636, 0.859] | +0.079 | +0.011 | 0.66 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | Total goals over 1.5 | no | 0.2100 | 0.319 [0.188, 0.442] | +0.097 | +0.011 | 0.22 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Result: away | no | 0.8000 | 0.869 [0.781, 0.942] | +0.058 | +0.008 | 0.8 | - |  | RESEARCH_CANDIDATE |
+| Portland Timbers vs FC Dallas | btts | no | 0.3300 | 0.431 [0.316, 0.547] | +0.085 | +0.008 | 0.33 | - | * | RESEARCH_CANDIDATE |
 | Atlético Mineiro vs Vasco da Gama | away wins by more than 1.5 | no | 0.8600 | 0.906 [0.842, 0.961] | +0.037 | +0.007 | 0.86 | - | * | RESEARCH_CANDIDATE |
 | Borussia Dortmund vs Bayer Leverkusen | Result: away | no | 0.7000 | 0.802 [0.650, 0.931] | +0.088 | +0.006 | 0.7 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | Total goals over 5.5 | no | 0.9300 | 0.956 [0.910, 0.988] | +0.022 | +0.003 | 0.93 | - |  | RESEARCH_CANDIDATE |
@@ -83,9 +84,9 @@ model board generated 2026-11-29T03:18:40.386798Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 533
+action_NO_EDGE: 532
 action_NO_QUOTE: 94
-action_RESEARCH_CANDIDATE: 29
+action_RESEARCH_CANDIDATE: 30
 contract_sides: 656
 fixtures: 33
 fixtures_model_invalidated: 0
