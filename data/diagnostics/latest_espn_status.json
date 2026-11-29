@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-11-28T21:48:05.820291+00:00",
-  "events": 618,
-  "events_skipped_unmapped": 345,
-  "fixtures_mapped": 273,
+  "as_of": "2026-11-29T03:06:39.060184+00:00",
+  "events": 648,
+  "events_skipped_unmapped": 361,
+  "fixtures_mapped": 287,
   "health": {
     "reasons": [
       "weather_failures:3",
-      "weather_stopped:consecutive_failures:skipped=55"
+      "weather_stopped:consecutive_failures:skipped=49"
     ],
     "state": "DEGRADED"
   },
@@ -81,13 +81,13 @@
     "usa.usl.1"
   ],
   "lineups": {
-    "captured": 110,
+    "captured": 114,
     "events": 150,
     "failures": [],
-    "published_post": 28,
-    "published_pre_kickoff": 0,
-    "unchanged": 40,
-    "unpublished": 122
+    "published_post": 37,
+    "published_pre_kickoff": 2,
+    "unchanged": 36,
+    "unpublished": 111
   },
   "map_proposals": {
     "bel.1": {
@@ -108,6 +108,8 @@
     "eng.3": {
       "ambiguous": {},
       "proposed": {
+        "301": "eng.luton",
+        "307": "eng.plymouth",
         "375": "eng.leicester"
       },
       "unresolved": {
@@ -117,6 +119,7 @@
         "309": "Leyton Orient",
         "338": "Reading",
         "344": "Wycombe Wanderers",
+        "346": "Blackpool",
         "350": "Wigan Athletic",
         "387": "Bradford City",
         "390": "Milton Keynes Dons",
@@ -128,6 +131,7 @@
       "ambiguous": {},
       "proposed": {},
       "unresolved": {
+        "280": "Barnet",
         "302": "Shrewsbury Town",
         "303": "Rochdale",
         "308": "Bristol Rovers",
@@ -139,6 +143,7 @@
         "343": "Chesterfield",
         "348": "Port Vale",
         "386": "Grimsby Town",
+        "396": "Crewe Alexandra",
         "402": "Rotherham United",
         "635": "Newport County"
       }
@@ -147,6 +152,7 @@
       "ambiguous": {},
       "proposed": {},
       "unresolved": {
+        "13884": "AFC Fylde",
         "319": "Kidderminster Harriers",
         "322": "Carlisle United",
         "642": "Barrow"
@@ -155,11 +161,17 @@
     "eng.fa": {
       "ambiguous": {},
       "proposed": {
+        "301": "eng.luton",
+        "307": "eng.plymouth",
         "375": "eng.leicester"
       },
       "unresolved": {
+        "132144": "Salisbury FC",
+        "132948": "Plymouth Parkway",
         "133370": "Wimborne Town",
+        "13884": "AFC Fylde",
         "2567": "Burton Albion",
+        "280": "Barnet",
         "285": "Stevenage",
         "293": "Dover Athletic",
         "302": "Shrewsbury Town",
@@ -177,11 +189,13 @@
         "339": "Colchester United",
         "343": "Chesterfield",
         "344": "Wycombe Wanderers",
+        "346": "Blackpool",
         "348": "Port Vale",
         "350": "Wigan Athletic",
         "386": "Grimsby Town",
         "387": "Bradford City",
         "390": "Milton Keynes Dons",
+        "396": "Crewe Alexandra",
         "397": "Barnsley",
         "400": "Stockport County",
         "402": "Rotherham United",
@@ -423,7 +437,6 @@
       "ambiguous": {},
       "proposed": {},
       "unresolved": {
-        "510": "Viking FK",
         "620": "SK Brann",
         "987": "Lillestrom"
       }
@@ -433,14 +446,6 @@
       "proposed": {},
       "unresolved": {
         "20301": "Mj\u00e4llby AIF"
-      }
-    },
-    "uefa.champions": {
-      "ambiguous": {},
-      "proposed": {},
-      "unresolved": {
-        "21922": "Sabah FK",
-        "510": "Viking FK"
       }
     },
     "uefa.europa": {
@@ -477,7 +482,7 @@
     }
   },
   "map_version": "4",
-  "results_appended": 45,
+  "results_appended": 11,
   "scoreboard_failures": [],
   "scoreboard_failures_n": 0,
   "scoreboard_queries": 748,
@@ -524,6 +529,8 @@
     "130": "Kaiserslautern",
     "13083": "Hapoel Be'er",
     "131470": "Reus FC Reddis",
+    "132144": "Salisbury FC",
+    "132948": "Plymouth Parkway",
     "133370": "Wimborne Town",
     "134063": "Chassieu Declines FC",
     "134064": "Olympique Charleville Prix AM",
@@ -555,6 +562,7 @@
     "134144": "Puissalicon Magalas",
     "134145": "Vermelles",
     "134148": "Stade Bordelais",
+    "13884": "AFC Fylde",
     "14381": "Avenir Foot Lozere",
     "14439": "Pontarlier",
     "165": "Nantes",
@@ -595,7 +603,6 @@
     "21717": "Atl\u00e9tico Paso",
     "21769": "La Tamponnaise",
     "21772": "Lannion",
-    "21922": "Sabah FK",
     "21943": "Egnatia",
     "22080": "Arosa",
     "22138": "US Feurs",
@@ -607,13 +614,16 @@
     "272": "Sochaux",
     "2737": "Albacete",
     "274": "Montpellier",
+    "280": "Barnet",
     "285": "Stevenage",
     "2927": "Caen",
     "293": "Dover Athletic",
+    "301": "Luton Town",
     "302": "Shrewsbury Town",
     "3024": "FC Thun",
     "303": "Rochdale",
     "304": "Mansfield Town",
+    "307": "Plymouth Argyle",
     "308": "Bristol Rovers",
     "309": "Leyton Orient",
     "315": "York City",
@@ -631,6 +641,7 @@
     "339": "Colchester United",
     "343": "Chesterfield",
     "344": "Wycombe Wanderers",
+    "346": "Blackpool",
     "348": "Port Vale",
     "350": "Wigan Athletic",
     "3747": "Granada",
@@ -642,6 +653,7 @@
     "386": "Grimsby Town",
     "387": "Bradford City",
     "390": "Milton Keynes Dons",
+    "396": "Crewe Alexandra",
     "397": "Barnsley",
     "400": "Stockport County",
     "402": "Rotherham United",
@@ -651,7 +663,6 @@
     "4744": "Calais",
     "489": "Hajduk Split",
     "490": "Levski Sofia",
-    "510": "Viking FK",
     "5401": "Real Jaen CF",
     "5404": "Ceuta",
     "5413": "Huesca",
@@ -698,16 +709,16 @@
   },
   "weather": {
     "captured": 13,
-    "events": 71,
+    "events": 65,
     "failures": [
-      "401878928: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Antwerp&count=5&language=en&for",
-      "401878927: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Liege&count=5&language=en&forma",
-      "401878925: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Saint-Gilles&count=5&language=e"
+      "401841333: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Curitiba&count=5&language=en&fo",
+      "401841332: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Salvador&count=5&language=en&fo",
+      "401841334: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Sao%20Paulo&count=5&language=en"
     ],
     "forecast_miss": 0,
     "geocode_miss": 0,
     "no_venue": 0,
-    "skipped": 55,
+    "skipped": 49,
     "stopped": "consecutive_failures"
   }
 }
