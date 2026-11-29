@@ -4902,13 +4902,13 @@
       "fixture_id": "fx:bra.serie_a:2026:bra.atletico_mineiro:bra.vasco",
       "fixtures_observed_at": "2026-11-29T22:01:49.061049Z",
       "home": "bra.atletico_mineiro",
-      "input_fingerprint": "sha256:79d2cc3fa1761fb3aeeb8c63c9d79f4a82fce58092eb18dcd2104353632619ae",
+      "input_fingerprint": "sha256:56aceb2f37e513cbc57daea23fa61fa0a98d50ee80a449598bbcb2e6ee300b32",
       "inputs": {
         "competition_id": "bra.serie_a",
         "draws_per_world": 100,
         "engine_version": "world_sim_v2",
         "kickoff_utc": "2026-11-29T22:30:00Z",
-        "lineup_key": "sha256:8ee9d12faef1db2d0e1e9acbd9450c63e5e1eed6132e3af582651f8fb35ad4d4",
+        "lineup_key": "sha256:28d96fd8afbd4d91ff126454ca6e806f0c77256d19571f2d92fc4cf4c45bdf56",
         "model_family": "data_only.world_sim_v2",
         "model_version": "dc_laplace_v1",
         "n_worlds": 1000,
@@ -4919,9 +4919,9 @@
         "worlds_version": "worlds_v1"
       },
       "lineup": {
-        "checked_at": "2026-11-29T22:01:50.943778Z",
-        "key": "sha256:8ee9d12faef1db2d0e1e9acbd9450c63e5e1eed6132e3af582651f8fb35ad4d4",
-        "last_change_at": "2026-11-29T21:50:56.477498Z",
+        "checked_at": "2026-11-29T22:16:47.530677Z",
+        "key": "sha256:28d96fd8afbd4d91ff126454ca6e806f0c77256d19571f2d92fc4cf4c45bdf56",
+        "last_change_at": "2026-11-29T22:16:47.530677Z",
         "state": "confirmed"
       },
       "lineup_history": [
@@ -4943,6 +4943,34 @@
             "taxonomy_version": "soccer_scripts_v1"
           },
           "sim_key": "sha256:1fd12faec56122beea6b7cbb36f79b553663cdac4e03009162d6bda3f5649066",
+          "summary": {
+            "mean_away_goals": 0.96944,
+            "mean_home_goals": 1.46093,
+            "p_away": 0.25235,
+            "p_btts": 0.46001,
+            "p_draw": 0.26957,
+            "p_home": 0.47808,
+            "p_over_2_5": 0.43066
+          }
+        },
+        {
+          "lineup_key": "sha256:8ee9d12faef1db2d0e1e9acbd9450c63e5e1eed6132e3af582651f8fb35ad4d4",
+          "lineup_state": "confirmed",
+          "model_generated_at": "2026-11-29T22:01:59.898111Z",
+          "scripts": {
+            "primary": "TIGHT_LOW_EVENT",
+            "secondary": "HOME_CONTROL",
+            "shares": [
+              0.27065,
+              0.10306,
+              0.31405,
+              0.1057,
+              0.08561,
+              0.12092
+            ],
+            "taxonomy_version": "soccer_scripts_v1"
+          },
+          "sim_key": "sha256:ee6a17dde0b3cebfb02783b5cb510f595a4b0ca5e3063e60072071a5fa691fc9",
           "summary": {
             "mean_away_goals": 0.96944,
             "mean_home_goals": 1.46093,
@@ -5179,8 +5207,8 @@
         "source": "production posterior (dc_laplace_v1) that priced this fixture",
         "version": "dc_matchup_v1"
       },
-      "model_fitted_at": "2026-11-29T22:01:58.679644Z",
-      "model_generated_at": "2026-11-29T22:01:59.898111Z",
+      "model_fitted_at": "2026-11-29T22:16:50.029470Z",
+      "model_generated_at": "2026-11-29T22:16:51.081951Z",
       "results_observed_at": "2026-11-29T22:01:41.742132Z",
       "scripts": {
         "contract_gaps": {},
@@ -5798,8 +5826,8 @@
           }
         }
       },
-      "sim_key": "sha256:ee6a17dde0b3cebfb02783b5cb510f595a4b0ca5e3063e60072071a5fa691fc9",
-      "source_run_id": "run-20261129T220159Z-b8767f",
+      "sim_key": "sha256:615b57936be6d289c6f76b85bbc0c902940a3c2f80c6779b978e5160d115956b",
+      "source_run_id": "run-20261129T221651Z-1b4fb5",
       "summary": {
         "mean_away_goals": 0.96944,
         "mean_home_goals": 1.46093,
@@ -45946,6 +45974,6 @@
       }
     }
   },
-  "generated_at": "2026-11-29T22:01:59.898111Z",
+  "generated_at": "2026-11-29T22:16:51.081951Z",
   "quantile_levels": "(i + 0.5) / 100, i = 0..99"
 }
