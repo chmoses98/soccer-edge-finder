@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261129T122456Z-07c783` · generated 2026-11-29T12:24:56.194526Z · trigger `kickoff_chain:T-120` · mode `reprice_only`
+slate `slate-20261129T123156Z-efdc8c` · generated 2026-11-29T12:31:56.434131Z · trigger `kickoff_chain:T-30` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-29T12:21:26.216172Z (CURRENT at publish; CURRENT until 2026-11-29T12:41:26.216172Z, STALE after 2026-11-29T12:51:26.216172Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-29T12:28:28.231569Z (CURRENT at publish; CURRENT until 2026-11-29T12:48:28.231569Z, STALE after 2026-11-29T12:58:28.231569Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.24s
 
@@ -27,7 +27,7 @@ model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 
 | 2026-11-30T01:07:00Z | Guadalajara vs Pachuca (mex.liga_mx) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-11-30T03:00:00Z | Cruz Azul vs León (mex.liga_mx) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 79 | 1 |
 
-## Candidates on CURRENT prices (13; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (14; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -39,7 +39,8 @@ model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 
 | SC Freiburg vs RB Leipzig | Result: home | yes | 0.3700 | 0.536 [0.326, 0.751] | +0.150 | +0.011 | 0.38 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | away team total over 0.5 | no | 0.3100 | 0.410 [0.289, 0.530] | +0.085 | +0.008 | 0.31 | - | * | RESEARCH_CANDIDATE |
 | SC Freiburg vs RB Leipzig | Result: away | no | 0.6300 | 0.752 [0.577, 0.903] | +0.106 | +0.006 | 0.63 | - |  | RESEARCH_CANDIDATE |
-| Guadalajara vs Pachuca | home wins by more than 2.5 | no | 0.8500 | 0.902 [0.817, 0.963] | +0.043 | +0.005 | 0.85 | - | * | RESEARCH_CANDIDATE |
+| Guadalajara vs Pachuca | home wins by more than 1.5 | no | 0.6700 | 0.762 [0.627, 0.873] | +0.077 | +0.006 | 0.67 | - | * | RESEARCH_CANDIDATE |
+| Guadalajara vs Pachuca | home wins by more than 2.5 | no | 0.8500 | 0.902 [0.817, 0.963] | +0.043 | +0.005 | 0.85 | - |  | RESEARCH_CANDIDATE |
 | AJ Auxerre vs Marseille | Result: away | no | 0.5100 | 0.648 [0.432, 0.828] | +0.121 | +0.003 | 0.51 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | First team to score: away | no | 0.6600 | 0.737 [0.638, 0.832] | +0.062 | +0.002 | 0.66 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | away wins by more than 1.5 | no | 0.9300 | 0.956 [0.916, 0.985] | +0.021 | +0.002 | 0.93 | - |  | RESEARCH_CANDIDATE |
@@ -49,9 +50,9 @@ model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 
 
 ```
 action_MODEL_STALE: 165
-action_NO_EDGE: 186
+action_NO_EDGE: 185
 action_NO_QUOTE: 26
-action_RESEARCH_CANDIDATE: 13
+action_RESEARCH_CANDIDATE: 14
 contract_sides: 390
 fixtures: 14
 fixtures_model_invalidated: 0
