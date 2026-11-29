@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261129T125830Z-d44601` · generated 2026-11-29T12:58:30.139016Z · trigger `kickoff_chain:T-60/T-5` · mode `reprice_only`
+slate `slate-20261129T130603Z-767a26` · generated 2026-11-29T13:06:03.265365Z · trigger `kickoff_chain:T-60` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-29T12:55:00.147858Z (CURRENT at publish; CURRENT until 2026-11-29T13:15:00.147858Z, STALE after 2026-11-29T13:25:00.147858Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-29T13:02:34.848219Z (CURRENT at publish; CURRENT until 2026-11-29T13:22:34.848219Z, STALE after 2026-11-29T13:32:34.848219Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.23s
 
@@ -57,7 +57,5 @@ fixtures: 14
 fixtures_model_invalidated: 0
 fixtures_model_missing: 0
 ```
-
-Removed (kicked off): 18
 
 Each input has its own timestamp and freshness (model, kalshi, reference, lineup, context). Recompute at READ time: a price is CURRENT only before its `action_valid_until` (= kalshi.current_until); after that treat it as STALE_PRICE / NO ACTION and run REFRESH SOCCER SLATE. Only action == ACTIONABLE permits a bet (bet_permitted). Every model family is RESEARCH_ONLY, so RESEARCH_CANDIDATE is analysis only. Never pair a probability from this file with a price from another file or another time.
