@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T13:57:31.809017+00:00",
+  "as_of": "2026-11-29T16:41:44.836247+00:00",
   "cells": [
     {
       "cell": {
@@ -44,6 +44,53 @@
       },
       "n_failed_gates": 9,
       "settled": 996,
+      "verdict": "NOT_ELIGIBLE"
+    },
+    {
+      "cell": {
+        "competition_group": "top5",
+        "horizon_bucket": "far",
+        "market_family": "match_result_3way",
+        "model_family": "data_only.world_sim_v2"
+      },
+      "due": 3240,
+      "failed_gates": [
+        "integrity:missing_close_rate",
+        "clv:min_selected_sides",
+        "clv:min_fixtures",
+        "clv:lower_bound_not_positive",
+        "clv:mean_below_1pt",
+        "clv:sign_not_stable",
+        "prediction:worse_than_kalshi_mid",
+        "prediction:worse_than_reference",
+        "prediction:ece",
+        "uncertainty:coverage_outside_band"
+      ],
+      "metrics": {
+        "depth_ok_share": 0.8554913294797688,
+        "ece": 0.05075806296296293,
+        "ev_close_first_half": -0.003687684492759769,
+        "ev_close_lower95": -0.03955737814757562,
+        "ev_close_second_half": -0.03768065764098336,
+        "fixtures": 8,
+        "interval_coverage_80": 0.9873456790123457,
+        "kalshi_fee_aware_clv_mean": 0.0041963178294573645,
+        "log_loss_kalshi_mid": 0.5380852305153572,
+        "log_loss_model": 0.5681995920459356,
+        "log_loss_reference": 0.5334977977492673,
+        "mean_ev_close": -0.02068417106687157,
+        "median_spread": 0.010000000000000009,
+        "missing_close_rate": 0.7555555555555555,
+        "reference_present_share": 1.0,
+        "roi_lower95": -0.09811101435452793,
+        "roi_mean": -0.06367220038535645,
+        "selected_sides": 74,
+        "settlement_rate": 1.0,
+        "sharp_reference_available": true,
+        "true_close_share": 0.821969696969697
+      },
+      "n_failed_gates": 10,
+      "settled": 3240,
       "verdict": "NOT_ELIGIBLE"
     },
     {
@@ -128,6 +175,53 @@
       },
       "n_failed_gates": 10,
       "settled": 1065,
+      "verdict": "NOT_ELIGIBLE"
+    },
+    {
+      "cell": {
+        "competition_group": "top5",
+        "horizon_bucket": "same_day",
+        "market_family": "match_result_3way",
+        "model_family": "data_only.world_sim_v2"
+      },
+      "due": 657,
+      "failed_gates": [
+        "integrity:missing_close_rate",
+        "clv:min_selected_sides",
+        "clv:min_fixtures",
+        "clv:lower_bound_not_positive",
+        "clv:mean_below_1pt",
+        "clv:sign_not_stable",
+        "prediction:worse_than_kalshi_mid",
+        "prediction:worse_than_reference",
+        "prediction:ece",
+        "uncertainty:coverage_outside_band"
+      ],
+      "metrics": {
+        "depth_ok_share": 0.9292929292929293,
+        "ece": 0.04496403500761031,
+        "ev_close_first_half": -0.01863432825898924,
+        "ev_close_lower95": -0.032286666428724735,
+        "ev_close_second_half": -0.029025954797423918,
+        "fixtures": 7,
+        "interval_coverage_80": 0.9802130898021308,
+        "kalshi_fee_aware_clv_mean": 0.0036399885057471263,
+        "log_loss_kalshi_mid": 0.5621874998807006,
+        "log_loss_model": 0.5852210166110253,
+        "log_loss_reference": 0.555106754083716,
+        "mean_ev_close": -0.02383014152820658,
+        "median_spread": 0.010000000000000009,
+        "missing_close_rate": 0.6894977168949772,
+        "reference_present_share": 1.0,
+        "roi_lower95": -0.08323100530303026,
+        "roi_mean": -0.0029976161616161643,
+        "selected_sides": 18,
+        "settlement_rate": 1.0,
+        "sharp_reference_available": true,
+        "true_close_share": 0.8235294117647058
+      },
+      "n_failed_gates": 10,
+      "settled": 657,
       "verdict": "NOT_ELIGIBLE"
     },
     {
@@ -1531,55 +1625,6 @@
     },
     {
       "cell": {
-        "competition_group": "top5",
-        "horizon_bucket": "far",
-        "market_family": "match_result_3way",
-        "model_family": "data_only.world_sim_v2"
-      },
-      "due": 3123,
-      "failed_gates": [
-        "integrity:missing_close_rate",
-        "clv:min_selected_sides",
-        "clv:min_fixtures",
-        "clv:lower_bound_not_positive",
-        "clv:mean_below_1pt",
-        "clv:sign_not_stable",
-        "kalshi:fee_aware_clv_negative",
-        "prediction:worse_than_kalshi_mid",
-        "prediction:worse_than_reference",
-        "prediction:ece",
-        "uncertainty:coverage_outside_band",
-        "realised:roi_lower_bound"
-      ],
-      "metrics": {
-        "depth_ok_share": 0.8443983402489627,
-        "ece": 0.049420411143131594,
-        "ev_close_first_half": -0.003687684492759769,
-        "ev_close_lower95": -0.03955737814757562,
-        "ev_close_second_half": -0.03768065764098336,
-        "fixtures": 8,
-        "interval_coverage_80": 0.9868715978226065,
-        "kalshi_fee_aware_clv_mean": -0.0020202627345844507,
-        "log_loss_kalshi_mid": 0.5346663906344018,
-        "log_loss_model": 0.5680644145309598,
-        "log_loss_reference": 0.5286573365461104,
-        "mean_ev_close": -0.02068417106687157,
-        "median_spread": 0.010000000000000009,
-        "missing_close_rate": 0.7463976945244957,
-        "reference_present_share": 1.0,
-        "roi_lower95": -0.12443898293568464,
-        "roi_mean": -0.09386932987551869,
-        "selected_sides": 74,
-        "settlement_rate": 1.0,
-        "sharp_reference_available": true,
-        "true_close_share": 0.821969696969697
-      },
-      "n_failed_gates": 12,
-      "settled": 3123,
-      "verdict": "NOT_ELIGIBLE"
-    },
-    {
-      "cell": {
         "competition_group": "international",
         "horizon_bucket": "near_close",
         "market_family": "exact_score",
@@ -1854,55 +1899,6 @@
       },
       "n_failed_gates": 12,
       "settled": 664,
-      "verdict": "NOT_ELIGIBLE"
-    },
-    {
-      "cell": {
-        "competition_group": "top5",
-        "horizon_bucket": "same_day",
-        "market_family": "match_result_3way",
-        "model_family": "data_only.world_sim_v2"
-      },
-      "due": 651,
-      "failed_gates": [
-        "integrity:missing_close_rate",
-        "clv:min_selected_sides",
-        "clv:min_fixtures",
-        "clv:lower_bound_not_positive",
-        "clv:mean_below_1pt",
-        "clv:sign_not_stable",
-        "kalshi:fee_aware_clv_negative",
-        "prediction:worse_than_kalshi_mid",
-        "prediction:worse_than_reference",
-        "prediction:ece",
-        "uncertainty:coverage_outside_band",
-        "realised:roi_lower_bound"
-      ],
-      "metrics": {
-        "depth_ok_share": 0.9263157894736842,
-        "ece": 0.042189202764976945,
-        "ev_close_first_half": -0.01863432825898924,
-        "ev_close_lower95": -0.032286666428724735,
-        "ev_close_second_half": -0.029025954797423918,
-        "fixtures": 7,
-        "interval_coverage_80": 0.9800307219662059,
-        "kalshi_fee_aware_clv_mean": -0.004943421686746988,
-        "log_loss_kalshi_mid": 0.5608235254321631,
-        "log_loss_model": 0.5865182649609905,
-        "log_loss_reference": 0.5539058022343617,
-        "mean_ev_close": -0.02383014152820658,
-        "median_spread": 0.010000000000000009,
-        "missing_close_rate": 0.6866359447004609,
-        "reference_present_share": 1.0,
-        "roi_lower95": -0.10238704263157897,
-        "roi_mean": -0.02635091578947368,
-        "selected_sides": 18,
-        "settlement_rate": 1.0,
-        "sharp_reference_available": true,
-        "true_close_share": 0.8235294117647058
-      },
-      "n_failed_gates": 12,
-      "settled": 651,
       "verdict": "NOT_ELIGIBLE"
     },
     {
