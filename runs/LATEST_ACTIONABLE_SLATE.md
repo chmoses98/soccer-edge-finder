@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261129T075843Z-9e8b23` · generated 2026-11-29T07:58:43.246791Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261129T081343Z-9f7c5a` · generated 2026-11-29T08:13:43.433477Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-29T07:55:17.694936Z (CURRENT at publish; CURRENT until 2026-11-29T08:15:17.694936Z, STALE after 2026-11-29T08:25:17.694936Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-29T08:10:17.736575Z (CURRENT at publish; CURRENT until 2026-11-29T08:30:17.736575Z, STALE after 2026-11-29T08:40:17.736575Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-11-29T03:43:36.117616Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.31s
+model board generated 2026-11-29T03:43:36.117616Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.30s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -35,8 +35,8 @@ model board generated 2026-11-29T03:43:36.117616Z · simulations this update: 0 
 | 2026-11-29T16:15:00Z | Toulouse vs Rennes (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T16:30:00Z | TSG Hoffenheim vs FC Augsburg (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T18:30:00Z | Borussia Dortmund vs Bayer Leverkusen (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
-| 2026-11-29T19:00:00Z | Coritiba vs Flamengo (bra.serie_a) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
-| 2026-11-29T19:00:00Z | Vitória vs Santos (bra.serie_a) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
+| 2026-11-29T19:00:00Z | Coritiba vs Flamengo (bra.serie_a) | VALID (STALE) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
+| 2026-11-29T19:00:00Z | Vitória vs Santos (bra.serie_a) | VALID (STALE) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-11-29T19:45:00Z | Lyon vs AS Monaco (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-11-29T21:30:00Z | Corinthians vs Grêmio (bra.serie_a) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-11-29T21:30:00Z | Internacional vs Red Bull Bragantino (bra.serie_a) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
@@ -45,7 +45,7 @@ model board generated 2026-11-29T03:43:36.117616Z · simulations this update: 0 
 | 2026-11-30T01:07:00Z | Guadalajara vs Pachuca (mex.liga_mx) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-11-30T03:00:00Z | Cruz Azul vs León (mex.liga_mx) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 79 | 1 |
 
-## Candidates on CURRENT prices (24; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (22; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -65,8 +65,6 @@ model board generated 2026-11-29T03:43:36.117616Z · simulations this update: 0 
 | SC Freiburg vs RB Leipzig | Result: home | yes | 0.3700 | 0.536 [0.326, 0.751] | +0.150 | +0.011 | 0.38 | - | * | RESEARCH_CANDIDATE |
 | Sassuolo vs Napoli | Result: home | yes | 0.2200 | 0.367 [0.196, 0.559] | +0.135 | +0.008 | 0.22 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Result: away | no | 0.8000 | 0.869 [0.781, 0.942] | +0.058 | +0.008 | 0.8 | - |  | RESEARCH_CANDIDATE |
-| Atlético Mineiro vs Vasco da Gama | away wins by more than 1.5 | no | 0.8600 | 0.906 [0.842, 0.961] | +0.037 | +0.007 | 0.86 | - | * | RESEARCH_CANDIDATE |
-| Atlético Mineiro vs Vasco da Gama | Result: away | no | 0.6600 | 0.750 [0.636, 0.859] | +0.074 | +0.006 | 0.66 | - | * | RESEARCH_CANDIDATE |
 | SC Freiburg vs RB Leipzig | Result: away | no | 0.6300 | 0.752 [0.577, 0.903] | +0.106 | +0.006 | 0.63 | - |  | RESEARCH_CANDIDATE |
 | Borussia Dortmund vs Bayer Leverkusen | Result: away | no | 0.7000 | 0.804 [0.640, 0.935] | +0.089 | +0.005 | 0.7 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | home wins by more than 2.5 | no | 0.8500 | 0.902 [0.817, 0.963] | +0.043 | +0.005 | 0.85 | - | * | RESEARCH_CANDIDATE |
@@ -77,9 +75,10 @@ model board generated 2026-11-29T03:43:36.117616Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 407
+action_MODEL_STALE: 55
+action_NO_EDGE: 354
 action_NO_QUOTE: 67
-action_RESEARCH_CANDIDATE: 24
+action_RESEARCH_CANDIDATE: 22
 contract_sides: 498
 fixtures: 32
 fixtures_model_invalidated: 0
