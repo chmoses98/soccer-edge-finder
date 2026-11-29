@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261129T091134Z-a86023` · generated 2026-11-29T09:11:34.772738Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261129T092640Z-e14c3f` · generated 2026-11-29T09:26:40.336791Z · trigger `kickoff_chain:T-120` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-29T09:08:09.139527Z (CURRENT at publish; CURRENT until 2026-11-29T09:28:09.139527Z, STALE after 2026-11-29T09:38:09.139527Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-29T09:23:09.763098Z (CURRENT at publish; CURRENT until 2026-11-29T09:43:09.763098Z, STALE after 2026-11-29T09:53:09.763098Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.31s
 
@@ -45,7 +45,7 @@ model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 
 | 2026-11-30T01:07:00Z | Guadalajara vs Pachuca (mex.liga_mx) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-11-30T03:00:00Z | Cruz Azul vs León (mex.liga_mx) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 79 | 1 |
 
-## Candidates on CURRENT prices (22; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (21; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -55,9 +55,9 @@ model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 
 | Cagliari vs AC Milan | Result: home | yes | 0.1900 | 0.364 [0.205, 0.534] | +0.163 | +0.050 | 0.23 | - |  | RESEARCH_CANDIDATE |
 | Udinese vs Fiorentina | Result: away | no | 0.5700 | 0.724 [0.559, 0.874] | +0.137 | +0.045 | 0.61 | - |  | RESEARCH_CANDIDATE |
 | Deportivo La Coruña vs FC Barcelona | Result: home | yes | 0.0800 | 0.239 [0.077, 0.437] | +0.154 | +0.034 | 0.11 | - |  | RESEARCH_CANDIDATE |
+| Sassuolo vs Napoli | Result: away | no | 0.4500 | 0.621 [0.432, 0.795] | +0.154 | +0.033 | 0.48 | - | * | RESEARCH_CANDIDATE |
 | Atlético Mineiro vs Vasco da Gama | btts | no | 0.4200 | 0.542 [0.420, 0.652] | +0.105 | +0.031 | 0.45 | - | * | RESEARCH_CANDIDATE |
 | Deportivo La Coruña vs FC Barcelona | Result: draw | yes | 0.1200 | 0.207 [0.123, 0.284] | +0.079 | +0.027 | 0.14 | - |  | RESEARCH_CANDIDATE |
-| Sassuolo vs Napoli | Result: away | no | 0.4600 | 0.621 [0.432, 0.795] | +0.144 | +0.023 | 0.48 | - | * | RESEARCH_CANDIDATE |
 | Lecce vs Atalanta | Result: away | no | 0.4700 | 0.606 [0.435, 0.777] | +0.119 | +0.012 | 0.48 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | home wins by more than 1.5 | yes | 0.3400 | 0.480 [0.310, 0.658] | +0.125 | +0.012 | 0.35 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | home wins by more than 2.5 | yes | 0.1600 | 0.285 [0.139, 0.456] | +0.116 | +0.011 | 0.17 | - |  | RESEARCH_CANDIDATE |
@@ -68,7 +68,6 @@ model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 
 | SC Freiburg vs RB Leipzig | Result: away | no | 0.6300 | 0.752 [0.577, 0.903] | +0.106 | +0.006 | 0.63 | - |  | RESEARCH_CANDIDATE |
 | Borussia Dortmund vs Bayer Leverkusen | Result: away | no | 0.7000 | 0.804 [0.640, 0.935] | +0.089 | +0.005 | 0.7 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | home wins by more than 2.5 | no | 0.8500 | 0.902 [0.817, 0.963] | +0.043 | +0.005 | 0.85 | - | * | RESEARCH_CANDIDATE |
-| AJ Auxerre vs Marseille | Result: away | no | 0.5100 | 0.648 [0.432, 0.828] | +0.121 | +0.003 | 0.51 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | away wins by more than 1.5 | no | 0.9300 | 0.956 [0.916, 0.985] | +0.021 | +0.002 | 0.93 | - |  | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | Total goals over 1.5 | no | 0.2200 | 0.319 [0.188, 0.442] | +0.087 | +0.000 | 0.22 | - | * | RESEARCH_CANDIDATE |
 
@@ -76,9 +75,9 @@ model board generated 2026-11-29T08:56:44.688293Z · simulations this update: 0 
 
 ```
 action_MODEL_STALE: 55
-action_NO_EDGE: 353
+action_NO_EDGE: 354
 action_NO_QUOTE: 68
-action_RESEARCH_CANDIDATE: 22
+action_RESEARCH_CANDIDATE: 21
 contract_sides: 498
 fixtures: 32
 fixtures_model_invalidated: 0
