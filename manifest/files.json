@@ -4836,6 +4836,18 @@
       "recovery_id": null,
       "sha256_prefix": "5886d7bb2d8c787761c6970867dd187478dd5fe1834f4aa5ae7885919b162c3f"
     },
+    "claims/odds_api/68/68170f2d82d3cf7624e109b09b39e491.json": {
+      "byte_length": 193,
+      "closed": true,
+      "day": null,
+      "first_manifested_at": "2026-11-30T00:08:45.724179Z",
+      "immutable": true,
+      "line_count": null,
+      "record_level": false,
+      "record_type": "dispatch_claim",
+      "recovery_id": null,
+      "sha256_prefix": "2cfea5b24583680bedb57719f056c5f18fba755dbe8d449aebe530709f627e43"
+    },
     "claims/odds_api/68/6858d7c49f1eab6496c24fe4899a91f2.json": {
       "byte_length": 202,
       "closed": true,
@@ -19764,6 +19776,18 @@
       "recovery_id": null,
       "sha256_prefix": "157df5d37844b70b5f0bebf9a1059dac6702847082d203e0c142fe5db94f3bc3"
     },
+    "claims/odds_api_calls/2026-11-30/kd-20261130T000139Z-soccer_mexico_ligamx.json": {
+      "byte_length": 330,
+      "closed": true,
+      "day": "2026-11-30",
+      "first_manifested_at": "2026-11-30T00:08:45.963628Z",
+      "immutable": true,
+      "line_count": null,
+      "record_level": false,
+      "record_type": "dispatch_claim",
+      "recovery_id": null,
+      "sha256_prefix": "68c94ad131f4420150edebe107f1c0ed7abf7418ab32cfed0d4fd090f61e762e"
+    },
     "dispatch/heartbeats/2026-09-30.jsonl": {
       "byte_length": 6914,
       "closed": true,
@@ -20617,7 +20641,7 @@
     },
     "dispatch/heartbeats/2026-11-27.jsonl": {
       "byte_length": 13074,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T02:07:55.059463Z",
       "immutable": false,
@@ -20652,16 +20676,16 @@
       "sha256_prefix": "930f138f73f9de2a793458b40f5f3e94007363167fe9af92a0d9f97009464943"
     },
     "dispatch/horizons.jsonl": {
-      "byte_length": 2671649,
+      "byte_length": 2672143,
       "closed": false,
       "day": null,
       "first_manifested_at": "2026-09-28T20:29:36.243164Z",
       "immutable": false,
-      "line_count": 5683,
+      "line_count": 5684,
       "record_level": false,
       "record_type": "horizon_log",
       "recovery_id": null,
-      "sha256_prefix": "a9fb70b365aeda6de3bcd4598524b46698ecc1e2566b16356dfecb450c0e7380"
+      "sha256_prefix": "8b72c8be970e2e38f28a36fa6d3fa75aedafcc7124b73e7628fce0e95546a96e"
     },
     "dispatch/settle_runs.jsonl": {
       "byte_length": 1234928,
@@ -21443,7 +21467,7 @@
     },
     "dispatch/slate_log/2026-11-27.jsonl": {
       "byte_length": 233737,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T00:05:33.734086Z",
       "immutable": false,
@@ -21476,6 +21500,18 @@
       "record_type": "slate_reprice_log",
       "recovery_id": null,
       "sha256_prefix": "b731b619c717038be43fca990dbcea444d6fb49092bea731b8600d4255c14e6e"
+    },
+    "dispatch/slate_log/2026-11-30.jsonl": {
+      "byte_length": 2673,
+      "closed": false,
+      "day": "2026-11-30",
+      "first_manifested_at": "2026-11-30T00:08:45.992728Z",
+      "immutable": false,
+      "line_count": 1,
+      "record_level": false,
+      "record_type": "slate_reprice_log",
+      "recovery_id": null,
+      "sha256_prefix": "eeed85d8382c33799f8673db73c40933be4fbd84df7360c6d12d112859cd435b"
     },
     "fixtures/espn/2026-09-28/espn-034707.json": {
       "byte_length": 157757,
@@ -42670,7 +42706,7 @@
     },
     "lineups/2026-11-27/aus.1.jsonl": {
       "byte_length": 7707,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.796412Z",
       "immutable": false,
@@ -42682,7 +42718,7 @@
     },
     "lineups/2026-11-27/bel.1.jsonl": {
       "byte_length": 10024,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.796477Z",
       "immutable": false,
@@ -42694,7 +42730,7 @@
     },
     "lineups/2026-11-27/bra.1.jsonl": {
       "byte_length": 27026,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.796628Z",
       "immutable": false,
@@ -42706,7 +42742,7 @@
     },
     "lineups/2026-11-27/bra.2.jsonl": {
       "byte_length": 1126,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.796678Z",
       "immutable": false,
@@ -42718,7 +42754,7 @@
     },
     "lineups/2026-11-27/chi.1.jsonl": {
       "byte_length": 563,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T19:35:29.533929Z",
       "immutable": false,
@@ -42730,7 +42766,7 @@
     },
     "lineups/2026-11-27/col.1.jsonl": {
       "byte_length": 2248,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.796730Z",
       "immutable": false,
@@ -42742,7 +42778,7 @@
     },
     "lineups/2026-11-27/conmebol.libertadores.jsonl": {
       "byte_length": 591,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T19:35:29.533999Z",
       "immutable": false,
@@ -42754,7 +42790,7 @@
     },
     "lineups/2026-11-27/den.1.jsonl": {
       "byte_length": 7851,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.796774Z",
       "immutable": false,
@@ -42766,7 +42802,7 @@
     },
     "lineups/2026-11-27/eng.1.jsonl": {
       "byte_length": 9921,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.796816Z",
       "immutable": false,
@@ -42778,7 +42814,7 @@
     },
     "lineups/2026-11-27/eng.2.jsonl": {
       "byte_length": 13252,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.796857Z",
       "immutable": false,
@@ -42790,7 +42826,7 @@
     },
     "lineups/2026-11-27/eng.3.jsonl": {
       "byte_length": 13709,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.796956Z",
       "immutable": false,
@@ -42802,7 +42838,7 @@
     },
     "lineups/2026-11-27/eng.4.jsonl": {
       "byte_length": 6724,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T19:35:29.534381Z",
       "immutable": false,
@@ -42814,7 +42850,7 @@
     },
     "lineups/2026-11-27/eng.5.jsonl": {
       "byte_length": 12878,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.796999Z",
       "immutable": false,
@@ -42826,7 +42862,7 @@
     },
     "lineups/2026-11-27/esp.1.jsonl": {
       "byte_length": 11613,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.797040Z",
       "immutable": false,
@@ -42838,7 +42874,7 @@
     },
     "lineups/2026-11-27/esp.2.jsonl": {
       "byte_length": 11556,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.797080Z",
       "immutable": false,
@@ -42850,7 +42886,7 @@
     },
     "lineups/2026-11-27/fra.1.jsonl": {
       "byte_length": 11068,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.797121Z",
       "immutable": false,
@@ -42862,7 +42898,7 @@
     },
     "lineups/2026-11-27/fra.coupe_de_france.jsonl": {
       "byte_length": 23082,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.797179Z",
       "immutable": false,
@@ -42874,7 +42910,7 @@
     },
     "lineups/2026-11-27/ger.1.jsonl": {
       "byte_length": 18242,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.797220Z",
       "immutable": false,
@@ -42886,7 +42922,7 @@
     },
     "lineups/2026-11-27/ger.2.jsonl": {
       "byte_length": 19940,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.797267Z",
       "immutable": false,
@@ -42898,7 +42934,7 @@
     },
     "lineups/2026-11-27/ita.1.jsonl": {
       "byte_length": 11508,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.797308Z",
       "immutable": false,
@@ -42910,7 +42946,7 @@
     },
     "lineups/2026-11-27/ita.2.jsonl": {
       "byte_length": 2809,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T19:35:29.535239Z",
       "immutable": false,
@@ -42922,7 +42958,7 @@
     },
     "lineups/2026-11-27/jpn.1.jsonl": {
       "byte_length": 5624,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.797374Z",
       "immutable": false,
@@ -42934,7 +42970,7 @@
     },
     "lineups/2026-11-27/ksa.1.jsonl": {
       "byte_length": 36546,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.797661Z",
       "immutable": false,
@@ -42946,7 +42982,7 @@
     },
     "lineups/2026-11-27/mex.1.jsonl": {
       "byte_length": 26791,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.798046Z",
       "immutable": false,
@@ -42958,7 +42994,7 @@
     },
     "lineups/2026-11-27/ned.1.jsonl": {
       "byte_length": 10336,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.798106Z",
       "immutable": false,
@@ -42970,7 +43006,7 @@
     },
     "lineups/2026-11-27/por.1.jsonl": {
       "byte_length": 561,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.798151Z",
       "immutable": false,
@@ -42982,7 +43018,7 @@
     },
     "lineups/2026-11-27/tur.1.jsonl": {
       "byte_length": 1124,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.798200Z",
       "immutable": false,
@@ -42994,7 +43030,7 @@
     },
     "lineups/2026-11-27/uefa.europa.conf.jsonl": {
       "byte_length": 164414,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.799534Z",
       "immutable": false,
@@ -43006,7 +43042,7 @@
     },
     "lineups/2026-11-27/uefa.europa.jsonl": {
       "byte_length": 167000,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.800879Z",
       "immutable": false,
@@ -43018,7 +43054,7 @@
     },
     "lineups/2026-11-27/uru.1.jsonl": {
       "byte_length": 562,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.800943Z",
       "immutable": false,
@@ -43030,7 +43066,7 @@
     },
     "lineups/2026-11-27/usa.1.jsonl": {
       "byte_length": 2248,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:34.800996Z",
       "immutable": false,
@@ -44634,7 +44670,7 @@
     },
     "odds_api/budget/2026-11-27.jsonl": {
       "byte_length": 22816,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T00:05:33.879861Z",
       "immutable": false,
@@ -44667,6 +44703,18 @@
       "record_type": "odds_api_budget",
       "recovery_id": null,
       "sha256_prefix": "af6d11bc88f2d2424a73e738d34b95cc3dcd331f030969dace6606025a5a3fe0"
+    },
+    "odds_api/budget/2026-11-30.jsonl": {
+      "byte_length": 2261,
+      "closed": false,
+      "day": "2026-11-30",
+      "first_manifested_at": "2026-11-30T00:08:46.440591Z",
+      "immutable": false,
+      "line_count": 3,
+      "record_level": false,
+      "record_type": "odds_api_budget",
+      "recovery_id": null,
+      "sha256_prefix": "50ee0c7f523e1148b1f07ebd5a860eee506c607b6ade83800404693e98bbdd96"
     },
     "odds_api/raw/2026-09-29/kd-20260929T155452Z-soccer_uefa_nations_league.json.gz": {
       "byte_length": 477,
@@ -52156,6 +52204,18 @@
       "recovery_id": null,
       "sha256_prefix": "c7d6c676fe28d976ca07127bf469cb8407b6a68a4c11b14ce8d7cae299dc02d0"
     },
+    "odds_api/raw/2026-11-30/kd-20261130T000139Z-soccer_mexico_ligamx.json.gz": {
+      "byte_length": 558,
+      "closed": true,
+      "day": "2026-11-30",
+      "first_manifested_at": "2026-11-30T00:08:46.570043Z",
+      "immutable": true,
+      "line_count": null,
+      "record_level": false,
+      "record_type": "odds_api_raw",
+      "recovery_id": null,
+      "sha256_prefix": "0c33264ff3def3e98a7bef85458c363a43d1b9fe24e52d6ecbfd1f4628f00ad9"
+    },
     "predictions/2026-09-27/predictions.jsonl": {
       "byte_length": 361328,
       "closed": true,
@@ -52992,7 +53052,7 @@
     },
     "predictions/2026-11-27/predictions.jsonl": {
       "byte_length": 4370083,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T00:05:33.974901Z",
       "immutable": false,
@@ -53025,6 +53085,18 @@
       "record_type": "prediction",
       "recovery_id": null,
       "sha256_prefix": "3cc37671de7340a2d9fdd4074f292d765ff08843212ece56b6a090a03936bcbe"
+    },
+    "predictions/2026-11-30/predictions.jsonl": {
+      "byte_length": 372587,
+      "closed": false,
+      "day": "2026-11-30",
+      "first_manifested_at": "2026-11-30T00:08:46.609878Z",
+      "immutable": false,
+      "line_count": 79,
+      "record_level": true,
+      "record_type": "prediction",
+      "recovery_id": null,
+      "sha256_prefix": "cd325fb86dda38e9fdd1219fc7ebf365362467454eece5683aaae571f75bbd7b"
     },
     "recovery/cmp-20261002T100019Z.json": {
       "byte_length": 6776,
@@ -61167,7 +61239,7 @@
     },
     "reference/2026-11-27/oddsapi-kd-20261126T235913Z.jsonl": {
       "byte_length": 7366,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T00:05:33.990311Z",
       "immutable": false,
@@ -61179,7 +61251,7 @@
     },
     "reference/2026-11-27/oddsapi-kd-20261127T004418Z.jsonl": {
       "byte_length": 7373,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T00:50:10.560007Z",
       "immutable": false,
@@ -61191,7 +61263,7 @@
     },
     "reference/2026-11-27/oddsapi-kd-20261127T020841Z.jsonl": {
       "byte_length": 7249,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T02:16:31.386605Z",
       "immutable": false,
@@ -61203,7 +61275,7 @@
     },
     "reference/2026-11-27/oddsapi-kd-20261127T025345Z.jsonl": {
       "byte_length": 7242,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T02:59:53.764943Z",
       "immutable": false,
@@ -61215,7 +61287,7 @@
     },
     "reference/2026-11-27/oddsapi-kd-20261127T183000Z.jsonl": {
       "byte_length": 7536,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T18:36:06.665143Z",
       "immutable": false,
@@ -61227,7 +61299,7 @@
     },
     "reference/2026-11-27/oddsapi-kd-20261127T184500Z.jsonl": {
       "byte_length": 7397,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T18:51:08.001556Z",
       "immutable": false,
@@ -61239,7 +61311,7 @@
     },
     "reference/2026-11-27/oddsapi-kd-20261127T191500Z.jsonl": {
       "byte_length": 7552,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T19:21:35.826511Z",
       "immutable": false,
@@ -61251,7 +61323,7 @@
     },
     "reference/2026-11-27/oddsapi-kd-20261127T193150Z.jsonl": {
       "byte_length": 7393,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T19:39:29.272673Z",
       "immutable": false,
@@ -61263,7 +61335,7 @@
     },
     "reference/2026-11-27/oddsapi-kd-20261127T215502Z.jsonl": {
       "byte_length": 7351,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T22:01:12.562076Z",
       "immutable": false,
@@ -61275,7 +61347,7 @@
     },
     "reference/2026-11-27/oddsapi-kd-20261127T224500Z.jsonl": {
       "byte_length": 7366,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T22:51:32.700402Z",
       "immutable": false,
@@ -61287,7 +61359,7 @@
     },
     "reference/2026-11-27/ref-20261127T145620Z.jsonl": {
       "byte_length": 770243,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T14:59:25.040106Z",
       "immutable": false,
@@ -61392,6 +61464,18 @@
       "record_type": "reference",
       "recovery_id": null,
       "sha256_prefix": "8d272fd071f4a01eb39c08972fdc6b58c145b7cbb0847dca2fe20a413ee9ab0e"
+    },
+    "reference/2026-11-30/oddsapi-kd-20261130T000139Z.jsonl": {
+      "byte_length": 7369,
+      "closed": false,
+      "day": "2026-11-30",
+      "first_manifested_at": "2026-11-30T00:08:46.667015Z",
+      "immutable": false,
+      "line_count": 7,
+      "record_level": false,
+      "record_type": "reference",
+      "recovery_id": null,
+      "sha256_prefix": "5aa54843312553f7b8bb4bb5ed57a9168c41adadd439493a66cc780564afce65"
     },
     "results/espn/arg.1.jsonl": {
       "byte_length": 862319,
@@ -116041,6 +116125,54 @@
       "recovery_id": null,
       "sha256_prefix": "d3bca601f3a5b9f85491eba8f4f37a3b3ad5d640123b3a7b782a05a27475ed4a"
     },
+    "runs/2026-11-30/run-20261130T000511Z-2ae7e6/RUN_SOCCER.md": {
+      "byte_length": 3370,
+      "closed": true,
+      "day": "2026-11-30",
+      "first_manifested_at": "2026-11-30T00:08:47.527584Z",
+      "immutable": true,
+      "line_count": null,
+      "record_level": false,
+      "record_type": "run_output",
+      "recovery_id": null,
+      "sha256_prefix": "ae3e0aac2b63bdbf2d6cd0803d28ac67fdf96ce2e18f5bdd4b5ce187ab88a29f"
+    },
+    "runs/2026-11-30/run-20261130T000511Z-2ae7e6/coverage.json": {
+      "byte_length": 634,
+      "closed": true,
+      "day": "2026-11-30",
+      "first_manifested_at": "2026-11-30T00:08:47.527777Z",
+      "immutable": true,
+      "line_count": null,
+      "record_level": false,
+      "record_type": "run_output",
+      "recovery_id": null,
+      "sha256_prefix": "f67298ef2d061b2e6c199df5d463e992151199a81432251989f7ba7e07c5e98e"
+    },
+    "runs/2026-11-30/run-20261130T000511Z-2ae7e6/fast_reconcile.json": {
+      "byte_length": 1745,
+      "closed": true,
+      "day": "2026-11-30",
+      "first_manifested_at": "2026-11-30T00:08:47.527939Z",
+      "immutable": true,
+      "line_count": null,
+      "record_level": false,
+      "record_type": "run_output",
+      "recovery_id": null,
+      "sha256_prefix": "5a930425d3a04e2b02e975635b4c55f6bb2e145abf6f57b4dcc5729177dfb293"
+    },
+    "runs/2026-11-30/run-20261130T000511Z-2ae7e6/run_output.v1.json": {
+      "byte_length": 9897,
+      "closed": true,
+      "day": "2026-11-30",
+      "first_manifested_at": "2026-11-30T00:08:47.528130Z",
+      "immutable": true,
+      "line_count": null,
+      "record_level": false,
+      "record_type": "run_output",
+      "recovery_id": null,
+      "sha256_prefix": "dc2e4a0b816ba8172190317d20d67d3f269a685eadada07fd285815a19e22a0d"
+    },
     "settlements/2026-09-28/predictions.jsonl": {
       "byte_length": 810853,
       "closed": true,
@@ -116802,7 +116934,7 @@
     },
     "settlements/2026-11-27/predictions.jsonl": {
       "byte_length": 1406197,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T09:03:46.766370Z",
       "immutable": false,
@@ -178520,7 +178652,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T000248Z.jsonl": {
       "byte_length": 493176,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T00:05:35.556827Z",
       "immutable": false,
@@ -178532,7 +178664,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T001752Z.jsonl": {
       "byte_length": 654538,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T00:20:52.543444Z",
       "immutable": false,
@@ -178544,7 +178676,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T003252Z.jsonl": {
       "byte_length": 739267,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T00:35:19.185022Z",
       "immutable": false,
@@ -178556,7 +178688,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T004755Z.jsonl": {
       "byte_length": 614768,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T00:50:13.732376Z",
       "immutable": false,
@@ -178568,7 +178700,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T005837Z.jsonl": {
       "byte_length": 433278,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T01:00:59.599695Z",
       "immutable": false,
@@ -178580,7 +178712,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T010522Z.jsonl": {
       "byte_length": 640951,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T01:07:42.288549Z",
       "immutable": false,
@@ -178592,7 +178724,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T012023Z.jsonl": {
       "byte_length": 757228,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T01:23:32.741142Z",
       "immutable": false,
@@ -178604,7 +178736,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T013523Z.jsonl": {
       "byte_length": 676930,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T01:38:27.906787Z",
       "immutable": false,
@@ -178616,7 +178748,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T015026Z.jsonl": {
       "byte_length": 647170,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T01:52:43.920752Z",
       "immutable": false,
@@ -178628,7 +178760,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T020526Z.jsonl": {
       "byte_length": 639985,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T02:07:57.612331Z",
       "immutable": false,
@@ -178640,7 +178772,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T021226Z.jsonl": {
       "byte_length": 446865,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T02:16:33.252721Z",
       "immutable": false,
@@ -178652,7 +178784,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T022721Z.jsonl": {
       "byte_length": 639471,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T02:30:04.038889Z",
       "immutable": false,
@@ -178664,7 +178796,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T024221Z.jsonl": {
       "byte_length": 1197630,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T02:45:18.986771Z",
       "immutable": false,
@@ -178676,7 +178808,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T025723Z.jsonl": {
       "byte_length": 695880,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T02:59:56.936551Z",
       "immutable": false,
@@ -178688,7 +178820,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T030837Z.jsonl": {
       "byte_length": 764768,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T03:10:55.848498Z",
       "immutable": false,
@@ -178700,7 +178832,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T043615Z.jsonl": {
       "byte_length": 1584751,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T04:38:55.098109Z",
       "immutable": false,
@@ -178712,7 +178844,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T074636Z.jsonl": {
       "byte_length": 2166641,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T07:50:27.754909Z",
       "immutable": false,
@@ -178724,7 +178856,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T080135Z.jsonl": {
       "byte_length": 472868,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:04:03.927305Z",
       "immutable": false,
@@ -178736,7 +178868,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T081637Z.jsonl": {
       "byte_length": 939931,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:19:06.901604Z",
       "immutable": false,
@@ -178748,7 +178880,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T083135Z.jsonl": {
       "byte_length": 621405,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:34:07.239573Z",
       "immutable": false,
@@ -178760,7 +178892,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T084706Z.jsonl": {
       "byte_length": 557099,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:49:42.150798Z",
       "immutable": false,
@@ -178772,7 +178904,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T090206Z.jsonl": {
       "byte_length": 556094,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T09:06:52.879950Z",
       "immutable": false,
@@ -178784,7 +178916,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T092118Z.jsonl": {
       "byte_length": 893648,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T09:24:13.444120Z",
       "immutable": false,
@@ -178796,7 +178928,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T093618Z.jsonl": {
       "byte_length": 784463,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T09:38:52.000340Z",
       "immutable": false,
@@ -178808,7 +178940,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T095147Z.jsonl": {
       "byte_length": 558157,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T09:55:03.061267Z",
       "immutable": false,
@@ -178820,7 +178952,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T100647Z.jsonl": {
       "byte_length": 589112,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T10:09:21.550883Z",
       "immutable": false,
@@ -178832,7 +178964,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T102149Z.jsonl": {
       "byte_length": 456477,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T10:24:23.413466Z",
       "immutable": false,
@@ -178844,7 +178976,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T103649Z.jsonl": {
       "byte_length": 691606,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T10:39:28.390082Z",
       "immutable": false,
@@ -178856,7 +178988,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T105150Z.jsonl": {
       "byte_length": 551573,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T10:54:29.593823Z",
       "immutable": false,
@@ -178868,7 +179000,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T110650Z.jsonl": {
       "byte_length": 592347,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T11:10:07.113398Z",
       "immutable": false,
@@ -178880,7 +179012,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T112152Z.jsonl": {
       "byte_length": 722559,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T11:24:27.220654Z",
       "immutable": false,
@@ -178892,7 +179024,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T113658Z.jsonl": {
       "byte_length": 679283,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T11:39:35.194822Z",
       "immutable": false,
@@ -178904,7 +179036,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T115155Z.jsonl": {
       "byte_length": 561596,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T11:54:27.592995Z",
       "immutable": false,
@@ -178916,7 +179048,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T120655Z.jsonl": {
       "byte_length": 542270,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T12:10:07.909859Z",
       "immutable": false,
@@ -178928,7 +179060,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T122158Z.jsonl": {
       "byte_length": 648692,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T12:24:31.461880Z",
       "immutable": false,
@@ -178940,7 +179072,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T123658Z.jsonl": {
       "byte_length": 1228150,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T12:39:30.334174Z",
       "immutable": false,
@@ -178952,7 +179084,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T125159Z.jsonl": {
       "byte_length": 674775,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T12:54:27.975435Z",
       "immutable": false,
@@ -178964,7 +179096,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T130659Z.jsonl": {
       "byte_length": 695299,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T13:10:14.889469Z",
       "immutable": false,
@@ -178976,7 +179108,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T132203Z.jsonl": {
       "byte_length": 820499,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T13:24:37.001646Z",
       "immutable": false,
@@ -178988,7 +179120,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T133703Z.jsonl": {
       "byte_length": 973628,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T13:39:35.977618Z",
       "immutable": false,
@@ -179000,7 +179132,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T135204Z.jsonl": {
       "byte_length": 860822,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T13:54:39.886450Z",
       "immutable": false,
@@ -179012,7 +179144,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T140704Z.jsonl": {
       "byte_length": 809304,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T14:10:25.431036Z",
       "immutable": false,
@@ -179024,7 +179156,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T142207Z.jsonl": {
       "byte_length": 992631,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T14:24:41.620785Z",
       "immutable": false,
@@ -179036,7 +179168,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T143707Z.jsonl": {
       "byte_length": 801156,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T14:40:22.384403Z",
       "immutable": false,
@@ -179048,7 +179180,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T145612Z.jsonl": {
       "byte_length": 840904,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T14:59:25.377878Z",
       "immutable": false,
@@ -179060,7 +179192,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T151113Z.jsonl": {
       "byte_length": 1499884,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T15:13:26.259498Z",
       "immutable": false,
@@ -179072,7 +179204,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T152640Z.jsonl": {
       "byte_length": 1440953,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T15:29:30.167593Z",
       "immutable": false,
@@ -179084,7 +179216,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T154140Z.jsonl": {
       "byte_length": 962359,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T15:43:58.578177Z",
       "immutable": false,
@@ -179096,7 +179228,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T155642Z.jsonl": {
       "byte_length": 826144,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T15:59:10.091995Z",
       "immutable": false,
@@ -179108,7 +179240,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T161142Z.jsonl": {
       "byte_length": 1084469,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T16:14:07.481525Z",
       "immutable": false,
@@ -179120,7 +179252,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T162644Z.jsonl": {
       "byte_length": 824825,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T16:29:43.562858Z",
       "immutable": false,
@@ -179132,7 +179264,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T164144Z.jsonl": {
       "byte_length": 1011823,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T16:44:39.320093Z",
       "immutable": false,
@@ -179144,7 +179276,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T165647Z.jsonl": {
       "byte_length": 809422,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T16:59:12.716796Z",
       "immutable": false,
@@ -179156,7 +179288,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T171147Z.jsonl": {
       "byte_length": 991407,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T17:14:44.403995Z",
       "immutable": false,
@@ -179168,7 +179300,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T172610Z.jsonl": {
       "byte_length": 639111,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T17:28:41.762725Z",
       "immutable": false,
@@ -179180,7 +179312,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T174106Z.jsonl": {
       "byte_length": 750708,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T17:43:31.632646Z",
       "immutable": false,
@@ -179192,7 +179324,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T175608Z.jsonl": {
       "byte_length": 1264601,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T17:58:35.674676Z",
       "immutable": false,
@@ -179204,7 +179336,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T181106Z.jsonl": {
       "byte_length": 1916866,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T18:14:07.557270Z",
       "immutable": false,
@@ -179216,7 +179348,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T182150Z.jsonl": {
       "byte_length": 704869,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T18:24:27.759867Z",
       "immutable": false,
@@ -179228,7 +179360,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T182639Z.jsonl": {
       "byte_length": 860775,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T18:29:08.990929Z",
       "immutable": false,
@@ -179240,7 +179372,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T183338Z.jsonl": {
       "byte_length": 596795,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T18:36:11.713040Z",
       "immutable": false,
@@ -179252,7 +179384,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T184838Z.jsonl": {
       "byte_length": 798538,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T18:51:12.993918Z",
       "immutable": false,
@@ -179264,7 +179396,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T190340Z.jsonl": {
       "byte_length": 702123,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T19:06:09.171281Z",
       "immutable": false,
@@ -179276,7 +179408,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T191841Z.jsonl": {
       "byte_length": 894151,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T19:21:36.174638Z",
       "immutable": false,
@@ -179288,7 +179420,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T192840Z.jsonl": {
       "byte_length": 618608,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T19:31:02.281748Z",
       "immutable": false,
@@ -179300,7 +179432,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T193529Z.jsonl": {
       "byte_length": 682656,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T19:39:29.611690Z",
       "immutable": false,
@@ -179312,7 +179444,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T194359Z.jsonl": {
       "byte_length": 567479,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T19:46:26.229136Z",
       "immutable": false,
@@ -179324,7 +179456,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T195054Z.jsonl": {
       "byte_length": 778941,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T19:53:18.966475Z",
       "immutable": false,
@@ -179336,7 +179468,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T195747Z.jsonl": {
       "byte_length": 649584,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T20:00:10.398709Z",
       "immutable": false,
@@ -179348,7 +179480,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T201246Z.jsonl": {
       "byte_length": 1234813,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T20:15:52.967083Z",
       "immutable": false,
@@ -179360,7 +179492,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T202845Z.jsonl": {
       "byte_length": 1033965,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T20:31:36.394488Z",
       "immutable": false,
@@ -179372,7 +179504,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T204346Z.jsonl": {
       "byte_length": 857215,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T20:46:00.844186Z",
       "immutable": false,
@@ -179384,7 +179516,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T205843Z.jsonl": {
       "byte_length": 1188273,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T21:01:04.757788Z",
       "immutable": false,
@@ -179396,7 +179528,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T211340Z.jsonl": {
       "byte_length": 1042372,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T21:16:32.324835Z",
       "immutable": false,
@@ -179408,7 +179540,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T212912Z.jsonl": {
       "byte_length": 863748,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T21:31:27.998265Z",
       "immutable": false,
@@ -179420,7 +179552,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T214413Z.jsonl": {
       "byte_length": 931623,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T21:47:18.775855Z",
       "immutable": false,
@@ -179432,7 +179564,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T215843Z.jsonl": {
       "byte_length": 1049748,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T22:01:12.912557Z",
       "immutable": false,
@@ -179444,7 +179576,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T221359Z.jsonl": {
       "byte_length": 1181490,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T22:16:15.879283Z",
       "immutable": false,
@@ -179456,7 +179588,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T222912Z.jsonl": {
       "byte_length": 1011681,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T22:31:30.954100Z",
       "immutable": false,
@@ -179468,7 +179600,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T223558Z.jsonl": {
       "byte_length": 646695,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T22:38:35.935163Z",
       "immutable": false,
@@ -179480,7 +179612,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T224838Z.jsonl": {
       "byte_length": 795801,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T22:51:37.886132Z",
       "immutable": false,
@@ -179492,7 +179624,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T225608Z.jsonl": {
       "byte_length": 657341,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T22:58:37.199246Z",
       "immutable": false,
@@ -179504,7 +179636,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T230313Z.jsonl": {
       "byte_length": 609841,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T23:05:42.463347Z",
       "immutable": false,
@@ -179516,7 +179648,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T231810Z.jsonl": {
       "byte_length": 969195,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T23:21:09.992792Z",
       "immutable": false,
@@ -179528,7 +179660,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T233343Z.jsonl": {
       "byte_length": 876709,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T23:36:05.741579Z",
       "immutable": false,
@@ -179540,7 +179672,7 @@
     },
     "snapshots/2026-11-27/cap-20261127T234843Z.jsonl": {
       "byte_length": 1121556,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T23:51:09.460898Z",
       "immutable": false,
@@ -181830,6 +181962,18 @@
       "recovery_id": null,
       "sha256_prefix": "eecab7740ca49b82497e6d4f7c0e2866f6b6d21bbb431ebf91450af6fba5fa9e"
     },
+    "snapshots/2026-11-30/cap-20261130T000501Z.jsonl": {
+      "byte_length": 372427,
+      "closed": false,
+      "day": "2026-11-30",
+      "first_manifested_at": "2026-11-30T00:08:52.565313Z",
+      "immutable": false,
+      "line_count": 459,
+      "record_level": false,
+      "record_type": "kalshi_snapshot",
+      "recovery_id": null,
+      "sha256_prefix": "4b1705f2ba8c035055288cdc1f508ca20f899bf4b975dbcd174e0154a523255d"
+    },
     "weather/2026-09-28.jsonl": {
       "byte_length": 42237,
       "closed": true,
@@ -182666,7 +182810,7 @@
     },
     "weather/2026-11-27.jsonl": {
       "byte_length": 21238,
-      "closed": false,
+      "closed": true,
       "day": "2026-11-27",
       "first_manifested_at": "2026-11-27T08:52:35.174678Z",
       "immutable": false,
@@ -182702,5 +182846,5 @@
     }
   },
   "manifest_version": 1,
-  "updated_at": "2026-11-30T00:00:41.427349Z"
+  "updated_at": "2026-11-30T00:08:52.567343Z"
 }
