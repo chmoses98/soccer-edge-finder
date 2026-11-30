@@ -3,9 +3,9 @@
   "counts": {
     "board": 2,
     "events": 2,
-    "markets": 162,
-    "model_prices": 162,
-    "recommendations": 25,
+    "markets": 81,
+    "model_prices": 81,
+    "recommendations": 14,
     "runs": 1,
     "settlements": 0,
     "theses": 2,
@@ -13,88 +13,88 @@
   },
   "files": {
     "board": {
-      "bytes": 3689,
+      "bytes": 2729,
       "count": 2,
       "kind": "board",
       "path": "board.json",
-      "sha256": "8f9d210f7dc5ce8e373093a57820d03e0160f0195d55f2614ea6d03f4659cc8f"
+      "sha256": "9f485d7447eeb2a99e19d1dd67d94eb4df3ba5d4768c00781dec844c9ae2f2b5"
     },
     "event_detail/evt_01bbc4aa849585b8cb1d": {
-      "bytes": 201948,
+      "bytes": 201983,
       "count": null,
       "kind": "event_detail",
       "path": "event_detail/evt_01bbc4aa849585b8cb1d.json",
-      "sha256": "7457ddb26e9743841a4233fe147867caa1d460f865032ae97daff5f41df4624a"
+      "sha256": "098f578c9f80aa5c8a042e1ab06c16f4af1b62c0bf05ab22dc3d24d0ad719769"
     },
     "event_detail/evt_b8b8579a69c69c3089a0": {
-      "bytes": 196143,
+      "bytes": 3738,
       "count": null,
       "kind": "event_detail",
       "path": "event_detail/evt_b8b8579a69c69c3089a0.json",
-      "sha256": "95e947df3c3ecfc731c590b90ac363d6744c67668ee0ff3fe1cbe2f068c3180a"
+      "sha256": "c6f2a1fe412c59a2cfc412195aad7b20822ec6c5250c328f414bc4acd212dff9"
     },
     "events": {
-      "bytes": 4434,
+      "bytes": 3377,
       "count": 2,
       "kind": "events",
       "path": "events.json",
-      "sha256": "fdbf49296a41a9b0b6a59b7e4594f9ee36f0df0410ad3ea8328ccaf67eb848a6"
+      "sha256": "2f84905b54a88ba95d31124a117d13a69bb2e767a93fe77c9ba284302cf1433d"
     },
     "markets": {
-      "bytes": 206979,
-      "count": 162,
+      "bytes": 103590,
+      "count": 81,
       "kind": "markets",
       "path": "markets.json",
-      "sha256": "1972a47025a7794f39ae3d61f8d57c66f9e71b8c6e1ec6025a151b41df7fb84d"
+      "sha256": "8094fa481f06df720144eff20530bcf18124adb481df19dd6fe72d97ee39a2cd"
     },
     "model_prices": {
-      "bytes": 138573,
-      "count": 162,
+      "bytes": 69375,
+      "count": 81,
       "kind": "model_prices",
       "path": "model_prices.json",
-      "sha256": "f1ff2e0b8d034f2c88741249b452c6f98d5239bdf8b54a4fe6008ecb4ea4e8cf"
+      "sha256": "b4c6690bf6e67da26bbea1c0c7c70cd27111582be14e8db0f81358f3a09da936"
     },
     "performance": {
       "bytes": 997,
       "count": null,
       "kind": "performance",
       "path": "performance.json",
-      "sha256": "d054ce3c8b45f3edbbe847c93940061ceda83d8b330357602ba4226d68228e7f"
+      "sha256": "7cdafe695996166604a584e8ff3eb4ff02820528be580e903bf04d1059c7f0dd"
     },
     "recommendations": {
-      "bytes": 42644,
-      "count": 25,
+      "bytes": 23913,
+      "count": 14,
       "kind": "recommendations",
       "path": "recommendations.json",
-      "sha256": "58abf94a8c65930ca4a0c78de36dfa879661ee050122610cb24ec2e7e9bac526"
+      "sha256": "83529d444e25252eb76587ac493d71ec7175f30a7c396d5ee218d7c25fdb146b"
     },
     "runs": {
-      "bytes": 1174,
+      "bytes": 1172,
       "count": 1,
       "kind": "runs",
       "path": "runs.json",
-      "sha256": "4d0687807685574ed9e8a53996ce20a26a77a975c4ff9eba31eaae5441c84ba0"
+      "sha256": "a5c2aa595af1dff7b6b843e66a76d7aea7f5f04f05b30b87a5295774f01e7874"
     },
     "settlements": {
       "bytes": 173,
       "count": 0,
       "kind": "settlements",
       "path": "settlements.json",
-      "sha256": "4a8cd3d1625494b7ebd68a0d2b7247b315cbccc39f148bd7acc4364963f975b7"
+      "sha256": "428afb881529dea018596b1affdbe9bf9146363366abae9c0c117b14b46c9a04"
     },
     "theses": {
       "bytes": 4589,
       "count": 2,
       "kind": "theses",
       "path": "theses.json",
-      "sha256": "dc58f024e7b5f316db117889a75f3a18d1b79a6215b67cf663783fc26ea93aad"
+      "sha256": "cbe979facf30f89b6d630413b714165bdb18c95084be83be736fdc79080388de"
     },
     "wagers": {
       "bytes": 168,
       "count": 0,
       "kind": "wagers",
       "path": "wagers.json",
-      "sha256": "f3631e2dd229cb47163aa5292097d92b61f7c6dad90eb06d2fd462ff44c513a8"
+      "sha256": "15e58084509e2bd2da209ea2f656f7ec312a9d38ecdfff982cfd420da2a4948d"
     }
   },
   "freshness": {
@@ -103,7 +103,7 @@
       "status": "FRESH"
     },
     "kalshi": {
-      "as_of": "2026-11-30T01:02:00Z",
+      "as_of": "2026-11-30T01:17:01Z",
       "status": "FRESH"
     },
     "model": {
@@ -111,10 +111,10 @@
       "status": "FRESH"
     }
   },
-  "generated_at": "2026-11-30T01:07:08Z",
+  "generated_at": "2026-11-30T01:22:15Z",
   "kind": "manifest",
   "model_version": "dc_laplace_v1",
-  "run_id": "run_30807a55063ccd6f6430",
+  "run_id": "run_e21cc10d23c50390ce9a",
   "schema_version": "edge_finder.app.v1",
   "source_branch": "data-archive",
   "source_repo": "chmoses98/soccer-edge-finder",
