@@ -4296,6 +4296,18 @@
       "recovery_id": null,
       "sha256_prefix": "3a4cb5b6ad05808353dee22dd487de7e7134b833eeff2478a059ab0a7afa78e8"
     },
+    "claims/odds_api/5c/5cf90fa99db7566816c0549524357c6f.json": {
+      "byte_length": 193,
+      "closed": true,
+      "day": null,
+      "first_manifested_at": "2026-11-30T00:58:03.794335Z",
+      "immutable": true,
+      "line_count": null,
+      "record_level": false,
+      "record_type": "dispatch_claim",
+      "recovery_id": null,
+      "sha256_prefix": "8dc6b6ca4f5a0e0fa7f2f032339f9aa66a82bc2751a5db36b64ae30a91d5b8e3"
+    },
     "claims/odds_api/5d/5d050ee044e005d4450f4047cfae0371.json": {
       "byte_length": 186,
       "closed": true,
@@ -19788,6 +19800,18 @@
       "recovery_id": null,
       "sha256_prefix": "68c94ad131f4420150edebe107f1c0ed7abf7418ab32cfed0d4fd090f61e762e"
     },
+    "claims/odds_api_calls/2026-11-30/kd-20261130T005202Z-soccer_mexico_ligamx.json": {
+      "byte_length": 330,
+      "closed": true,
+      "day": "2026-11-30",
+      "first_manifested_at": "2026-11-30T00:58:04.318141Z",
+      "immutable": true,
+      "line_count": null,
+      "record_level": false,
+      "record_type": "dispatch_claim",
+      "recovery_id": null,
+      "sha256_prefix": "c4cf17d5f2282bba72349bd602b00c8fc2a90dc518f82f7685f8582bac0012a6"
+    },
     "dispatch/heartbeats/2026-09-30.jsonl": {
       "byte_length": 6914,
       "closed": true,
@@ -20688,16 +20712,16 @@
       "sha256_prefix": "f898e4d2f50ad6f2511a991fa9e183572eddc7ac54e5135fda0200cbcda30926"
     },
     "dispatch/horizons.jsonl": {
-      "byte_length": 2672629,
+      "byte_length": 2673101,
       "closed": false,
       "day": null,
       "first_manifested_at": "2026-09-28T20:29:36.243164Z",
       "immutable": false,
-      "line_count": 5685,
+      "line_count": 5686,
       "record_level": false,
       "record_type": "horizon_log",
       "recovery_id": null,
-      "sha256_prefix": "90c1e0cd5f034ba86962ac148134baef7c1822923844a5d308177590520b2e83"
+      "sha256_prefix": "d2560fb8d662a56bc3439ee651dd656a27fd2eb5ca9cb29eb87d28554c6fa79e"
     },
     "dispatch/settle_runs.jsonl": {
       "byte_length": 1241688,
@@ -21514,16 +21538,16 @@
       "sha256_prefix": "b731b619c717038be43fca990dbcea444d6fb49092bea731b8600d4255c14e6e"
     },
     "dispatch/slate_log/2026-11-30.jsonl": {
-      "byte_length": 13228,
+      "byte_length": 15799,
       "closed": false,
       "day": "2026-11-30",
       "first_manifested_at": "2026-11-30T00:08:45.992728Z",
       "immutable": false,
-      "line_count": 5,
+      "line_count": 6,
       "record_level": false,
       "record_type": "slate_reprice_log",
       "recovery_id": null,
-      "sha256_prefix": "71c6b81c29bd8d02b404624c0f290655a6b6b52cb495c9c97ca37fed00d0be36"
+      "sha256_prefix": "f82a46038b7e858926459ce33f7d7299d3a4b3eedf35e7c2b072c0296d66b9ec"
     },
     "fixtures/espn/2026-09-28/espn-034707.json": {
       "byte_length": 157757,
@@ -44717,16 +44741,16 @@
       "sha256_prefix": "af6d11bc88f2d2424a73e738d34b95cc3dcd331f030969dace6606025a5a3fe0"
     },
     "odds_api/budget/2026-11-30.jsonl": {
-      "byte_length": 2261,
+      "byte_length": 4522,
       "closed": false,
       "day": "2026-11-30",
       "first_manifested_at": "2026-11-30T00:08:46.440591Z",
       "immutable": false,
-      "line_count": 3,
+      "line_count": 6,
       "record_level": false,
       "record_type": "odds_api_budget",
       "recovery_id": null,
-      "sha256_prefix": "50ee0c7f523e1148b1f07ebd5a860eee506c607b6ade83800404693e98bbdd96"
+      "sha256_prefix": "2d9dadaba099ee94ea53c82bb1c36a56a1adbc2eb72eba64870f31123c588f46"
     },
     "odds_api/raw/2026-09-29/kd-20260929T155452Z-soccer_uefa_nations_league.json.gz": {
       "byte_length": 477,
@@ -52227,6 +52251,18 @@
       "record_type": "odds_api_raw",
       "recovery_id": null,
       "sha256_prefix": "0c33264ff3def3e98a7bef85458c363a43d1b9fe24e52d6ecbfd1f4628f00ad9"
+    },
+    "odds_api/raw/2026-11-30/kd-20261130T005202Z-soccer_mexico_ligamx.json.gz": {
+      "byte_length": 561,
+      "closed": true,
+      "day": "2026-11-30",
+      "first_manifested_at": "2026-11-30T00:58:04.886926Z",
+      "immutable": true,
+      "line_count": null,
+      "record_level": false,
+      "record_type": "odds_api_raw",
+      "recovery_id": null,
+      "sha256_prefix": "08709b434fdd71c6d9360ef27471b9e6b9ee6d09214bd8e7f6a7bcbfd1ae649a"
     },
     "predictions/2026-09-27/predictions.jsonl": {
       "byte_length": 361328,
@@ -61488,6 +61524,18 @@
       "record_type": "reference",
       "recovery_id": null,
       "sha256_prefix": "5aa54843312553f7b8bb4bb5ed57a9168c41adadd439493a66cc780564afce65"
+    },
+    "reference/2026-11-30/oddsapi-kd-20261130T005202Z.jsonl": {
+      "byte_length": 7318,
+      "closed": false,
+      "day": "2026-11-30",
+      "first_manifested_at": "2026-11-30T00:58:05.549859Z",
+      "immutable": false,
+      "line_count": 7,
+      "record_level": false,
+      "record_type": "reference",
+      "recovery_id": null,
+      "sha256_prefix": "6a6985c683ec6c4049ce587a8a34cc5742ffb76cdf52b124f2707c8670744926"
     },
     "results/espn/arg.1.jsonl": {
       "byte_length": 862319,
@@ -182070,6 +182118,18 @@
       "recovery_id": null,
       "sha256_prefix": "f631c472756a367fe2fe1a78e419a462dc40f7f18d6f484605cab8c7dea7a31e"
     },
+    "snapshots/2026-11-30/cap-20261130T005524Z.jsonl": {
+      "byte_length": 553312,
+      "closed": false,
+      "day": "2026-11-30",
+      "first_manifested_at": "2026-11-30T00:58:12.427121Z",
+      "immutable": false,
+      "line_count": 687,
+      "record_level": false,
+      "record_type": "kalshi_snapshot",
+      "recovery_id": null,
+      "sha256_prefix": "9c1f27a5cb0a9814069b26f1bde4ee4bc12a893ee88e3399390206d8e0ab2daf"
+    },
     "weather/2026-09-28.jsonl": {
       "byte_length": 42237,
       "closed": true,
@@ -182942,5 +183002,5 @@
     }
   },
   "manifest_version": 1,
-  "updated_at": "2026-11-30T00:45:15.817237Z"
+  "updated_at": "2026-11-30T00:58:12.428494Z"
 }
