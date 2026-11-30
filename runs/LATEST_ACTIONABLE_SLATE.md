@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261130T013521Z-4a4f46` · generated 2026-11-30T01:35:21.422380Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261130T015022Z-61507d` · generated 2026-11-30T01:50:22.974967Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-30T01:32:01.322579Z (CURRENT at publish; CURRENT until 2026-11-30T01:52:01.322579Z, STALE after 2026-11-30T02:02:01.322579Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-30T01:47:03.000564Z (CURRENT at publish; CURRENT until 2026-11-30T02:07:03.000564Z, STALE after 2026-11-30T02:17:03.000564Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-11-30T00:19:12.982455Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.08s
 
@@ -12,7 +12,7 @@ model board generated 2026-11-30T00:19:12.982455Z · simulations this update: 0 
 
 | kickoff | fixture | model | lineup | reference | context | priced | no model |
 |---|---|---|---|---|---|---|---|
-| 2026-11-30T03:00:00Z | Cruz Azul vs León (mex.liga_mx) | VALID (CURRENT) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 81 | 1 |
+| 2026-11-30T03:00:00Z | Cruz Azul vs León (mex.liga_mx) | VALID (CURRENT) | unconfirmed (AGING) | UNAVAILABLE | CURRENT | 81 | 1 |
 
 ## Candidates on CURRENT prices (15; RESEARCH_ONLY = analysis, never a bet)
 
@@ -20,8 +20,8 @@ model board generated 2026-11-30T00:19:12.982455Z · simulations this update: 0 
 |---|---|---|---|---|---|---|---|---|---|---|
 | Cruz Azul vs León | home wins by more than 1.5 | yes | 0.2900 | 0.472 [0.305, 0.636] | +0.167 | +0.056 | 0.34 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Result: home | yes | 0.5300 | 0.689 [0.543, 0.819] | +0.142 | +0.052 | 0.58 | - | * | RESEARCH_CANDIDATE |
-| Cruz Azul vs León | home team total over 2.5 | yes | 0.2500 | 0.427 [0.253, 0.616] | +0.164 | +0.040 | 0.28 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | home wins by more than 2.5 | yes | 0.1300 | 0.277 [0.137, 0.434] | +0.139 | +0.036 | 0.16 | - |  | RESEARCH_CANDIDATE |
+| Cruz Azul vs León | home team total over 2.5 | yes | 0.2600 | 0.427 [0.253, 0.616] | +0.154 | +0.030 | 0.28 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | home team total over 1.5 | yes | 0.5300 | 0.675 [0.518, 0.827] | +0.128 | +0.026 | 0.55 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Result: away | no | 0.7800 | 0.866 [0.779, 0.937] | +0.074 | +0.025 | 0.8 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Second-half result: home | yes | 0.4300 | 0.566 [0.418, 0.712] | +0.118 | +0.023 | 0.45 | - | * | RESEARCH_CANDIDATE |
