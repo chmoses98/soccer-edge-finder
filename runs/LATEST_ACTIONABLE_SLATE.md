@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261130T020523Z-330827` · generated 2026-11-30T02:05:23.197396Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261130T022032Z-043e3c` · generated 2026-11-30T02:20:32.488399Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-30T02:02:03.037743Z (CURRENT at publish; CURRENT until 2026-11-30T02:22:03.037743Z, STALE after 2026-11-30T02:32:03.037743Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-30T02:17:05.111778Z (CURRENT at publish; CURRENT until 2026-11-30T02:37:05.111778Z, STALE after 2026-11-30T02:47:05.111778Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-11-30T00:19:12.982455Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.32s
+model board generated 2026-11-30T00:19:12.982455Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.11s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -14,7 +14,7 @@ model board generated 2026-11-30T00:19:12.982455Z · simulations this update: 0 
 |---|---|---|---|---|---|---|---|
 | 2026-11-30T03:00:00Z | Cruz Azul vs León (mex.liga_mx) | VALID (CURRENT) | unconfirmed (AGING) | UNAVAILABLE | CURRENT | 81 | 1 |
 
-## Candidates on CURRENT prices (15; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (14; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -24,9 +24,8 @@ model board generated 2026-11-30T00:19:12.982455Z · simulations this update: 0 
 | Cruz Azul vs León | home team total over 2.5 | yes | 0.2600 | 0.427 [0.253, 0.616] | +0.154 | +0.030 | 0.28 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | home team total over 1.5 | yes | 0.5300 | 0.675 [0.518, 0.827] | +0.128 | +0.026 | 0.55 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Result: away | no | 0.7800 | 0.866 [0.779, 0.937] | +0.074 | +0.025 | 0.8 | - |  | RESEARCH_CANDIDATE |
-| Cruz Azul vs León | Second-half result: home | yes | 0.4300 | 0.566 [0.418, 0.712] | +0.118 | +0.023 | 0.45 | - | * | RESEARCH_CANDIDATE |
+| Cruz Azul vs León | Second-half result: home | yes | 0.4400 | 0.566 [0.418, 0.712] | +0.108 | +0.013 | 0.45 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | First half: home wins by more than 1.5 | yes | 0.1300 | 0.221 [0.118, 0.342] | +0.083 | +0.010 | 0.13 | - | * | RESEARCH_CANDIDATE |
-| Cruz Azul vs León | away wins by more than 1.5 | no | 0.9200 | 0.954 [0.916, 0.983] | +0.029 | +0.010 | 0.93 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Result: draw | no | 0.7600 | 0.823 [0.760, 0.887] | +0.051 | +0.010 | 0.77 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Exact score 3-0 (home-away) | yes | 0.0500 | 0.080 [0.051, 0.108] | +0.026 | +0.008 | 0.05 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | home team total over 0.5 | yes | 0.8400 | 0.896 [0.824, 0.959] | +0.047 | +0.005 | 0.84 | - |  | RESEARCH_CANDIDATE |
@@ -38,14 +37,12 @@ model board generated 2026-11-30T00:19:12.982455Z · simulations this update: 0 
 
 ```
 action_NO_EDGE: 125
-action_NO_QUOTE: 22
-action_RESEARCH_CANDIDATE: 15
+action_NO_QUOTE: 23
+action_RESEARCH_CANDIDATE: 14
 contract_sides: 162
 fixtures: 1
 fixtures_model_invalidated: 0
 fixtures_model_missing: 0
 ```
-
-Removed (kicked off): 1
 
 Each input has its own timestamp and freshness (model, kalshi, reference, lineup, context). Recompute at READ time: a price is CURRENT only before its `action_valid_until` (= kalshi.current_until); after that treat it as STALE_PRICE / NO ACTION and run REFRESH SOCCER SLATE. Only action == ACTIONABLE permits a bet (bet_permitted). Every model family is RESEARCH_ONLY, so RESEARCH_CANDIDATE is analysis only. Never pair a probability from this file with a price from another file or another time.
