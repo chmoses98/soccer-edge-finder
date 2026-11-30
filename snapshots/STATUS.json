@@ -1,7 +1,7 @@
 {
-  "batch_id": "cap-20261130T194313Z",
-  "captured_at": "2026-11-30T19:43:13.277733+00:00",
-  "contracts_discovered": 4005,
+  "batch_id": "cap-20261130T213545Z",
+  "captured_at": "2026-11-30T21:35:45.739758+00:00",
+  "contracts_discovered": 4106,
   "counters": {
     "complete": true,
     "contracts_by_competition_code": {
@@ -28,7 +28,7 @@
       "EFL": 32,
       "EFLCHAMPIONSHIP": 24,
       "EFLL1": 171,
-      "EFLL2": 33,
+      "EFLL2": 154,
       "EKSTRAKLASA": 18,
       "ENGNL": 3,
       "EPL": 430,
@@ -40,19 +40,18 @@
       "ISRNL": 15,
       "KNVB": 21,
       "LALIGA": 282,
-      "LALIGA2": 14,
       "LIGAMX": 70,
       "LIGAPORTUGAL": 18,
-      "LIGAPORTUGAL2": 17,
+      "LIGAPORTUGAL2": 3,
       "LIGUE1": 223,
       "MLS": 60,
       "MLSEAST": 9,
       "MLSWEST": 9,
       "PERLIGA1": 18,
       "PREMIERLEAGUE": 20,
-      "ROML1": 17,
+      "ROML1": 3,
       "SAPSL": 3,
-      "SCOCHAMP": 9,
+      "SCOCHAMP": 31,
       "SERIEA": 249,
       "SOCCER": 2,
       "SUPERLIG": 18,
@@ -73,7 +72,7 @@
       "WCW": 32
     },
     "contracts_by_family": {
-      "btts": 30,
+      "btts": 40,
       "competition_head_to_head": 20,
       "competition_host": 23,
       "competition_last_place": 132,
@@ -85,26 +84,26 @@
       "competition_top_n": 306,
       "competition_trophies": 32,
       "competition_winner": 930,
-      "handicap": 122,
-      "match_result_3way": 666,
+      "handicap": 161,
+      "match_result_3way": 657,
       "player_award": 81,
       "player_season_leader": 230,
       "season_player_total": 53,
       "soccer_special": 341,
-      "total_goals": 179,
+      "total_goals": 240,
       "tournament_advancement": 160,
       "unknown": 60
     },
-    "contracts_discovered": 4005,
+    "contracts_discovered": 4106,
     "contracts_duplicate_seen": 0,
     "contracts_unknown_family": 60,
-    "events_discovered": 10464,
+    "events_discovered": 9551,
     "failures": [],
     "milestones_note": "milestones type=soccer_tournament_multi_leg: 24308 rows, complete=True",
-    "request_count": 768,
+    "request_count": 763,
     "retry_count": 0,
-    "run_id": "disc-20261130T194000Z-61a861",
-    "series_ambiguous_unswept": 136,
+    "run_id": "disc-20261130T213234Z-df6281",
+    "series_ambiguous_unswept": 137,
     "series_ambiguous_unswept_tickers": [
       "KX1HOMEGAME",
       "KX1STHOMEGAME",
@@ -308,14 +307,14 @@
       "KXCOACHOUTOLEMISS"
     ],
     "series_by_ownership": {
-      "ambiguous": 138,
-      "not_soccer": 15529,
+      "ambiguous": 139,
+      "not_soccer": 15534,
       "soccer": 1577
     },
     "series_skipped_fast_mode": 1132,
     "series_swept": 447,
-    "series_total": 17244
+    "series_total": 17250
   },
   "discovery_complete": true,
-  "snapshots_written": 403
+  "snapshots_written": 1862
 }
