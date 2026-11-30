@@ -1,14 +1,11 @@
 {
-  "as_of": "2026-11-29T21:49:54.665713+00:00",
-  "events": 648,
-  "events_skipped_unmapped": 361,
-  "fixtures_mapped": 287,
+  "as_of": "2026-11-30T03:31:07.446559+00:00",
+  "events": 623,
+  "events_skipped_unmapped": 355,
+  "fixtures_mapped": 268,
   "health": {
-    "reasons": [
-      "weather_failures:3",
-      "weather_stopped:consecutive_failures:skipped=39"
-    ],
-    "state": "DEGRADED"
+    "reasons": [],
+    "state": "HEALTHY"
   },
   "leagues": [
     "afc.champions",
@@ -81,30 +78,15 @@
     "usa.usl.1"
   ],
   "lineups": {
-    "captured": 84,
-    "events": 150,
+    "captured": 19,
+    "events": 120,
     "failures": [],
-    "published_post": 109,
-    "published_pre_kickoff": 1,
-    "unchanged": 66,
-    "unpublished": 40
+    "published_post": 98,
+    "published_pre_kickoff": 0,
+    "unchanged": 101,
+    "unpublished": 22
   },
   "map_proposals": {
-    "bel.1": {
-      "ambiguous": {},
-      "proposed": {},
-      "unresolved": {
-        "936": "Sint-Truidense"
-      }
-    },
-    "den.1": {
-      "ambiguous": {},
-      "proposed": {},
-      "unresolved": {
-        "7853": "AGF",
-        "909": "F.C. K\u00f8benhavn"
-      }
-    },
     "eng.3": {
       "ambiguous": {},
       "proposed": {
@@ -118,6 +100,7 @@
         "304": "Mansfield Town",
         "309": "Leyton Orient",
         "338": "Reading",
+        "340": "Notts County",
         "344": "Wycombe Wanderers",
         "346": "Blackpool",
         "350": "Wigan Athletic",
@@ -171,6 +154,7 @@
         "133370": "Wimborne Town",
         "13884": "AFC Fylde",
         "2567": "Burton Albion",
+        "2588": "Guiseley",
         "280": "Barnet",
         "285": "Stevenage",
         "293": "Dover Athletic",
@@ -187,6 +171,7 @@
         "332": "Oldham Athletic",
         "338": "Reading",
         "339": "Colchester United",
+        "340": "Notts County",
         "343": "Chesterfield",
         "344": "Wycombe Wanderers",
         "346": "Blackpool",
@@ -281,7 +266,8 @@
       "proposed": {
         "165": "fra.nantes",
         "178": "fra.st_etienne",
-        "274": "fra.montpellier"
+        "274": "fra.montpellier",
+        "3243": "fra.reims"
       },
       "unresolved": {
         "10678": "Pau",
@@ -432,57 +418,10 @@
         "4050": "ita.cremonese"
       },
       "unresolved": {}
-    },
-    "nor.1": {
-      "ambiguous": {},
-      "proposed": {},
-      "unresolved": {
-        "620": "SK Brann",
-        "987": "Lillestrom"
-      }
-    },
-    "swe.1": {
-      "ambiguous": {},
-      "proposed": {},
-      "unresolved": {
-        "20301": "Mj\u00e4llby AIF"
-      }
-    },
-    "uefa.europa": {
-      "ambiguous": {},
-      "proposed": {},
-      "unresolved": {
-        "1010": "OFI Crete",
-        "13083": "Hapoel Be'er",
-        "20024": "Ararat-Armenia",
-        "21615": "Torreense",
-        "490": "Levski Sofia",
-        "987": "Lillestrom"
-      }
-    },
-    "uefa.europa.conf": {
-      "ambiguous": {},
-      "proposed": {},
-      "unresolved": {
-        "19246": "Riga FC",
-        "20025": "Iberia 1999",
-        "20028": "Kauno Zalgiris",
-        "20301": "Mj\u00e4llby AIF",
-        "20703": "Inter D'Escaldes",
-        "21943": "Egnatia",
-        "3024": "FC Thun",
-        "489": "Hajduk Split",
-        "620": "SK Brann",
-        "7853": "AGF",
-        "8089": "Universitatea Craiova",
-        "8169": "KuPS Kuopio",
-        "909": "F.C. K\u00f8benhavn",
-        "936": "Sint-Truidense"
-      }
     }
   },
   "map_version": "4",
-  "results_appended": 29,
+  "results_appended": 9,
   "scoreboard_failures": [],
   "scoreboard_failures_n": 0,
   "scoreboard_queries": 748,
@@ -509,7 +448,6 @@
   ],
   "unmapped_team_ids": {
     "100": "Numancia",
-    "1010": "OFI Crete",
     "10235": "Villefranche",
     "10629": "Cultural Leonesa",
     "10675": "Versailles 78",
@@ -527,7 +465,6 @@
     "129": "Hertha Berlin",
     "12957": "Sabl\u00e9 FC",
     "130": "Kaiserslautern",
-    "13083": "Hapoel Be'er",
     "131470": "Reus FC Reddis",
     "132144": "Salisbury FC",
     "132948": "Plymouth Parkway",
@@ -583,27 +520,19 @@
     "18400": "FC Fleury 91",
     "18901": "Biesheim",
     "18906": "Le Puy",
-    "19246": "Riga FC",
     "19386": "Saint-Pryv\u00e9 Saint Hilaire",
     "19388": "FC Limonest",
     "19390": "Stade Pontivy",
-    "20024": "Ararat-Armenia",
-    "20025": "Iberia 1999",
-    "20028": "Kauno Zalgiris",
     "20179": "FC Andorra",
     "20275": "ESA Linas-Montlhery",
-    "20301": "Mj\u00e4llby AIF",
-    "20703": "Inter D'Escaldes",
     "20821": "Coria",
     "20876": "Loon Plage FC",
     "21290": "CE Europa",
     "21303": "ES Thaon",
     "21306": "AS Cannes",
-    "21615": "Torreense",
     "21717": "Atl\u00e9tico Paso",
     "21769": "La Tamponnaise",
     "21772": "Lannion",
-    "21943": "Egnatia",
     "22080": "Arosa",
     "22138": "US Feurs",
     "22139": "Racing Club de France",
@@ -611,6 +540,7 @@
     "22439": "Real \u00c1vila",
     "245": "Tenerife",
     "2567": "Burton Albion",
+    "2588": "Guiseley",
     "272": "Sochaux",
     "2737": "Albacete",
     "274": "Montpellier",
@@ -620,7 +550,6 @@
     "293": "Dover Athletic",
     "301": "Luton Town",
     "302": "Shrewsbury Town",
-    "3024": "FC Thun",
     "303": "Rochdale",
     "304": "Mansfield Town",
     "307": "Plymouth Argyle",
@@ -639,6 +568,7 @@
     "3335": "SC Amiens",
     "338": "Reading",
     "339": "Colchester United",
+    "340": "Notts County",
     "343": "Chesterfield",
     "344": "Wycombe Wanderers",
     "346": "Blackpool",
@@ -661,8 +591,6 @@
     "4438": "Castell\u00f3n",
     "4515": "Mirand\u00e9s",
     "4744": "Calais",
-    "489": "Hajduk Split",
-    "490": "Levski Sofia",
     "5401": "Real Jaen CF",
     "5404": "Ceuta",
     "5413": "Huesca",
@@ -670,7 +598,6 @@
     "5424": "Sant Andreu",
     "5463": "Ponferradina",
     "5464": "Portugalete",
-    "620": "SK Brann",
     "635": "Newport County",
     "642": "Barrow",
     "6732": "Valenciennes",
@@ -686,10 +613,7 @@
     "7729": "Chateaubriant",
     "7730": "Nimes",
     "7733": "Bayonne",
-    "7853": "AGF",
     "7884": "Holstein Kiel",
-    "8089": "Universitatea Craiova",
-    "8169": "KuPS Kuopio",
     "84": "Mallorca",
     "9009": "Rouen",
     "9010": "Epinal",
@@ -698,27 +622,20 @@
     "9021": "Frejus",
     "9024": "Le Poire SV",
     "9028": "Rayo Majadahonda",
-    "909": "F.C. K\u00f8benhavn",
     "91": "Real Zaragoza",
-    "936": "Sint-Truidense",
     "9449": "Antequera CF",
     "95": "Real Valladolid",
     "98": "Las Palmas",
-    "9812": "Girona",
-    "987": "Lillestrom"
+    "9812": "Girona"
   },
   "weather": {
-    "captured": 16,
-    "events": 58,
-    "failures": [
-      "401850704: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Concepci\u00f3n&count=5&language=en&",
-      "401850702: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Santiago&count=5&language=en&fo",
-      "401850700: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Santiago&count=5&language=en&fo"
-    ],
+    "captured": 55,
+    "events": 55,
+    "failures": [],
     "forecast_miss": 0,
     "geocode_miss": 0,
     "no_venue": 0,
-    "skipped": 39,
-    "stopped": "consecutive_failures"
+    "skipped": 0,
+    "stopped": null
   }
 }
