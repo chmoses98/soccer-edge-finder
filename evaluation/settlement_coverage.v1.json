@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-11-30T00:25:08.704766Z",
+  "as_of": "2026-11-30T03:31:16.686001Z",
   "by_competition": {
     "arg.primera": {
       "PENDING_EVIDENCE": 0,
-      "PENDING_KICKOFF": 14,
+      "PENDING_KICKOFF": 0,
       "PENDING_MAPPING": 14,
-      "PENDING_RESULT": 0,
+      "PENDING_RESULT": 14,
       "SETTLED": 350,
       "UNSETTLEABLE": 0,
       "UNSUPPORTED_SETTLEMENT": 0
     },
     "bra.serie_a": {
       "PENDING_EVIDENCE": 162,
-      "PENDING_KICKOFF": 200,
+      "PENDING_KICKOFF": 0,
       "PENDING_MAPPING": 0,
-      "PENDING_RESULT": 0,
+      "PENDING_RESULT": 200,
       "SETTLED": 4142,
       "UNSETTLEABLE": 0,
       "UNSUPPORTED_SETTLEMENT": 0
@@ -113,9 +113,9 @@
   "by_family": {
     "btts": {
       "PENDING_EVIDENCE": 0,
-      "PENDING_KICKOFF": 18,
+      "PENDING_KICKOFF": 7,
       "PENDING_MAPPING": 25,
-      "PENDING_RESULT": 0,
+      "PENDING_RESULT": 11,
       "SETTLED": 1166,
       "UNSETTLEABLE": 0,
       "UNSUPPORTED_SETTLEMENT": 0
@@ -131,9 +131,9 @@
     },
     "first_half_btts": {
       "PENDING_EVIDENCE": 106,
-      "PENDING_KICKOFF": 10,
+      "PENDING_KICKOFF": 6,
       "PENDING_MAPPING": 53,
-      "PENDING_RESULT": 0,
+      "PENDING_RESULT": 4,
       "SETTLED": 766,
       "UNSETTLEABLE": 0,
       "UNSUPPORTED_SETTLEMENT": 0
@@ -149,27 +149,27 @@
     },
     "first_half_handicap": {
       "PENDING_EVIDENCE": 212,
-      "PENDING_KICKOFF": 20,
+      "PENDING_KICKOFF": 12,
       "PENDING_MAPPING": 98,
-      "PENDING_RESULT": 0,
+      "PENDING_RESULT": 8,
       "SETTLED": 1532,
       "UNSETTLEABLE": 0,
       "UNSUPPORTED_SETTLEMENT": 0
     },
     "first_half_result": {
       "PENDING_EVIDENCE": 321,
-      "PENDING_KICKOFF": 30,
+      "PENDING_KICKOFF": 18,
       "PENDING_MAPPING": 159,
-      "PENDING_RESULT": 0,
+      "PENDING_RESULT": 12,
       "SETTLED": 2295,
       "UNSETTLEABLE": 0,
       "UNSUPPORTED_SETTLEMENT": 0
     },
     "first_half_total": {
       "PENDING_EVIDENCE": 318,
-      "PENDING_KICKOFF": 30,
+      "PENDING_KICKOFF": 18,
       "PENDING_MAPPING": 159,
-      "PENDING_RESULT": 0,
+      "PENDING_RESULT": 12,
       "SETTLED": 2298,
       "UNSETTLEABLE": 0,
       "UNSUPPORTED_SETTLEMENT": 0
@@ -185,18 +185,18 @@
     },
     "handicap": {
       "PENDING_EVIDENCE": 0,
-      "PENDING_KICKOFF": 72,
+      "PENDING_KICKOFF": 28,
       "PENDING_MAPPING": 100,
-      "PENDING_RESULT": 0,
+      "PENDING_RESULT": 44,
       "SETTLED": 4672,
       "UNSETTLEABLE": 0,
       "UNSUPPORTED_SETTLEMENT": 0
     },
     "match_result_3way": {
       "PENDING_EVIDENCE": 0,
-      "PENDING_KICKOFF": 54,
+      "PENDING_KICKOFF": 21,
       "PENDING_MAPPING": 75,
-      "PENDING_RESULT": 51,
+      "PENDING_RESULT": 84,
       "SETTLED": 7359,
       "UNSETTLEABLE": 0,
       "UNSUPPORTED_SETTLEMENT": 0
@@ -221,18 +221,18 @@
     },
     "team_total": {
       "PENDING_EVIDENCE": 0,
-      "PENDING_KICKOFF": 60,
+      "PENDING_KICKOFF": 36,
       "PENDING_MAPPING": 124,
-      "PENDING_RESULT": 0,
+      "PENDING_RESULT": 24,
       "SETTLED": 4475,
       "UNSETTLEABLE": 0,
       "UNSUPPORTED_SETTLEMENT": 0
     },
     "total_goals": {
       "PENDING_EVIDENCE": 0,
-      "PENDING_KICKOFF": 108,
+      "PENDING_KICKOFF": 42,
       "PENDING_MAPPING": 150,
-      "PENDING_RESULT": 0,
+      "PENDING_RESULT": 66,
       "SETTLED": 7003,
       "UNSETTLEABLE": 0,
       "UNSUPPORTED_SETTLEMENT": 0
@@ -240,25 +240,25 @@
   },
   "close_completeness": {
     "kalshi": {
-      "KALSHI_CLOSE": 2944,
+      "KALSHI_CLOSE": 3000,
       "NEAR_CLOSE": 0,
-      "NONE": 1126,
-      "STALE": 358,
+      "NONE": 1142,
+      "STALE": 327,
       "TRUE_CLOSE": 0
     },
-    "kalshi_close_share": 0.6648599819331527,
-    "missing_kalshi_close_rate": 0.33514001806684734,
-    "missing_reference_close_rate": 0.9808039747064138,
-    "records": 4428,
+    "kalshi_close_share": 0.6712911165808906,
+    "missing_kalshi_close_rate": 0.3287088834191094,
+    "missing_reference_close_rate": 0.9812038487357351,
+    "records": 4469,
     "reference": {
       "KALSHI_CLOSE": 0,
-      "NEAR_CLOSE": 21,
-      "NONE": 4258,
-      "STALE": 85,
-      "TRUE_CLOSE": 64
+      "NEAR_CLOSE": 0,
+      "NONE": 4331,
+      "STALE": 54,
+      "TRUE_CLOSE": 84
     },
-    "reference_close_share": 0.01919602529358627,
-    "true_close_share": 0.014453477868112014
+    "reference_close_share": 0.018796151264264937,
+    "true_close_share": 0.018796151264264937
   },
   "grace_hours": 3.0,
   "pending_evidence": 1712,
@@ -564,20 +564,20 @@
       "state": "PENDING_EVIDENCE"
     }
   ],
-  "pending_kickoff": 710,
+  "pending_kickoff": 496,
   "pending_mapping": 2492,
-  "pending_result": 51,
+  "pending_result": 265,
   "predictions_total": 60189,
   "reasons": {
     "PENDING_EVIDENCE: period data missing (half-time split, extra time, penalties or first scorer)": 1712,
-    "PENDING_KICKOFF: kickoff + grace in the future": 710,
+    "PENDING_KICKOFF: kickoff + grace in the future": 496,
     "PENDING_MAPPING: 2 candidate results from espn_site_api": 2492,
-    "PENDING_RESULT: no result reported yet": 51
+    "PENDING_RESULT: no result reported yet": 265
   },
   "schema": "settlement_coverage_v1",
-  "settleable_now": 59479,
+  "settleable_now": 59693,
   "settled": 55224,
-  "settled_share_of_due": 0.9284621463037375,
+  "settled_share_of_due": 0.9251336002546362,
   "unaccounted_settlement_records": 0,
   "unsettleable": 0,
   "unsupported_settlement": 0
