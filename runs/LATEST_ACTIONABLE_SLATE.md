@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261130T080539Z-d9755b` · generated 2026-11-30T08:05:39.782082Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261130T082039Z-6b3748` · generated 2026-11-30T08:20:39.756335Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-30T08:02:23.902252Z (CURRENT at publish; CURRENT until 2026-11-30T08:22:23.902252Z, STALE after 2026-11-30T08:32:23.902252Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-30T08:17:23.940106Z (CURRENT at publish; CURRENT until 2026-11-30T08:37:23.940106Z, STALE after 2026-11-30T08:47:23.940106Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated - · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.03s
 
