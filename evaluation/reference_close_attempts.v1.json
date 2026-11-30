@@ -1,10 +1,10 @@
 {
  "counts": {
   "DISPATCHER_CLOSE_NO_ATTEMPT": 736,
-  "PINNACLE_VALID_CLOSE": 163,
-  "MISSED_DISPATCHER_CLOSE": 132,
-  "NO_SPORT_KEY": 39,
+  "MISSED_DISPATCHER_CLOSE": 142,
   "CLOSE_BLOCKED_BUDGET": 41,
+  "PINNACLE_VALID_CLOSE": 165,
+  "NO_SPORT_KEY": 39,
   "PINNACLE_QUOTED_NOTHING": 3
  },
  "fixtures": {
@@ -97,6 +97,11 @@
    "state": "PINNACLE_VALID_CLOSE",
    "close_horizon_delivered": true,
    "batch_id": "kd-20261107T201504Z"
+  },
+  "fx:arg.primera:2026:arg.boca_juniors:arg.gimnasia_la_plata": {
+   "state": "PINNACLE_VALID_CLOSE",
+   "close_horizon_delivered": true,
+   "batch_id": "kd-20261129T231500Z"
   },
   "fx:arg.primera:2026:arg.boca_juniors:arg.independiente_rivadavia": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
@@ -348,6 +353,11 @@
    "close_horizon_delivered": true,
    "batch_id": null
   },
+  "fx:arg.primera:2026:arg.rosario_central:arg.barracas_central": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
+   "batch_id": null
+  },
   "fx:arg.primera:2026:arg.rosario_central:arg.estudiantes_rio_cuarto": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
@@ -508,6 +518,11 @@
    "close_horizon_delivered": true,
    "batch_id": null
   },
+  "fx:bra.serie_a:2026:bra.atletico_mineiro:bra.vasco": {
+   "state": "PINNACLE_VALID_CLOSE",
+   "close_horizon_delivered": true,
+   "batch_id": "kd-20261129T221318Z"
+  },
   "fx:bra.serie_a:2026:bra.bahia:bra.coritiba": {
    "state": "MISSED_DISPATCHER_CLOSE",
    "close_horizon_delivered": false,
@@ -613,6 +628,11 @@
    "close_horizon_delivered": true,
    "batch_id": "kd-20261119T001500Z"
   },
+  "fx:bra.serie_a:2026:bra.corinthians:bra.gremio": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
+   "batch_id": null
+  },
   "fx:bra.serie_a:2026:bra.corinthians:bra.mirassol": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
@@ -626,6 +646,11 @@
   "fx:bra.serie_a:2026:bra.coritiba:bra.botafogo": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:bra.serie_a:2026:bra.coritiba:bra.flamengo": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
    "batch_id": null
   },
   "fx:bra.serie_a:2026:bra.coritiba:bra.gremio": {
@@ -733,6 +758,11 @@
    "close_horizon_delivered": true,
    "batch_id": null
   },
+  "fx:bra.serie_a:2026:bra.internacional:bra.bragantino": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
+   "batch_id": null
+  },
   "fx:bra.serie_a:2026:bra.internacional:bra.corinthians": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
@@ -747,6 +777,11 @@
    "state": "PINNACLE_VALID_CLOSE",
    "close_horizon_delivered": true,
    "batch_id": "kd-20261123T221502Z"
+  },
+  "fx:bra.serie_a:2026:bra.mirassol:bra.athletico_paranaense": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
+   "batch_id": null
   },
   "fx:bra.serie_a:2026:bra.mirassol:bra.atletico_mineiro": {
    "state": "PINNACLE_VALID_CLOSE",
@@ -892,6 +927,11 @@
    "state": "PINNACLE_VALID_CLOSE",
    "close_horizon_delivered": true,
    "batch_id": "kd-20261106T224704Z"
+  },
+  "fx:bra.serie_a:2026:bra.vitoria:bra.santos": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
+   "batch_id": null
   },
   "fx:concacaf.nations_league:2026-27:nat.aia:nat.aru": {
    "state": "MISSED_DISPATCHER_CLOSE",
@@ -2263,6 +2303,11 @@
    "close_horizon_delivered": true,
    "batch_id": null
   },
+  "fx:esp.la_liga:2026-27:esp.real_sociedad:esp.sevilla": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
+   "batch_id": null
+  },
   "fx:esp.la_liga:2026-27:esp.sevilla:esp.alaves": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
@@ -2726,6 +2771,16 @@
   "fx:fra.ligue_1:2026-27:fra.lyon:fra.angers": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:fra.ligue_1:2026-27:fra.lyon:fra.monaco": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
+   "batch_id": null
+  },
+  "fx:fra.ligue_1:2026-27:fra.lyon:fra.monaco:matchday_12": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
    "batch_id": null
   },
   "fx:fra.ligue_1:2026-27:fra.lyon:fra.nice": {
@@ -3677,6 +3732,11 @@
    "state": "CLOSE_BLOCKED_BUDGET",
    "close_horizon_delivered": true,
    "batch_id": "kd-20261121T134504Z"
+  },
+  "fx:ita.serie_a:2026-27:ita.como:ita.juventus": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
+   "batch_id": null
   },
   "fx:ita.serie_a:2026-27:ita.como:ita.roma": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",

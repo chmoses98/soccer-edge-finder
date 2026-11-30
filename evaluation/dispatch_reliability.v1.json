@@ -1,12 +1,12 @@
 {
  "schema": "dispatch_reliability_v1",
- "generated_at": "2026-11-29T22:06:37Z",
+ "generated_at": "2026-11-30T00:30:30Z",
  "cadence": {
   "external_heartbeat_minutes": null,
   "github_backup_minutes": 60
  },
  "last_wake": {
-  "started_at": "2026-11-29T21:56:07Z",
+  "started_at": "2026-11-30T00:23:24Z",
   "trigger_source": "workflow-run",
   "status": "OK",
   "no_action_reason": null
@@ -31,19 +31,19 @@
   "capture_runs_failed": 1,
   "paid_calls": 0,
   "credits_spent": 0,
-  "fixtures_with_horizons": 31,
-  "horizons_eligible": 124,
-  "horizons_delivered": 100,
-  "horizons_missed": 24,
+  "fixtures_with_horizons": 35,
+  "horizons_eligible": 162,
+  "horizons_delivered": 96,
+  "horizons_missed": 66,
   "horizon_states": {
-   "DELIVERED": 100,
-   "MISSED_BEFORE_WAKE": 12,
-   "MISSED_EXECUTION_FAILURE": 12
+   "DELIVERED": 96,
+   "MISSED_BEFORE_WAKE": 49,
+   "MISSED_EXECUTION_FAILURE": 17
   },
-  "capture_success_rate": 0.8064516129032258,
-  "close_fixtures_eligible": 22,
+  "capture_success_rate": 0.5925925925925926,
+  "close_fixtures_eligible": 32,
   "close_fixtures_delivered": 15,
-  "close_success_rate": 0.6818181818181818
+  "close_success_rate": 0.46875
  },
  "last_7d": {
   "span_hours": 168.0,
@@ -65,19 +65,19 @@
   "capture_runs_failed": 2,
   "paid_calls": 23,
   "credits_spent": 69,
-  "fixtures_with_horizons": 103,
-  "horizons_eligible": 483,
-  "horizons_delivered": 416,
-  "horizons_missed": 67,
+  "fixtures_with_horizons": 106,
+  "horizons_eligible": 518,
+  "horizons_delivered": 409,
+  "horizons_missed": 109,
   "horizon_states": {
-   "DELIVERED": 416,
-   "MISSED_BEFORE_WAKE": 45,
-   "MISSED_EXECUTION_FAILURE": 22
+   "DELIVERED": 409,
+   "MISSED_BEFORE_WAKE": 82,
+   "MISSED_EXECUTION_FAILURE": 27
   },
-  "capture_success_rate": 0.8612836438923396,
-  "close_fixtures_eligible": 94,
-  "close_fixtures_delivered": 79,
-  "close_success_rate": 0.8404255319148937
+  "capture_success_rate": 0.7895752895752896,
+  "close_fixtures_eligible": 103,
+  "close_fixtures_delivered": 78,
+  "close_success_rate": 0.7572815533980582
  },
  "definition": "capture_success_rate = delivered / eligible horizons whose window closed in the span (NOT_APPLICABLE excluded); close_success_rate = fixtures with a T-15 or T-5 delivery / fixtures whose close windows closed in the span"
 }
