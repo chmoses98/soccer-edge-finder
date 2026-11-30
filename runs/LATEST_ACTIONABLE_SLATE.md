@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261129T234247Z-147758` · generated 2026-11-29T23:42:47.473796Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261129T235747Z-ae7814` · generated 2026-11-29T23:57:47.373107Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-11-29T23:39:24.274562Z (CURRENT at publish; CURRENT until 2026-11-29T23:59:24.274562Z, STALE after 2026-11-30T00:09:24.274562Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-11-29T23:54:24.260513Z (CURRENT at publish; CURRENT until 2026-11-30T00:14:24.260513Z, STALE after 2026-11-30T00:24:24.260513Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-11-29T16:30:13.566799Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.15s
 
@@ -15,7 +15,7 @@ model board generated 2026-11-29T16:30:13.566799Z · simulations this update: 0 
 | 2026-11-30T01:07:00Z | Guadalajara vs Pachuca (mex.liga_mx) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 81 | 1 |
 | 2026-11-30T03:00:00Z | Cruz Azul vs León (mex.liga_mx) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 81 | 1 |
 
-## Candidates on CURRENT prices (19; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (21; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -23,28 +23,30 @@ model board generated 2026-11-29T16:30:13.566799Z · simulations this update: 0 
 | Cruz Azul vs León | Result: home | yes | 0.5300 | 0.696 [0.552, 0.831] | +0.148 | +0.060 | 0.59 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Result: away | no | 0.7700 | 0.869 [0.781, 0.942] | +0.087 | +0.037 | 0.8 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | home wins by more than 2.5 | yes | 0.1400 | 0.285 [0.139, 0.456] | +0.137 | +0.032 | 0.17 | - |  | RESEARCH_CANDIDATE |
+| Cruz Azul vs León | home team total over 2.5 | yes | 0.2700 | 0.435 [0.258, 0.641] | +0.151 | +0.022 | 0.29 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | home team total over 1.5 | no | 0.4500 | 0.588 [0.415, 0.735] | +0.121 | +0.020 | 0.46 | - | * | RESEARCH_CANDIDATE |
-| Guadalajara vs Pachuca | Result: home | no | 0.4100 | 0.529 [0.380, 0.669] | +0.102 | +0.014 | 0.42 | - | * | RESEARCH_CANDIDATE |
+| Cruz Azul vs León | home team total over 1.5 | yes | 0.5400 | 0.682 [0.524, 0.842] | +0.124 | +0.019 | 0.55 | - |  | RESEARCH_CANDIDATE |
+| Cruz Azul vs León | Second-half result: home | yes | 0.4500 | 0.574 [0.438, 0.713] | +0.107 | +0.013 | 0.46 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | First team to score: away | no | 0.6500 | 0.737 [0.628, 0.832] | +0.071 | +0.012 | 0.66 | - | * | RESEARCH_CANDIDATE |
-| Cruz Azul vs León | home team total over 2.5 | yes | 0.2800 | 0.435 [0.258, 0.641] | +0.141 | +0.012 | 0.29 | - | * | RESEARCH_CANDIDATE |
-| Guadalajara vs Pachuca | First team to score: home | no | 0.3600 | 0.465 [0.338, 0.592] | +0.089 | +0.012 | 0.37 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | away wins by more than 1.5 | no | 0.9200 | 0.956 [0.915, 0.985] | +0.030 | +0.011 | 0.93 | - |  | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | home team total over 0.5 | no | 0.1600 | 0.255 [0.140, 0.368] | +0.086 | +0.010 | 0.16 | - |  | RESEARCH_CANDIDATE |
+| Cruz Azul vs León | Result: draw | no | 0.7600 | 0.827 [0.764, 0.893] | +0.054 | +0.009 | 0.76 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | Exact score 3-0 (home-away) | yes | 0.0500 | 0.080 [0.052, 0.108] | +0.027 | +0.009 | 0.05 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | home team total over 2.5 | no | 0.7300 | 0.819 [0.685, 0.920] | +0.075 | +0.008 | 0.73 | - |  | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | home wins by more than 2.5 | no | 0.8500 | 0.901 [0.816, 0.963] | +0.043 | +0.005 | 0.85 | - | * | RESEARCH_CANDIDATE |
+| Guadalajara vs Pachuca | Result: home | no | 0.4200 | 0.529 [0.380, 0.669] | +0.092 | +0.004 | 0.42 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | First team to score: home | yes | 0.6000 | 0.694 [0.578, 0.802] | +0.077 | +0.003 | 0.6 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | First-half result: home | yes | 0.4100 | 0.518 [0.388, 0.652] | +0.091 | +0.003 | 0.41 | - | * | RESEARCH_CANDIDATE |
-| Cruz Azul vs León | Second-half result: home | yes | 0.4600 | 0.574 [0.438, 0.713] | +0.097 | +0.003 | 0.46 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Pachuca | First-half result: home | no | 0.5700 | 0.660 [0.538, 0.772] | +0.073 | +0.002 | 0.57 | - | * | RESEARCH_CANDIDATE |
+| Guadalajara vs Pachuca | First team to score: home | no | 0.3700 | 0.465 [0.338, 0.592] | +0.079 | +0.002 | 0.37 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs León | First half: home wins by more than 1.5 | yes | 0.1400 | 0.225 [0.118, 0.343] | +0.077 | +0.002 | 0.14 | - | * | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_NO_EDGE: 259
+action_NO_EDGE: 257
 action_NO_QUOTE: 46
-action_RESEARCH_CANDIDATE: 19
+action_RESEARCH_CANDIDATE: 21
 contract_sides: 324
 fixtures: 2
 fixtures_model_invalidated: 0
