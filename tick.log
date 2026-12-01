@@ -263,3 +263,112 @@ These pass the robust-edge bar but their model family is RESEARCH_ONLY or SHADOW
   "path": "work/snapshots/2026-12-01/cap-20261201T173956Z.jsonl"
 }
 [slate] {"slate_id": "slate-20261201T173957Z-dcc1a2", "mode": "reprice_only", "fixtures": 24, "contract_sides": 908, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.627, "price_changes_vs_previous": 153}
+[dispatch] holding 7.3 min (next window opens in 6.5 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261201T175412Z",
+  "complete": true,
+  "discovered": 4560,
+  "written": 824,
+  "path": "work/snapshots/2026-12-01/cap-20261201T175412Z.jsonl"
+}
+{
+  "reference_probabilities": 50,
+  "observed_at": "2026-12-01 13:24:26.323963+00:00",
+  "groups": 90,
+  "unmapped_fixture_groups": 40,
+  "incomplete_groups": 0,
+  "snapshots": 180,
+  "provider_notes": [
+    "43 rows, 25 skipped (unmapped division/team)",
+    "skipped_by_division={'E2': 12, 'E3': 11, 'SC1': 2}",
+    "unknown_teams={}",
+    "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"
+  ],
+  "written": 0
+}
+[odds_api] {"captured_at": "2026-12-01T17:54:15.118083Z", "batch_id": "kd-20261201T175044Z", "credits_charged": 0, "paid_calls": 0, "snapshots": 0, "no_sport_key": [], "eligible_fixtures": 0, "status": "NOTHING_ELIGIBLE"}
+{
+ "as_of": "2026-12-01T17:54:15.135847+00:00",
+ "leagues": [
+  "eng.1"
+ ],
+ "events": 1,
+ "fixtures_mapped": 1,
+ "events_skipped_unmapped": 0,
+ "unmapped_leagues": [],
+ "scoreboard_queries": 1,
+ "scoreboard_failures_n": 0,
+ "scoreboard_failures": [],
+ "lineups": {
+  "events": 1,
+  "captured": 1,
+  "unchanged": 0,
+  "published_pre_kickoff": 0,
+  "published_post": 0,
+  "unpublished": 1,
+  "failures": []
+ },
+ "results_appended": 0,
+ "weather": {
+  "events": 1,
+  "captured": 1,
+  "no_venue": 0,
+  "geocode_miss": 0,
+  "forecast_miss": 0,
+  "failures": [],
+  "skipped": 0,
+  "stopped": null
+ },
+ "map_version": "4",
+ "health": {
+  "state": "HEALTHY",
+  "reasons": []
+ }
+}
+unmapped teams: 0 | proposals: {}
+[slate] {"slate_id": "slate-20261201T175416Z-ee463a", "mode": "reprice_only", "fixtures": 24, "contract_sides": 908, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.373, "price_changes_vs_previous": 66}
+[dispatch] holding 8.0 min (next window opens in 56.3 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261201T180910Z",
+  "complete": true,
+  "discovered": 4557,
+  "written": 1047,
+  "path": "work/snapshots/2026-12-01/cap-20261201T180910Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261201T180910Z-58b658", "mode": "reprice_only", "fixtures": 24, "contract_sides": 908, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.824, "price_changes_vs_previous": 73}
+[dispatch] holding 7.9 min (next window opens in 41.2 min)
+[dispatch] holding 0.5 min (next window opens in 33.2 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261201T182441Z",
+  "complete": true,
+  "discovered": 4557,
+  "written": 1262,
+  "path": "work/snapshots/2026-12-01/cap-20261201T182441Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261201T182442Z-114904", "mode": "reprice_only", "fixtures": 24, "contract_sides": 908, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.47, "price_changes_vs_previous": 113}
+[dispatch] holding 7.6 min (next window opens in 25.3 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261201T183941Z",
+  "complete": true,
+  "discovered": 4554,
+  "written": 932,
+  "path": "work/snapshots/2026-12-01/cap-20261201T183941Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261201T183942Z-2694f1", "mode": "reprice_only", "fixtures": 24, "contract_sides": 908, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.568, "price_changes_vs_previous": 38}
+[dispatch] holding 5.7 min (next window opens in 10.0 min)
+{
+ "batches": 1,
+ "horizons_delivered": 1,
+ "missed_states": {},
+ "paid_calls": 0,
+ "credits_spent": 0,
+ "end_reason": "link_time_limit",
+ "chain_continue": true,
+ "delivered_total": 4992,
+ "missed_total": 711,
+ "delivery_rate_total": 0.8753287743293003
+}
