@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261201T150946Z-117e62` · generated 2026-12-01T15:09:46.090996Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261201T152450Z-269514` · generated 2026-12-01T15:24:50.366966Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-01T15:06:20.785889Z (CURRENT at publish; CURRENT until 2026-12-01T15:26:20.785889Z, STALE after 2026-12-01T15:36:20.785889Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-01T15:21:22.995694Z (CURRENT at publish; CURRENT until 2026-12-01T15:41:22.995694Z, STALE after 2026-12-01T15:51:22.995694Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-01T13:24:27.562676Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.37s
+model board generated 2026-12-01T13:24:27.562676Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.49s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -68,19 +68,19 @@ model board generated 2026-12-01T13:24:27.562676Z · simulations this update: 0 
 | St. Louis City SC vs Los Angeles FC | home wins by more than 1.5 | yes | 0.1700 | 0.306 [0.181, 0.442] | +0.126 | +0.035 | 0.2 | - | * | RESEARCH_CANDIDATE |
 | New England Revolution vs Philadelphia Union | away team total over 0.5 | no | 0.2300 | 0.348 [0.238, 0.453] | +0.105 | +0.034 | 0.26 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Philadelphia Union | Result: away | no | 0.6000 | 0.719 [0.606, 0.824] | +0.102 | +0.033 | 0.63 | - | * | RESEARCH_CANDIDATE |
-| San Jose Earthquakes vs Houston Dynamo | btts | no | 0.4200 | 0.538 [0.431, 0.647] | +0.101 | +0.032 | 0.45 | - | * | RESEARCH_CANDIDATE |
 | Brentford vs Arsenal | Result: away | no | 0.5100 | 0.660 [0.496, 0.810] | +0.133 | +0.031 | 0.54 | - | * | RESEARCH_CANDIDATE |
 | New England Revolution vs Philadelphia Union | away wins by more than 1.5 | no | 0.8100 | 0.889 [0.820, 0.946] | +0.068 | +0.031 | 0.84 | - | * | RESEARCH_CANDIDATE |
 | Cruzeiro vs Internacional | btts | no | 0.3800 | 0.503 [0.389, 0.613] | +0.106 | +0.031 | 0.41 | - | * | RESEARCH_CANDIDATE |
 | New England Revolution vs Philadelphia Union | away team total over 2.5 | no | 0.8200 | 0.898 [0.825, 0.954] | +0.068 | +0.030 | 0.85 | - |  | RESEARCH_CANDIDATE |
+| Bahia vs Atlético Mineiro | Total goals over 3.5 | no | 0.6800 | 0.793 [0.662, 0.898] | +0.098 | +0.029 | 0.7 | - | * | RESEARCH_CANDIDATE |
 | St. Louis City SC vs Los Angeles FC | away wins by more than 1.5 | no | 0.8300 | 0.902 [0.835, 0.958] | +0.062 | +0.028 | 0.85 | - |  | RESEARCH_CANDIDATE |
-| Bahia vs Atlético Mineiro | Total goals over 2.5 | no | 0.4600 | 0.599 [0.439, 0.743] | +0.122 | +0.027 | 0.48 | - | * | RESEARCH_CANDIDATE |
+| Bahia vs Atlético Mineiro | Total goals over 2.5 | no | 0.4600 | 0.599 [0.439, 0.743] | +0.122 | +0.027 | 0.48 | - |  | RESEARCH_CANDIDATE |
 | Red Bull Bragantino vs Fluminense | Total goals over 2.5 | no | 0.4500 | 0.592 [0.435, 0.738] | +0.124 | +0.027 | 0.47 | - | * | RESEARCH_CANDIDATE |
 | New England Revolution vs Philadelphia Union | btts | no | 0.3900 | 0.505 [0.394, 0.621] | +0.098 | +0.026 | 0.41 | - | * | RESEARCH_CANDIDATE |
 | Grêmio vs Mirassol | btts | no | 0.4600 | 0.575 [0.452, 0.693] | +0.098 | +0.025 | 0.48 | - | * | RESEARCH_CANDIDATE |
 | St. Louis City SC vs Los Angeles FC | away team total over 1.5 | no | 0.5600 | 0.682 [0.547, 0.803] | +0.105 | +0.024 | 0.58 | - | * | RESEARCH_CANDIDATE |
+| San Jose Earthquakes vs Houston Dynamo | btts | no | 0.4300 | 0.538 [0.431, 0.647] | +0.091 | +0.022 | 0.45 | - | * | RESEARCH_CANDIDATE |
 | New England Revolution vs Philadelphia Union | Result: home | yes | 0.3400 | 0.464 [0.333, 0.598] | +0.108 | +0.020 | 0.35 | - |  | RESEARCH_CANDIDATE |
-| Red Bull Bragantino vs Fluminense | Result: home | no | 0.4600 | 0.590 [0.445, 0.730] | +0.112 | +0.020 | 0.47 | - | * | RESEARCH_CANDIDATE |
 
 ## Counts
 
