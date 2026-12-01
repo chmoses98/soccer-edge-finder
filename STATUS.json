@@ -1,11 +1,13 @@
 {
-  "as_of": "2026-12-01T19:54:03.181357+00:00",
+  "as_of": "2026-12-01T20:01:38.787557+00:00",
   "events": 1,
   "events_skipped_unmapped": 0,
   "fixtures_mapped": 1,
   "health": {
-    "reasons": [],
-    "state": "HEALTHY"
+    "reasons": [
+      "weather_failures:1"
+    ],
+    "state": "DEGRADED"
   },
   "leagues": [
     "eng.1"
@@ -28,9 +30,11 @@
   "unmapped_leagues": [],
   "unmapped_team_ids": {},
   "weather": {
-    "captured": 1,
+    "captured": 0,
     "events": 1,
-    "failures": [],
+    "failures": [
+      "401879221: fetch failed for https://api.open-meteo.com/v1/forecast?latitude=52.4066&longitude=-1.5122&hourly=te"
+    ],
     "forecast_miss": 0,
     "geocode_miss": 0,
     "no_venue": 0,
