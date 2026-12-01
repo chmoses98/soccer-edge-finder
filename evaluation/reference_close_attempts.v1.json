@@ -1,10 +1,10 @@
 {
  "counts": {
   "PINNACLE_VALID_CLOSE": 166,
-  "DISPATCHER_CLOSE_NO_ATTEMPT": 738,
-  "CLOSE_BLOCKED_BUDGET": 41,
+  "DISPATCHER_CLOSE_NO_ATTEMPT": 739,
   "MISSED_DISPATCHER_CLOSE": 143,
   "NO_SPORT_KEY": 39,
+  "CLOSE_BLOCKED_BUDGET": 41,
   "PINNACLE_QUOTED_NOTHING": 3
  },
  "fixtures": {
@@ -1424,6 +1424,11 @@
    "batch_id": null
   },
   "fx:eng.premier_league:2026-27:eng.coventry:eng.fulham:matchday_8": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:eng.premier_league:2026-27:eng.coventry:eng.ipswich": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
    "batch_id": null

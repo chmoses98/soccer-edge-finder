@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T16:56:32.841656Z",
+  "as_of": "2026-12-01T23:24:27.723806Z",
   "by_competition": {
     "afc.champions": {
       "fixtures": 38,
@@ -50,7 +50,7 @@
       "with_xi_ge_20min": 0
     },
     "col.1": {
-      "fixtures": 41,
+      "fixtures": 42,
       "median_lead_minutes": 15.644305966666668,
       "with_pre_kickoff_xi": 4,
       "with_xi_ge_20min": 2
@@ -80,10 +80,10 @@
       "with_xi_ge_20min": 0
     },
     "eng.1": {
-      "fixtures": 40,
-      "median_lead_minutes": 26.512325616666665,
-      "with_pre_kickoff_xi": 39,
-      "with_xi_ge_20min": 38
+      "fixtures": 41,
+      "median_lead_minutes": 26.513282741666664,
+      "with_pre_kickoff_xi": 40,
+      "with_xi_ge_20min": 39
     },
     "eng.2": {
       "fixtures": 71,
@@ -92,13 +92,13 @@
       "with_xi_ge_20min": 3
     },
     "eng.3": {
-      "fixtures": 53,
+      "fixtures": 65,
       "median_lead_minutes": 5.249301233333333,
       "with_pre_kickoff_xi": 2,
       "with_xi_ge_20min": 0
     },
     "eng.4": {
-      "fixtures": 50,
+      "fixtures": 61,
       "median_lead_minutes": 5.240998816666666,
       "with_pre_kickoff_xi": 1,
       "with_xi_ge_20min": 0
@@ -134,7 +134,7 @@
       "with_xi_ge_20min": 1
     },
     "esp.copa_del_rey": {
-      "fixtures": 16,
+      "fixtures": 26,
       "median_lead_minutes": null,
       "with_pre_kickoff_xi": 0,
       "with_xi_ge_20min": 0
@@ -181,6 +181,12 @@
       "with_pre_kickoff_xi": 1,
       "with_xi_ge_20min": 1
     },
+    "ger.dfb_pokal": {
+      "fixtures": 4,
+      "median_lead_minutes": null,
+      "with_pre_kickoff_xi": 0,
+      "with_xi_ge_20min": 0
+    },
     "ita.1": {
       "fixtures": 40,
       "median_lead_minutes": 26.03264515,
@@ -192,6 +198,12 @@
       "median_lead_minutes": 37.731459083333334,
       "with_pre_kickoff_xi": 5,
       "with_xi_ge_20min": 5
+    },
+    "ita.coppa_italia": {
+      "fixtures": 1,
+      "median_lead_minutes": null,
+      "with_pre_kickoff_xi": 0,
+      "with_xi_ge_20min": 0
     },
     "jpn.1": {
       "fixtures": 47,
@@ -6311,22 +6323,22 @@
       "xi_first_observed_at": "2026-11-07T17:34:18.860707+00:00"
     }
   ],
-  "fixtures_kickoff_passed": 1809,
+  "fixtures_kickoff_passed": 1849,
   "fixtures_tracked": 1850,
   "lead_time_minutes": {
     "max": 71.21162246666667,
-    "median": 26.513282741666664,
+    "median": 26.514239866666667,
     "min": 0.025024583333333333,
-    "n": 448,
-    "p10": 11.731293721666667,
-    "p90": 56.17324734500001
+    "n": 449,
+    "p10": 11.737619153333334,
+    "p90": 56.17306268
   },
   "post_kickoff_first_xi": 891,
   "schema": "lineup_lead_time_v1",
-  "share_pre_kickoff_xi": 0.2476506357103372,
-  "share_xi_ge_20min": 0.20619126589275844,
+  "share_pre_kickoff_xi": 0.24283396430502974,
+  "share_xi_ge_20min": 0.20227149810708492,
   "target": "audit \u00a7I1: >= 90% of priced fixtures with a confirmed XI captured >= 20 min before kickoff",
-  "with_any_xi": 1339,
-  "with_pre_kickoff_xi": 448,
-  "with_xi_ge_20min_before_kickoff": 373
+  "with_any_xi": 1340,
+  "with_pre_kickoff_xi": 449,
+  "with_xi_ge_20min_before_kickoff": 374
 }
