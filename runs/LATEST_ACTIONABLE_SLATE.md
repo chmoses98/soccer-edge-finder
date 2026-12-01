@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261201T160950Z-8b9123` · generated 2026-12-01T16:09:50.161474Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261201T162453Z-4096a0` · generated 2026-12-01T16:24:53.156843Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-01T16:06:24.528526Z (CURRENT at publish; CURRENT until 2026-12-01T16:26:24.528526Z, STALE after 2026-12-01T16:36:24.528526Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-01T16:21:27.434080Z (CURRENT at publish; CURRENT until 2026-12-01T16:41:27.434080Z, STALE after 2026-12-01T16:51:27.434080Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-01T13:24:27.562676Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.36s
+model board generated 2026-12-01T13:24:27.562676Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.42s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -37,14 +37,14 @@ model board generated 2026-12-01T13:24:27.562676Z · simulations this update: 0 
 | 2026-12-03T02:00:00Z | Toluca vs Cruz Azul (mex.liga_mx) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 80 | 1 |
 | 2026-12-03T03:00:00Z | San Jose Earthquakes vs Houston Dynamo (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 80 | 1 |
 
-## Candidates on CURRENT prices (73; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (74; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Palmeiras vs Coritiba | Result: home | yes | 0.3350 | 0.689 [0.543, 0.820] | +0.339 | +0.242 | 0.57 | - | * | RESEARCH_CANDIDATE |
-| Palmeiras vs Coritiba | Result: away | no | 0.5950 | 0.890 [0.811, 0.952] | +0.278 | +0.233 | 0.83 | - |  | RESEARCH_CANDIDATE |
+| Palmeiras vs Coritiba | Result: away | no | 0.5900 | 0.890 [0.811, 0.952] | +0.283 | +0.238 | 0.83 | - |  | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | home wins by more than 1.5 | yes | 0.1600 | 0.446 [0.276, 0.622] | +0.277 | +0.156 | 0.31 | - | * | RESEARCH_CANDIDATE |
-| Cruzeiro vs Internacional | Result: home | yes | 0.3950 | 0.655 [0.513, 0.793] | +0.243 | +0.147 | 0.54 | - | * | RESEARCH_CANDIDATE |
+| Cruzeiro vs Internacional | Result: home | yes | 0.4000 | 0.655 [0.513, 0.793] | +0.238 | +0.142 | 0.54 | - | * | RESEARCH_CANDIDATE |
 | Remo vs Corinthians | Result: away | no | 0.3800 | 0.630 [0.481, 0.769] | +0.234 | +0.137 | 0.51 | - | * | RESEARCH_CANDIDATE |
 | Cruzeiro vs Internacional | Result: away | no | 0.6600 | 0.855 [0.762, 0.932] | +0.179 | +0.129 | 0.79 | - |  | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | btts | no | 0.3900 | 0.602 [0.487, 0.706] | +0.195 | +0.126 | 0.51 | - | * | RESEARCH_CANDIDATE |
@@ -85,9 +85,9 @@ model board generated 2026-12-01T13:24:27.562676Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 745
+action_NO_EDGE: 744
 action_NO_QUOTE: 90
-action_RESEARCH_CANDIDATE: 73
+action_RESEARCH_CANDIDATE: 74
 contract_sides: 908
 fixtures: 24
 fixtures_model_invalidated: 0
