@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261201T084949Z-50b0f1` · generated 2026-12-01T08:49:49.054440Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261201T090447Z-5ddb4d` · generated 2026-12-01T09:04:47.355095Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-01T08:46:24.299322Z (CURRENT at publish; CURRENT until 2026-12-01T09:06:24.299322Z, STALE after 2026-12-01T09:16:24.299322Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-01T09:01:22.368734Z (CURRENT at publish; CURRENT until 2026-12-01T09:21:22.368734Z, STALE after 2026-12-01T09:31:22.368734Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-01T08:19:55.420168Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.28s
+model board generated 2026-12-01T08:19:55.420168Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.45s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -63,7 +63,6 @@ model board generated 2026-12-01T08:19:55.420168Z · simulations this update: 0 
 | Santos vs Botafogo | btts | no | 0.3800 | 0.513 [0.398, 0.625] | +0.116 | +0.043 | 0.42 | - | * | RESEARCH_CANDIDATE |
 | San Jose Earthquakes vs Houston Dynamo | btts | no | 0.4100 | 0.538 [0.431, 0.647] | +0.111 | +0.042 | 0.45 | - | * | RESEARCH_CANDIDATE |
 | St. Louis City SC vs Los Angeles FC | Result: away | no | 0.6300 | 0.756 [0.642, 0.859] | +0.110 | +0.041 | 0.67 | - |  | RESEARCH_CANDIDATE |
-| Bahia vs Atlético Mineiro | btts | no | 0.4400 | 0.568 [0.454, 0.679] | +0.111 | +0.038 | 0.47 | - | * | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | away wins by more than 2.5 | no | 0.9500 | 0.994 [0.986, 0.999] | +0.040 | +0.037 | 0.99 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Philadelphia Union | btts | no | 0.3800 | 0.505 [0.394, 0.621] | +0.108 | +0.036 | 0.41 | - | * | RESEARCH_CANDIDATE |
 | Remo vs Corinthians | away wins by more than 2.5 | no | 0.8600 | 0.933 [0.879, 0.978] | +0.065 | +0.035 | 0.89 | - |  | RESEARCH_CANDIDATE |
@@ -81,6 +80,7 @@ model board generated 2026-12-01T08:19:55.420168Z · simulations this update: 0 
 | New England Revolution vs Philadelphia Union | Result: home | yes | 0.3400 | 0.464 [0.333, 0.598] | +0.108 | +0.020 | 0.35 | - |  | RESEARCH_CANDIDATE |
 | Red Bull Bragantino vs Fluminense | Result: home | no | 0.4600 | 0.590 [0.445, 0.730] | +0.112 | +0.020 | 0.47 | - | * | RESEARCH_CANDIDATE |
 | Red Bull Bragantino vs Fluminense | Total goals over 3.5 | no | 0.6800 | 0.787 [0.659, 0.895] | +0.092 | +0.019 | 0.69 | - | * | RESEARCH_CANDIDATE |
+| Bahia vs Atlético Mineiro | Total goals over 3.5 | no | 0.6900 | 0.793 [0.662, 0.898] | +0.088 | +0.019 | 0.7 | - |  | RESEARCH_CANDIDATE |
 
 ## Counts
 
