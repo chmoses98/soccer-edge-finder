@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261201T082057Z-9e82cb` · generated 2026-12-01T08:20:57.754128Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
+slate `slate-20261201T083447Z-5c7668` · generated 2026-12-01T08:34:47.135265Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-01T08:16:23.176464Z (CURRENT at publish; CURRENT until 2026-12-01T08:36:23.176464Z, STALE after 2026-12-01T08:46:23.176464Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-01T08:31:22.340748Z (CURRENT at publish; CURRENT until 2026-12-01T08:51:22.340748Z, STALE after 2026-12-01T09:01:22.340748Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-01T08:19:55.420168Z · simulations this update: 23 · Odds API calls this update: 0 (credits 0) · reprice 0.26s
+model board generated 2026-12-01T08:19:55.420168Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.25s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -21,7 +21,7 @@ model board generated 2026-12-01T08:19:55.420168Z · simulations this update: 23
 | 2026-12-02T20:00:00Z | Liverpool vs Sunderland (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-02T20:00:00Z | Manchester City vs Leeds United (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-02T20:00:00Z | Newcastle United vs Manchester United (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
-| 2026-12-02T20:00:00Z | Tottenham Hotspur vs Fulham (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
+| 2026-12-02T20:00:00Z | Tottenham Hotspur vs Fulham (eng.premier_league) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-12-03T00:00:00Z | New England Revolution vs Philadelphia Union (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 80 | 1 |
 | 2026-12-03T00:30:00Z | Athletico Paranaense vs São Paulo (bra.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-12-03T00:30:00Z | Bahia vs Atlético Mineiro (bra.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
@@ -45,8 +45,8 @@ model board generated 2026-12-01T08:19:55.420168Z · simulations this update: 23
 | Palmeiras vs Coritiba | Result: home | yes | 0.3550 | 0.689 [0.543, 0.820] | +0.318 | +0.222 | 0.57 | - |  | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | home wins by more than 1.5 | yes | 0.1600 | 0.446 [0.276, 0.622] | +0.277 | +0.156 | 0.31 | - | * | RESEARCH_CANDIDATE |
 | Cruzeiro vs Internacional | Result: home | yes | 0.3950 | 0.655 [0.513, 0.793] | +0.243 | +0.147 | 0.54 | - | * | RESEARCH_CANDIDATE |
+| Cruzeiro vs Internacional | Result: away | no | 0.6500 | 0.855 [0.762, 0.932] | +0.189 | +0.138 | 0.79 | - |  | RESEARCH_CANDIDATE |
 | Remo vs Corinthians | Result: away | no | 0.3800 | 0.630 [0.481, 0.769] | +0.234 | +0.137 | 0.51 | - | * | RESEARCH_CANDIDATE |
-| Cruzeiro vs Internacional | Result: away | no | 0.6550 | 0.855 [0.762, 0.932] | +0.184 | +0.134 | 0.79 | - |  | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | away wins by more than 1.5 | no | 0.8300 | 0.970 [0.941, 0.990] | +0.130 | +0.116 | 0.95 | - |  | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | btts | no | 0.4000 | 0.602 [0.487, 0.706] | +0.185 | +0.116 | 0.51 | - | * | RESEARCH_CANDIDATE |
 | Remo vs Corinthians | Result: home | yes | 0.1500 | 0.370 [0.231, 0.524] | +0.211 | +0.113 | 0.25 | - |  | RESEARCH_CANDIDATE |
