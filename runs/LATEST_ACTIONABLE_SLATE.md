@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261201T182442Z-114904` · generated 2026-12-01T18:24:42.325800Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261201T183942Z-2694f1` · generated 2026-12-01T18:39:42.742917Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-01T18:21:16.877808Z (CURRENT at publish; CURRENT until 2026-12-01T18:41:16.877808Z, STALE after 2026-12-01T18:51:16.877808Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-01T18:36:16.916831Z (CURRENT at publish; CURRENT until 2026-12-01T18:56:16.916831Z, STALE after 2026-12-01T19:06:16.916831Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-01T13:24:27.562676Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.47s
+model board generated 2026-12-01T13:24:27.562676Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.57s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -85,8 +85,8 @@ model board generated 2026-12-01T13:24:27.562676Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 742
-action_NO_QUOTE: 91
+action_NO_EDGE: 740
+action_NO_QUOTE: 93
 action_RESEARCH_CANDIDATE: 75
 contract_sides: 908
 fixtures: 24
