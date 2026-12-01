@@ -20712,16 +20712,16 @@
       "sha256_prefix": "d32a32c2a19ae1ffacc5629825b8ec31bf7e5110ffce5d053700b810c9594444"
     },
     "dispatch/heartbeats/2026-12-01.jsonl": {
-      "byte_length": 1872,
+      "byte_length": 3142,
       "closed": false,
       "day": "2026-12-01",
       "first_manifested_at": "2026-12-01T02:03:42.730317Z",
       "immutable": false,
-      "line_count": 3,
+      "line_count": 4,
       "record_level": false,
       "record_type": "dispatch_heartbeat",
       "recovery_id": null,
-      "sha256_prefix": "571a4f9085be5b34e6f1e88aed6b6edb3cce4bd6e8e98e43e25958065ca6b9f1"
+      "sha256_prefix": "58eab0b0b4aa7a97615a361f9fac04a1fc5c692a6f0d9740c452eb99fb88299c"
     },
     "dispatch/horizons.jsonl": {
       "byte_length": 2680505,
@@ -20736,16 +20736,16 @@
       "sha256_prefix": "c3144eb05168fc62b1c8188dbb94fd0ab0cd593d150e3d2622be79f2b6519753"
     },
     "dispatch/settle_runs.jsonl": {
-      "byte_length": 1290110,
+      "byte_length": 1296626,
       "closed": false,
       "day": null,
       "first_manifested_at": "2026-09-30T15:09:14.485417Z",
       "immutable": false,
-      "line_count": 391,
+      "line_count": 392,
       "record_level": false,
       "record_type": "settle_run_log",
       "recovery_id": null,
-      "sha256_prefix": "77ff010abff30f673c26b1aa7309c21126b52afc883b78c2b205e884f92898cf"
+      "sha256_prefix": "3511fd88c8b0c4bd77ad150ef3fb86f023c98e2628cf7bb0e4416c2715e28bbf"
     },
     "dispatch/slate_log/2026-10-02.jsonl": {
       "byte_length": 177314,
@@ -117724,6 +117724,18 @@
       "recovery_id": null,
       "sha256_prefix": "2ceeffe3e21f19bb45627de15e9a1a27fe1ae42eb2831aac57fc39fd158208d2"
     },
+    "settlements/2026-12-01/predictions.jsonl": {
+      "byte_length": 76963,
+      "closed": false,
+      "day": "2026-12-01",
+      "first_manifested_at": "2026-12-01T07:18:06.321572Z",
+      "immutable": false,
+      "line_count": 27,
+      "record_level": true,
+      "record_type": "settlement",
+      "recovery_id": null,
+      "sha256_prefix": "4f92a2c2aa01d1b17dfea70891535ede1656960570440bfb4118ff1c3d00d434"
+    },
     "snapshots/2026-09-27/cap-20260927T234517Z.jsonl": {
       "byte_length": 5211978,
       "closed": true,
@@ -184478,5 +184490,5 @@
     }
   },
   "manifest_version": 1,
-  "updated_at": "2026-12-01T07:06:22.087365Z"
+  "updated_at": "2026-12-01T07:18:06.545961Z"
 }
