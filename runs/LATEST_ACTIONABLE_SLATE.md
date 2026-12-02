@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261202T162538Z-fe69a0` · generated 2026-12-02T16:25:38.172161Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261202T164038Z-497828` · generated 2026-12-02T16:40:38.496745Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-02T16:22:10.415930Z (CURRENT at publish; CURRENT until 2026-12-02T16:42:10.415930Z, STALE after 2026-12-02T16:52:10.415930Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-02T16:37:10.420641Z (CURRENT at publish; CURRENT until 2026-12-02T16:57:10.420641Z, STALE after 2026-12-02T17:07:10.420641Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-02T11:47:49.908699Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.78s
+model board generated 2026-12-02T11:47:49.908699Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.63s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -22,28 +22,28 @@ model board generated 2026-12-02T11:47:49.908699Z · simulations this update: 0 
 | 2026-12-02T20:00:00Z | Manchester City vs Leeds United (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-02T20:00:00Z | Newcastle United vs Manchester United (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-02T20:00:00Z | Tottenham Hotspur vs Fulham (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
-| 2026-12-03T00:00:00Z | New England Revolution vs Philadelphia Union (usa.mls) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
-| 2026-12-03T00:30:00Z | Athletico Paranaense vs São Paulo (bra.serie_a) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
-| 2026-12-03T00:30:00Z | Bahia vs Atlético Mineiro (bra.serie_a) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
-| 2026-12-03T00:30:00Z | Red Bull Bragantino vs Fluminense (bra.serie_a) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
-| 2026-12-03T00:30:00Z | Cruzeiro vs Internacional (bra.serie_a) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
-| 2026-12-03T00:30:00Z | Flamengo vs Chapecoense (bra.serie_a) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
-| 2026-12-03T00:30:00Z | Grêmio vs Mirassol (bra.serie_a) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
-| 2026-12-03T00:30:00Z | Palmeiras vs Coritiba (bra.serie_a) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
-| 2026-12-03T00:30:00Z | Remo vs Corinthians (bra.serie_a) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
-| 2026-12-03T00:30:00Z | Santos vs Botafogo (bra.serie_a) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
-| 2026-12-03T00:30:00Z | Vasco da Gama vs Vitória (bra.serie_a) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
-| 2026-12-03T01:30:00Z | St. Louis City SC vs Los Angeles FC (usa.mls) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 35 | 0 |
-| 2026-12-03T02:00:00Z | Toluca vs Cruz Azul (mex.liga_mx) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 80 | 1 |
-| 2026-12-03T03:00:00Z | San Jose Earthquakes vs Houston Dynamo (usa.mls) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
-| 2026-12-04T03:00:00Z | Monterrey vs Guadalajara (mex.liga_mx) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 80 | 1 |
+| 2026-12-03T00:00:00Z | New England Revolution vs Philadelphia Union (usa.mls) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
+| 2026-12-03T00:30:00Z | Athletico Paranaense vs São Paulo (bra.serie_a) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
+| 2026-12-03T00:30:00Z | Bahia vs Atlético Mineiro (bra.serie_a) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
+| 2026-12-03T00:30:00Z | Red Bull Bragantino vs Fluminense (bra.serie_a) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
+| 2026-12-03T00:30:00Z | Cruzeiro vs Internacional (bra.serie_a) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
+| 2026-12-03T00:30:00Z | Flamengo vs Chapecoense (bra.serie_a) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
+| 2026-12-03T00:30:00Z | Grêmio vs Mirassol (bra.serie_a) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
+| 2026-12-03T00:30:00Z | Palmeiras vs Coritiba (bra.serie_a) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
+| 2026-12-03T00:30:00Z | Remo vs Corinthians (bra.serie_a) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
+| 2026-12-03T00:30:00Z | Santos vs Botafogo (bra.serie_a) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
+| 2026-12-03T00:30:00Z | Vasco da Gama vs Vitória (bra.serie_a) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 30 | 0 |
+| 2026-12-03T01:30:00Z | St. Louis City SC vs Los Angeles FC (usa.mls) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 35 | 0 |
+| 2026-12-03T02:00:00Z | Toluca vs Cruz Azul (mex.liga_mx) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 80 | 1 |
+| 2026-12-03T03:00:00Z | San Jose Earthquakes vs Houston Dynamo (usa.mls) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
+| 2026-12-04T03:00:00Z | Monterrey vs Guadalajara (mex.liga_mx) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 80 | 1 |
 
 ## Candidates on CURRENT prices (83; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Palmeiras vs Coritiba | Result: home | yes | 0.3450 | 0.689 [0.542, 0.821] | +0.328 | +0.231 | 0.57 | - | * | RESEARCH_CANDIDATE |
-| Palmeiras vs Coritiba | Result: away | no | 0.6050 | 0.890 [0.810, 0.952] | +0.268 | +0.223 | 0.83 | - |  | RESEARCH_CANDIDATE |
+| Palmeiras vs Coritiba | Result: home | yes | 0.3500 | 0.689 [0.542, 0.821] | +0.323 | +0.226 | 0.57 | - | * | RESEARCH_CANDIDATE |
+| Palmeiras vs Coritiba | Result: away | no | 0.6100 | 0.890 [0.810, 0.952] | +0.263 | +0.218 | 0.83 | - |  | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | home wins by more than 1.5 | yes | 0.1600 | 0.446 [0.276, 0.622] | +0.277 | +0.156 | 0.31 | - | * | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | away wins by more than 1.5 | no | 0.8200 | 0.970 [0.941, 0.990] | +0.140 | +0.126 | 0.95 | - |  | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | btts | no | 0.3900 | 0.602 [0.487, 0.706] | +0.195 | +0.125 | 0.51 | - | * | RESEARCH_CANDIDATE |
@@ -81,13 +81,13 @@ model board generated 2026-12-02T11:47:49.908699Z · simulations this update: 0 
 | Athletico Paranaense vs São Paulo | Result: home | no | 0.3300 | 0.486 [0.341, 0.636] | +0.140 | +0.039 | 0.36 | - |  | RESEARCH_CANDIDATE |
 | Red Bull Bragantino vs Fluminense | Result: away | yes | 0.1750 | 0.306 [0.187, 0.435] | +0.121 | +0.038 | 0.21 | - |  | RESEARCH_CANDIDATE |
 | Bahia vs Atlético Mineiro | Total goals over 5.5 | no | 0.9100 | 0.963 [0.922, 0.991] | +0.047 | +0.031 | 0.94 | - |  | RESEARCH_CANDIDATE |
-| New England Revolution vs Philadelphia Union | Result: home | yes | 0.3300 | 0.464 [0.333, 0.599] | +0.119 | +0.031 | 0.35 | - | * | RESEARCH_CANDIDATE |
+| Remo vs Corinthians | away wins by more than 1.5 | no | 0.7200 | 0.826 [0.722, 0.919] | +0.092 | +0.029 | 0.74 | - |  | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_NO_EDGE: 872
-action_NO_QUOTE: 423
+action_NO_EDGE: 873
+action_NO_QUOTE: 422
 action_RESEARCH_CANDIDATE: 83
 contract_sides: 1378
 fixtures: 25
