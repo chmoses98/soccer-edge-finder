@@ -1,25 +1,23 @@
 {
-  "as_of": "2026-12-01T20:01:38.787557+00:00",
-  "events": 1,
+  "as_of": "2026-12-02T15:55:38.603622+00:00",
+  "events": 2,
   "events_skipped_unmapped": 0,
-  "fixtures_mapped": 1,
+  "fixtures_mapped": 2,
   "health": {
-    "reasons": [
-      "weather_failures:1"
-    ],
-    "state": "DEGRADED"
+    "reasons": [],
+    "state": "HEALTHY"
   },
   "leagues": [
-    "eng.1"
+    "esp.1"
   ],
   "lineups": {
-    "captured": 0,
-    "events": 1,
+    "captured": 2,
+    "events": 2,
     "failures": [],
     "published_post": 0,
-    "published_pre_kickoff": 1,
-    "unchanged": 1,
-    "unpublished": 0
+    "published_pre_kickoff": 0,
+    "unchanged": 0,
+    "unpublished": 2
   },
   "map_proposals": {},
   "map_version": "4",
@@ -30,11 +28,9 @@
   "unmapped_leagues": [],
   "unmapped_team_ids": {},
   "weather": {
-    "captured": 0,
-    "events": 1,
-    "failures": [
-      "401879221: fetch failed for https://api.open-meteo.com/v1/forecast?latitude=52.4066&longitude=-1.5122&hourly=te"
-    ],
+    "captured": 2,
+    "events": 2,
+    "failures": [],
     "forecast_miss": 0,
     "geocode_miss": 0,
     "no_venue": 0,
