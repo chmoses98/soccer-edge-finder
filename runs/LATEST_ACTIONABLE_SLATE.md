@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261202T150317Z-1b57d8` · generated 2026-12-02T15:03:17.103453Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261202T151820Z-285e58` · generated 2026-12-02T15:18:20.962697Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-02T14:59:50.738292Z (CURRENT at publish; CURRENT until 2026-12-02T15:19:50.738292Z, STALE after 2026-12-02T15:29:50.738292Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-02T15:14:53.108814Z (CURRENT at publish; CURRENT until 2026-12-02T15:34:53.108814Z, STALE after 2026-12-02T15:44:53.108814Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-02T11:47:49.908699Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.63s
+model board generated 2026-12-02T11:47:49.908699Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.75s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -57,11 +57,11 @@ model board generated 2026-12-02T11:47:49.908699Z · simulations this update: 0 
 | Cruzeiro vs Internacional | Result: home | yes | 0.4650 | 0.655 [0.512, 0.793] | +0.172 | +0.077 | 0.54 | - |  | RESEARCH_CANDIDATE |
 | St. Louis City SC vs Los Angeles FC | Result: home | yes | 0.3500 | 0.532 [0.395, 0.671] | +0.166 | +0.072 | 0.42 | - | * | RESEARCH_CANDIDATE |
 | Red Bull Bragantino vs Fluminense | Total goals over 3.5 | no | 0.6300 | 0.787 [0.657, 0.895] | +0.141 | +0.068 | 0.69 | - | * | RESEARCH_CANDIDATE |
-| Bahia vs Atlético Mineiro | Total goals over 4.5 | no | 0.7900 | 0.907 [0.826, 0.967] | +0.105 | +0.067 | 0.86 | - |  | RESEARCH_CANDIDATE |
 | Red Bull Bragantino vs Fluminense | Total goals over 2.5 | no | 0.4100 | 0.592 [0.433, 0.737] | +0.165 | +0.067 | 0.47 | - |  | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | home wins by more than 2.5 | yes | 0.0700 | 0.242 [0.109, 0.394] | +0.168 | +0.065 | 0.13 | - |  | RESEARCH_CANDIDATE |
 | Red Bull Bragantino vs Fluminense | home wins by more than 2.5 | no | 0.8200 | 0.927 [0.863, 0.977] | +0.097 | +0.064 | 0.88 | - |  | RESEARCH_CANDIDATE |
 | Bahia vs Atlético Mineiro | Total goals over 1.5 | no | 0.1800 | 0.340 [0.205, 0.472] | +0.150 | +0.060 | 0.23 | - |  | RESEARCH_CANDIDATE |
+| Bahia vs Atlético Mineiro | Total goals over 4.5 | no | 0.8000 | 0.907 [0.826, 0.967] | +0.096 | +0.058 | 0.86 | - |  | RESEARCH_CANDIDATE |
 | Remo vs Corinthians | Result: home | yes | 0.2050 | 0.370 [0.231, 0.525] | +0.154 | +0.056 | 0.25 | - | * | RESEARCH_CANDIDATE |
 | St. Louis City SC vs Los Angeles FC | home wins by more than 1.5 | yes | 0.1500 | 0.306 [0.182, 0.441] | +0.147 | +0.055 | 0.2 | - | * | RESEARCH_CANDIDATE |
 | Cruzeiro vs Internacional | btts | no | 0.3600 | 0.503 [0.389, 0.614] | +0.127 | +0.051 | 0.41 | - | * | RESEARCH_CANDIDATE |
@@ -86,8 +86,8 @@ model board generated 2026-12-02T11:47:49.908699Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 875
-action_NO_QUOTE: 421
+action_NO_EDGE: 874
+action_NO_QUOTE: 422
 action_RESEARCH_CANDIDATE: 82
 contract_sides: 1378
 fixtures: 25
