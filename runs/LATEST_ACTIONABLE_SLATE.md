@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261202T064245Z-38b44b` · generated 2026-12-02T06:42:45.679325Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261202T065745Z-639d56` · generated 2026-12-02T06:57:45.564558Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-02T06:39:20.449423Z (CURRENT at publish; CURRENT until 2026-12-02T06:59:20.449423Z, STALE after 2026-12-02T07:09:20.449423Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-02T06:54:20.481626Z (CURRENT at publish; CURRENT until 2026-12-02T07:14:20.481626Z, STALE after 2026-12-02T07:24:20.481626Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-02T06:12:28.842017Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.35s
 
@@ -60,12 +60,12 @@ model board generated 2026-12-02T06:12:28.842017Z · simulations this update: 0 
 | St. Louis City SC vs Los Angeles FC | Result: home | yes | 0.3600 | 0.532 [0.395, 0.671] | +0.156 | +0.062 | 0.42 | - | * | RESEARCH_CANDIDATE |
 | Bahia vs Atlético Mineiro | Total goals over 1.5 | no | 0.1800 | 0.340 [0.205, 0.472] | +0.150 | +0.060 | 0.23 | - |  | RESEARCH_CANDIDATE |
 | Bahia vs Atlético Mineiro | Total goals over 4.5 | no | 0.8000 | 0.907 [0.826, 0.967] | +0.096 | +0.058 | 0.86 | - |  | RESEARCH_CANDIDATE |
+| Red Bull Bragantino vs Fluminense | home wins by more than 1.5 | no | 0.6700 | 0.808 [0.690, 0.908] | +0.122 | +0.056 | 0.72 | - | * | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | away wins by more than 2.5 | no | 0.9300 | 0.994 [0.986, 0.999] | +0.059 | +0.056 | 0.99 | - |  | RESEARCH_CANDIDATE |
+| Red Bull Bragantino vs Fluminense | Result: home | no | 0.4250 | 0.590 [0.445, 0.730] | +0.148 | +0.055 | 0.47 | - | * | RESEARCH_CANDIDATE |
 | Cruzeiro vs Internacional | home wins by more than 1.5 | yes | 0.2500 | 0.425 [0.269, 0.599] | +0.162 | +0.052 | 0.3 | - | * | RESEARCH_CANDIDATE |
-| Red Bull Bragantino vs Fluminense | Result: home | no | 0.4300 | 0.590 [0.445, 0.730] | +0.143 | +0.050 | 0.47 | - | * | RESEARCH_CANDIDATE |
 | New England Revolution vs Philadelphia Union | away team total over 2.5 | no | 0.8000 | 0.898 [0.824, 0.954] | +0.087 | +0.049 | 0.85 | - |  | RESEARCH_CANDIDATE |
 | Red Bull Bragantino vs Fluminense | Total goals over 2.5 | no | 0.4300 | 0.592 [0.433, 0.737] | +0.144 | +0.047 | 0.47 | - | * | RESEARCH_CANDIDATE |
-| Red Bull Bragantino vs Fluminense | home wins by more than 1.5 | no | 0.6800 | 0.808 [0.690, 0.908] | +0.113 | +0.047 | 0.72 | - | * | RESEARCH_CANDIDATE |
 | New England Revolution vs Philadelphia Union | away team total over 0.5 | no | 0.2200 | 0.348 [0.237, 0.453] | +0.116 | +0.044 | 0.26 | - |  | RESEARCH_CANDIDATE |
 | Cruzeiro vs Internacional | away wins by more than 1.5 | no | 0.8800 | 0.952 [0.909, 0.983] | +0.064 | +0.043 | 0.92 | - |  | RESEARCH_CANDIDATE |
 | Santos vs Botafogo | btts | no | 0.3800 | 0.513 [0.398, 0.625] | +0.116 | +0.042 | 0.42 | - | * | RESEARCH_CANDIDATE |
