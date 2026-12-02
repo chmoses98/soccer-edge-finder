@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261202T155539Z-461d8e` · generated 2026-12-02T15:55:39.993193Z · trigger `kickoff_chain:T-120` · mode `reprice_only`
+slate `slate-20261202T161036Z-99a969` · generated 2026-12-02T16:10:36.426684Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-02T15:52:08.311303Z (CURRENT at publish; CURRENT until 2026-12-02T16:12:08.311303Z, STALE after 2026-12-02T16:22:08.311303Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-02T16:07:08.359798Z (CURRENT at publish; CURRENT until 2026-12-02T16:27:08.359798Z, STALE after 2026-12-02T16:37:08.359798Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-02T11:47:49.908699Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.59s
+model board generated 2026-12-02T11:47:49.908699Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.62s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -38,7 +38,7 @@ model board generated 2026-12-02T11:47:49.908699Z · simulations this update: 0 
 | 2026-12-03T03:00:00Z | San Jose Earthquakes vs Houston Dynamo (usa.mls) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
 | 2026-12-04T03:00:00Z | Monterrey vs Guadalajara (mex.liga_mx) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 80 | 1 |
 
-## Candidates on CURRENT prices (83; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (84; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -86,9 +86,9 @@ model board generated 2026-12-02T11:47:49.908699Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 868
-action_NO_QUOTE: 427
-action_RESEARCH_CANDIDATE: 83
+action_NO_EDGE: 871
+action_NO_QUOTE: 423
+action_RESEARCH_CANDIDATE: 84
 contract_sides: 1378
 fixtures: 25
 fixtures_model_invalidated: 0
