@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261202T095754Z-170a3c` · generated 2026-12-02T09:57:54.943821Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261202T101256Z-a98fa9` · generated 2026-12-02T10:12:56.331102Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-02T09:54:29.687415Z (CURRENT at publish; CURRENT until 2026-12-02T10:14:29.687415Z, STALE after 2026-12-02T10:24:29.687415Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-02T10:09:31.247052Z (CURRENT at publish; CURRENT until 2026-12-02T10:29:31.247052Z, STALE after 2026-12-02T10:39:31.247052Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-02T06:12:28.842017Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.35s
 
@@ -80,8 +80,8 @@ model board generated 2026-12-02T06:12:28.842017Z · simulations this update: 0 
 | Red Bull Bragantino vs Fluminense | Total goals over 4.5 | no | 0.8200 | 0.903 [0.823, 0.965] | +0.073 | +0.033 | 0.85 | - |  | RESEARCH_CANDIDATE |
 | St. Louis City SC vs Los Angeles FC | Result: away | no | 0.6400 | 0.756 [0.641, 0.859] | +0.100 | +0.031 | 0.67 | - |  | RESEARCH_CANDIDATE |
 | Bahia vs Atlético Mineiro | Total goals over 5.5 | no | 0.9100 | 0.963 [0.922, 0.991] | +0.047 | +0.031 | 0.94 | - |  | RESEARCH_CANDIDATE |
-| New England Revolution vs Philadelphia Union | away wins by more than 1.5 | no | 0.8100 | 0.889 [0.820, 0.946] | +0.068 | +0.031 | 0.84 | - | * | RESEARCH_CANDIDATE |
 | New England Revolution vs Philadelphia Union | Result: home | yes | 0.3300 | 0.464 [0.333, 0.599] | +0.119 | +0.031 | 0.35 | - | * | RESEARCH_CANDIDATE |
+| Remo vs Corinthians | away wins by more than 1.5 | no | 0.7200 | 0.826 [0.722, 0.919] | +0.092 | +0.029 | 0.74 | - |  | RESEARCH_CANDIDATE |
 
 ## Counts
 
