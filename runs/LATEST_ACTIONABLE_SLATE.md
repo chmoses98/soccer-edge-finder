@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261202T094254Z-ec6447` · generated 2026-12-02T09:42:54.792223Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261202T095754Z-170a3c` · generated 2026-12-02T09:57:54.943821Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-02T09:39:29.657502Z (CURRENT at publish; CURRENT until 2026-12-02T09:59:29.657502Z, STALE after 2026-12-02T10:09:29.657502Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-02T09:54:29.687415Z (CURRENT at publish; CURRENT until 2026-12-02T10:14:29.687415Z, STALE after 2026-12-02T10:24:29.687415Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-02T06:12:28.842017Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.35s
 
@@ -38,11 +38,11 @@ model board generated 2026-12-02T06:12:28.842017Z · simulations this update: 0 
 | 2026-12-03T03:00:00Z | San Jose Earthquakes vs Houston Dynamo (usa.mls) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
 | 2026-12-04T03:00:00Z | Monterrey vs Guadalajara (mex.liga_mx) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 80 | 1 |
 
-## Candidates on CURRENT prices (76; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (74; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Palmeiras vs Coritiba | Result: home | yes | 0.3250 | 0.689 [0.542, 0.821] | +0.348 | +0.251 | 0.57 | - | * | RESEARCH_CANDIDATE |
+| Palmeiras vs Coritiba | Result: home | yes | 0.3200 | 0.689 [0.542, 0.821] | +0.354 | +0.256 | 0.57 | - | * | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | Result: away | no | 0.5800 | 0.890 [0.810, 0.952] | +0.293 | +0.248 | 0.83 | - |  | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | home wins by more than 1.5 | yes | 0.1400 | 0.446 [0.276, 0.622] | +0.297 | +0.177 | 0.31 | - | * | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | away wins by more than 1.5 | no | 0.8000 | 0.970 [0.941, 0.990] | +0.159 | +0.145 | 0.95 | - |  | RESEARCH_CANDIDATE |
@@ -51,30 +51,30 @@ model board generated 2026-12-02T06:12:28.842017Z · simulations this update: 0 
 | Bahia vs Atlético Mineiro | Total goals over 2.5 | no | 0.3900 | 0.599 [0.438, 0.742] | +0.192 | +0.097 | 0.48 | - | * | RESEARCH_CANDIDATE |
 | Bahia vs Atlético Mineiro | Total goals over 3.5 | no | 0.6200 | 0.793 [0.662, 0.898] | +0.156 | +0.086 | 0.7 | - |  | RESEARCH_CANDIDATE |
 | Red Bull Bragantino vs Fluminense | home wins by more than 1.5 | no | 0.6400 | 0.808 [0.690, 0.908] | +0.152 | +0.086 | 0.72 | - | * | RESEARCH_CANDIDATE |
-| Red Bull Bragantino vs Fluminense | Result: home | no | 0.3950 | 0.590 [0.445, 0.730] | +0.178 | +0.085 | 0.47 | - | * | RESEARCH_CANDIDATE |
 | Hull City vs Nottingham Forest | Result: away | no | 0.5200 | 0.740 [0.525, 0.914] | +0.203 | +0.083 | 0.6 | - | * | RESEARCH_CANDIDATE |
 | Cruzeiro vs Internacional | Result: home | yes | 0.4600 | 0.655 [0.512, 0.793] | +0.177 | +0.082 | 0.54 | - | * | RESEARCH_CANDIDATE |
+| Red Bull Bragantino vs Fluminense | Result: home | no | 0.4000 | 0.590 [0.445, 0.730] | +0.173 | +0.080 | 0.47 | - | * | RESEARCH_CANDIDATE |
 | Cruzeiro vs Internacional | Result: away | no | 0.7100 | 0.854 [0.762, 0.932] | +0.130 | +0.079 | 0.79 | - |  | RESEARCH_CANDIDATE |
-| Remo vs Corinthians | Result: home | yes | 0.1850 | 0.370 [0.231, 0.525] | +0.175 | +0.076 | 0.25 | - | * | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | home wins by more than 2.5 | yes | 0.0600 | 0.242 [0.109, 0.394] | +0.178 | +0.076 | 0.13 | - |  | RESEARCH_CANDIDATE |
-| New England Revolution vs Philadelphia Union | away team total over 1.5 | no | 0.5400 | 0.705 [0.579, 0.812] | +0.148 | +0.074 | 0.61 | - | * | RESEARCH_CANDIDATE |
-| Remo vs Corinthians | Result: away | no | 0.4450 | 0.630 [0.481, 0.769] | +0.168 | +0.070 | 0.51 | - |  | RESEARCH_CANDIDATE |
+| Remo vs Corinthians | Result: home | yes | 0.1900 | 0.370 [0.231, 0.525] | +0.170 | +0.071 | 0.25 | - | * | RESEARCH_CANDIDATE |
+| Remo vs Corinthians | Result: away | no | 0.4500 | 0.630 [0.481, 0.769] | +0.163 | +0.065 | 0.51 | - |  | RESEARCH_CANDIDATE |
 | St. Louis City SC vs Los Angeles FC | Result: home | yes | 0.3600 | 0.532 [0.395, 0.671] | +0.156 | +0.062 | 0.42 | - | * | RESEARCH_CANDIDATE |
-| Cruzeiro vs Internacional | btts | no | 0.3500 | 0.503 [0.389, 0.614] | +0.137 | +0.062 | 0.41 | - | * | RESEARCH_CANDIDATE |
 | Bahia vs Atlético Mineiro | Total goals over 1.5 | no | 0.1800 | 0.340 [0.205, 0.472] | +0.150 | +0.060 | 0.23 | - |  | RESEARCH_CANDIDATE |
 | Bahia vs Atlético Mineiro | Total goals over 4.5 | no | 0.8000 | 0.907 [0.826, 0.967] | +0.096 | +0.058 | 0.86 | - |  | RESEARCH_CANDIDATE |
 | Red Bull Bragantino vs Fluminense | Total goals over 2.5 | no | 0.4200 | 0.592 [0.433, 0.737] | +0.154 | +0.057 | 0.47 | - | * | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | away wins by more than 2.5 | no | 0.9300 | 0.994 [0.986, 0.999] | +0.059 | +0.056 | 0.99 | - |  | RESEARCH_CANDIDATE |
 | St. Louis City SC vs Los Angeles FC | home wins by more than 1.5 | yes | 0.1500 | 0.306 [0.182, 0.441] | +0.147 | +0.055 | 0.2 | - | * | RESEARCH_CANDIDATE |
 | Red Bull Bragantino vs Fluminense | home wins by more than 2.5 | no | 0.8300 | 0.927 [0.863, 0.977] | +0.087 | +0.055 | 0.88 | - |  | RESEARCH_CANDIDATE |
+| New England Revolution vs Philadelphia Union | away team total over 1.5 | no | 0.5600 | 0.705 [0.579, 0.812] | +0.128 | +0.054 | 0.61 | - | * | RESEARCH_CANDIDATE |
 | Santos vs Botafogo | btts | no | 0.3700 | 0.513 [0.398, 0.625] | +0.127 | +0.053 | 0.42 | - | * | RESEARCH_CANDIDATE |
 | Cruzeiro vs Internacional | home wins by more than 1.5 | yes | 0.2500 | 0.425 [0.269, 0.599] | +0.162 | +0.052 | 0.3 | - | * | RESEARCH_CANDIDATE |
-| New England Revolution vs Philadelphia Union | away team total over 2.5 | no | 0.8000 | 0.898 [0.824, 0.954] | +0.087 | +0.049 | 0.85 | - |  | RESEARCH_CANDIDATE |
+| Cruzeiro vs Internacional | btts | no | 0.3600 | 0.503 [0.389, 0.614] | +0.127 | +0.051 | 0.41 | - | * | RESEARCH_CANDIDATE |
 | Red Bull Bragantino vs Fluminense | Total goals over 3.5 | no | 0.6500 | 0.787 [0.657, 0.895] | +0.121 | +0.048 | 0.69 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Philadelphia Union | away team total over 0.5 | no | 0.2200 | 0.348 [0.237, 0.453] | +0.116 | +0.044 | 0.26 | - |  | RESEARCH_CANDIDATE |
 | Cruzeiro vs Internacional | away wins by more than 1.5 | no | 0.8800 | 0.952 [0.909, 0.983] | +0.064 | +0.043 | 0.92 | - |  | RESEARCH_CANDIDATE |
 | Remo vs Corinthians | home wins by more than 1.5 | yes | 0.0600 | 0.176 [0.083, 0.292] | +0.112 | +0.041 | 0.09 | - | * | RESEARCH_CANDIDATE |
 | Hull City vs Nottingham Forest | Result: home | yes | 0.2500 | 0.476 [0.226, 0.739] | +0.213 | +0.040 | 0.28 | - |  | RESEARCH_CANDIDATE |
+| New England Revolution vs Philadelphia Union | away team total over 2.5 | no | 0.8100 | 0.898 [0.824, 0.954] | +0.077 | +0.039 | 0.85 | - |  | RESEARCH_CANDIDATE |
 | Red Bull Bragantino vs Fluminense | Result: away | yes | 0.1750 | 0.306 [0.187, 0.435] | +0.121 | +0.038 | 0.21 | - |  | RESEARCH_CANDIDATE |
 | Red Bull Bragantino vs Fluminense | Total goals over 1.5 | no | 0.2000 | 0.333 [0.204, 0.465] | +0.122 | +0.035 | 0.23 | - |  | RESEARCH_CANDIDATE |
 | Red Bull Bragantino vs Fluminense | Total goals over 4.5 | no | 0.8200 | 0.903 [0.823, 0.965] | +0.073 | +0.033 | 0.85 | - |  | RESEARCH_CANDIDATE |
@@ -86,9 +86,9 @@ model board generated 2026-12-02T06:12:28.842017Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 875
+action_NO_EDGE: 877
 action_NO_QUOTE: 427
-action_RESEARCH_CANDIDATE: 76
+action_RESEARCH_CANDIDATE: 74
 contract_sides: 1378
 fixtures: 25
 fixtures_model_invalidated: 0
