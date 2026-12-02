@@ -214,3 +214,168 @@ These pass the robust-edge bar but their model family is RESEARCH_ONLY or SHADOW
   "reasons": []
  }
 }
+unmapped teams: 0 | proposals: {}
+[slate] {"slate_id": "slate-20261201T193040Z-69b876", "mode": "reprice_only", "fixtures": 24, "contract_sides": 908, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.576, "price_changes_vs_previous": 52}
+[dispatch] holding 7.2 min (next window opens in 8.0 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261201T194536Z",
+  "complete": true,
+  "discovered": 4545,
+  "written": 952,
+  "path": "work/snapshots/2026-12-01/cap-20261201T194536Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261201T194537Z-8b6773", "mode": "reprice_only", "fixtures": 24, "contract_sides": 908, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.575, "price_changes_vs_previous": 29}
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261201T195359Z",
+  "complete": true,
+  "discovered": 4552,
+  "written": 874,
+  "path": "work/snapshots/2026-12-01/cap-20261201T195359Z.jsonl"
+}
+{
+  "reference_probabilities": 50,
+  "observed_at": "2026-12-01 19:00:17.900090+00:00",
+  "groups": 90,
+  "unmapped_fixture_groups": 40,
+  "incomplete_groups": 0,
+  "snapshots": 180,
+  "provider_notes": [
+    "43 rows, 25 skipped (unmapped division/team)",
+    "skipped_by_division={'E2': 12, 'E3': 11, 'SC1': 2}",
+    "unknown_teams={}",
+    "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"
+  ],
+  "written": 0
+}
+[odds_api] {"captured_at": "2026-12-01T19:54:03.143531Z", "batch_id": "kd-20261201T195034Z", "credits_charged": 0, "paid_calls": 0, "snapshots": 0, "no_sport_key": [], "eligible_fixtures": 0, "status": "NOTHING_ELIGIBLE"}
+{
+ "as_of": "2026-12-01T19:54:03.181357+00:00",
+ "leagues": [
+  "eng.1"
+ ],
+ "events": 1,
+ "fixtures_mapped": 1,
+ "events_skipped_unmapped": 0,
+ "unmapped_leagues": [],
+ "scoreboard_queries": 1,
+ "scoreboard_failures_n": 0,
+ "scoreboard_failures": [],
+ "lineups": {
+  "events": 1,
+  "captured": 0,
+  "unchanged": 1,
+  "published_pre_kickoff": 1,
+  "published_post": 0,
+  "unpublished": 0,
+  "failures": []
+ },
+ "results_appended": 0,
+ "weather": {
+  "events": 1,
+  "captured": 1,
+  "no_venue": 0,
+  "geocode_miss": 0,
+  "forecast_miss": 0,
+  "failures": [],
+  "skipped": 0,
+  "stopped": null
+ },
+ "map_version": "4",
+ "health": {
+  "state": "HEALTHY",
+  "reasons": []
+ }
+}
+unmapped teams: 0 | proposals: {}
+[slate] {"slate_id": "slate-20261201T195403Z-5d4537", "mode": "reprice_only", "fixtures": 24, "contract_sides": 908, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.572, "price_changes_vs_previous": 16}
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261201T200135Z",
+  "complete": true,
+  "discovered": 4546,
+  "written": 777,
+  "path": "work/snapshots/2026-12-01/cap-20261201T200135Z.jsonl"
+}
+{
+  "reference_probabilities": 50,
+  "observed_at": "2026-12-01 19:00:17.900090+00:00",
+  "groups": 90,
+  "unmapped_fixture_groups": 40,
+  "incomplete_groups": 0,
+  "snapshots": 180,
+  "provider_notes": [
+    "43 rows, 25 skipped (unmapped division/team)",
+    "skipped_by_division={'E2': 12, 'E3': 11, 'SC1': 2}",
+    "unknown_teams={}",
+    "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"
+  ],
+  "written": 0
+}
+[odds_api] {"captured_at": "2026-12-01T20:01:38.754875Z", "batch_id": "kd-20261201T195808Z", "credits_charged": 0, "paid_calls": 0, "snapshots": 0, "no_sport_key": [], "eligible_fixtures": 0, "status": "NOTHING_ELIGIBLE"}
+{
+ "as_of": "2026-12-01T20:01:38.787557+00:00",
+ "leagues": [
+  "eng.1"
+ ],
+ "events": 1,
+ "fixtures_mapped": 1,
+ "events_skipped_unmapped": 0,
+ "unmapped_leagues": [],
+ "scoreboard_queries": 1,
+ "scoreboard_failures_n": 0,
+ "scoreboard_failures": [],
+ "lineups": {
+  "events": 1,
+  "captured": 0,
+  "unchanged": 1,
+  "published_pre_kickoff": 1,
+  "published_post": 0,
+  "unpublished": 0,
+  "failures": []
+ },
+ "results_appended": 0,
+ "weather": {
+  "events": 1,
+  "captured": 0,
+  "no_venue": 0,
+  "geocode_miss": 0,
+  "forecast_miss": 0,
+  "failures": [
+   "401879221: fetch failed for https://api.open-meteo.com/v1/forecast?latitude=52.4066&longitude=-1.5122&hourly=te"
+  ],
+  "skipped": 0,
+  "stopped": null
+ },
+ "map_version": "4",
+ "health": {
+  "state": "DEGRADED",
+  "reasons": [
+   "weather_failures:1"
+  ]
+ }
+}
+unmapped teams: 0 | proposals: {}
+[slate] {"slate_id": "slate-20261201T200154Z-8c0b7f", "mode": "reprice_only", "fixtures": 24, "contract_sides": 908, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.564, "price_changes_vs_previous": 12}
+[dispatch] holding 21.7 min (next window opens in 1183.5 min)
+[dispatch] holding 30.0 min (next window opens in 1161.9 min)
+[dispatch] holding 30.0 min (next window opens in 1131.8 min)
+[dispatch] holding 30.0 min (next window opens in 1101.8 min)
+[dispatch] holding 30.0 min (next window opens in 1071.8 min)
+[dispatch] holding 30.0 min (next window opens in 1041.8 min)
+[dispatch] holding 30.0 min (next window opens in 1011.8 min)
+[dispatch] holding 30.0 min (next window opens in 981.8 min)
+[dispatch] holding 27.4 min (next window opens in 951.7 min)
+{
+ "batches": 4,
+ "horizons_delivered": 4,
+ "missed_states": {},
+ "paid_calls": 0,
+ "credits_spent": 0,
+ "end_reason": "link_time_limit",
+ "chain_continue": true,
+ "delivered_total": 4996,
+ "missed_total": 711,
+ "delivery_rate_total": 0.8754161555983879
+}
