@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261202T105758Z-d7e92c` · generated 2026-12-02T10:57:58.537189Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261202T111259Z-c7155a` · generated 2026-12-02T11:12:59.966534Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-02T10:54:33.387712Z (CURRENT at publish; CURRENT until 2026-12-02T11:14:33.387712Z, STALE after 2026-12-02T11:24:33.387712Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-02T11:09:34.631427Z (CURRENT at publish; CURRENT until 2026-12-02T11:29:34.631427Z, STALE after 2026-12-02T11:39:34.631427Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-02T06:12:28.842017Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.35s
 
@@ -42,7 +42,7 @@ model board generated 2026-12-02T06:12:28.842017Z · simulations this update: 0 
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Palmeiras vs Coritiba | Result: home | yes | 0.3250 | 0.689 [0.542, 0.821] | +0.348 | +0.251 | 0.57 | - | * | RESEARCH_CANDIDATE |
+| Palmeiras vs Coritiba | Result: home | yes | 0.3300 | 0.689 [0.542, 0.821] | +0.343 | +0.246 | 0.57 | - | * | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | Result: away | no | 0.5950 | 0.890 [0.810, 0.952] | +0.278 | +0.233 | 0.83 | - |  | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | home wins by more than 1.5 | yes | 0.1500 | 0.446 [0.276, 0.622] | +0.287 | +0.166 | 0.31 | - | * | RESEARCH_CANDIDATE |
 | Palmeiras vs Coritiba | away wins by more than 1.5 | no | 0.8100 | 0.970 [0.941, 0.990] | +0.149 | +0.135 | 0.95 | - |  | RESEARCH_CANDIDATE |
