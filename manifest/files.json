@@ -21910,16 +21910,16 @@
       "sha256_prefix": "114ee459b7a9be6745d28825add6dc64e24920f144319b240beaeb36b4ff325a"
     },
     "dispatch/slate_log/2026-12-03.jsonl": {
-      "byte_length": 57624,
+      "byte_length": 61123,
       "closed": false,
       "day": "2026-12-03",
       "first_manifested_at": "2026-12-03T08:35:03.614609Z",
       "immutable": false,
-      "line_count": 29,
+      "line_count": 30,
       "record_level": false,
       "record_type": "slate_reprice_log",
       "recovery_id": null,
-      "sha256_prefix": "5f0a59ef11bb39cdbdda41797f9badce00961305df92f4019dbcf8047a784682"
+      "sha256_prefix": "d862e34dbf0f9e665d0047cdf34ee53075b60fc98fa633834af94bffe6a997cb"
     },
     "fixtures/espn/2026-09-28/espn-034707.json": {
       "byte_length": 157757,
@@ -58044,16 +58044,16 @@
       "sha256_prefix": "4a7aa0fc3f0b24597ad0c466aaf0c2e5c2cf11a557e431317e31f22b943180dd"
     },
     "predictions/2026-12-03/predictions.jsonl": {
-      "byte_length": 500777,
+      "byte_length": 672715,
       "closed": false,
       "day": "2026-12-03",
       "first_manifested_at": "2026-12-03T09:15:07.846248Z",
       "immutable": false,
-      "line_count": 107,
+      "line_count": 143,
       "record_level": true,
       "record_type": "prediction",
       "recovery_id": null,
-      "sha256_prefix": "1928aa7b3397bca9e4c1754bd32153585d46b764a3d05723fa03f7684ff50ad6"
+      "sha256_prefix": "40856923f8a4e53161193a340604338e1baa5ba03f59c621b8e993f5c972a367"
     },
     "recovery/cmp-20261002T100019Z.json": {
       "byte_length": 6776,
@@ -123122,6 +123122,54 @@
       "record_type": "run_output",
       "recovery_id": null,
       "sha256_prefix": "4168af79535ac1e1e25658ebbd06857fbd4736a5761b5f5ee2231e1337b2ab5f"
+    },
+    "runs/2026-12-03/run-20261203T154038Z-39a422/RUN_SOCCER.md": {
+      "byte_length": 6032,
+      "closed": true,
+      "day": "2026-12-03",
+      "first_manifested_at": "2026-12-03T15:45:17.104343Z",
+      "immutable": true,
+      "line_count": null,
+      "record_level": false,
+      "record_type": "run_output",
+      "recovery_id": null,
+      "sha256_prefix": "7bf7839e9da6923ba069ebcd3ec22584eebe0038dd235107c8b7d9c088e7b0aa"
+    },
+    "runs/2026-12-03/run-20261203T154038Z-39a422/coverage.json": {
+      "byte_length": 632,
+      "closed": true,
+      "day": "2026-12-03",
+      "first_manifested_at": "2026-12-03T15:45:17.104400Z",
+      "immutable": true,
+      "line_count": null,
+      "record_level": false,
+      "record_type": "run_output",
+      "recovery_id": null,
+      "sha256_prefix": "cd6b4c55eebc911a24be8402b4fe1aad852b907c69a0cd5663bc73415c37b3c6"
+    },
+    "runs/2026-12-03/run-20261203T154038Z-39a422/fast_reconcile.json": {
+      "byte_length": 1745,
+      "closed": true,
+      "day": "2026-12-03",
+      "first_manifested_at": "2026-12-03T15:45:17.104435Z",
+      "immutable": true,
+      "line_count": null,
+      "record_level": false,
+      "record_type": "run_output",
+      "recovery_id": null,
+      "sha256_prefix": "e5719183e89bbf3e2636eb771092c618acf736cb81f5393817b4d5abaf2fd11e"
+    },
+    "runs/2026-12-03/run-20261203T154038Z-39a422/run_output.v1.json": {
+      "byte_length": 25592,
+      "closed": true,
+      "day": "2026-12-03",
+      "first_manifested_at": "2026-12-03T15:45:17.104483Z",
+      "immutable": true,
+      "line_count": null,
+      "record_level": false,
+      "record_type": "run_output",
+      "recovery_id": null,
+      "sha256_prefix": "66b3c60bf71ac6b79edcfb706ab5679636e90078fadf7fa806251eeef8ceec47"
     },
     "settlements/2026-09-28/predictions.jsonl": {
       "byte_length": 810853,
@@ -202810,6 +202858,18 @@
       "recovery_id": null,
       "sha256_prefix": "ecbd658eb37193908d1df59295e31d638134cef6564944877a866e8af1af29a7"
     },
+    "snapshots/2026-12-03/cap-20261203T154029Z.jsonl": {
+      "byte_length": 948648,
+      "closed": false,
+      "day": "2026-12-03",
+      "first_manifested_at": "2026-12-03T15:45:17.129599Z",
+      "immutable": false,
+      "line_count": 1176,
+      "record_level": false,
+      "record_type": "kalshi_snapshot",
+      "recovery_id": null,
+      "sha256_prefix": "0af286b547299abe61e4bbd45ce0876c59e0928fbb1b5e55661dac4458951589"
+    },
     "weather/2026-09-28.jsonl": {
       "byte_length": 42237,
       "closed": true,
@@ -203880,5 +203940,5 @@
     }
   },
   "manifest_version": 1,
-  "updated_at": "2026-12-03T15:40:09.948036Z"
+  "updated_at": "2026-12-03T15:45:17.130308Z"
 }
