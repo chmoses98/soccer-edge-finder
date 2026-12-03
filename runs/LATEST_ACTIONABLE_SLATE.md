@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261203T093348Z-e054db` · generated 2026-12-03T09:33:48.345063Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261203T094848Z-d0c7cd` · generated 2026-12-03T09:48:48.197019Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-03T09:30:29.610680Z (CURRENT at publish; CURRENT until 2026-12-03T09:50:29.610680Z, STALE after 2026-12-03T10:00:29.610680Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-03T09:45:29.620063Z (CURRENT at publish; CURRENT until 2026-12-03T10:05:29.620063Z, STALE after 2026-12-03T10:15:29.620063Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-03T09:12:56.113920Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.05s
 
@@ -12,7 +12,7 @@ model board generated 2026-12-03T09:12:56.113920Z · simulations this update: 0 
 
 | kickoff | fixture | model | lineup | reference | context | priced | no model |
 |---|---|---|---|---|---|---|---|
-| 2026-12-04T03:00:00Z | Monterrey vs Guadalajara (mex.liga_mx) | VALID (CURRENT) | unconfirmed (AGING) | UNAVAILABLE | CURRENT | 80 | 1 |
+| 2026-12-04T03:00:00Z | Monterrey vs Guadalajara (mex.liga_mx) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 80 | 1 |
 
 ## Candidates on CURRENT prices (0; RESEARCH_ONLY = analysis, never a bet)
 
@@ -22,8 +22,8 @@ model board generated 2026-12-03T09:12:56.113920Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 130
-action_NO_QUOTE: 30
+action_NO_EDGE: 129
+action_NO_QUOTE: 31
 contract_sides: 160
 fixtures: 1
 fixtures_model_invalidated: 0
