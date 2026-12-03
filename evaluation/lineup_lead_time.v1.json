@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T07:56:45.127868Z",
+  "as_of": "2026-12-03T15:38:29.777418Z",
   "by_competition": {
     "afc.champions": {
       "fixtures": 8,
@@ -98,6 +98,12 @@
       "with_xi_ge_20min": 0
     },
     "ita.coppa_italia": {
+      "fixtures": 2,
+      "median_lead_minutes": null,
+      "with_pre_kickoff_xi": 0,
+      "with_xi_ge_20min": 0
+    },
+    "ksa.1": {
       "fixtures": 2,
       "median_lead_minutes": null,
       "with_pre_kickoff_xi": 0,
@@ -1881,7 +1887,7 @@
       "competition": "ksa.1",
       "espn_event_id": "401900440",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-03T14:40:00+00:00",
@@ -1893,7 +1899,7 @@
       "competition": "ksa.1",
       "espn_event_id": "401900864",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-03T14:45:00+00:00",
@@ -1937,7 +1943,7 @@
       "xi_first_observed_at": null
     }
   ],
-  "fixtures_kickoff_passed": 135,
+  "fixtures_kickoff_passed": 137,
   "fixtures_tracked": 149,
   "lead_time_minutes": {
     "max": 56.52248606666667,
@@ -1949,8 +1955,8 @@
   },
   "post_kickoff_first_xi": 125,
   "schema": "lineup_lead_time_v1",
-  "share_pre_kickoff_xi": 0.037037037037037035,
-  "share_xi_ge_20min": 0.02962962962962963,
+  "share_pre_kickoff_xi": 0.0364963503649635,
+  "share_xi_ge_20min": 0.029197080291970802,
   "target": "audit \u00a7I1: >= 90% of priced fixtures with a confirmed XI captured >= 20 min before kickoff",
   "with_any_xi": 130,
   "with_pre_kickoff_xi": 5,

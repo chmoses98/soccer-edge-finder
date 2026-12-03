@@ -1,7 +1,7 @@
 {
  "counts": {
+  "MISSED_DISPATCHER_CLOSE": 144,
   "DISPATCHER_CLOSE_NO_ATTEMPT": 985,
-  "MISSED_DISPATCHER_CLOSE": 143,
   "PINNACLE_QUOTED_NOTHING": 2,
   "PINNACLE_VALID_CLOSE": 1
  },
@@ -4639,6 +4639,11 @@
   "fx:mex.liga_mx:2026:mex.toluca:mex.atlas": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:mex.liga_mx:2026:mex.toluca:mex.cruz_azul": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
    "batch_id": null
   },
   "fx:mex.liga_mx:2026:mex.toluca:mex.monterrey": {
