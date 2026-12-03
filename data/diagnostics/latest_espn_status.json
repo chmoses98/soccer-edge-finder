@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-02T05:54:19.051287+00:00",
-  "events": 515,
-  "events_skipped_unmapped": 285,
-  "fixtures_mapped": 230,
+  "as_of": "2026-12-03T07:43:57.865562+00:00",
+  "events": 455,
+  "events_skipped_unmapped": 249,
+  "fixtures_mapped": 206,
   "health": {
     "reasons": [
       "weather_failures:3",
-      "weather_stopped:consecutive_failures:skipped=15"
+      "weather_stopped:consecutive_failures:skipped=51"
     ],
     "state": "DEGRADED"
   },
@@ -81,15 +81,23 @@
     "usa.usl.1"
   ],
   "lineups": {
-    "captured": 103,
-    "events": 103,
+    "captured": 65,
+    "events": 65,
     "failures": [],
-    "published_post": 47,
+    "published_post": 51,
     "published_pre_kickoff": 0,
     "unchanged": 0,
-    "unpublished": 56
+    "unpublished": 14
   },
   "map_proposals": {
+    "den.1": {
+      "ambiguous": {},
+      "proposed": {},
+      "unresolved": {
+        "7853": "AGF",
+        "909": "F.C. K\u00f8benhavn"
+      }
+    },
     "eng.3": {
       "ambiguous": {},
       "proposed": {
@@ -264,44 +272,6 @@
         "9449": "Antequera CF"
       }
     },
-    "fra.2": {
-      "ambiguous": {},
-      "proposed": {
-        "165": "fra.nantes"
-      },
-      "unresolved": {
-        "272": "Sochaux"
-      }
-    },
-    "fra.coupe_de_france": {
-      "ambiguous": {},
-      "proposed": {
-        "165": "fra.nantes"
-      },
-      "unresolved": {
-        "134063": "Chassieu Declines FC",
-        "134070": "Rochefort FC",
-        "134078": "Racing Chambery",
-        "134085": "Les Ulis",
-        "134089": "St Paul en Jarez",
-        "134103": "Nueillaubiers",
-        "134114": "Saint-Die Kellermann",
-        "134116": "Talange",
-        "134120": "Oberlauterbach",
-        "134148": "Stade Bordelais",
-        "17621": "Anglet Genets",
-        "17623": "US Marseille Endoume",
-        "18064": "Racing Besancon",
-        "18101": "Hauts Lyonnais",
-        "18901": "Biesheim",
-        "19388": "FC Limonest",
-        "20275": "ESA Linas-Montlhery",
-        "21769": "La Tamponnaise",
-        "272": "Sochaux",
-        "7720": "Angouleme",
-        "9021": "Frejus"
-      }
-    },
     "ger.2": {
       "ambiguous": {},
       "proposed": {
@@ -346,14 +316,9 @@
       "ambiguous": {},
       "proposed": {},
       "unresolved": {
-        "510": "Viking FK"
-      }
-    },
-    "per.1": {
-      "ambiguous": {},
-      "proposed": {},
-      "unresolved": {
-        "131556": "TBD Home"
+        "510": "Viking FK",
+        "620": "SK Brann",
+        "987": "Lillestrom"
       }
     },
     "uefa.champions": {
@@ -364,24 +329,47 @@
         "510": "Viking FK"
       }
     },
-    "usa.1": {
+    "uefa.europa": {
       "ambiguous": {},
       "proposed": {},
       "unresolved": {
-        "131554": "TBD Away",
-        "131556": "TBD Home"
+        "1010": "OFI Crete",
+        "13083": "Hapoel Be'er",
+        "20024": "Ararat-Armenia",
+        "21615": "Torreense",
+        "490": "Levski Sofia",
+        "987": "Lillestrom"
+      }
+    },
+    "uefa.europa.conf": {
+      "ambiguous": {},
+      "proposed": {},
+      "unresolved": {
+        "19246": "Riga FC",
+        "20025": "Iberia 1999",
+        "20028": "Kauno Zalgiris",
+        "20301": "Mj\u00e4llby AIF",
+        "20703": "Inter D'Escaldes",
+        "21943": "Egnatia",
+        "3024": "FC Thun",
+        "489": "Hajduk Split",
+        "620": "SK Brann",
+        "7853": "AGF",
+        "8089": "Universitatea Craiova",
+        "8169": "KuPS Kuopio",
+        "909": "F.C. K\u00f8benhavn",
+        "936": "Sint-Truidense"
       }
     }
   },
   "map_version": "4",
-  "results_appended": 2,
+  "results_appended": 32,
   "scoreboard_failures": [],
   "scoreboard_failures_n": 0,
   "scoreboard_queries": 748,
   "unmapped_leagues": [
     "afc.champions",
     "aus.1",
-    "bel.1",
     "chi.1",
     "col.1",
     "den.1",
@@ -396,11 +384,11 @@
     "jpn.1",
     "nor.1",
     "per.1",
-    "swe.1",
     "uru.1"
   ],
   "unmapped_team_ids": {
     "100": "Numancia",
+    "1010": "OFI Crete",
     "10629": "Cultural Leonesa",
     "11487": "CD Sabadell",
     "121": "VfL Bochum",
@@ -408,53 +396,41 @@
     "12597": "Burgos",
     "129": "Hertha Berlin",
     "130": "Kaiserslautern",
+    "13083": "Hapoel Be'er",
     "131470": "Reus FC Reddis",
-    "131554": "TBD Away",
-    "131556": "TBD Home",
     "132144": "Salisbury FC",
     "132948": "Plymouth Parkway",
     "133370": "Wimborne Town",
-    "134063": "Chassieu Declines FC",
-    "134070": "Rochefort FC",
-    "134078": "Racing Chambery",
-    "134085": "Les Ulis",
-    "134089": "St Paul en Jarez",
-    "134103": "Nueillaubiers",
-    "134114": "Saint-Die Kellermann",
-    "134116": "Talange",
-    "134120": "Oberlauterbach",
-    "134148": "Stade Bordelais",
     "13884": "AFC Fylde",
-    "165": "Nantes",
     "17534": "Legan\u00e9s",
     "17565": "Zamora CF",
     "17570": "Gimn\u00e1stica Torrelavega",
-    "17621": "Anglet Genets",
-    "17623": "US Marseille Endoume",
-    "18064": "Racing Besancon",
-    "18101": "Hauts Lyonnais",
-    "18901": "Biesheim",
-    "19388": "FC Limonest",
+    "19246": "Riga FC",
+    "20024": "Ararat-Armenia",
+    "20025": "Iberia 1999",
+    "20028": "Kauno Zalgiris",
     "20179": "FC Andorra",
-    "20275": "ESA Linas-Montlhery",
+    "20301": "Mj\u00e4llby AIF",
+    "20703": "Inter D'Escaldes",
     "20821": "Coria",
     "21290": "CE Europa",
+    "21615": "Torreense",
     "21717": "Atl\u00e9tico Paso",
-    "21769": "La Tamponnaise",
     "21922": "Sabah FK",
+    "21943": "Egnatia",
     "22080": "Arosa",
     "22430": "CD Extremadura",
     "22439": "Real \u00c1vila",
     "245": "Tenerife",
     "2567": "Burton Albion",
     "2588": "Guiseley",
-    "272": "Sochaux",
     "2737": "Albacete",
     "280": "Barnet",
     "285": "Stevenage",
     "293": "Dover Athletic",
     "301": "Luton Town",
     "302": "Shrewsbury Town",
+    "3024": "FC Thun",
     "303": "Rochdale",
     "304": "Mansfield Town",
     "307": "Plymouth Argyle",
@@ -490,6 +466,8 @@
     "4050": "Cremonese",
     "4438": "Castell\u00f3n",
     "4515": "Mirand\u00e9s",
+    "489": "Hajduk Split",
+    "490": "Levski Sofia",
     "510": "Viking FK",
     "5401": "Real Jaen CF",
     "5404": "Ceuta",
@@ -498,35 +476,40 @@
     "5424": "Sant Andreu",
     "5463": "Ponferradina",
     "5464": "Portugalete",
+    "620": "SK Brann",
     "635": "Newport County",
     "642": "Barrow",
     "6832": "Almer\u00eda",
     "6856": "Sestao",
     "7017": "Dynamo Dresden",
     "7320": "Eldense",
-    "7720": "Angouleme",
+    "7853": "AGF",
     "7884": "Holstein Kiel",
+    "8089": "Universitatea Craiova",
+    "8169": "KuPS Kuopio",
     "84": "Mallorca",
-    "9021": "Frejus",
     "9028": "Rayo Majadahonda",
+    "909": "F.C. K\u00f8benhavn",
     "91": "Real Zaragoza",
+    "936": "Sint-Truidense",
     "9449": "Antequera CF",
     "95": "Real Valladolid",
     "98": "Las Palmas",
-    "9812": "Girona"
+    "9812": "Girona",
+    "987": "Lillestrom"
   },
   "weather": {
-    "captured": 12,
-    "events": 30,
+    "captured": 9,
+    "events": 64,
     "failures": [
-      "401936043: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Manizales&count=5&language=en&f",
-      "401936042: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Medellin&count=5&language=en&fo",
-      "401879222: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=London&count=5&language=en&form"
+      "401878749: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=London&count=5&language=en&form",
+      "401879213: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=London&count=5&language=en&form",
+      "401879216: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Bournemouth&count=5&language=en"
     ],
     "forecast_miss": 0,
-    "geocode_miss": 0,
+    "geocode_miss": 1,
     "no_venue": 0,
-    "skipped": 15,
+    "skipped": 51,
     "stopped": "consecutive_failures"
   }
 }
