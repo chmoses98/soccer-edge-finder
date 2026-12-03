@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T15:38:29.777418Z",
+  "as_of": "2026-12-03T21:11:36.512166Z",
   "by_competition": {
     "afc.champions": {
       "fixtures": 8,
@@ -38,10 +38,10 @@
       "with_xi_ge_20min": 0
     },
     "eng.1": {
-      "fixtures": 9,
-      "median_lead_minutes": 29.329103966666665,
-      "with_pre_kickoff_xi": 1,
-      "with_xi_ge_20min": 1
+      "fixtures": 10,
+      "median_lead_minutes": 43.61989555833333,
+      "with_pre_kickoff_xi": 2,
+      "with_xi_ge_20min": 2
     },
     "eng.3": {
       "fixtures": 12,
@@ -68,7 +68,7 @@
       "with_xi_ge_20min": 0
     },
     "esp.copa_del_rey": {
-      "fixtures": 22,
+      "fixtures": 28,
       "median_lead_minutes": null,
       "with_pre_kickoff_xi": 0,
       "with_xi_ge_20min": 0
@@ -98,13 +98,13 @@
       "with_xi_ge_20min": 0
     },
     "ita.coppa_italia": {
-      "fixtures": 2,
+      "fixtures": 3,
       "median_lead_minutes": null,
       "with_pre_kickoff_xi": 0,
       "with_xi_ge_20min": 0
     },
     "ksa.1": {
-      "fixtures": 2,
+      "fixtures": 3,
       "median_lead_minutes": null,
       "with_pre_kickoff_xi": 0,
       "with_xi_ge_20min": 0
@@ -1775,23 +1775,23 @@
       "xi_first_observed_at": "2026-12-03T07:44:58.150445+00:00"
     },
     {
-      "capture_attempts": 1,
+      "capture_attempts": 3,
       "competition": "eng.1",
       "espn_event_id": "401878749",
-      "final_state": "unconfirmed",
-      "kickoff_passed": false,
-      "lead_time_seconds": null,
-      "observed_before_kickoff": false,
+      "final_state": "confirmed",
+      "kickoff_passed": true,
+      "lead_time_seconds": 3474.641229,
+      "observed_before_kickoff": true,
       "scheduled_kickoff_utc": "2026-12-03T20:00:00+00:00",
       "source": "espn_site_api",
-      "xi_first_observed_at": null
+      "xi_first_observed_at": "2026-12-03T19:02:05.358771+00:00"
     },
     {
       "capture_attempts": 1,
       "competition": "esp.copa_del_rey",
       "espn_event_id": "401936409",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-03T18:00:00+00:00",
@@ -1803,7 +1803,7 @@
       "competition": "esp.copa_del_rey",
       "espn_event_id": "401936420",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-03T18:00:00+00:00",
@@ -1815,7 +1815,7 @@
       "competition": "esp.copa_del_rey",
       "espn_event_id": "401936418",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-03T20:00:00+00:00",
@@ -1827,7 +1827,7 @@
       "competition": "esp.copa_del_rey",
       "espn_event_id": "401936407",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-03T20:00:00+00:00",
@@ -1839,7 +1839,7 @@
       "competition": "esp.copa_del_rey",
       "espn_event_id": "401936410",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-03T20:00:00+00:00",
@@ -1851,7 +1851,7 @@
       "competition": "esp.copa_del_rey",
       "espn_event_id": "401936419",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-03T20:00:00+00:00",
@@ -1863,7 +1863,7 @@
       "competition": "ita.coppa_italia",
       "espn_event_id": "401912261",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-03T20:00:00+00:00",
@@ -1911,7 +1911,7 @@
       "competition": "ksa.1",
       "espn_event_id": "401900867",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-03T17:30:00+00:00",
@@ -1943,22 +1943,22 @@
       "xi_first_observed_at": null
     }
   ],
-  "fixtures_kickoff_passed": 137,
+  "fixtures_kickoff_passed": 146,
   "fixtures_tracked": 149,
   "lead_time_minutes": {
-    "max": 56.52248606666667,
-    "median": 26.73711451666667,
+    "max": 57.910687149999994,
+    "median": 28.03310924166667,
     "min": 17.526259383333336,
-    "n": 5,
-    "p10": 19.459185883333337,
-    "p90": 45.645133226666665
+    "n": 6,
+    "p10": 19.94241750833333,
+    "p90": 57.21658660833334
   },
   "post_kickoff_first_xi": 125,
   "schema": "lineup_lead_time_v1",
-  "share_pre_kickoff_xi": 0.0364963503649635,
-  "share_xi_ge_20min": 0.029197080291970802,
+  "share_pre_kickoff_xi": 0.0410958904109589,
+  "share_xi_ge_20min": 0.03424657534246575,
   "target": "audit \u00a7I1: >= 90% of priced fixtures with a confirmed XI captured >= 20 min before kickoff",
-  "with_any_xi": 130,
-  "with_pre_kickoff_xi": 5,
-  "with_xi_ge_20min_before_kickoff": 4
+  "with_any_xi": 131,
+  "with_pre_kickoff_xi": 6,
+  "with_xi_ge_20min_before_kickoff": 5
 }
