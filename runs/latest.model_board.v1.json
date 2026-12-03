@@ -1,6 +1,5249 @@
 {
   "contract": "model_board.v1",
   "fixtures": {
+    "fx:eng.premier_league:2026-27:eng.aston_villa:eng.crystal_palace:matchday_14": {
+      "away": "eng.crystal_palace",
+      "competition_id": "eng.premier_league",
+      "competition_name": "Premier League",
+      "contracts": {
+        "KXEPLGAME-26DEC05AVLCRY-AVL": {
+          "description": "Result: home",
+          "event_ticker": "KXEPLGAME-26DEC05AVLCRY",
+          "family": "match_result_3way",
+          "interval_level": 0.8,
+          "line": null,
+          "n_worlds": 1000,
+          "p": 0.563969,
+          "p_high": 0.796734,
+          "p_low": 0.335723,
+          "param_sd": 0.173608,
+          "period": "regulation",
+          "q": [
+            0.18097,
+            0.21434,
+            0.2325,
+            0.25964,
+            0.26732,
+            0.28765,
+            0.30592,
+            0.31522,
+            0.32237,
+            0.33146,
+            0.34024,
+            0.34838,
+            0.35461,
+            0.36346,
+            0.3706,
+            0.37899,
+            0.38508,
+            0.39113,
+            0.39629,
+            0.39975,
+            0.40378,
+            0.40999,
+            0.41465,
+            0.42072,
+            0.42461,
+            0.43025,
+            0.43609,
+            0.44669,
+            0.45215,
+            0.45731,
+            0.46161,
+            0.46596,
+            0.4721,
+            0.47585,
+            0.48307,
+            0.4893,
+            0.49387,
+            0.50185,
+            0.50604,
+            0.50908,
+            0.51426,
+            0.52339,
+            0.52998,
+            0.53502,
+            0.54425,
+            0.55196,
+            0.55491,
+            0.55781,
+            0.56177,
+            0.56669,
+            0.57292,
+            0.57571,
+            0.57862,
+            0.58269,
+            0.5872,
+            0.5909,
+            0.59612,
+            0.60171,
+            0.60802,
+            0.61241,
+            0.61794,
+            0.62375,
+            0.62695,
+            0.63257,
+            0.63802,
+            0.64164,
+            0.6465,
+            0.65368,
+            0.65804,
+            0.66618,
+            0.67058,
+            0.67506,
+            0.67918,
+            0.68381,
+            0.68768,
+            0.69228,
+            0.69823,
+            0.70536,
+            0.71188,
+            0.71602,
+            0.71997,
+            0.72871,
+            0.73316,
+            0.7428,
+            0.75021,
+            0.75649,
+            0.7641,
+            0.7697,
+            0.77971,
+            0.79225,
+            0.80133,
+            0.81345,
+            0.82028,
+            0.83383,
+            0.85445,
+            0.8611,
+            0.87423,
+            0.88512,
+            0.90864,
+            0.94342
+          ],
+          "sc": {
+            "hi": [
+              1.0,
+              0.733,
+              0.5655,
+              0.6618,
+              0.0,
+              0.0
+            ],
+            "lo": [
+              1.0,
+              0.3485,
+              0.3257,
+              0.263,
+              0.0,
+              0.0
+            ],
+            "p": 0.563969,
+            "sp": [
+              1.0,
+              0.52985,
+              0.44518,
+              0.44762,
+              0.0,
+              0.0
+            ]
+          },
+          "side": "home"
+        },
+        "KXEPLGAME-26DEC05AVLCRY-CRY": {
+          "description": "Result: away",
+          "event_ticker": "KXEPLGAME-26DEC05AVLCRY",
+          "family": "match_result_3way",
+          "interval_level": 0.8,
+          "line": null,
+          "n_worlds": 1000,
+          "p": 0.226595,
+          "p_high": 0.411737,
+          "p_low": 0.073879,
+          "param_sd": 0.130414,
+          "period": "regulation",
+          "q": [
+            0.01668,
+            0.02966,
+            0.03749,
+            0.04404,
+            0.04755,
+            0.05219,
+            0.05759,
+            0.06345,
+            0.06767,
+            0.07186,
+            0.07702,
+            0.08033,
+            0.08625,
+            0.08894,
+            0.09464,
+            0.09904,
+            0.10157,
+            0.10543,
+            0.10828,
+            0.11139,
+            0.11437,
+            0.11827,
+            0.12048,
+            0.12332,
+            0.12555,
+            0.12759,
+            0.13024,
+            0.13255,
+            0.13409,
+            0.13708,
+            0.14129,
+            0.14395,
+            0.14584,
+            0.14838,
+            0.15221,
+            0.15397,
+            0.15827,
+            0.1613,
+            0.16408,
+            0.16632,
+            0.17299,
+            0.17767,
+            0.18221,
+            0.18469,
+            0.18775,
+            0.18938,
+            0.19141,
+            0.19413,
+            0.19776,
+            0.20381,
+            0.20762,
+            0.21142,
+            0.2145,
+            0.21741,
+            0.22159,
+            0.22528,
+            0.22886,
+            0.23165,
+            0.23514,
+            0.23846,
+            0.24357,
+            0.24732,
+            0.25129,
+            0.25558,
+            0.26023,
+            0.26611,
+            0.26962,
+            0.27329,
+            0.27756,
+            0.28246,
+            0.28736,
+            0.28984,
+            0.29609,
+            0.30174,
+            0.30507,
+            0.3088,
+            0.31805,
+            0.3211,
+            0.32692,
+            0.33101,
+            0.33556,
+            0.34149,
+            0.35099,
+            0.35772,
+            0.36389,
+            0.3712,
+            0.3805,
+            0.39006,
+            0.39914,
+            0.40805,
+            0.41504,
+            0.42432,
+            0.43632,
+            0.44735,
+            0.46269,
+            0.47456,
+            0.49265,
+            0.5303,
+            0.55861,
+            0.62837
+          ],
+          "sc": {
+            "hi": [
+              0.0,
+              0.0,
+              0.3926,
+              0.3379,
+              0.4877,
+              1.0
+            ],
+            "lo": [
+              0.0,
+              0.0,
+              0.1681,
+              0.0913,
+              0.2197,
+              1.0
+            ],
+            "p": 0.226595,
+            "sp": [
+              0.0,
+              0.0,
+              0.27535,
+              0.20325,
+              0.34718,
+              1.0
+            ]
+          },
+          "side": "away"
+        },
+        "KXEPLGAME-26DEC05AVLCRY-TIE": {
+          "description": "Result: draw",
+          "event_ticker": "KXEPLGAME-26DEC05AVLCRY",
+          "family": "match_result_3way",
+          "interval_level": 0.8,
+          "line": null,
+          "n_worlds": 1000,
+          "p": 0.209436,
+          "p_high": 0.283407,
+          "p_low": 0.123777,
+          "param_sd": 0.063361,
+          "period": "regulation",
+          "q": [
+            0.04041,
+            0.06215,
+            0.07297,
+            0.08068,
+            0.08454,
+            0.09473,
+            0.10158,
+            0.10839,
+            0.11468,
+            0.12065,
+            0.1249,
+            0.12849,
+            0.13265,
+            0.13904,
+            0.14196,
+            0.14446,
+            0.14772,
+            0.15137,
+            0.15457,
+            0.15708,
+            0.16223,
+            0.16529,
+            0.16851,
+            0.16962,
+            0.17102,
+            0.17273,
+            0.17449,
+            0.17657,
+            0.17815,
+            0.18201,
+            0.18435,
+            0.18671,
+            0.18788,
+            0.18986,
+            0.1915,
+            0.19363,
+            0.19571,
+            0.1975,
+            0.19878,
+            0.20043,
+            0.2018,
+            0.20352,
+            0.20491,
+            0.20665,
+            0.20841,
+            0.20955,
+            0.21127,
+            0.21283,
+            0.21341,
+            0.21494,
+            0.21574,
+            0.21721,
+            0.21807,
+            0.21981,
+            0.22134,
+            0.22229,
+            0.22402,
+            0.22524,
+            0.22687,
+            0.22827,
+            0.22911,
+            0.23095,
+            0.23181,
+            0.23251,
+            0.2336,
+            0.23457,
+            0.23518,
+            0.23605,
+            0.23706,
+            0.23827,
+            0.2396,
+            0.24185,
+            0.2436,
+            0.24517,
+            0.24721,
+            0.24854,
+            0.25052,
+            0.25191,
+            0.25433,
+            0.25686,
+            0.2595,
+            0.26152,
+            0.26446,
+            0.2669,
+            0.27006,
+            0.27369,
+            0.27547,
+            0.27752,
+            0.27996,
+            0.28232,
+            0.28683,
+            0.29106,
+            0.29637,
+            0.30151,
+            0.30551,
+            0.31246,
+            0.3175,
+            0.32691,
+            0.33847,
+            0.37611
+          ],
+          "sc": {
+            "hi": [
+              0.0,
+              0.6515,
+              0.361,
+              0.4632,
+              0.7803,
+              0.0
+            ],
+            "lo": [
+              0.0,
+              0.267,
+              0.1975,
+              0.2277,
+              0.5123,
+              0.0
+            ],
+            "p": 0.209436,
+            "sp": [
+              0.0,
+              0.47015,
+              0.27946,
+              0.34913,
+              0.65282,
+              0.0
+            ]
+          },
+          "side": "draw"
+        }
+      },
+      "event_name": "Aston Villa vs Crystal Palace",
+      "fixture_id": "fx:eng.premier_league:2026-27:eng.aston_villa:eng.crystal_palace:matchday_14",
+      "fixtures_observed_at": "2026-12-03T10:06:37.049188Z",
+      "home": "eng.aston_villa",
+      "input_fingerprint": "sha256:0e97521678fcf4412dd6b597ae763a133ceceba6e290c5e3ab93fafe9113e195",
+      "inputs": {
+        "competition_id": "eng.premier_league",
+        "draws_per_world": 100,
+        "engine_version": "world_sim_v2",
+        "kickoff_utc": "2026-12-05T15:00:00Z",
+        "lineup_key": "none",
+        "model_family": "data_only.world_sim_v2",
+        "model_version": "dc_laplace_v1",
+        "n_worlds": 1000,
+        "neutral_site": false,
+        "parameter_hash": "sha256:d8fba8b209861281b09e4588e34dad87c98a08868628aabdee6ccc22f7b3b6be",
+        "requires_winner": false,
+        "stage": "Matchday 14",
+        "worlds_version": "worlds_v1"
+      },
+      "lineup": null,
+      "match_context": {
+        "aggregate": {
+          "source": "no aggregate (not a second leg)",
+          "status": "DERIVED",
+          "value": null
+        },
+        "competition_format": {
+          "source": "registry",
+          "status": "KNOWN",
+          "value": "league"
+        },
+        "competition_id": "eng.premier_league",
+        "competition_name": {
+          "source": "registry",
+          "status": "KNOWN",
+          "value": "Premier League"
+        },
+        "competition_type": {
+          "source": "registry format league",
+          "status": "DERIVED",
+          "value": "LEAGUE"
+        },
+        "draw_utility": {
+          "source": "not objectively derivable without standings and scenario inputs",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "flags": [],
+        "knockout": {
+          "source": "registry format league (round robin)",
+          "status": "DERIVED",
+          "value": false
+        },
+        "leg_number": {
+          "source": "single match (not a two-legged tie)",
+          "status": "DERIVED",
+          "value": null
+        },
+        "model_effect": "DISPLAY_ONLY. Production probabilities use only neutral_site (no home advantage) and requires_winner (extra time / penalties for to-advance contracts); no motivation adjustment is applied.",
+        "must_win": {
+          "source": "not objectively derivable without standings and scenario inputs",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "neutral_site": {
+          "source": "ESPN neutralSite / international venue-country rule",
+          "status": "KNOWN",
+          "value": false
+        },
+        "requires_winner": {
+          "source": "fixture feed (penalties possible)",
+          "status": "KNOWN",
+          "value": false
+        },
+        "rest_days_away": {
+          "source": "days since the team's previous match in the archive (results of archived competitions only; a match in a competition the archive does not hold is missed)",
+          "status": "DERIVED",
+          "value": 84
+        },
+        "rest_days_home": {
+          "source": "days since the team's previous match in the archive (results of archived competitions only; a match in a competition the archive does not hold is missed)",
+          "status": "DERIVED",
+          "value": 77
+        },
+        "rotation_uncertainty": {
+          "source": "no rotation / availability provider; XI publication is the only availability input",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "stage": {
+          "source": "fixture feed",
+          "status": "KNOWN",
+          "value": "Matchday 14"
+        },
+        "stage_kind": {
+          "source": "pattern over the stage label",
+          "status": "DERIVED",
+          "value": "ROUND_ROBIN"
+        },
+        "standings_implications": {
+          "source": "no standings / qualification-scenario input",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "version": "match_context_v1"
+      },
+      "matchup": {
+        "away": {
+          "attack": {
+            "log_rate": -0.0556,
+            "percentile": 0.357,
+            "sd": 0.2677,
+            "z": -0.57
+          },
+          "defence": {
+            "log_rate": -0.2378,
+            "percentile": 0.024,
+            "sd": 0.2378,
+            "z": -1.468
+          },
+          "effective_matches": 7.7,
+          "expected_vs_average_opponent": {
+            "away": {
+              "conceded": 1.863,
+              "scored": 0.961
+            },
+            "home": {
+              "conceded": 1.322,
+              "scored": 1.355
+            },
+            "neutral": {
+              "conceded": 1.322,
+              "scored": 0.961
+            }
+          },
+          "net_rating": {
+            "percentile": 0.167,
+            "value": -0.2934,
+            "z": -1.085
+          },
+          "raw_form": {
+            "basis": "unadjusted context (not opponent-adjusted; not a strength estimate)",
+            "goals_against_per_match": 1.759,
+            "goals_for_per_match": 1.034,
+            "matches_365d": 29
+          },
+          "sample_quality": "LOW",
+          "schedule_strength": {
+            "basis": "decay-weighted mean (attack + defence) of opponents faced in the 730-day fit window",
+            "matches_in_window": 67,
+            "mean_opponent_net_rating": 0.0703,
+            "percentile_vs_pool": 0.6
+          },
+          "team_id": "eng.crystal_palace"
+        },
+        "evidence_status": "MODEL_DERIVED",
+        "home": {
+          "attack": {
+            "log_rate": 0.0666,
+            "percentile": 0.548,
+            "sd": 0.2589,
+            "z": 0.148
+          },
+          "defence": {
+            "log_rate": -0.1255,
+            "percentile": 0.262,
+            "sd": 0.2469,
+            "z": -0.725
+          },
+          "effective_matches": 7.6,
+          "expected_vs_average_opponent": {
+            "away": {
+              "conceded": 1.665,
+              "scored": 1.086
+            },
+            "home": {
+              "conceded": 1.182,
+              "scored": 1.531
+            },
+            "neutral": {
+              "conceded": 1.182,
+              "scored": 1.086
+            }
+          },
+          "net_rating": {
+            "percentile": 0.405,
+            "value": -0.0589,
+            "z": -0.287
+          },
+          "raw_form": {
+            "basis": "unadjusted context (not opponent-adjusted; not a strength estimate)",
+            "goals_against_per_match": 1.621,
+            "goals_for_per_match": 1.517,
+            "matches_365d": 29
+          },
+          "sample_quality": "LOW",
+          "schedule_strength": {
+            "basis": "decay-weighted mean (attack + defence) of opponents faced in the 730-day fit window",
+            "matches_in_window": 67,
+            "mean_opponent_net_rating": 0.0718,
+            "percentile_vs_pool": 0.6
+          },
+          "team_id": "eng.aston_villa"
+        },
+        "home_advantage_log_rate": 0.3432,
+        "matchups": {
+          "AWAY_ATTACK_vs_HOME_DEFENSE": {
+            "advantage_log_rate": 0.0125,
+            "advantage_sd": 0.3667,
+            "advantage_side": "AWAY",
+            "attack_percentile": 0.357,
+            "attack_z": -0.57,
+            "defence_percentile": 0.262,
+            "defence_z": -0.725,
+            "evidence_quality": "LOW",
+            "expected_goals_average_pairing": 1.059,
+            "expected_goals_model": 1.072,
+            "label": "BALANCED",
+            "p_attack_advantage": 0.514,
+            "z_gap": 0.155
+          },
+          "HOME_ATTACK_vs_AWAY_DEFENSE": {
+            "advantage_log_rate": 0.247,
+            "advantage_sd": 0.3543,
+            "advantage_side": "HOME",
+            "attack_percentile": 0.548,
+            "attack_z": 0.148,
+            "defence_percentile": 0.024,
+            "defence_z": -1.468,
+            "evidence_quality": "LOW",
+            "expected_goals_average_pairing": 1.493,
+            "expected_goals_model": 1.911,
+            "label": "MAJOR_HOME_ATTACK_EDGE",
+            "p_attack_advantage": 0.757,
+            "z_gap": 1.616
+          }
+        },
+        "metric_kind": "DIXON_COLES_LATENT_LOG_RATE (opponent- and schedule-adjusted; not xG)",
+        "neutral_site": false,
+        "pool": "eng.premier_league",
+        "pool_reference_teams": 21,
+        "primary_mismatch": "HOME_ATTACK_vs_AWAY_DEFENSE",
+        "source": "production posterior (dc_laplace_v1) that priced this fixture",
+        "version": "dc_matchup_v1"
+      },
+      "model_fitted_at": "2026-12-03T15:07:15.816209Z",
+      "model_generated_at": "2026-12-03T15:07:17.231930Z",
+      "results_observed_at": "2026-12-03T10:06:30.293405Z",
+      "scripts": {
+        "contract_gaps": {},
+        "evidence": {
+          "conditional_probabilities": "MODEL_DERIVED",
+          "shares": "SIMULATION_DERIVED",
+          "tactical_interpretation": "UNAVAILABLE",
+          "taxonomy": "DESCRIPTIVE_MODEL_DERIVED",
+          "temporal_profile": "MODEL_DERIVED_TIMING_ASSUMPTION (no game-state dynamics in world_sim_v2)"
+        },
+        "first_half_share": 0.441,
+        "interval_level": 0.8,
+        "layer_version": "soccer_script_layer_v1",
+        "material": [
+          "HOME_CONTROL",
+          "HOME_CHASE",
+          "TIGHT_LOW_EVENT",
+          "OPEN_END_TO_END",
+          "AWAY_CONTROL"
+        ],
+        "material_min_share": 0.083333,
+        "material_rule": "simulation_share >= 1 / (2 * K)",
+        "method": "exact: per-world Dixon-Coles score matrices x the world_sim_v2 timing kernel (half-time split ~ binomial(first_half_share), first scorer exchangeable); no Monte Carlo",
+        "n_worlds": 1000,
+        "not_modelled": [
+          "red cards (world_sim_v2 drops red-card dynamics)",
+          "game-state effects on scoring rates (not fitted)"
+        ],
+        "overall_profile": {
+          "exp_away_goals": 1.1316,
+          "exp_home_goals": 2.0432,
+          "ht_ft": {
+            "A/A": 0.129,
+            "A/D": 0.0418,
+            "A/H": 0.0294,
+            "D/A": 0.0823,
+            "D/D": 0.1258,
+            "D/H": 0.1673,
+            "H/A": 0.0154,
+            "H/D": 0.0418,
+            "H/H": 0.3673
+          },
+          "p_away_1plus": 0.6515,
+          "p_away_2plus": 0.3081,
+          "p_away_3plus": 0.1175,
+          "p_away_clean_sheet": 0.1663,
+          "p_away_scores_first": 0.344,
+          "p_away_win": 0.2266,
+          "p_btts": 0.5429,
+          "p_draw": 0.2094,
+          "p_home_1plus": 0.8337,
+          "p_home_2plus": 0.568,
+          "p_home_3plus": 0.3299,
+          "p_home_clean_sheet": 0.3485,
+          "p_home_scores_first": 0.5984,
+          "p_home_win": 0.564,
+          "p_level_at_half_time": 0.3753,
+          "p_no_goal": 0.0577,
+          "p_over_1_5": 0.7936,
+          "p_over_2_5": 0.5879,
+          "p_over_3_5": 0.3862,
+          "typical_scores": [
+            {
+              "p": 0.0919,
+              "score": "1-0"
+            },
+            {
+              "p": 0.0912,
+              "score": "1-1"
+            },
+            {
+              "p": 0.0827,
+              "score": "2-0"
+            }
+          ]
+        },
+        "primary": "HOME_CONTROL",
+        "profiles": {
+          "AWAY_CHASE": {
+            "exp_away_goals": 1.4895,
+            "exp_home_goals": 1.0,
+            "ht_ft": {
+              "A/A": 0.0507,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.1672,
+              "D/D": 0.331,
+              "D/H": 0.0,
+              "H/A": 0.1293,
+              "H/D": 0.3219,
+              "H/H": 0.0
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 0.3472,
+            "p_away_3plus": 0.1044,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 0.0,
+            "p_away_win": 0.3472,
+            "p_btts": 1.0,
+            "p_draw": 0.6528,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 0.0,
+            "p_home_3plus": 0.0,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 1.0,
+            "p_home_win": 0.0,
+            "p_level_at_half_time": 0.4981,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.3472,
+            "p_over_3_5": 0.1044,
+            "typical_scores": [
+              {
+                "p": 0.6528,
+                "score": "1-1"
+              },
+              {
+                "p": 0.2428,
+                "score": "1-2"
+              },
+              {
+                "p": 0.076,
+                "score": "1-3"
+              }
+            ]
+          },
+          "AWAY_CONTROL": {
+            "exp_away_goals": 2.6013,
+            "exp_home_goals": 0.5299,
+            "ht_ft": {
+              "A/A": 0.7388,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.2612,
+              "D/D": 0.0,
+              "D/H": 0.0,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.0
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 1.0,
+            "p_away_3plus": 0.4038,
+            "p_away_clean_sheet": 0.4701,
+            "p_away_scores_first": 1.0,
+            "p_away_win": 1.0,
+            "p_btts": 0.5299,
+            "p_draw": 0.0,
+            "p_home_1plus": 0.5299,
+            "p_home_2plus": 0.0,
+            "p_home_3plus": 0.0,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 0.0,
+            "p_home_win": 0.0,
+            "p_level_at_half_time": 0.2612,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.7113,
+            "p_over_3_5": 0.2829,
+            "typical_scores": [
+              {
+                "p": 0.3075,
+                "score": "1-2"
+              },
+              {
+                "p": 0.2887,
+                "score": "0-2"
+              },
+              {
+                "p": 0.1444,
+                "score": "1-3"
+              }
+            ]
+          },
+          "HOME_CHASE": {
+            "exp_away_goals": 1.0,
+            "exp_home_goals": 1.9564,
+            "ht_ft": {
+              "A/A": 0.0,
+              "A/D": 0.2318,
+              "A/H": 0.1787,
+              "D/A": 0.0,
+              "D/D": 0.2383,
+              "D/H": 0.2432,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.108
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 0.0,
+            "p_away_3plus": 0.0,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 1.0,
+            "p_away_win": 0.0,
+            "p_btts": 1.0,
+            "p_draw": 0.4701,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 0.5299,
+            "p_home_3plus": 0.2488,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 0.0,
+            "p_home_win": 0.5299,
+            "p_level_at_half_time": 0.4815,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.5299,
+            "p_over_3_5": 0.2488,
+            "typical_scores": [
+              {
+                "p": 0.4701,
+                "score": "1-1"
+              },
+              {
+                "p": 0.281,
+                "score": "2-1"
+              },
+              {
+                "p": 0.1414,
+                "score": "3-1"
+              }
+            ]
+          },
+          "HOME_CONTROL": {
+            "exp_away_goals": 0.4201,
+            "exp_home_goals": 3.1868,
+            "ht_ft": {
+              "A/A": 0.0,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.0,
+              "D/D": 0.0,
+              "D/H": 0.2108,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.7892
+            },
+            "p_away_1plus": 0.4201,
+            "p_away_2plus": 0.0,
+            "p_away_3plus": 0.0,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 0.0,
+            "p_away_win": 0.0,
+            "p_btts": 0.4201,
+            "p_draw": 0.0,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 1.0,
+            "p_home_3plus": 0.5999,
+            "p_home_clean_sheet": 0.5799,
+            "p_home_scores_first": 1.0,
+            "p_home_win": 1.0,
+            "p_level_at_half_time": 0.2108,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.7588,
+            "p_over_3_5": 0.4374,
+            "typical_scores": [
+              {
+                "p": 0.2412,
+                "score": "2-0"
+              },
+              {
+                "p": 0.1625,
+                "score": "3-0"
+              },
+              {
+                "p": 0.1589,
+                "score": "2-1"
+              }
+            ]
+          },
+          "OPEN_END_TO_END": {
+            "exp_away_goals": 2.5521,
+            "exp_home_goals": 3.1126,
+            "ht_ft": {
+              "A/A": 0.109,
+              "A/D": 0.1116,
+              "A/H": 0.0697,
+              "D/A": 0.0578,
+              "D/D": 0.1259,
+              "D/H": 0.1155,
+              "H/A": 0.0365,
+              "H/D": 0.1116,
+              "H/H": 0.2624
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 1.0,
+            "p_away_3plus": 0.3788,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 0.4606,
+            "p_away_win": 0.2033,
+            "p_btts": 1.0,
+            "p_draw": 0.3491,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 1.0,
+            "p_home_3plus": 0.5761,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 0.5394,
+            "p_home_win": 0.4476,
+            "p_level_at_half_time": 0.2992,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 1.0,
+            "p_over_3_5": 1.0,
+            "typical_scores": [
+              {
+                "p": 0.2618,
+                "score": "2-2"
+              },
+              {
+                "p": 0.1745,
+                "score": "3-2"
+              },
+              {
+                "p": 0.1086,
+                "score": "2-3"
+              }
+            ]
+          },
+          "TIGHT_LOW_EVENT": {
+            "exp_away_goals": 0.2754,
+            "exp_home_goals": 0.4452,
+            "ht_ft": {
+              "A/A": 0.1214,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.1539,
+              "D/D": 0.2795,
+              "D/H": 0.2489,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.1963
+            },
+            "p_away_1plus": 0.2754,
+            "p_away_2plus": 0.0,
+            "p_away_3plus": 0.0,
+            "p_away_clean_sheet": 0.5548,
+            "p_away_scores_first": 0.2754,
+            "p_away_win": 0.2754,
+            "p_btts": 0.0,
+            "p_draw": 0.2795,
+            "p_home_1plus": 0.4452,
+            "p_home_2plus": 0.0,
+            "p_home_3plus": 0.0,
+            "p_home_clean_sheet": 0.7246,
+            "p_home_scores_first": 0.4452,
+            "p_home_win": 0.4452,
+            "p_level_at_half_time": 0.6822,
+            "p_no_goal": 0.2795,
+            "p_over_1_5": 0.0,
+            "p_over_2_5": 0.0,
+            "p_over_3_5": 0.0,
+            "typical_scores": [
+              {
+                "p": 0.4452,
+                "score": "1-0"
+              },
+              {
+                "p": 0.2795,
+                "score": "0-0"
+              },
+              {
+                "p": 0.2754,
+                "score": "0-1"
+              }
+            ]
+          }
+        },
+        "score_grid": [
+          [
+            0.057673,
+            0.056824,
+            0.031834,
+            0.013322,
+            0.004661,
+            0.001447,
+            0.000414,
+            0.000112,
+            2.9e-05,
+            7e-06,
+            2e-06
+          ],
+          [
+            0.091872,
+            0.091168,
+            0.050854,
+            0.021224,
+            0.007405,
+            0.002292,
+            0.000654,
+            0.000176,
+            4.6e-05,
+            1.2e-05,
+            3e-06
+          ],
+          [
+            0.08274,
+            0.081743,
+            0.045434,
+            0.018843,
+            0.006526,
+            0.002004,
+            0.000567,
+            0.000151,
+            3.9e-05,
+            1e-05,
+            2e-06
+          ],
+          [
+            0.055758,
+            0.054849,
+            0.030282,
+            0.012449,
+            0.004267,
+            0.001294,
+            0.000361,
+            9.5e-05,
+            2.4e-05,
+            6e-06,
+            1e-06
+          ],
+          [
+            0.031568,
+            0.030887,
+            0.016923,
+            0.006889,
+            0.002332,
+            0.000697,
+            0.000191,
+            4.9e-05,
+            1.2e-05,
+            3e-06,
+            1e-06
+          ],
+          [
+            0.015953,
+            0.015519,
+            0.008439,
+            0.003403,
+            0.001138,
+            0.000335,
+            9e-05,
+            2.3e-05,
+            5e-06,
+            1e-06,
+            0.0
+          ],
+          [
+            0.007455,
+            0.007212,
+            0.003898,
+            0.00156,
+            0.000517,
+            0.00015,
+            4e-05,
+            1e-05,
+            2e-06,
+            1e-06,
+            0.0
+          ],
+          [
+            0.00329,
+            0.003169,
+            0.001707,
+            0.00068,
+            0.000224,
+            6.4e-05,
+            1.7e-05,
+            4e-06,
+            1e-06,
+            0.0,
+            0.0
+          ],
+          [
+            0.001388,
+            0.001335,
+            0.00072,
+            0.000288,
+            9.5e-05,
+            2.7e-05,
+            7e-06,
+            2e-06,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.000564,
+            0.000544,
+            0.000295,
+            0.000119,
+            4e-05,
+            1.1e-05,
+            3e-06,
+            1e-06,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.000221,
+            0.000216,
+            0.000119,
+            4.9e-05,
+            1.6e-05,
+            5e-06,
+            1e-06,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "scripts": [
+          "HOME_CONTROL",
+          "HOME_CHASE",
+          "TIGHT_LOW_EVENT",
+          "OPEN_END_TO_END",
+          "AWAY_CHASE",
+          "AWAY_CONTROL"
+        ],
+        "secondary": "TIGHT_LOW_EVENT",
+        "share_high": [
+          0.5359,
+          0.1096,
+          0.3634,
+          0.3122,
+          0.1012,
+          0.2165
+        ],
+        "share_low": [
+          0.163,
+          0.0803,
+          0.0663,
+          0.0663,
+          0.0342,
+          0.0305
+        ],
+        "shares": [
+          0.34304,
+          0.09696,
+          0.20637,
+          0.17356,
+          0.06983,
+          0.11025
+        ],
+        "status": "OK",
+        "taxonomy_version": "soccer_scripts_v1",
+        "temporal": {
+          "AWAY_CHASE": {
+            "mean_first_goal_minute": 29.33,
+            "minutes_away_leading": 8.601,
+            "minutes_home_leading": 27.458,
+            "minutes_level": 53.941,
+            "p_away_ever_trailed": 1.0,
+            "p_goal_after_75": 0.401,
+            "p_home_ever_trailed": 0.347,
+            "p_lead_changed_hands": 0.347,
+            "p_level_at_75": 0.565
+          },
+          "AWAY_CONTROL": {
+            "mean_first_goal_minute": 25.415,
+            "minutes_away_leading": 60.204,
+            "minutes_home_leading": 0.0,
+            "minutes_level": 29.796,
+            "p_away_ever_trailed": 0.0,
+            "p_goal_after_75": 0.462,
+            "p_home_ever_trailed": 1.0,
+            "p_lead_changed_hands": 0.0,
+            "p_level_at_75": 0.075
+          },
+          "HOME_CHASE": {
+            "mean_first_goal_minute": 27.28,
+            "minutes_away_leading": 24.966,
+            "minutes_home_leading": 15.078,
+            "minutes_level": 49.956,
+            "p_away_ever_trailed": 0.53,
+            "p_goal_after_75": 0.453,
+            "p_home_ever_trailed": 1.0,
+            "p_lead_changed_hands": 0.53,
+            "p_level_at_75": 0.457
+          },
+          "HOME_CONTROL": {
+            "mean_first_goal_minute": 23.504,
+            "minutes_away_leading": 0.0,
+            "minutes_home_leading": 63.691,
+            "minutes_level": 26.309,
+            "p_away_ever_trailed": 1.0,
+            "p_goal_after_75": 0.511,
+            "p_home_ever_trailed": 0.0,
+            "p_lead_changed_hands": 0.0,
+            "p_level_at_75": 0.044
+          },
+          "OPEN_END_TO_END": {
+            "mean_first_goal_minute": 16.036,
+            "minutes_away_leading": 21.785,
+            "minutes_home_leading": 33.144,
+            "minutes_level": 35.071,
+            "p_away_ever_trailed": 0.787,
+            "p_goal_after_75": 0.674,
+            "p_home_ever_trailed": 0.646,
+            "p_lead_changed_hands": 0.433,
+            "p_level_at_75": 0.292
+          },
+          "TIGHT_LOW_EVENT": {
+            "mean_first_goal_minute": 47.766,
+            "minutes_away_leading": 11.532,
+            "minutes_home_leading": 18.898,
+            "minutes_level": 59.569,
+            "p_away_ever_trailed": 0.445,
+            "p_goal_after_75": 0.126,
+            "p_home_ever_trailed": 0.275,
+            "p_lead_changed_hands": 0.0,
+            "p_level_at_75": 0.406
+          }
+        }
+      },
+      "sim_key": "sha256:15c945f26568ef611a29dd087b44f2f076fc8a64fc2c913fa3878ec285b4a22d",
+      "source_run_id": "run-20261203T150717Z-5d1906",
+      "summary": {
+        "mean_away_goals": 1.13264,
+        "mean_home_goals": 2.04235,
+        "p_away": 0.22778,
+        "p_btts": 0.54377,
+        "p_draw": 0.20723,
+        "p_home": 0.56499,
+        "p_over_2_5": 0.5883
+      }
+    },
+    "fx:eng.premier_league:2026-27:eng.bournemouth:eng.hull:matchday_14": {
+      "away": "eng.hull",
+      "competition_id": "eng.premier_league",
+      "competition_name": "Premier League",
+      "contracts": {
+        "KXEPLGAME-26DEC05BOUHUL-BOU": {
+          "description": "Result: home",
+          "event_ticker": "KXEPLGAME-26DEC05BOUHUL",
+          "family": "match_result_3way",
+          "interval_level": 0.8,
+          "line": null,
+          "n_worlds": 1000,
+          "p": 0.446524,
+          "p_high": 0.67894,
+          "p_low": 0.228526,
+          "param_sd": 0.17241,
+          "period": "regulation",
+          "q": [
+            0.09113,
+            0.11615,
+            0.13641,
+            0.14946,
+            0.16969,
+            0.17974,
+            0.19141,
+            0.19899,
+            0.20876,
+            0.22146,
+            0.23079,
+            0.2377,
+            0.25094,
+            0.25571,
+            0.26163,
+            0.26905,
+            0.27583,
+            0.28373,
+            0.29063,
+            0.29645,
+            0.301,
+            0.30403,
+            0.30803,
+            0.31284,
+            0.31787,
+            0.322,
+            0.32856,
+            0.33553,
+            0.34054,
+            0.34485,
+            0.34937,
+            0.35436,
+            0.35725,
+            0.36404,
+            0.36642,
+            0.37166,
+            0.37576,
+            0.38029,
+            0.38237,
+            0.38748,
+            0.39176,
+            0.40039,
+            0.40633,
+            0.40935,
+            0.415,
+            0.42044,
+            0.42346,
+            0.42773,
+            0.42931,
+            0.43198,
+            0.43629,
+            0.44201,
+            0.44596,
+            0.44851,
+            0.45439,
+            0.45986,
+            0.46298,
+            0.46798,
+            0.47277,
+            0.47816,
+            0.48326,
+            0.48828,
+            0.49306,
+            0.49893,
+            0.50343,
+            0.50765,
+            0.5107,
+            0.51714,
+            0.52568,
+            0.53166,
+            0.53791,
+            0.54538,
+            0.55198,
+            0.556,
+            0.56051,
+            0.5677,
+            0.57552,
+            0.58717,
+            0.59278,
+            0.60135,
+            0.60875,
+            0.61363,
+            0.62154,
+            0.62574,
+            0.63341,
+            0.64032,
+            0.64801,
+            0.65271,
+            0.66152,
+            0.6721,
+            0.6842,
+            0.69186,
+            0.7022,
+            0.7139,
+            0.73018,
+            0.7502,
+            0.76683,
+            0.80503,
+            0.85207,
+            0.88669
+          ],
+          "sc": {
+            "hi": [
+              1.0,
+              0.6003,
+              0.5087,
+              0.5529,
+              0.0,
+              0.0
+            ],
+            "lo": [
+              1.0,
+              0.2389,
+              0.2394,
+              0.1827,
+              0.0,
+              0.0
+            ],
+            "p": 0.446524,
+            "sp": [
+              1.0,
+              0.40237,
+              0.37195,
+              0.35645,
+              0.0,
+              0.0
+            ]
+          },
+          "side": "home"
+        },
+        "KXEPLGAME-26DEC05BOUHUL-HUL": {
+          "description": "Result: away",
+          "event_ticker": "KXEPLGAME-26DEC05BOUHUL",
+          "family": "match_result_3way",
+          "interval_level": 0.8,
+          "line": null,
+          "n_worlds": 1000,
+          "p": 0.283585,
+          "p_high": 0.490026,
+          "p_low": 0.115301,
+          "param_sd": 0.146935,
+          "period": "regulation",
+          "q": [
+            0.03556,
+            0.05312,
+            0.06482,
+            0.07291,
+            0.07952,
+            0.08709,
+            0.09379,
+            0.10147,
+            0.1075,
+            0.11259,
+            0.11805,
+            0.1237,
+            0.1289,
+            0.13231,
+            0.13841,
+            0.14277,
+            0.14506,
+            0.14952,
+            0.15479,
+            0.15819,
+            0.16049,
+            0.1645,
+            0.16791,
+            0.16947,
+            0.17229,
+            0.17559,
+            0.17928,
+            0.18206,
+            0.18517,
+            0.19009,
+            0.19302,
+            0.19594,
+            0.20018,
+            0.20201,
+            0.20389,
+            0.20744,
+            0.20989,
+            0.21479,
+            0.2189,
+            0.22324,
+            0.22635,
+            0.23071,
+            0.23548,
+            0.24067,
+            0.24449,
+            0.25016,
+            0.25401,
+            0.25654,
+            0.26071,
+            0.26506,
+            0.26721,
+            0.27114,
+            0.27285,
+            0.27755,
+            0.28161,
+            0.28536,
+            0.28829,
+            0.29066,
+            0.29296,
+            0.29701,
+            0.30006,
+            0.30411,
+            0.31025,
+            0.3129,
+            0.31689,
+            0.3192,
+            0.32479,
+            0.32918,
+            0.33231,
+            0.3356,
+            0.34262,
+            0.34632,
+            0.35091,
+            0.35573,
+            0.35872,
+            0.36579,
+            0.37057,
+            0.37489,
+            0.38036,
+            0.38561,
+            0.39029,
+            0.39975,
+            0.40567,
+            0.4187,
+            0.42571,
+            0.43789,
+            0.44634,
+            0.45988,
+            0.46652,
+            0.48304,
+            0.4973,
+            0.50387,
+            0.51653,
+            0.54262,
+            0.56191,
+            0.57794,
+            0.61304,
+            0.64055,
+            0.6636,
+            0.72616
+          ],
+          "sc": {
+            "hi": [
+              0.0,
+              0.0,
+              0.41,
+              0.3783,
+              0.4807,
+              1.0
+            ],
+            "lo": [
+              0.0,
+              0.0,
+              0.1721,
+              0.1157,
+              0.1805,
+              1.0
+            ],
+            "p": 0.283585,
+            "sp": [
+              0.0,
+              0.0,
+              0.28499,
+              0.22954,
+              0.31469,
+              1.0
+            ]
+          },
+          "side": "away"
+        },
+        "KXEPLGAME-26DEC05BOUHUL-TIE": {
+          "description": "Result: draw",
+          "event_ticker": "KXEPLGAME-26DEC05BOUHUL",
+          "family": "match_result_3way",
+          "interval_level": 0.8,
+          "line": null,
+          "n_worlds": 1000,
+          "p": 0.269891,
+          "p_high": 0.363181,
+          "p_low": 0.183411,
+          "param_sd": 0.074029,
+          "period": "regulation",
+          "q": [
+            0.0659,
+            0.09237,
+            0.1205,
+            0.13169,
+            0.14653,
+            0.15463,
+            0.16476,
+            0.17053,
+            0.17598,
+            0.18093,
+            0.18514,
+            0.18786,
+            0.19225,
+            0.19459,
+            0.19663,
+            0.19965,
+            0.2022,
+            0.20648,
+            0.20844,
+            0.21032,
+            0.21268,
+            0.21483,
+            0.21592,
+            0.21852,
+            0.22086,
+            0.22277,
+            0.22488,
+            0.2269,
+            0.22923,
+            0.23078,
+            0.2331,
+            0.23465,
+            0.23616,
+            0.23738,
+            0.23961,
+            0.24106,
+            0.24309,
+            0.24477,
+            0.24631,
+            0.24783,
+            0.25043,
+            0.25261,
+            0.25459,
+            0.25621,
+            0.25802,
+            0.25935,
+            0.26116,
+            0.26271,
+            0.26475,
+            0.26676,
+            0.26808,
+            0.2706,
+            0.27167,
+            0.27386,
+            0.27493,
+            0.27662,
+            0.27801,
+            0.27925,
+            0.28233,
+            0.28464,
+            0.28767,
+            0.2898,
+            0.29237,
+            0.29439,
+            0.29595,
+            0.29719,
+            0.29868,
+            0.301,
+            0.30247,
+            0.3052,
+            0.30814,
+            0.31031,
+            0.31277,
+            0.31532,
+            0.31845,
+            0.32178,
+            0.32432,
+            0.3269,
+            0.32915,
+            0.33177,
+            0.33522,
+            0.33759,
+            0.34055,
+            0.34282,
+            0.34614,
+            0.34912,
+            0.35119,
+            0.35284,
+            0.35784,
+            0.36196,
+            0.36479,
+            0.36819,
+            0.37126,
+            0.37619,
+            0.38307,
+            0.38994,
+            0.39908,
+            0.41399,
+            0.44184,
+            0.47841
+          ],
+          "sc": {
+            "hi": [
+              0.0,
+              0.7611,
+              0.4314,
+              0.5469,
+              0.8195,
+              0.0
+            ],
+            "lo": [
+              0.0,
+              0.3997,
+              0.2535,
+              0.2761,
+              0.5193,
+              0.0
+            ],
+            "p": 0.269891,
+            "sp": [
+              0.0,
+              0.59763,
+              0.34307,
+              0.41401,
+              0.68531,
+              0.0
+            ]
+          },
+          "side": "draw"
+        }
+      },
+      "event_name": "Bournemouth vs Hull City",
+      "fixture_id": "fx:eng.premier_league:2026-27:eng.bournemouth:eng.hull:matchday_14",
+      "fixtures_observed_at": "2026-12-03T10:06:37.049188Z",
+      "home": "eng.bournemouth",
+      "input_fingerprint": "sha256:0e97521678fcf4412dd6b597ae763a133ceceba6e290c5e3ab93fafe9113e195",
+      "inputs": {
+        "competition_id": "eng.premier_league",
+        "draws_per_world": 100,
+        "engine_version": "world_sim_v2",
+        "kickoff_utc": "2026-12-05T15:00:00Z",
+        "lineup_key": "none",
+        "model_family": "data_only.world_sim_v2",
+        "model_version": "dc_laplace_v1",
+        "n_worlds": 1000,
+        "neutral_site": false,
+        "parameter_hash": "sha256:d8fba8b209861281b09e4588e34dad87c98a08868628aabdee6ccc22f7b3b6be",
+        "requires_winner": false,
+        "stage": "Matchday 14",
+        "worlds_version": "worlds_v1"
+      },
+      "lineup": null,
+      "match_context": {
+        "aggregate": {
+          "source": "no aggregate (not a second leg)",
+          "status": "DERIVED",
+          "value": null
+        },
+        "competition_format": {
+          "source": "registry",
+          "status": "KNOWN",
+          "value": "league"
+        },
+        "competition_id": "eng.premier_league",
+        "competition_name": {
+          "source": "registry",
+          "status": "KNOWN",
+          "value": "Premier League"
+        },
+        "competition_type": {
+          "source": "registry format league",
+          "status": "DERIVED",
+          "value": "LEAGUE"
+        },
+        "draw_utility": {
+          "source": "not objectively derivable without standings and scenario inputs",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "flags": [],
+        "knockout": {
+          "source": "registry format league (round robin)",
+          "status": "DERIVED",
+          "value": false
+        },
+        "leg_number": {
+          "source": "single match (not a two-legged tie)",
+          "status": "DERIVED",
+          "value": null
+        },
+        "model_effect": "DISPLAY_ONLY. Production probabilities use only neutral_site (no home advantage) and requires_winner (extra time / penalties for to-advance contracts); no motivation adjustment is applied.",
+        "must_win": {
+          "source": "not objectively derivable without standings and scenario inputs",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "neutral_site": {
+          "source": "ESPN neutralSite / international venue-country rule",
+          "status": "KNOWN",
+          "value": false
+        },
+        "requires_winner": {
+          "source": "fixture feed (penalties possible)",
+          "status": "KNOWN",
+          "value": false
+        },
+        "rest_days_away": {
+          "source": "days since the team's previous match in the archive (results of archived competitions only; a match in a competition the archive does not hold is missed)",
+          "status": "DERIVED",
+          "value": 77
+        },
+        "rest_days_home": {
+          "source": "days since the team's previous match in the archive (results of archived competitions only; a match in a competition the archive does not hold is missed)",
+          "status": "DERIVED",
+          "value": 76
+        },
+        "rotation_uncertainty": {
+          "source": "no rotation / availability provider; XI publication is the only availability input",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "stage": {
+          "source": "fixture feed",
+          "status": "KNOWN",
+          "value": "Matchday 14"
+        },
+        "stage_kind": {
+          "source": "pattern over the stage label",
+          "status": "DERIVED",
+          "value": "ROUND_ROBIN"
+        },
+        "standings_implications": {
+          "source": "no standings / qualification-scenario input",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "version": "match_context_v1"
+      },
+      "matchup": {
+        "away": {
+          "attack": {
+            "log_rate": -0.0194,
+            "percentile": 0.429,
+            "sd": 0.3578,
+            "z": -0.357
+          },
+          "defence": {
+            "log_rate": 0.1834,
+            "percentile": 0.905,
+            "sd": 0.3554,
+            "z": 1.32
+          },
+          "effective_matches": 2.2,
+          "expected_vs_average_opponent": {
+            "away": {
+              "conceded": 1.223,
+              "scored": 0.997
+            },
+            "home": {
+              "conceded": 0.868,
+              "scored": 1.405
+            },
+            "neutral": {
+              "conceded": 0.868,
+              "scored": 0.997
+            }
+          },
+          "net_rating": {
+            "percentile": 0.667,
+            "value": 0.164,
+            "z": 0.472
+          },
+          "raw_form": {
+            "basis": "unadjusted context (not opponent-adjusted; not a strength estimate)",
+            "goals_against_per_match": 1.0,
+            "goals_for_per_match": 1.5,
+            "matches_365d": 4
+          },
+          "sample_quality": "LOW",
+          "schedule_strength": {
+            "basis": "decay-weighted mean (attack + defence) of opponents faced in the 730-day fit window",
+            "matches_in_window": 4,
+            "mean_opponent_net_rating": -0.0253,
+            "percentile_vs_pool": 0.48
+          },
+          "team_id": "eng.hull"
+        },
+        "evidence_status": "MODEL_DERIVED",
+        "home": {
+          "attack": {
+            "log_rate": 0.0767,
+            "percentile": 0.595,
+            "sd": 0.2293,
+            "z": 0.207
+          },
+          "defence": {
+            "log_rate": 0.0637,
+            "percentile": 0.69,
+            "sd": 0.2316,
+            "z": 0.528
+          },
+          "effective_matches": 8.2,
+          "expected_vs_average_opponent": {
+            "away": {
+              "conceded": 1.378,
+              "scored": 1.097
+            },
+            "home": {
+              "conceded": 0.978,
+              "scored": 1.546
+            },
+            "neutral": {
+              "conceded": 0.978,
+              "scored": 1.097
+            }
+          },
+          "net_rating": {
+            "percentile": 0.643,
+            "value": 0.1404,
+            "z": 0.392
+          },
+          "raw_form": {
+            "basis": "unadjusted context (not opponent-adjusted; not a strength estimate)",
+            "goals_against_per_match": 1.31,
+            "goals_for_per_match": 1.483,
+            "matches_365d": 29
+          },
+          "sample_quality": "MEDIUM",
+          "schedule_strength": {
+            "basis": "decay-weighted mean (attack + defence) of opponents faced in the 730-day fit window",
+            "matches_in_window": 68,
+            "mean_opponent_net_rating": 0.1137,
+            "percentile_vs_pool": 0.64
+          },
+          "team_id": "eng.bournemouth"
+        },
+        "home_advantage_log_rate": 0.3432,
+        "matchups": {
+          "AWAY_ATTACK_vs_HOME_DEFENSE": {
+            "advantage_log_rate": -0.1406,
+            "advantage_sd": 0.4288,
+            "advantage_side": "HOME",
+            "attack_percentile": 0.429,
+            "attack_z": -0.357,
+            "defence_percentile": 0.69,
+            "defence_z": 0.528,
+            "evidence_quality": "LOW",
+            "expected_goals_average_pairing": 1.059,
+            "expected_goals_model": 0.92,
+            "label": "HOME_DEFENSIVE_EDGE",
+            "p_attack_advantage": 0.372,
+            "z_gap": -0.885
+          },
+          "HOME_ATTACK_vs_AWAY_DEFENSE": {
+            "advantage_log_rate": -0.1642,
+            "advantage_sd": 0.4262,
+            "advantage_side": "AWAY",
+            "attack_percentile": 0.595,
+            "attack_z": 0.207,
+            "defence_percentile": 0.905,
+            "defence_z": 1.32,
+            "evidence_quality": "LOW",
+            "expected_goals_average_pairing": 1.493,
+            "expected_goals_model": 1.267,
+            "label": "AWAY_DEFENSIVE_EDGE",
+            "p_attack_advantage": 0.35,
+            "z_gap": -1.113
+          }
+        },
+        "metric_kind": "DIXON_COLES_LATENT_LOG_RATE (opponent- and schedule-adjusted; not xG)",
+        "neutral_site": false,
+        "pool": "eng.premier_league",
+        "pool_reference_teams": 21,
+        "primary_mismatch": "HOME_ATTACK_vs_AWAY_DEFENSE",
+        "source": "production posterior (dc_laplace_v1) that priced this fixture",
+        "version": "dc_matchup_v1"
+      },
+      "model_fitted_at": "2026-12-03T15:07:15.816209Z",
+      "model_generated_at": "2026-12-03T15:07:17.231930Z",
+      "results_observed_at": "2026-12-03T10:06:30.293405Z",
+      "scripts": {
+        "contract_gaps": {},
+        "evidence": {
+          "conditional_probabilities": "MODEL_DERIVED",
+          "shares": "SIMULATION_DERIVED",
+          "tactical_interpretation": "UNAVAILABLE",
+          "taxonomy": "DESCRIPTIVE_MODEL_DERIVED",
+          "temporal_profile": "MODEL_DERIVED_TIMING_ASSUMPTION (no game-state dynamics in world_sim_v2)"
+        },
+        "first_half_share": 0.441,
+        "interval_level": 0.8,
+        "layer_version": "soccer_script_layer_v1",
+        "material": [
+          "HOME_CONTROL",
+          "HOME_CHASE",
+          "TIGHT_LOW_EVENT",
+          "OPEN_END_TO_END",
+          "AWAY_CONTROL"
+        ],
+        "material_min_share": 0.083333,
+        "material_rule": "simulation_share >= 1 / (2 * K)",
+        "method": "exact: per-world Dixon-Coles score matrices x the world_sim_v2 timing kernel (half-time split ~ binomial(first_half_share), first scorer exchangeable); no Monte Carlo",
+        "n_worlds": 1000,
+        "not_modelled": [
+          "red cards (world_sim_v2 drops red-card dynamics)",
+          "game-state effects on scoring rates (not fitted)"
+        ],
+        "overall_profile": {
+          "exp_away_goals": 1.0105,
+          "exp_home_goals": 1.3932,
+          "ht_ft": {
+            "A/A": 0.1605,
+            "A/D": 0.0404,
+            "A/H": 0.0193,
+            "D/A": 0.1095,
+            "D/D": 0.189,
+            "D/H": 0.1577,
+            "H/A": 0.0136,
+            "H/D": 0.0404,
+            "H/H": 0.2696
+          },
+          "p_away_1plus": 0.6023,
+          "p_away_2plus": 0.2652,
+          "p_away_3plus": 0.0971,
+          "p_away_clean_sheet": 0.2935,
+          "p_away_scores_first": 0.3756,
+          "p_away_win": 0.2836,
+          "p_btts": 0.4271,
+          "p_draw": 0.2699,
+          "p_home_1plus": 0.7065,
+          "p_home_2plus": 0.385,
+          "p_home_3plus": 0.1785,
+          "p_home_clean_sheet": 0.3977,
+          "p_home_scores_first": 0.5062,
+          "p_home_win": 0.4465,
+          "p_level_at_half_time": 0.4562,
+          "p_no_goal": 0.1182,
+          "p_over_1_5": 0.6553,
+          "p_over_2_5": 0.4158,
+          "p_over_3_5": 0.2329,
+          "typical_scores": [
+            {
+              "p": 0.1282,
+              "score": "1-0"
+            },
+            {
+              "p": 0.1182,
+              "score": "0-0"
+            },
+            {
+              "p": 0.1088,
+              "score": "1-1"
+            }
+          ]
+        },
+        "primary": "TIGHT_LOW_EVENT",
+        "profiles": {
+          "AWAY_CHASE": {
+            "exp_away_goals": 1.4358,
+            "exp_home_goals": 1.0,
+            "ht_ft": {
+              "A/A": 0.0448,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.1519,
+              "D/D": 0.3474,
+              "D/H": 0.0,
+              "H/A": 0.118,
+              "H/D": 0.3379,
+              "H/H": 0.0
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 0.3147,
+            "p_away_3plus": 0.0891,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 0.0,
+            "p_away_win": 0.3147,
+            "p_btts": 1.0,
+            "p_draw": 0.6853,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 0.0,
+            "p_home_3plus": 0.0,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 1.0,
+            "p_home_win": 0.0,
+            "p_level_at_half_time": 0.4993,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.3147,
+            "p_over_3_5": 0.0891,
+            "typical_scores": [
+              {
+                "p": 0.6853,
+                "score": "1-1"
+              },
+              {
+                "p": 0.2256,
+                "score": "1-2"
+              },
+              {
+                "p": 0.0654,
+                "score": "1-3"
+              }
+            ]
+          },
+          "AWAY_CONTROL": {
+            "exp_away_goals": 2.5692,
+            "exp_home_goals": 0.4359,
+            "ht_ft": {
+              "A/A": 0.7382,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.2618,
+              "D/D": 0.0,
+              "D/H": 0.0,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.0
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 1.0,
+            "p_away_3plus": 0.3812,
+            "p_away_clean_sheet": 0.5641,
+            "p_away_scores_first": 1.0,
+            "p_away_win": 1.0,
+            "p_btts": 0.4359,
+            "p_draw": 0.0,
+            "p_home_1plus": 0.4359,
+            "p_home_2plus": 0.0,
+            "p_home_3plus": 0.0,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 0.0,
+            "p_home_win": 0.0,
+            "p_level_at_half_time": 0.2618,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.6433,
+            "p_over_3_5": 0.2429,
+            "typical_scores": [
+              {
+                "p": 0.3567,
+                "score": "0-2"
+              },
+              {
+                "p": 0.262,
+                "score": "1-2"
+              },
+              {
+                "p": 0.1384,
+                "score": "0-3"
+              }
+            ]
+          },
+          "HOME_CHASE": {
+            "exp_away_goals": 1.0,
+            "exp_home_goals": 1.6258,
+            "ht_ft": {
+              "A/A": 0.0,
+              "A/D": 0.2947,
+              "A/H": 0.1446,
+              "D/A": 0.0,
+              "D/D": 0.303,
+              "D/H": 0.1904,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.0674
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 0.0,
+            "p_away_3plus": 0.0,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 1.0,
+            "p_away_win": 0.0,
+            "p_btts": 1.0,
+            "p_draw": 0.5976,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 0.4024,
+            "p_home_3plus": 0.1469,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 0.0,
+            "p_home_win": 0.4024,
+            "p_level_at_half_time": 0.4934,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.4024,
+            "p_over_3_5": 0.1469,
+            "typical_scores": [
+              {
+                "p": 0.5976,
+                "score": "1-1"
+              },
+              {
+                "p": 0.2555,
+                "score": "2-1"
+              },
+              {
+                "p": 0.096,
+                "score": "3-1"
+              }
+            ]
+          },
+          "HOME_CONTROL": {
+            "exp_away_goals": 0.3822,
+            "exp_home_goals": 2.8074,
+            "ht_ft": {
+              "A/A": 0.0,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.0,
+              "D/D": 0.0,
+              "D/H": 0.2397,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.7603
+            },
+            "p_away_1plus": 0.3822,
+            "p_away_2plus": 0.0,
+            "p_away_3plus": 0.0,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 0.0,
+            "p_away_win": 0.0,
+            "p_btts": 0.3822,
+            "p_draw": 0.0,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 1.0,
+            "p_home_3plus": 0.475,
+            "p_home_clean_sheet": 0.6178,
+            "p_home_scores_first": 1.0,
+            "p_home_win": 1.0,
+            "p_level_at_half_time": 0.2397,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.6649,
+            "p_over_3_5": 0.3093,
+            "typical_scores": [
+              {
+                "p": 0.3351,
+                "score": "2-0"
+              },
+              {
+                "p": 0.1899,
+                "score": "2-1"
+              },
+              {
+                "p": 0.1657,
+                "score": "3-0"
+              }
+            ]
+          },
+          "OPEN_END_TO_END": {
+            "exp_away_goals": 2.5371,
+            "exp_home_goals": 2.8082,
+            "ht_ft": {
+              "A/A": 0.1231,
+              "A/D": 0.1314,
+              "A/H": 0.0589,
+              "D/A": 0.0656,
+              "D/D": 0.1513,
+              "D/H": 0.0967,
+              "H/A": 0.0408,
+              "H/D": 0.1314,
+              "H/H": 0.2008
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 1.0,
+            "p_away_3plus": 0.3665,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 0.4803,
+            "p_away_win": 0.2295,
+            "p_btts": 1.0,
+            "p_draw": 0.414,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 1.0,
+            "p_home_3plus": 0.4717,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 0.5197,
+            "p_home_win": 0.3564,
+            "p_level_at_half_time": 0.3136,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 1.0,
+            "p_over_3_5": 1.0,
+            "typical_scores": [
+              {
+                "p": 0.3358,
+                "score": "2-2"
+              },
+              {
+                "p": 0.1703,
+                "score": "3-2"
+              },
+              {
+                "p": 0.13,
+                "score": "2-3"
+              }
+            ]
+          },
+          "TIGHT_LOW_EVENT": {
+            "exp_away_goals": 0.285,
+            "exp_home_goals": 0.3719,
+            "ht_ft": {
+              "A/A": 0.1257,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.1593,
+              "D/D": 0.3431,
+              "D/H": 0.2079,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.164
+            },
+            "p_away_1plus": 0.285,
+            "p_away_2plus": 0.0,
+            "p_away_3plus": 0.0,
+            "p_away_clean_sheet": 0.6281,
+            "p_away_scores_first": 0.285,
+            "p_away_win": 0.285,
+            "p_btts": 0.0,
+            "p_draw": 0.3431,
+            "p_home_1plus": 0.3719,
+            "p_home_2plus": 0.0,
+            "p_home_3plus": 0.0,
+            "p_home_clean_sheet": 0.715,
+            "p_home_scores_first": 0.3719,
+            "p_home_win": 0.3719,
+            "p_level_at_half_time": 0.7103,
+            "p_no_goal": 0.3431,
+            "p_over_1_5": 0.0,
+            "p_over_2_5": 0.0,
+            "p_over_3_5": 0.0,
+            "typical_scores": [
+              {
+                "p": 0.3719,
+                "score": "1-0"
+              },
+              {
+                "p": 0.3431,
+                "score": "0-0"
+              },
+              {
+                "p": 0.285,
+                "score": "0-1"
+              }
+            ]
+          }
+        },
+        "score_grid": [
+          [
+            0.118238,
+            0.098221,
+            0.048729,
+            0.018905,
+            0.006448,
+            0.002054,
+            0.000636,
+            0.000197,
+            6.3e-05,
+            2e-05,
+            7e-06
+          ],
+          [
+            0.128192,
+            0.108755,
+            0.053698,
+            0.020752,
+            0.006981,
+            0.002167,
+            0.000647,
+            0.000193,
+            5.9e-05,
+            1.9e-05,
+            6e-06
+          ],
+          [
+            0.082028,
+            0.069741,
+            0.034797,
+            0.01347,
+            0.00451,
+            0.001384,
+            0.000406,
+            0.000119,
+            3.6e-05,
+            1.1e-05,
+            4e-06
+          ],
+          [
+            0.040561,
+            0.034953,
+            0.017646,
+            0.006887,
+            0.002314,
+            0.00071,
+            0.000208,
+            6e-05,
+            1.8e-05,
+            6e-06,
+            2e-06
+          ],
+          [
+            0.017446,
+            0.015312,
+            0.007856,
+            0.003106,
+            0.001054,
+            0.000326,
+            9.6e-05,
+            2.8e-05,
+            8e-06,
+            2e-06,
+            1e-06
+          ],
+          [
+            0.00695,
+            0.006232,
+            0.003253,
+            0.001304,
+            0.000448,
+            0.00014,
+            4.2e-05,
+            1.2e-05,
+            3e-06,
+            1e-06,
+            0.0
+          ],
+          [
+            0.002665,
+            0.002441,
+            0.001292,
+            0.000523,
+            0.000181,
+            5.7e-05,
+            1.7e-05,
+            5e-06,
+            1e-06,
+            0.0,
+            0.0
+          ],
+          [
+            0.001007,
+            0.000938,
+            0.000501,
+            0.000203,
+            7e-05,
+            2.2e-05,
+            7e-06,
+            2e-06,
+            1e-06,
+            0.0,
+            0.0
+          ],
+          [
+            0.00038,
+            0.000358,
+            0.000191,
+            7.7e-05,
+            2.6e-05,
+            8e-06,
+            3e-06,
+            1e-06,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.000144,
+            0.000136,
+            7.2e-05,
+            2.9e-05,
+            1e-05,
+            3e-06,
+            1e-06,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            5.5e-05,
+            5.2e-05,
+            2.7e-05,
+            1.1e-05,
+            3e-06,
+            1e-06,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "scripts": [
+          "HOME_CONTROL",
+          "HOME_CHASE",
+          "TIGHT_LOW_EVENT",
+          "OPEN_END_TO_END",
+          "AWAY_CHASE",
+          "AWAY_CONTROL"
+        ],
+        "secondary": "HOME_CONTROL",
+        "share_high": [
+          0.4279,
+          0.108,
+          0.5598,
+          0.2146,
+          0.1041,
+          0.2693
+        ],
+        "share_low": [
+          0.0911,
+          0.0694,
+          0.1367,
+          0.0246,
+          0.0509,
+          0.0398
+        ],
+        "shares": [
+          0.24479,
+          0.09099,
+          0.34465,
+          0.10361,
+          0.07935,
+          0.13661
+        ],
+        "status": "OK",
+        "taxonomy_version": "soccer_scripts_v1",
+        "temporal": {
+          "AWAY_CHASE": {
+            "mean_first_goal_minute": 29.681,
+            "minutes_away_leading": 7.703,
+            "minutes_home_leading": 27.734,
+            "minutes_level": 54.563,
+            "p_away_ever_trailed": 1.0,
+            "p_goal_after_75": 0.395,
+            "p_home_ever_trailed": 0.315,
+            "p_lead_changed_hands": 0.315,
+            "p_level_at_75": 0.579
+          },
+          "AWAY_CONTROL": {
+            "mean_first_goal_minute": 26.135,
+            "minutes_away_leading": 60.212,
+            "minutes_home_leading": 0.0,
+            "minutes_level": 29.788,
+            "p_away_ever_trailed": 0.0,
+            "p_goal_after_75": 0.447,
+            "p_home_ever_trailed": 1.0,
+            "p_lead_changed_hands": 0.0,
+            "p_level_at_75": 0.067
+          },
+          "HOME_CHASE": {
+            "mean_first_goal_minute": 28.985,
+            "minutes_away_leading": 26.534,
+            "minutes_home_leading": 10.481,
+            "minutes_level": 52.985,
+            "p_away_ever_trailed": 0.402,
+            "p_goal_after_75": 0.421,
+            "p_home_ever_trailed": 1.0,
+            "p_lead_changed_hands": 0.402,
+            "p_level_at_75": 0.527
+          },
+          "HOME_CONTROL": {
+            "mean_first_goal_minute": 25.301,
+            "minutes_away_leading": 0.0,
+            "minutes_home_leading": 61.792,
+            "minutes_level": 28.208,
+            "p_away_ever_trailed": 1.0,
+            "p_goal_after_75": 0.474,
+            "p_home_ever_trailed": 0.0,
+            "p_lead_changed_hands": 0.0,
+            "p_level_at_75": 0.052
+          },
+          "OPEN_END_TO_END": {
+            "mean_first_goal_minute": 16.731,
+            "minutes_away_leading": 23.608,
+            "minutes_home_leading": 29.388,
+            "minutes_level": 37.004,
+            "p_away_ever_trailed": 0.749,
+            "p_goal_after_75": 0.655,
+            "p_home_ever_trailed": 0.678,
+            "p_lead_changed_hands": 0.428,
+            "p_level_at_75": 0.324
+          },
+          "TIGHT_LOW_EVENT": {
+            "mean_first_goal_minute": 47.796,
+            "minutes_away_leading": 11.936,
+            "minutes_home_leading": 15.789,
+            "minutes_level": 62.275,
+            "p_away_ever_trailed": 0.372,
+            "p_goal_after_75": 0.115,
+            "p_home_ever_trailed": 0.285,
+            "p_lead_changed_hands": 0.0,
+            "p_level_at_75": 0.459
+          }
+        }
+      },
+      "sim_key": "sha256:f5dc283f8f3ae32e9ad3745630c04c510b534f176180b6fd3995d4e48076aba2",
+      "source_run_id": "run-20261203T150717Z-5d1906",
+      "summary": {
+        "mean_away_goals": 1.01092,
+        "mean_home_goals": 1.39591,
+        "p_away": 0.28408,
+        "p_btts": 0.4282,
+        "p_draw": 0.26807,
+        "p_home": 0.44785,
+        "p_over_2_5": 0.41615
+      }
+    },
+    "fx:eng.premier_league:2026-27:eng.leeds:eng.ipswich:matchday_14": {
+      "away": "eng.ipswich",
+      "competition_id": "eng.premier_league",
+      "competition_name": "Premier League",
+      "contracts": {
+        "KXEPLGAME-26DEC05LEEIPS-IPS": {
+          "description": "Result: away",
+          "event_ticker": "KXEPLGAME-26DEC05LEEIPS",
+          "family": "match_result_3way",
+          "interval_level": 0.8,
+          "line": null,
+          "n_worlds": 1000,
+          "p": 0.18331,
+          "p_high": 0.343826,
+          "p_low": 0.052283,
+          "param_sd": 0.119844,
+          "period": "regulation",
+          "q": [
+            0.01125,
+            0.01829,
+            0.02194,
+            0.02707,
+            0.03203,
+            0.0371,
+            0.04018,
+            0.04286,
+            0.04614,
+            0.05031,
+            0.05475,
+            0.0588,
+            0.06266,
+            0.06695,
+            0.07035,
+            0.07381,
+            0.07692,
+            0.079,
+            0.0809,
+            0.08423,
+            0.087,
+            0.08857,
+            0.09066,
+            0.09217,
+            0.09495,
+            0.09582,
+            0.09859,
+            0.10182,
+            0.10439,
+            0.10753,
+            0.11148,
+            0.11405,
+            0.11572,
+            0.11826,
+            0.11978,
+            0.12313,
+            0.12514,
+            0.12761,
+            0.13056,
+            0.13272,
+            0.13415,
+            0.1369,
+            0.14017,
+            0.14363,
+            0.14495,
+            0.14627,
+            0.14919,
+            0.15123,
+            0.15363,
+            0.15566,
+            0.15897,
+            0.16306,
+            0.1665,
+            0.16977,
+            0.1717,
+            0.17616,
+            0.17838,
+            0.18244,
+            0.18497,
+            0.18885,
+            0.19095,
+            0.19276,
+            0.19603,
+            0.19776,
+            0.19975,
+            0.20285,
+            0.20644,
+            0.21092,
+            0.21332,
+            0.21698,
+            0.21972,
+            0.2236,
+            0.2273,
+            0.23079,
+            0.2349,
+            0.24161,
+            0.24721,
+            0.25405,
+            0.25779,
+            0.26091,
+            0.26731,
+            0.2738,
+            0.28397,
+            0.2915,
+            0.29904,
+            0.30815,
+            0.31459,
+            0.32184,
+            0.32897,
+            0.33925,
+            0.34819,
+            0.3664,
+            0.38658,
+            0.39906,
+            0.40959,
+            0.43334,
+            0.45763,
+            0.5039,
+            0.54508,
+            0.59268
+          ],
+          "sc": {
+            "hi": [
+              0.0,
+              0.0,
+              0.3438,
+              0.3053,
+              0.4489,
+              1.0
+            ],
+            "lo": [
+              0.0,
+              0.0,
+              0.1368,
+              0.0749,
+              0.1669,
+              1.0
+            ],
+            "p": 0.18331,
+            "sp": [
+              0.0,
+              0.0,
+              0.2348,
+              0.17475,
+              0.29225,
+              1.0
+            ]
+          },
+          "side": "away"
+        },
+        "KXEPLGAME-26DEC05LEEIPS-LEE": {
+          "description": "Result: home",
+          "event_ticker": "KXEPLGAME-26DEC05LEEIPS",
+          "family": "match_result_3way",
+          "interval_level": 0.8,
+          "line": null,
+          "n_worlds": 1000,
+          "p": 0.605041,
+          "p_high": 0.834608,
+          "p_low": 0.372054,
+          "param_sd": 0.173422,
+          "period": "regulation",
+          "q": [
+            0.17893,
+            0.21925,
+            0.2579,
+            0.27881,
+            0.29888,
+            0.31624,
+            0.33674,
+            0.3438,
+            0.35411,
+            0.36404,
+            0.3768,
+            0.38185,
+            0.38786,
+            0.39818,
+            0.40478,
+            0.41527,
+            0.424,
+            0.43047,
+            0.43932,
+            0.44497,
+            0.45511,
+            0.46334,
+            0.47187,
+            0.47702,
+            0.48459,
+            0.49054,
+            0.49592,
+            0.50182,
+            0.50528,
+            0.5134,
+            0.51887,
+            0.52403,
+            0.52843,
+            0.53482,
+            0.54215,
+            0.54949,
+            0.55385,
+            0.55981,
+            0.56273,
+            0.56541,
+            0.5684,
+            0.57107,
+            0.57597,
+            0.58007,
+            0.58557,
+            0.59161,
+            0.59768,
+            0.60177,
+            0.60561,
+            0.6095,
+            0.61416,
+            0.61791,
+            0.62194,
+            0.62983,
+            0.63274,
+            0.63576,
+            0.64304,
+            0.64669,
+            0.64991,
+            0.65218,
+            0.65496,
+            0.6597,
+            0.66244,
+            0.66739,
+            0.67206,
+            0.67954,
+            0.68534,
+            0.69007,
+            0.69463,
+            0.69905,
+            0.70523,
+            0.70974,
+            0.7146,
+            0.7219,
+            0.73074,
+            0.73663,
+            0.74239,
+            0.74841,
+            0.75414,
+            0.75924,
+            0.76471,
+            0.77108,
+            0.7794,
+            0.78514,
+            0.79103,
+            0.79978,
+            0.80645,
+            0.81439,
+            0.81983,
+            0.82895,
+            0.83842,
+            0.84915,
+            0.85291,
+            0.86386,
+            0.87137,
+            0.88564,
+            0.90278,
+            0.91895,
+            0.93721,
+            0.96089
+          ],
+          "sc": {
+            "hi": [
+              1.0,
+              0.7246,
+              0.5868,
+              0.6721,
+              0.0,
+              0.0
+            ],
+            "lo": [
+              1.0,
+              0.3341,
+              0.3321,
+              0.2727,
+              0.0,
+              0.0
+            ],
+            "p": 0.605041,
+            "sp": [
+              1.0,
+              0.5251,
+              0.46159,
+              0.47178,
+              0.0,
+              0.0
+            ]
+          },
+          "side": "home"
+        },
+        "KXEPLGAME-26DEC05LEEIPS-TIE": {
+          "description": "Result: draw",
+          "event_ticker": "KXEPLGAME-26DEC05LEEIPS",
+          "family": "match_result_3way",
+          "interval_level": 0.8,
+          "line": null,
+          "n_worlds": 1000,
+          "p": 0.211649,
+          "p_high": 0.305909,
+          "p_low": 0.110293,
+          "param_sd": 0.076736,
+          "period": "regulation",
+          "q": [
+            0.0282,
+            0.04413,
+            0.05523,
+            0.06553,
+            0.07713,
+            0.0854,
+            0.09346,
+            0.09978,
+            0.10244,
+            0.10897,
+            0.1116,
+            0.1153,
+            0.11739,
+            0.12114,
+            0.12502,
+            0.12984,
+            0.13194,
+            0.1373,
+            0.13979,
+            0.14325,
+            0.14707,
+            0.15035,
+            0.15274,
+            0.15678,
+            0.1604,
+            0.16271,
+            0.1654,
+            0.16684,
+            0.16948,
+            0.17173,
+            0.17592,
+            0.17945,
+            0.18203,
+            0.18399,
+            0.18653,
+            0.18952,
+            0.19126,
+            0.1931,
+            0.19416,
+            0.19572,
+            0.19746,
+            0.19966,
+            0.20146,
+            0.20274,
+            0.20522,
+            0.20611,
+            0.20741,
+            0.20847,
+            0.21073,
+            0.21209,
+            0.21394,
+            0.21526,
+            0.21655,
+            0.21792,
+            0.22043,
+            0.22246,
+            0.22454,
+            0.2269,
+            0.22933,
+            0.23147,
+            0.23377,
+            0.23609,
+            0.23798,
+            0.23915,
+            0.24125,
+            0.24254,
+            0.24476,
+            0.2466,
+            0.24891,
+            0.25116,
+            0.25338,
+            0.25559,
+            0.2575,
+            0.25871,
+            0.26093,
+            0.26262,
+            0.26479,
+            0.26637,
+            0.26814,
+            0.27095,
+            0.27383,
+            0.2767,
+            0.27866,
+            0.28051,
+            0.28298,
+            0.28779,
+            0.2909,
+            0.29631,
+            0.29986,
+            0.30215,
+            0.30899,
+            0.31751,
+            0.32156,
+            0.32839,
+            0.33678,
+            0.34476,
+            0.35231,
+            0.36691,
+            0.38442,
+            0.40367
+          ],
+          "sc": {
+            "hi": [
+              0.0,
+              0.6659,
+              0.3949,
+              0.4862,
+              0.8331,
+              0.0
+            ],
+            "lo": [
+              0.0,
+              0.2754,
+              0.2162,
+              0.2195,
+              0.5511,
+              0.0
+            ],
+            "p": 0.211649,
+            "sp": [
+              0.0,
+              0.4749,
+              0.30361,
+              0.35347,
+              0.70775,
+              0.0
+            ]
+          },
+          "side": "draw"
+        }
+      },
+      "event_name": "Leeds United vs Ipswich Town",
+      "fixture_id": "fx:eng.premier_league:2026-27:eng.leeds:eng.ipswich:matchday_14",
+      "fixtures_observed_at": "2026-12-03T10:06:37.049188Z",
+      "home": "eng.leeds",
+      "input_fingerprint": "sha256:0e97521678fcf4412dd6b597ae763a133ceceba6e290c5e3ab93fafe9113e195",
+      "inputs": {
+        "competition_id": "eng.premier_league",
+        "draws_per_world": 100,
+        "engine_version": "world_sim_v2",
+        "kickoff_utc": "2026-12-05T15:00:00Z",
+        "lineup_key": "none",
+        "model_family": "data_only.world_sim_v2",
+        "model_version": "dc_laplace_v1",
+        "n_worlds": 1000,
+        "neutral_site": false,
+        "parameter_hash": "sha256:d8fba8b209861281b09e4588e34dad87c98a08868628aabdee6ccc22f7b3b6be",
+        "requires_winner": false,
+        "stage": "Matchday 14",
+        "worlds_version": "worlds_v1"
+      },
+      "lineup": null,
+      "match_context": {
+        "aggregate": {
+          "source": "no aggregate (not a second leg)",
+          "status": "DERIVED",
+          "value": null
+        },
+        "competition_format": {
+          "source": "registry",
+          "status": "KNOWN",
+          "value": "league"
+        },
+        "competition_id": "eng.premier_league",
+        "competition_name": {
+          "source": "registry",
+          "status": "KNOWN",
+          "value": "Premier League"
+        },
+        "competition_type": {
+          "source": "registry format league",
+          "status": "DERIVED",
+          "value": "LEAGUE"
+        },
+        "draw_utility": {
+          "source": "not objectively derivable without standings and scenario inputs",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "flags": [],
+        "knockout": {
+          "source": "registry format league (round robin)",
+          "status": "DERIVED",
+          "value": false
+        },
+        "leg_number": {
+          "source": "single match (not a two-legged tie)",
+          "status": "DERIVED",
+          "value": null
+        },
+        "model_effect": "DISPLAY_ONLY. Production probabilities use only neutral_site (no home advantage) and requires_winner (extra time / penalties for to-advance contracts); no motivation adjustment is applied.",
+        "must_win": {
+          "source": "not objectively derivable without standings and scenario inputs",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "neutral_site": {
+          "source": "ESPN neutralSite / international venue-country rule",
+          "status": "KNOWN",
+          "value": false
+        },
+        "requires_winner": {
+          "source": "fixture feed (penalties possible)",
+          "status": "KNOWN",
+          "value": false
+        },
+        "rest_days_away": {
+          "source": "days since the team's previous match in the archive (results of archived competitions only; a match in a competition the archive does not hold is missed)",
+          "status": "DERIVED",
+          "value": 77
+        },
+        "rest_days_home": {
+          "source": "days since the team's previous match in the archive (results of archived competitions only; a match in a competition the archive does not hold is missed)",
+          "status": "DERIVED",
+          "value": 82
+        },
+        "rotation_uncertainty": {
+          "source": "no rotation / availability provider; XI publication is the only availability input",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "stage": {
+          "source": "fixture feed",
+          "status": "KNOWN",
+          "value": "Matchday 14"
+        },
+        "stage_kind": {
+          "source": "pattern over the stage label",
+          "status": "DERIVED",
+          "value": "ROUND_ROBIN"
+        },
+        "standings_implications": {
+          "source": "no standings / qualification-scenario input",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "version": "match_context_v1"
+      },
+      "matchup": {
+        "away": {
+          "attack": {
+            "log_rate": -0.0611,
+            "percentile": 0.214,
+            "sd": 0.3348,
+            "z": -0.602
+          },
+          "defence": {
+            "log_rate": -0.2178,
+            "percentile": 0.071,
+            "sd": 0.309,
+            "z": -1.335
+          },
+          "effective_matches": 3.2,
+          "expected_vs_average_opponent": {
+            "away": {
+              "conceded": 1.826,
+              "scored": 0.956
+            },
+            "home": {
+              "conceded": 1.296,
+              "scored": 1.347
+            },
+            "neutral": {
+              "conceded": 1.296,
+              "scored": 0.956
+            }
+          },
+          "net_rating": {
+            "percentile": 0.214,
+            "value": -0.2789,
+            "z": -1.036
+          },
+          "raw_form": {
+            "basis": "unadjusted context (not opponent-adjusted; not a strength estimate)",
+            "goals_against_per_match": 2.2,
+            "goals_for_per_match": 1.4,
+            "matches_365d": 5
+          },
+          "sample_quality": "LOW",
+          "schedule_strength": {
+            "basis": "decay-weighted mean (attack + defence) of opponents faced in the 730-day fit window",
+            "matches_in_window": 30,
+            "mean_opponent_net_rating": 0.0198,
+            "percentile_vs_pool": 0.48
+          },
+          "team_id": "eng.ipswich"
+        },
+        "evidence_status": "MODEL_DERIVED",
+        "home": {
+          "attack": {
+            "log_rate": 0.0658,
+            "percentile": 0.5,
+            "sd": 0.2621,
+            "z": 0.143
+          },
+          "defence": {
+            "log_rate": 0.1342,
+            "percentile": 0.881,
+            "sd": 0.2709,
+            "z": 0.994
+          },
+          "effective_matches": 7.2,
+          "expected_vs_average_opponent": {
+            "away": {
+              "conceded": 1.285,
+              "scored": 1.085
+            },
+            "home": {
+              "conceded": 0.911,
+              "scored": 1.529
+            },
+            "neutral": {
+              "conceded": 0.911,
+              "scored": 1.085
+            }
+          },
+          "net_rating": {
+            "percentile": 0.69,
+            "value": 0.1999,
+            "z": 0.594
+          },
+          "raw_form": {
+            "basis": "unadjusted context (not opponent-adjusted; not a strength estimate)",
+            "goals_against_per_match": 1.172,
+            "goals_for_per_match": 1.483,
+            "matches_365d": 29
+          },
+          "sample_quality": "LOW",
+          "schedule_strength": {
+            "basis": "decay-weighted mean (attack + defence) of opponents faced in the 730-day fit window",
+            "matches_in_window": 42,
+            "mean_opponent_net_rating": 0.0794,
+            "percentile_vs_pool": 0.64
+          },
+          "team_id": "eng.leeds"
+        },
+        "home_advantage_log_rate": 0.3432,
+        "matchups": {
+          "AWAY_ATTACK_vs_HOME_DEFENSE": {
+            "advantage_log_rate": -0.2527,
+            "advantage_sd": 0.4335,
+            "advantage_side": "HOME",
+            "attack_percentile": 0.214,
+            "attack_z": -0.602,
+            "defence_percentile": 0.881,
+            "defence_z": 0.994,
+            "evidence_quality": "LOW",
+            "expected_goals_average_pairing": 1.059,
+            "expected_goals_model": 0.823,
+            "label": "MAJOR_HOME_DEFENSIVE_EDGE",
+            "p_attack_advantage": 0.28,
+            "z_gap": -1.596
+          },
+          "HOME_ATTACK_vs_AWAY_DEFENSE": {
+            "advantage_log_rate": 0.2261,
+            "advantage_sd": 0.4093,
+            "advantage_side": "HOME",
+            "attack_percentile": 0.5,
+            "attack_z": 0.143,
+            "defence_percentile": 0.071,
+            "defence_z": -1.335,
+            "evidence_quality": "LOW",
+            "expected_goals_average_pairing": 1.493,
+            "expected_goals_model": 1.871,
+            "label": "HOME_ATTACK_EDGE",
+            "p_attack_advantage": 0.71,
+            "z_gap": 1.478
+          }
+        },
+        "metric_kind": "DIXON_COLES_LATENT_LOG_RATE (opponent- and schedule-adjusted; not xG)",
+        "neutral_site": false,
+        "pool": "eng.premier_league",
+        "pool_reference_teams": 21,
+        "primary_mismatch": "AWAY_ATTACK_vs_HOME_DEFENSE",
+        "source": "production posterior (dc_laplace_v1) that priced this fixture",
+        "version": "dc_matchup_v1"
+      },
+      "model_fitted_at": "2026-12-03T15:07:15.816209Z",
+      "model_generated_at": "2026-12-03T15:07:17.231930Z",
+      "results_observed_at": "2026-12-03T10:06:30.293405Z",
+      "scripts": {
+        "contract_gaps": {},
+        "evidence": {
+          "conditional_probabilities": "MODEL_DERIVED",
+          "shares": "SIMULATION_DERIVED",
+          "tactical_interpretation": "UNAVAILABLE",
+          "taxonomy": "DESCRIPTIVE_MODEL_DERIVED",
+          "temporal_profile": "MODEL_DERIVED_TIMING_ASSUMPTION (no game-state dynamics in world_sim_v2)"
+        },
+        "first_half_share": 0.441,
+        "interval_level": 0.8,
+        "layer_version": "soccer_script_layer_v1",
+        "material": [
+          "HOME_CONTROL",
+          "HOME_CHASE",
+          "TIGHT_LOW_EVENT",
+          "OPEN_END_TO_END",
+          "AWAY_CONTROL"
+        ],
+        "material_min_share": 0.083333,
+        "material_rule": "simulation_share >= 1 / (2 * K)",
+        "method": "exact: per-world Dixon-Coles score matrices x the world_sim_v2 timing kernel (half-time split ~ binomial(first_half_share), first scorer exchangeable); no Monte Carlo",
+        "n_worlds": 1000,
+        "not_modelled": [
+          "red cards (world_sim_v2 drops red-card dynamics)",
+          "game-state effects on scoring rates (not fitted)"
+        ],
+        "overall_profile": {
+          "exp_away_goals": 0.9194,
+          "exp_home_goals": 2.0334,
+          "ht_ft": {
+            "A/A": 0.1015,
+            "A/D": 0.037,
+            "A/H": 0.0263,
+            "D/A": 0.0706,
+            "D/D": 0.1376,
+            "D/H": 0.1818,
+            "H/A": 0.0112,
+            "H/D": 0.037,
+            "H/H": 0.397
+          },
+          "p_away_1plus": 0.5716,
+          "p_away_2plus": 0.2344,
+          "p_away_3plus": 0.0796,
+          "p_away_clean_sheet": 0.1732,
+          "p_away_scores_first": 0.296,
+          "p_away_win": 0.1833,
+          "p_btts": 0.4734,
+          "p_draw": 0.2116,
+          "p_home_1plus": 0.8268,
+          "p_home_2plus": 0.5607,
+          "p_home_3plus": 0.327,
+          "p_home_clean_sheet": 0.4284,
+          "p_home_scores_first": 0.6289,
+          "p_home_win": 0.605,
+          "p_level_at_half_time": 0.39,
+          "p_no_goal": 0.0751,
+          "p_over_1_5": 0.7526,
+          "p_over_2_5": 0.5364,
+          "p_over_3_5": 0.3406,
+          "typical_scores": [
+            {
+              "p": 0.1142,
+              "score": "1-0"
+            },
+            {
+              "p": 0.1,
+              "score": "2-0"
+            },
+            {
+              "p": 0.0898,
+              "score": "1-1"
+            }
+          ]
+        },
+        "primary": "HOME_CONTROL",
+        "profiles": {
+          "AWAY_CHASE": {
+            "exp_away_goals": 1.3938,
+            "exp_home_goals": 1.0,
+            "ht_ft": {
+              "A/A": 0.04,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.1417,
+              "D/D": 0.3588,
+              "D/H": 0.0,
+              "H/A": 0.1106,
+              "H/D": 0.3489,
+              "H/H": 0.0
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 0.2922,
+            "p_away_3plus": 0.0766,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 0.0,
+            "p_away_win": 0.2922,
+            "p_btts": 1.0,
+            "p_draw": 0.7078,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 0.0,
+            "p_home_3plus": 0.0,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 1.0,
+            "p_home_win": 0.0,
+            "p_level_at_half_time": 0.5005,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.2922,
+            "p_over_3_5": 0.0766,
+            "typical_scores": [
+              {
+                "p": 0.7078,
+                "score": "1-1"
+              },
+              {
+                "p": 0.2156,
+                "score": "1-2"
+              },
+              {
+                "p": 0.0577,
+                "score": "1-3"
+              }
+            ]
+          },
+          "AWAY_CONTROL": {
+            "exp_away_goals": 2.5112,
+            "exp_home_goals": 0.5207,
+            "ht_ft": {
+              "A/A": 0.7303,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.2697,
+              "D/D": 0.0,
+              "D/H": 0.0,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.0
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 1.0,
+            "p_away_3plus": 0.3556,
+            "p_away_clean_sheet": 0.4793,
+            "p_away_scores_first": 1.0,
+            "p_away_win": 1.0,
+            "p_btts": 0.5207,
+            "p_draw": 0.0,
+            "p_home_1plus": 0.5207,
+            "p_home_2plus": 0.0,
+            "p_home_3plus": 0.0,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 0.0,
+            "p_home_win": 0.0,
+            "p_level_at_half_time": 0.2697,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.6829,
+            "p_over_3_5": 0.2427,
+            "typical_scores": [
+              {
+                "p": 0.3273,
+                "score": "1-2"
+              },
+              {
+                "p": 0.3171,
+                "score": "0-2"
+              },
+              {
+                "p": 0.1313,
+                "score": "1-3"
+              }
+            ]
+          },
+          "HOME_CHASE": {
+            "exp_away_goals": 1.0,
+            "exp_home_goals": 1.9525,
+            "ht_ft": {
+              "A/A": 0.0,
+              "A/D": 0.2341,
+              "A/H": 0.1767,
+              "D/A": 0.0,
+              "D/D": 0.2408,
+              "D/H": 0.2407,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.1077
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 0.0,
+            "p_away_3plus": 0.0,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 1.0,
+            "p_away_win": 0.0,
+            "p_btts": 1.0,
+            "p_draw": 0.4749,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 0.5251,
+            "p_home_3plus": 0.2469,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 0.0,
+            "p_home_win": 0.5251,
+            "p_level_at_half_time": 0.4814,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.5251,
+            "p_over_3_5": 0.2469,
+            "typical_scores": [
+              {
+                "p": 0.4749,
+                "score": "1-1"
+              },
+              {
+                "p": 0.2782,
+                "score": "2-1"
+              },
+              {
+                "p": 0.1393,
+                "score": "3-1"
+              }
+            ]
+          },
+          "HOME_CONTROL": {
+            "exp_away_goals": 0.3687,
+            "exp_home_goals": 3.1932,
+            "ht_ft": {
+              "A/A": 0.0,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.0,
+              "D/D": 0.0,
+              "D/H": 0.2092,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.7908
+            },
+            "p_away_1plus": 0.3687,
+            "p_away_2plus": 0.0,
+            "p_away_3plus": 0.0,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 0.0,
+            "p_away_win": 0.0,
+            "p_btts": 0.3687,
+            "p_draw": 0.0,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 1.0,
+            "p_home_3plus": 0.5973,
+            "p_home_clean_sheet": 0.6313,
+            "p_home_scores_first": 1.0,
+            "p_home_win": 1.0,
+            "p_level_at_half_time": 0.2092,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.7361,
+            "p_over_3_5": 0.4219,
+            "typical_scores": [
+              {
+                "p": 0.2639,
+                "score": "2-0"
+              },
+              {
+                "p": 0.1754,
+                "score": "3-0"
+              },
+              {
+                "p": 0.1389,
+                "score": "2-1"
+              }
+            ]
+          },
+          "OPEN_END_TO_END": {
+            "exp_away_goals": 2.4855,
+            "exp_home_goals": 3.1605,
+            "ht_ft": {
+              "A/A": 0.0929,
+              "A/D": 0.1127,
+              "A/H": 0.0723,
+              "D/A": 0.0501,
+              "D/D": 0.1282,
+              "D/H": 0.1208,
+              "H/A": 0.0318,
+              "H/D": 0.1127,
+              "H/H": 0.2787
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 1.0,
+            "p_away_3plus": 0.3403,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 0.4522,
+            "p_away_win": 0.1748,
+            "p_btts": 1.0,
+            "p_draw": 0.3535,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 1.0,
+            "p_home_3plus": 0.5854,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 0.5478,
+            "p_home_win": 0.4718,
+            "p_level_at_half_time": 0.2991,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 1.0,
+            "p_over_3_5": 1.0,
+            "typical_scores": [
+              {
+                "p": 0.2741,
+                "score": "2-2"
+              },
+              {
+                "p": 0.1835,
+                "score": "3-2"
+              },
+              {
+                "p": 0.1041,
+                "score": "4-2"
+              }
+            ]
+          },
+          "TIGHT_LOW_EVENT": {
+            "exp_away_goals": 0.2348,
+            "exp_home_goals": 0.4616,
+            "ht_ft": {
+              "A/A": 0.1035,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.1313,
+              "D/D": 0.3036,
+              "D/H": 0.258,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.2036
+            },
+            "p_away_1plus": 0.2348,
+            "p_away_2plus": 0.0,
+            "p_away_3plus": 0.0,
+            "p_away_clean_sheet": 0.5384,
+            "p_away_scores_first": 0.2348,
+            "p_away_win": 0.2348,
+            "p_btts": 0.0,
+            "p_draw": 0.3036,
+            "p_home_1plus": 0.4616,
+            "p_home_2plus": 0.0,
+            "p_home_3plus": 0.0,
+            "p_home_clean_sheet": 0.7652,
+            "p_home_scores_first": 0.4616,
+            "p_home_win": 0.4616,
+            "p_level_at_half_time": 0.6929,
+            "p_no_goal": 0.3036,
+            "p_over_1_5": 0.0,
+            "p_over_2_5": 0.0,
+            "p_over_3_5": 0.0,
+            "typical_scores": [
+              {
+                "p": 0.4616,
+                "score": "1-0"
+              },
+              {
+                "p": 0.3036,
+                "score": "0-0"
+              },
+              {
+                "p": 0.2348,
+                "score": "0-1"
+              }
+            ]
+          }
+        },
+        "score_grid": [
+          [
+            0.075102,
+            0.058082,
+            0.026502,
+            0.009438,
+            0.002949,
+            0.000854,
+            0.000235,
+            6.2e-05,
+            1.6e-05,
+            4e-06,
+            1e-06
+          ],
+          [
+            0.114182,
+            0.089779,
+            0.041026,
+            0.014635,
+            0.004569,
+            0.001322,
+            0.000365,
+            9.7e-05,
+            2.5e-05,
+            6e-06,
+            1e-06
+          ],
+          [
+            0.099966,
+            0.078896,
+            0.036261,
+            0.012947,
+            0.004036,
+            0.001167,
+            0.000323,
+            8.7e-05,
+            2.3e-05,
+            6e-06,
+            1e-06
+          ],
+          [
+            0.066431,
+            0.052656,
+            0.024279,
+            0.008682,
+            0.002708,
+            0.000785,
+            0.000219,
+            6e-05,
+            1.6e-05,
+            4e-06,
+            1e-06
+          ],
+          [
+            0.037525,
+            0.029806,
+            0.013779,
+            0.004942,
+            0.001548,
+            0.000452,
+            0.000128,
+            3.5e-05,
+            1e-05,
+            3e-06,
+            1e-06
+          ],
+          [
+            0.019111,
+            0.01518,
+            0.007033,
+            0.002535,
+            0.000801,
+            0.000237,
+            6.8e-05,
+            1.9e-05,
+            5e-06,
+            1e-06,
+            0.0
+          ],
+          [
+            0.009087,
+            0.007207,
+            0.003346,
+            0.001214,
+            0.000389,
+            0.000117,
+            3.5e-05,
+            1e-05,
+            3e-06,
+            1e-06,
+            0.0
+          ],
+          [
+            0.004123,
+            0.003262,
+            0.001518,
+            0.000555,
+            0.00018,
+            5.6e-05,
+            1.7e-05,
+            5e-06,
+            1e-06,
+            0.0,
+            0.0
+          ],
+          [
+            0.001807,
+            0.001427,
+            0.000666,
+            0.000246,
+            8.1e-05,
+            2.5e-05,
+            8e-06,
+            2e-06,
+            1e-06,
+            0.0,
+            0.0
+          ],
+          [
+            0.000771,
+            0.000609,
+            0.000285,
+            0.000106,
+            3.5e-05,
+            1.1e-05,
+            3e-06,
+            1e-06,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.000321,
+            0.000254,
+            0.00012,
+            4.5e-05,
+            1.5e-05,
+            5e-06,
+            1e-06,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "scripts": [
+          "HOME_CONTROL",
+          "HOME_CHASE",
+          "TIGHT_LOW_EVENT",
+          "OPEN_END_TO_END",
+          "AWAY_CHASE",
+          "AWAY_CONTROL"
+        ],
+        "secondary": "TIGHT_LOW_EVENT",
+        "share_high": [
+          0.6015,
+          0.1094,
+          0.4409,
+          0.2569,
+          0.0938,
+          0.1698
+        ],
+        "share_low": [
+          0.1725,
+          0.0752,
+          0.0777,
+          0.0382,
+          0.0295,
+          0.0192
+        ],
+        "shares": [
+          0.37881,
+          0.09452,
+          0.24737,
+          0.13231,
+          0.06343,
+          0.08357
+        ],
+        "status": "OK",
+        "taxonomy_version": "soccer_scripts_v1",
+        "temporal": {
+          "AWAY_CHASE": {
+            "mean_first_goal_minute": 29.94,
+            "minutes_away_leading": 7.035,
+            "minutes_home_leading": 27.943,
+            "minutes_level": 55.022,
+            "p_away_ever_trailed": 1.0,
+            "p_goal_after_75": 0.39,
+            "p_home_ever_trailed": 0.292,
+            "p_lead_changed_hands": 0.292,
+            "p_level_at_75": 0.59
+          },
+          "AWAY_CONTROL": {
+            "mean_first_goal_minute": 25.925,
+            "minutes_away_leading": 59.623,
+            "minutes_home_leading": 0.0,
+            "minutes_level": 30.377,
+            "p_away_ever_trailed": 0.0,
+            "p_goal_after_75": 0.451,
+            "p_home_ever_trailed": 1.0,
+            "p_lead_changed_hands": 0.0,
+            "p_level_at_75": 0.079
+          },
+          "HOME_CHASE": {
+            "mean_first_goal_minute": 27.316,
+            "minutes_away_leading": 25.002,
+            "minutes_home_leading": 14.973,
+            "minutes_level": 50.025,
+            "p_away_ever_trailed": 0.525,
+            "p_goal_after_75": 0.453,
+            "p_home_ever_trailed": 1.0,
+            "p_lead_changed_hands": 0.525,
+            "p_level_at_75": 0.458
+          },
+          "HOME_CONTROL": {
+            "mean_first_goal_minute": 23.772,
+            "minutes_away_leading": 0.0,
+            "minutes_home_leading": 63.776,
+            "minutes_level": 26.224,
+            "p_away_ever_trailed": 1.0,
+            "p_goal_after_75": 0.506,
+            "p_home_ever_trailed": 0.0,
+            "p_lead_changed_hands": 0.0,
+            "p_level_at_75": 0.041
+          },
+          "OPEN_END_TO_END": {
+            "mean_first_goal_minute": 16.106,
+            "minutes_away_leading": 20.584,
+            "minutes_home_leading": 34.293,
+            "minutes_level": 35.122,
+            "p_away_ever_trailed": 0.8,
+            "p_goal_after_75": 0.673,
+            "p_home_ever_trailed": 0.629,
+            "p_lead_changed_hands": 0.429,
+            "p_level_at_75": 0.293
+          },
+          "TIGHT_LOW_EVENT": {
+            "mean_first_goal_minute": 47.741,
+            "minutes_away_leading": 9.834,
+            "minutes_home_leading": 19.595,
+            "minutes_level": 60.571,
+            "p_away_ever_trailed": 0.462,
+            "p_goal_after_75": 0.122,
+            "p_home_ever_trailed": 0.235,
+            "p_lead_changed_hands": 0.0,
+            "p_level_at_75": 0.425
+          }
+        }
+      },
+      "sim_key": "sha256:4ca771d8533de4d6269ae5bc7deb062fcf760c21cf2549b5da7aaaa239c768f4",
+      "source_run_id": "run-20261203T150717Z-5d1906",
+      "summary": {
+        "mean_away_goals": 0.9206,
+        "mean_home_goals": 2.03813,
+        "p_away": 0.1832,
+        "p_btts": 0.47498,
+        "p_draw": 0.21156,
+        "p_home": 0.60524,
+        "p_over_2_5": 0.53883
+      }
+    },
+    "fx:eng.premier_league:2026-27:eng.man_united:eng.coventry:matchday_14": {
+      "away": "eng.coventry",
+      "competition_id": "eng.premier_league",
+      "competition_name": "Premier League",
+      "contracts": {
+        "KXEPLGAME-26DEC05MUNCOV-COV": {
+          "description": "Result: away",
+          "event_ticker": "KXEPLGAME-26DEC05MUNCOV",
+          "family": "match_result_3way",
+          "interval_level": 0.8,
+          "line": null,
+          "n_worlds": 1000,
+          "p": 0.134608,
+          "p_high": 0.257012,
+          "p_low": 0.034179,
+          "param_sd": 0.093917,
+          "period": "regulation",
+          "q": [
+            0.00316,
+            0.00847,
+            0.01349,
+            0.01655,
+            0.01761,
+            0.02176,
+            0.02413,
+            0.02679,
+            0.02993,
+            0.03322,
+            0.03534,
+            0.0373,
+            0.03904,
+            0.04128,
+            0.04327,
+            0.04566,
+            0.04791,
+            0.05073,
+            0.05187,
+            0.05388,
+            0.05612,
+            0.05765,
+            0.05946,
+            0.0613,
+            0.06318,
+            0.06505,
+            0.06826,
+            0.07004,
+            0.07169,
+            0.07316,
+            0.0751,
+            0.07718,
+            0.07888,
+            0.07992,
+            0.08181,
+            0.08443,
+            0.08737,
+            0.08994,
+            0.09223,
+            0.09436,
+            0.09561,
+            0.09722,
+            0.09885,
+            0.10183,
+            0.1032,
+            0.10629,
+            0.10835,
+            0.11066,
+            0.11326,
+            0.11523,
+            0.11695,
+            0.11917,
+            0.12068,
+            0.12291,
+            0.12516,
+            0.127,
+            0.12882,
+            0.13242,
+            0.13555,
+            0.13792,
+            0.14031,
+            0.1424,
+            0.14445,
+            0.14736,
+            0.15052,
+            0.15365,
+            0.15609,
+            0.15851,
+            0.16128,
+            0.16488,
+            0.16808,
+            0.17185,
+            0.17514,
+            0.17888,
+            0.18143,
+            0.18527,
+            0.18923,
+            0.19332,
+            0.19754,
+            0.20333,
+            0.20829,
+            0.21527,
+            0.21971,
+            0.22183,
+            0.22539,
+            0.2333,
+            0.23704,
+            0.24156,
+            0.24994,
+            0.25568,
+            0.26303,
+            0.26862,
+            0.27812,
+            0.28899,
+            0.30203,
+            0.31969,
+            0.3452,
+            0.36353,
+            0.40314,
+            0.47594
+          ],
+          "sc": {
+            "hi": [
+              0.0,
+              0.0,
+              0.2862,
+              0.2311,
+              0.3509,
+              1.0
+            ],
+            "lo": [
+              0.0,
+              0.0,
+              0.1035,
+              0.0537,
+              0.1312,
+              1.0
+            ],
+            "p": 0.134608,
+            "sp": [
+              0.0,
+              0.0,
+              0.19043,
+              0.13784,
+              0.23353,
+              1.0
+            ]
+          },
+          "side": "away"
+        },
+        "KXEPLGAME-26DEC05MUNCOV-MUN": {
+          "description": "Result: home",
+          "event_ticker": "KXEPLGAME-26DEC05MUNCOV",
+          "family": "match_result_3way",
+          "interval_level": 0.8,
+          "line": null,
+          "n_worlds": 1000,
+          "p": 0.658242,
+          "p_high": 0.86982,
+          "p_low": 0.439149,
+          "param_sd": 0.162584,
+          "period": "regulation",
+          "q": [
+            0.27264,
+            0.31946,
+            0.33733,
+            0.3566,
+            0.37488,
+            0.38903,
+            0.40042,
+            0.41375,
+            0.42484,
+            0.43266,
+            0.44103,
+            0.44823,
+            0.46061,
+            0.46611,
+            0.47527,
+            0.47981,
+            0.48727,
+            0.4969,
+            0.50551,
+            0.51168,
+            0.51795,
+            0.5249,
+            0.53177,
+            0.53431,
+            0.53843,
+            0.54716,
+            0.55204,
+            0.55629,
+            0.56349,
+            0.56858,
+            0.5758,
+            0.57826,
+            0.58085,
+            0.58361,
+            0.59024,
+            0.59398,
+            0.59814,
+            0.60232,
+            0.60669,
+            0.61136,
+            0.61541,
+            0.61828,
+            0.62417,
+            0.62782,
+            0.63365,
+            0.63714,
+            0.64408,
+            0.6495,
+            0.65675,
+            0.66081,
+            0.66519,
+            0.6701,
+            0.67287,
+            0.68025,
+            0.68515,
+            0.69105,
+            0.69539,
+            0.70026,
+            0.70556,
+            0.71087,
+            0.71389,
+            0.71899,
+            0.72273,
+            0.72658,
+            0.7359,
+            0.74077,
+            0.74716,
+            0.75116,
+            0.75342,
+            0.75763,
+            0.76312,
+            0.76546,
+            0.77007,
+            0.77811,
+            0.78149,
+            0.78594,
+            0.78856,
+            0.79361,
+            0.79898,
+            0.80258,
+            0.8115,
+            0.81574,
+            0.8218,
+            0.82617,
+            0.83276,
+            0.83818,
+            0.8444,
+            0.8497,
+            0.85686,
+            0.86643,
+            0.87206,
+            0.88118,
+            0.88771,
+            0.89994,
+            0.90959,
+            0.92483,
+            0.93244,
+            0.94575,
+            0.95944,
+            0.98199
+          ],
+          "sc": {
+            "hi": [
+              1.0,
+              0.7233,
+              0.6181,
+              0.7012,
+              0.0,
+              0.0
+            ],
+            "lo": [
+              1.0,
+              0.3331,
+              0.3683,
+              0.303,
+              0.0,
+              0.0
+            ],
+            "p": 0.658242,
+            "sp": [
+              1.0,
+              0.52642,
+              0.49129,
+              0.49391,
+              0.0,
+              0.0
+            ]
+          },
+          "side": "home"
+        },
+        "KXEPLGAME-26DEC05MUNCOV-TIE": {
+          "description": "Result: draw",
+          "event_ticker": "KXEPLGAME-26DEC05MUNCOV",
+          "family": "match_result_3way",
+          "interval_level": 0.8,
+          "line": null,
+          "n_worlds": 1000,
+          "p": 0.207151,
+          "p_high": 0.321642,
+          "p_low": 0.092551,
+          "param_sd": 0.085857,
+          "period": "regulation",
+          "q": [
+            0.01354,
+            0.02965,
+            0.04305,
+            0.04861,
+            0.05631,
+            0.06098,
+            0.07357,
+            0.07908,
+            0.08563,
+            0.09072,
+            0.09534,
+            0.10083,
+            0.10425,
+            0.10857,
+            0.11348,
+            0.11668,
+            0.12123,
+            0.12383,
+            0.12726,
+            0.12989,
+            0.13329,
+            0.13621,
+            0.13763,
+            0.14066,
+            0.14255,
+            0.14679,
+            0.14854,
+            0.15136,
+            0.15506,
+            0.15802,
+            0.16015,
+            0.16285,
+            0.1672,
+            0.16921,
+            0.17105,
+            0.17327,
+            0.17634,
+            0.17896,
+            0.18024,
+            0.18212,
+            0.18507,
+            0.18658,
+            0.1905,
+            0.19376,
+            0.19736,
+            0.19993,
+            0.20294,
+            0.20477,
+            0.20762,
+            0.20929,
+            0.21082,
+            0.21251,
+            0.21532,
+            0.21769,
+            0.22093,
+            0.22294,
+            0.22588,
+            0.22903,
+            0.23032,
+            0.23217,
+            0.23477,
+            0.23725,
+            0.23974,
+            0.24129,
+            0.24294,
+            0.24387,
+            0.24549,
+            0.24759,
+            0.24974,
+            0.25187,
+            0.25355,
+            0.25637,
+            0.25947,
+            0.26322,
+            0.2644,
+            0.26656,
+            0.26891,
+            0.27131,
+            0.27327,
+            0.27698,
+            0.28066,
+            0.28362,
+            0.28779,
+            0.2922,
+            0.29665,
+            0.30107,
+            0.30518,
+            0.30921,
+            0.31403,
+            0.3198,
+            0.32269,
+            0.3268,
+            0.33068,
+            0.33908,
+            0.3422,
+            0.34973,
+            0.35577,
+            0.36575,
+            0.3842,
+            0.41375
+          ],
+          "sc": {
+            "hi": [
+              0.0,
+              0.6669,
+              0.4041,
+              0.5109,
+              0.8688,
+              0.0
+            ],
+            "lo": [
+              0.0,
+              0.2767,
+              0.2317,
+              0.2254,
+              0.6491,
+              0.0
+            ],
+            "p": 0.207151,
+            "sp": [
+              0.0,
+              0.47358,
+              0.31829,
+              0.36825,
+              0.76647,
+              0.0
+            ]
+          },
+          "side": "draw"
+        }
+      },
+      "event_name": "Manchester United vs Coventry City",
+      "fixture_id": "fx:eng.premier_league:2026-27:eng.man_united:eng.coventry:matchday_14",
+      "fixtures_observed_at": "2026-12-03T10:06:37.049188Z",
+      "home": "eng.man_united",
+      "input_fingerprint": "sha256:0e97521678fcf4412dd6b597ae763a133ceceba6e290c5e3ab93fafe9113e195",
+      "inputs": {
+        "competition_id": "eng.premier_league",
+        "draws_per_world": 100,
+        "engine_version": "world_sim_v2",
+        "kickoff_utc": "2026-12-05T15:00:00Z",
+        "lineup_key": "none",
+        "model_family": "data_only.world_sim_v2",
+        "model_version": "dc_laplace_v1",
+        "n_worlds": 1000,
+        "neutral_site": false,
+        "parameter_hash": "sha256:d8fba8b209861281b09e4588e34dad87c98a08868628aabdee6ccc22f7b3b6be",
+        "requires_winner": false,
+        "stage": "Matchday 14",
+        "worlds_version": "worlds_v1"
+      },
+      "lineup": null,
+      "match_context": {
+        "aggregate": {
+          "source": "no aggregate (not a second leg)",
+          "status": "DERIVED",
+          "value": null
+        },
+        "competition_format": {
+          "source": "registry",
+          "status": "KNOWN",
+          "value": "league"
+        },
+        "competition_id": "eng.premier_league",
+        "competition_name": {
+          "source": "registry",
+          "status": "KNOWN",
+          "value": "Premier League"
+        },
+        "competition_type": {
+          "source": "registry format league",
+          "status": "DERIVED",
+          "value": "LEAGUE"
+        },
+        "draw_utility": {
+          "source": "not objectively derivable without standings and scenario inputs",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "flags": [],
+        "knockout": {
+          "source": "registry format league (round robin)",
+          "status": "DERIVED",
+          "value": false
+        },
+        "leg_number": {
+          "source": "single match (not a two-legged tie)",
+          "status": "DERIVED",
+          "value": null
+        },
+        "model_effect": "DISPLAY_ONLY. Production probabilities use only neutral_site (no home advantage) and requires_winner (extra time / penalties for to-advance contracts); no motivation adjustment is applied.",
+        "must_win": {
+          "source": "not objectively derivable without standings and scenario inputs",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "neutral_site": {
+          "source": "ESPN neutralSite / international venue-country rule",
+          "status": "KNOWN",
+          "value": false
+        },
+        "requires_winner": {
+          "source": "fixture feed (penalties possible)",
+          "status": "KNOWN",
+          "value": false
+        },
+        "rest_days_away": {
+          "source": "days since the team's previous match in the archive (results of archived competitions only; a match in a competition the archive does not hold is missed)",
+          "status": "DERIVED",
+          "value": 77
+        },
+        "rest_days_home": {
+          "source": "days since the team's previous match in the archive (results of archived competitions only; a match in a competition the archive does not hold is missed)",
+          "status": "DERIVED",
+          "value": 76
+        },
+        "rotation_uncertainty": {
+          "source": "no rotation / availability provider; XI publication is the only availability input",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "stage": {
+          "source": "fixture feed",
+          "status": "KNOWN",
+          "value": "Matchday 14"
+        },
+        "stage_kind": {
+          "source": "pattern over the stage label",
+          "status": "DERIVED",
+          "value": "ROUND_ROBIN"
+        },
+        "standings_implications": {
+          "source": "no standings / qualification-scenario input",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "version": "match_context_v1"
+      },
+      "matchup": {
+        "away": {
+          "attack": {
+            "log_rate": -0.4234,
+            "percentile": 0.0,
+            "sd": 0.375,
+            "z": -2.731
+          },
+          "defence": {
+            "log_rate": -0.0718,
+            "percentile": 0.429,
+            "sd": 0.3203,
+            "z": -0.369
+          },
+          "effective_matches": 2.8,
+          "expected_vs_average_opponent": {
+            "away": {
+              "conceded": 1.578,
+              "scored": 0.665
+            },
+            "home": {
+              "conceded": 1.12,
+              "scored": 0.938
+            },
+            "neutral": {
+              "conceded": 1.12,
+              "scored": 0.665
+            }
+          },
+          "net_rating": {
+            "percentile": 0.0,
+            "value": -0.4952,
+            "z": -1.773
+          },
+          "raw_form": {
+            "basis": "unadjusted context (not opponent-adjusted; not a strength estimate)",
+            "goals_against_per_match": 2.0,
+            "goals_for_per_match": 0.2,
+            "matches_365d": 5
+          },
+          "sample_quality": "LOW",
+          "schedule_strength": {
+            "basis": "decay-weighted mean (attack + defence) of opponents faced in the 730-day fit window",
+            "matches_in_window": 5,
+            "mean_opponent_net_rating": 0.346,
+            "percentile_vs_pool": 0.88
+          },
+          "team_id": "eng.coventry"
+        },
+        "evidence_status": "MODEL_DERIVED",
+        "home": {
+          "attack": {
+            "log_rate": 0.2227,
+            "percentile": 0.881,
+            "sd": 0.2202,
+            "z": 1.065
+          },
+          "defence": {
+            "log_rate": 0.0481,
+            "percentile": 0.548,
+            "sd": 0.2323,
+            "z": 0.424
+          },
+          "effective_matches": 8.2,
+          "expected_vs_average_opponent": {
+            "away": {
+              "conceded": 1.4,
+              "scored": 1.27
+            },
+            "home": {
+              "conceded": 0.993,
+              "scored": 1.789
+            },
+            "neutral": {
+              "conceded": 0.993,
+              "scored": 1.27
+            }
+          },
+          "net_rating": {
+            "percentile": 0.833,
+            "value": 0.2708,
+            "z": 0.836
+          },
+          "raw_form": {
+            "basis": "unadjusted context (not opponent-adjusted; not a strength estimate)",
+            "goals_against_per_match": 1.267,
+            "goals_for_per_match": 1.867,
+            "matches_365d": 30
+          },
+          "sample_quality": "MEDIUM",
+          "schedule_strength": {
+            "basis": "decay-weighted mean (attack + defence) of opponents faced in the 730-day fit window",
+            "matches_in_window": 68,
+            "mean_opponent_net_rating": 0.051,
+            "percentile_vs_pool": 0.56
+          },
+          "team_id": "eng.man_united"
+        },
+        "home_advantage_log_rate": 0.3432,
+        "matchups": {
+          "AWAY_ATTACK_vs_HOME_DEFENSE": {
+            "advantage_log_rate": -0.5289,
+            "advantage_sd": 0.4444,
+            "advantage_side": "HOME",
+            "attack_percentile": 0.0,
+            "attack_z": -2.731,
+            "defence_percentile": 0.548,
+            "defence_z": 0.424,
+            "evidence_quality": "LOW",
+            "expected_goals_average_pairing": 1.059,
+            "expected_goals_model": 0.624,
+            "label": "MAJOR_HOME_DEFENSIVE_EDGE",
+            "p_attack_advantage": 0.117,
+            "z_gap": -3.155
+          },
+          "HOME_ATTACK_vs_AWAY_DEFENSE": {
+            "advantage_log_rate": 0.237,
+            "advantage_sd": 0.3935,
+            "advantage_side": "HOME",
+            "attack_percentile": 0.881,
+            "attack_z": 1.065,
+            "defence_percentile": 0.429,
+            "defence_z": -0.369,
+            "evidence_quality": "LOW",
+            "expected_goals_average_pairing": 1.493,
+            "expected_goals_model": 1.892,
+            "label": "HOME_ATTACK_EDGE",
+            "p_attack_advantage": 0.727,
+            "z_gap": 1.434
+          }
+        },
+        "metric_kind": "DIXON_COLES_LATENT_LOG_RATE (opponent- and schedule-adjusted; not xG)",
+        "neutral_site": false,
+        "pool": "eng.premier_league",
+        "pool_reference_teams": 21,
+        "primary_mismatch": "AWAY_ATTACK_vs_HOME_DEFENSE",
+        "source": "production posterior (dc_laplace_v1) that priced this fixture",
+        "version": "dc_matchup_v1"
+      },
+      "model_fitted_at": "2026-12-03T15:07:15.816209Z",
+      "model_generated_at": "2026-12-03T15:07:17.231930Z",
+      "results_observed_at": "2026-12-03T10:06:30.293405Z",
+      "scripts": {
+        "contract_gaps": {},
+        "evidence": {
+          "conditional_probabilities": "MODEL_DERIVED",
+          "shares": "SIMULATION_DERIVED",
+          "tactical_interpretation": "UNAVAILABLE",
+          "taxonomy": "DESCRIPTIVE_MODEL_DERIVED",
+          "temporal_profile": "MODEL_DERIVED_TIMING_ASSUMPTION (no game-state dynamics in world_sim_v2)"
+        },
+        "first_half_share": 0.441,
+        "interval_level": 0.8,
+        "layer_version": "soccer_script_layer_v1",
+        "material": [
+          "HOME_CONTROL",
+          "HOME_CHASE",
+          "TIGHT_LOW_EVENT",
+          "OPEN_END_TO_END"
+        ],
+        "material_min_share": 0.083333,
+        "material_rule": "simulation_share >= 1 / (2 * K)",
+        "method": "exact: per-world Dixon-Coles score matrices x the world_sim_v2 timing kernel (half-time split ~ binomial(first_half_share), first scorer exchangeable); no Monte Carlo",
+        "n_worlds": 1000,
+        "not_modelled": [
+          "red cards (world_sim_v2 drops red-card dynamics)",
+          "game-state effects on scoring rates (not fitted)"
+        ],
+        "overall_profile": {
+          "exp_away_goals": 0.695,
+          "exp_home_goals": 2.0613,
+          "ht_ft": {
+            "A/A": 0.0718,
+            "A/D": 0.0315,
+            "A/H": 0.0226,
+            "D/A": 0.0555,
+            "D/D": 0.1442,
+            "D/H": 0.1984,
+            "H/A": 0.0073,
+            "H/D": 0.0315,
+            "H/H": 0.4373
+          },
+          "p_away_1plus": 0.4776,
+          "p_away_2plus": 0.1591,
+          "p_away_3plus": 0.0438,
+          "p_away_clean_sheet": 0.169,
+          "p_away_scores_first": 0.2388,
+          "p_away_win": 0.1346,
+          "p_btts": 0.3976,
+          "p_draw": 0.2072,
+          "p_home_1plus": 0.831,
+          "p_home_2plus": 0.5664,
+          "p_home_3plus": 0.3319,
+          "p_home_clean_sheet": 0.5224,
+          "p_home_scores_first": 0.6721,
+          "p_home_win": 0.6582,
+          "p_level_at_half_time": 0.3982,
+          "p_no_goal": 0.0891,
+          "p_over_1_5": 0.7201,
+          "p_over_2_5": 0.4937,
+          "p_over_3_5": 0.3011,
+          "typical_scores": [
+            {
+              "p": 0.1375,
+              "score": "1-0"
+            },
+            {
+              "p": 0.1222,
+              "score": "2-0"
+            },
+            {
+              "p": 0.0891,
+              "score": "0-0"
+            }
+          ]
+        },
+        "primary": "HOME_CONTROL",
+        "profiles": {
+          "AWAY_CHASE": {
+            "exp_away_goals": 1.2956,
+            "exp_home_goals": 1.0,
+            "ht_ft": {
+              "A/A": 0.0291,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.1142,
+              "D/D": 0.3886,
+              "D/H": 0.0,
+              "H/A": 0.0902,
+              "H/D": 0.3779,
+              "H/H": 0.0
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 0.2335,
+            "p_away_3plus": 0.0494,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 0.0,
+            "p_away_win": 0.2335,
+            "p_btts": 1.0,
+            "p_draw": 0.7665,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 0.0,
+            "p_home_3plus": 0.0,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 1.0,
+            "p_home_win": 0.0,
+            "p_level_at_half_time": 0.5027,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.2335,
+            "p_over_3_5": 0.0494,
+            "typical_scores": [
+              {
+                "p": 0.7665,
+                "score": "1-1"
+              },
+              {
+                "p": 0.1841,
+                "score": "1-2"
+              },
+              {
+                "p": 0.0394,
+                "score": "1-3"
+              }
+            ]
+          },
+          "AWAY_CONTROL": {
+            "exp_away_goals": 2.389,
+            "exp_home_goals": 0.5234,
+            "ht_ft": {
+              "A/A": 0.718,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.282,
+              "D/D": 0.0,
+              "D/H": 0.0,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.0
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 1.0,
+            "p_away_3plus": 0.2895,
+            "p_away_clean_sheet": 0.4766,
+            "p_away_scores_first": 1.0,
+            "p_away_win": 1.0,
+            "p_btts": 0.5234,
+            "p_draw": 0.0,
+            "p_home_1plus": 0.5234,
+            "p_home_2plus": 0.0,
+            "p_home_3plus": 0.0,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 0.0,
+            "p_home_win": 0.0,
+            "p_level_at_half_time": 0.282,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.6537,
+            "p_over_3_5": 0.1915,
+            "typical_scores": [
+              {
+                "p": 0.3642,
+                "score": "1-2"
+              },
+              {
+                "p": 0.3463,
+                "score": "0-2"
+              },
+              {
+                "p": 0.117,
+                "score": "1-3"
+              }
+            ]
+          },
+          "HOME_CHASE": {
+            "exp_away_goals": 1.0,
+            "exp_home_goals": 1.96,
+            "ht_ft": {
+              "A/A": 0.0,
+              "A/D": 0.2335,
+              "A/H": 0.1769,
+              "D/A": 0.0,
+              "D/D": 0.2401,
+              "D/H": 0.241,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.1086
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 0.0,
+            "p_away_3plus": 0.0,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 1.0,
+            "p_away_win": 0.0,
+            "p_btts": 1.0,
+            "p_draw": 0.4736,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 0.5264,
+            "p_home_3plus": 0.2483,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 0.0,
+            "p_home_win": 0.5264,
+            "p_level_at_half_time": 0.4811,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.5264,
+            "p_over_3_5": 0.2483,
+            "typical_scores": [
+              {
+                "p": 0.4736,
+                "score": "1-1"
+              },
+              {
+                "p": 0.2781,
+                "score": "2-1"
+              },
+              {
+                "p": 0.1394,
+                "score": "3-1"
+              }
+            ]
+          },
+          "HOME_CONTROL": {
+            "exp_away_goals": 0.3103,
+            "exp_home_goals": 3.2139,
+            "ht_ft": {
+              "A/A": 0.0,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.0,
+              "D/D": 0.0,
+              "D/H": 0.2063,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.7937
+            },
+            "p_away_1plus": 0.3103,
+            "p_away_2plus": 0.0,
+            "p_away_3plus": 0.0,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 0.0,
+            "p_away_win": 0.0,
+            "p_btts": 0.3103,
+            "p_draw": 0.0,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 1.0,
+            "p_home_3plus": 0.5991,
+            "p_home_clean_sheet": 0.6897,
+            "p_home_scores_first": 1.0,
+            "p_home_win": 1.0,
+            "p_level_at_half_time": 0.2063,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 0.7152,
+            "p_over_3_5": 0.4084,
+            "typical_scores": [
+              {
+                "p": 0.2848,
+                "score": "2-0"
+              },
+              {
+                "p": 0.1907,
+                "score": "3-0"
+              },
+              {
+                "p": 0.1161,
+                "score": "2-1"
+              }
+            ]
+          },
+          "OPEN_END_TO_END": {
+            "exp_away_goals": 2.3667,
+            "exp_home_goals": 3.1553,
+            "ht_ft": {
+              "A/A": 0.0719,
+              "A/D": 0.1167,
+              "A/H": 0.0747,
+              "D/A": 0.0404,
+              "D/D": 0.1348,
+              "D/H": 0.1269,
+              "H/A": 0.0255,
+              "H/D": 0.1167,
+              "H/H": 0.2924
+            },
+            "p_away_1plus": 1.0,
+            "p_away_2plus": 1.0,
+            "p_away_3plus": 0.2755,
+            "p_away_clean_sheet": 0.0,
+            "p_away_scores_first": 0.4432,
+            "p_away_win": 0.1378,
+            "p_btts": 1.0,
+            "p_draw": 0.3682,
+            "p_home_1plus": 1.0,
+            "p_home_2plus": 1.0,
+            "p_home_3plus": 0.5832,
+            "p_home_clean_sheet": 0.0,
+            "p_home_scores_first": 0.5568,
+            "p_home_win": 0.4939,
+            "p_level_at_half_time": 0.3021,
+            "p_no_goal": 0.0,
+            "p_over_1_5": 1.0,
+            "p_over_2_5": 1.0,
+            "p_over_3_5": 1.0,
+            "typical_scores": [
+              {
+                "p": 0.3013,
+                "score": "2-2"
+              },
+              {
+                "p": 0.2014,
+                "score": "3-2"
+              },
+              {
+                "p": 0.1137,
+                "score": "4-2"
+              }
+            ]
+          },
+          "TIGHT_LOW_EVENT": {
+            "exp_away_goals": 0.1904,
+            "exp_home_goals": 0.4913,
+            "ht_ft": {
+              "A/A": 0.084,
+              "A/D": 0.0,
+              "A/H": 0.0,
+              "D/A": 0.1064,
+              "D/D": 0.3183,
+              "D/H": 0.2746,
+              "H/A": 0.0,
+              "H/D": 0.0,
+              "H/H": 0.2167
+            },
+            "p_away_1plus": 0.1904,
+            "p_away_2plus": 0.0,
+            "p_away_3plus": 0.0,
+            "p_away_clean_sheet": 0.5087,
+            "p_away_scores_first": 0.1904,
+            "p_away_win": 0.1904,
+            "p_btts": 0.0,
+            "p_draw": 0.3183,
+            "p_home_1plus": 0.4913,
+            "p_home_2plus": 0.0,
+            "p_home_3plus": 0.0,
+            "p_home_clean_sheet": 0.8096,
+            "p_home_scores_first": 0.4913,
+            "p_home_win": 0.4913,
+            "p_level_at_half_time": 0.6994,
+            "p_no_goal": 0.3183,
+            "p_over_1_5": 0.0,
+            "p_over_2_5": 0.0,
+            "p_over_3_5": 0.0,
+            "typical_scores": [
+              {
+                "p": 0.4913,
+                "score": "1-0"
+              },
+              {
+                "p": 0.3183,
+                "score": "0-0"
+              },
+              {
+                "p": 0.1904,
+                "score": "0-1"
+              }
+            ]
+          }
+        },
+        "score_grid": [
+          [
+            0.089077,
+            0.053293,
+            0.019375,
+            0.00548,
+            0.001372,
+            0.000328,
+            8e-05,
+            2.1e-05,
+            6e-06,
+            2e-06,
+            0.0
+          ],
+          [
+            0.137495,
+            0.084841,
+            0.030567,
+            0.008725,
+            0.002207,
+            0.000534,
+            0.000132,
+            3.4e-05,
+            9e-06,
+            3e-06,
+            1e-06
+          ],
+          [
+            0.122188,
+            0.074736,
+            0.027191,
+            0.007795,
+            0.00198,
+            0.000482,
+            0.000119,
+            3.1e-05,
+            9e-06,
+            2e-06,
+            1e-06
+          ],
+          [
+            0.08181,
+            0.04996,
+            0.018175,
+            0.005208,
+            0.001322,
+            0.000321,
+            8e-05,
+            2.1e-05,
+            6e-06,
+            2e-06,
+            0.0
+          ],
+          [
+            0.04653,
+            0.028303,
+            0.01026,
+            0.002925,
+            0.000737,
+            0.000177,
+            4.4e-05,
+            1.2e-05,
+            3e-06,
+            1e-06,
+            0.0
+          ],
+          [
+            0.023959,
+            0.014488,
+            0.005217,
+            0.001472,
+            0.000365,
+            8.6e-05,
+            2.1e-05,
+            5e-06,
+            2e-06,
+            0.0,
+            0.0
+          ],
+          [
+            0.011634,
+            0.006987,
+            0.002493,
+            0.000693,
+            0.000168,
+            3.9e-05,
+            9e-06,
+            2e-06,
+            1e-06,
+            0.0,
+            0.0
+          ],
+          [
+            0.005478,
+            0.003269,
+            0.001155,
+            0.000315,
+            7.4e-05,
+            1.6e-05,
+            4e-06,
+            1e-06,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.002547,
+            0.001516,
+            0.000532,
+            0.000142,
+            3.2e-05,
+            7e-06,
+            1e-06,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.001181,
+            0.000706,
+            0.000247,
+            6.5e-05,
+            1.4e-05,
+            3e-06,
+            1e-06,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.000548,
+            0.000332,
+            0.000117,
+            3.1e-05,
+            7e-06,
+            1e-06,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "scripts": [
+          "HOME_CONTROL",
+          "HOME_CHASE",
+          "TIGHT_LOW_EVENT",
+          "OPEN_END_TO_END",
+          "AWAY_CHASE",
+          "AWAY_CONTROL"
+        ],
+        "secondary": "TIGHT_LOW_EVENT",
+        "share_high": [
+          0.6558,
+          0.1078,
+          0.49,
+          0.1823,
+          0.0857,
+          0.1197
+        ],
+        "share_low": [
+          0.2157,
+          0.0671,
+          0.0945,
+          0.023,
+          0.024,
+          0.0104
+        ],
+        "shares": [
+          0.42902,
+          0.08957,
+          0.27987,
+          0.09025,
+          0.05535,
+          0.05595
+        ],
+        "status": "OK",
+        "taxonomy_version": "soccer_scripts_v1",
+        "temporal": {
+          "AWAY_CHASE": {
+            "mean_first_goal_minute": 30.576,
+            "minutes_away_leading": 5.408,
+            "minutes_home_leading": 28.442,
+            "minutes_level": 56.15,
+            "p_away_ever_trailed": 1.0,
+            "p_goal_after_75": 0.378,
+            "p_home_ever_trailed": 0.234,
+            "p_lead_changed_hands": 0.234,
+            "p_level_at_75": 0.615
+          },
+          "AWAY_CONTROL": {
+            "mean_first_goal_minute": 26.531,
+            "minutes_away_leading": 58.786,
+            "minutes_home_leading": 0.0,
+            "minutes_level": 31.214,
+            "p_away_ever_trailed": 0.0,
+            "p_goal_after_75": 0.439,
+            "p_home_ever_trailed": 1.0,
+            "p_lead_changed_hands": 0.0,
+            "p_level_at_75": 0.086
+          },
+          "HOME_CHASE": {
+            "mean_first_goal_minute": 27.288,
+            "minutes_away_leading": 24.978,
+            "minutes_home_leading": 15.046,
+            "minutes_level": 49.976,
+            "p_away_ever_trailed": 0.526,
+            "p_goal_after_75": 0.453,
+            "p_home_ever_trailed": 1.0,
+            "p_lead_changed_hands": 0.526,
+            "p_level_at_75": 0.458
+          },
+          "HOME_CONTROL": {
+            "mean_first_goal_minute": 24.009,
+            "minutes_away_leading": 0.0,
+            "minutes_home_leading": 63.936,
+            "minutes_level": 26.064,
+            "p_away_ever_trailed": 1.0,
+            "p_goal_after_75": 0.502,
+            "p_home_ever_trailed": 0.0,
+            "p_lead_changed_hands": 0.0,
+            "p_level_at_75": 0.036
+          },
+          "OPEN_END_TO_END": {
+            "mean_first_goal_minute": 16.376,
+            "minutes_away_leading": 19.108,
+            "minutes_home_leading": 35.327,
+            "minutes_level": 35.565,
+            "p_away_ever_trailed": 0.813,
+            "p_goal_after_75": 0.665,
+            "p_home_ever_trailed": 0.608,
+            "p_lead_changed_hands": 0.421,
+            "p_level_at_75": 0.299
+          },
+          "TIGHT_LOW_EVENT": {
+            "mean_first_goal_minute": 47.708,
+            "minutes_away_leading": 7.975,
+            "minutes_home_leading": 20.856,
+            "minutes_level": 61.169,
+            "p_away_ever_trailed": 0.491,
+            "p_goal_after_75": 0.119,
+            "p_home_ever_trailed": 0.19,
+            "p_lead_changed_hands": 0.0,
+            "p_level_at_75": 0.437
+          }
+        }
+      },
+      "sim_key": "sha256:668a78078d16398d0cf0e8ed625477ba614716096c404180f413e67a79105c6d",
+      "source_run_id": "run-20261203T150717Z-5d1906",
+      "summary": {
+        "mean_away_goals": 0.69432,
+        "mean_home_goals": 2.06575,
+        "p_away": 0.13449,
+        "p_btts": 0.39679,
+        "p_draw": 0.20564,
+        "p_home": 0.65987,
+        "p_over_2_5": 0.4948
+      }
+    },
     "fx:ger.bundesliga:2026-27:ger.augsburg:ger.koln:matchday_12": {
       "away": "ger.koln",
       "competition_id": "ger.bundesliga",
@@ -18928,6 +24171,6 @@
       }
     }
   },
-  "generated_at": "2026-12-03T14:37:14.743906Z",
+  "generated_at": "2026-12-03T15:07:17.231930Z",
   "quantile_levels": "(i + 0.5) / 100, i = 0..99"
 }
