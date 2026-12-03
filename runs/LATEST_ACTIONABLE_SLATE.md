@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261203T161058Z-6a0641` · generated 2026-12-03T16:10:58.989687Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261203T162602Z-29893d` · generated 2026-12-03T16:26:02.864171Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
 
-**Kalshi prices observed 2026-12-03T16:07:39.648354Z (CURRENT at publish; CURRENT until 2026-12-03T16:27:39.648354Z, STALE after 2026-12-03T16:37:39.648354Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-03T16:22:39.681261Z (CURRENT at publish; CURRENT until 2026-12-03T16:42:39.681261Z, STALE after 2026-12-03T16:52:39.681261Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-03T15:40:38.052497Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.08s
+model board generated 2026-12-03T16:26:02.185891Z · simulations this update: 1 · Odds API calls this update: 0 (credits 0) · reprice 0.08s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -13,6 +13,7 @@ model board generated 2026-12-03T15:40:38.052497Z · simulations this update: 0 
 | kickoff | fixture | model | lineup | reference | context | priced | no model |
 |---|---|---|---|---|---|---|---|
 | 2026-12-04T03:00:00Z | Monterrey vs Guadalajara (mex.liga_mx) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 80 | 1 |
+| 2026-12-05T12:00:00Z | Lille vs AJ Auxerre (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | Toulouse vs Paris Saint-Germain (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | FC Augsburg vs 1. FC Köln (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | Bayern Munich vs SC Paderborn 07 (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
@@ -41,11 +42,11 @@ model board generated 2026-12-03T15:40:38.052497Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 203
+action_NO_EDGE: 209
 action_NO_QUOTE: 22
 action_RESEARCH_CANDIDATE: 7
-contract_sides: 232
-fixtures: 13
+contract_sides: 238
+fixtures: 14
 fixtures_model_invalidated: 0
 fixtures_model_missing: 0
 ```
