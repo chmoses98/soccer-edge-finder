@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261203T205827Z-61b54e` · generated 2026-12-03T20:58:27.215181Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261203T211405Z-b72b69` · generated 2026-12-03T21:14:05.859045Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
 
-**Kalshi prices observed 2026-12-03T20:55:03.917020Z (CURRENT at publish; CURRENT until 2026-12-03T21:15:03.917020Z, STALE after 2026-12-03T21:25:03.917020Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-03T21:10:24.192586Z (CURRENT at publish; CURRENT until 2026-12-03T21:30:24.192586Z, STALE after 2026-12-03T21:40:24.192586Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-03T20:13:28.003554Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.10s
+model board generated 2026-12-03T21:13:54.915593Z · simulations this update: 20 · Odds API calls this update: 0 (credits 0) · reprice 0.10s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -12,7 +12,7 @@ model board generated 2026-12-03T20:13:28.003554Z · simulations this update: 0 
 
 | kickoff | fixture | model | lineup | reference | context | priced | no model |
 |---|---|---|---|---|---|---|---|
-| 2026-12-04T03:00:00Z | Monterrey vs Guadalajara (mex.liga_mx) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | AGING | 80 | 1 |
+| 2026-12-04T03:00:00Z | Monterrey vs Guadalajara (mex.liga_mx) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | AGING | 80 | 1 |
 | 2026-12-05T12:00:00Z | Lens vs Le Havre (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | Lille vs AJ Auxerre (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | AS Monaco vs Angers (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
