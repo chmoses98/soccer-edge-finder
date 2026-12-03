@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261203T091847Z-76dfb6` · generated 2026-12-03T09:18:47.225115Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261203T093348Z-e054db` · generated 2026-12-03T09:33:48.345063Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-03T09:15:28.086832Z (CURRENT at publish; CURRENT until 2026-12-03T09:35:28.086832Z, STALE after 2026-12-03T09:45:28.086832Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-03T09:30:29.610680Z (CURRENT at publish; CURRENT until 2026-12-03T09:50:29.610680Z, STALE after 2026-12-03T10:00:29.610680Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-02T04:37:22.148704Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.05s
+model board generated 2026-12-03T09:12:56.113920Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.05s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -12,7 +12,7 @@ model board generated 2026-12-02T04:37:22.148704Z · simulations this update: 0 
 
 | kickoff | fixture | model | lineup | reference | context | priced | no model |
 |---|---|---|---|---|---|---|---|
-| 2026-12-04T03:00:00Z | Monterrey vs Guadalajara (mex.liga_mx) | VALID (AGING) | unconfirmed (AGING) | UNAVAILABLE | CURRENT | 80 | 1 |
+| 2026-12-04T03:00:00Z | Monterrey vs Guadalajara (mex.liga_mx) | VALID (CURRENT) | unconfirmed (AGING) | UNAVAILABLE | CURRENT | 80 | 1 |
 
 ## Candidates on CURRENT prices (0; RESEARCH_ONLY = analysis, never a bet)
 
