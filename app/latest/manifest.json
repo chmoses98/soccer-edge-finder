@@ -1,11 +1,11 @@
 {
   "commit_sha": "8d709fa50701",
   "counts": {
-    "board": 1,
-    "events": 1,
-    "markets": 80,
-    "model_prices": 80,
-    "recommendations": 0,
+    "board": 6,
+    "events": 6,
+    "markets": 95,
+    "model_prices": 95,
+    "recommendations": 2,
     "runs": 1,
     "settlements": 0,
     "theses": 0,
@@ -13,81 +13,116 @@
   },
   "files": {
     "board": {
-      "bytes": 1025,
-      "count": 1,
+      "bytes": 5657,
+      "count": 6,
       "kind": "board",
       "path": "board.json",
-      "sha256": "1627ca6ef7270a5f43a1cc18503a2b178fad7685d7f4b310c8a3e8dc23adf0ea"
+      "sha256": "a85a97e6c6d778cc6481ebef11623a56f09ec4dd090f1541e72ad8751065531e"
+    },
+    "event_detail/evt_6176ad8982bc6b4419a4": {
+      "bytes": 9107,
+      "count": null,
+      "kind": "event_detail",
+      "path": "event_detail/evt_6176ad8982bc6b4419a4.json",
+      "sha256": "a76e0265464845cb86516103f489e169180569a04eac771bff887c70a80550df"
     },
     "event_detail/evt_7a5db40bf0ac36cbd57e": {
-      "bytes": 172575,
+      "bytes": 172578,
       "count": null,
       "kind": "event_detail",
       "path": "event_detail/evt_7a5db40bf0ac36cbd57e.json",
-      "sha256": "26ad061773f7ec29b9fadcc8c0066d80c1522778ce0101508f36caeb8f21e171"
+      "sha256": "6d8b5b679ea8d09cf0e15bb2bef241003e8bfe50892afb20898fc4045ad3f502"
+    },
+    "event_detail/evt_a108a6a572ebaa41129e": {
+      "bytes": 12565,
+      "count": null,
+      "kind": "event_detail",
+      "path": "event_detail/evt_a108a6a572ebaa41129e.json",
+      "sha256": "d112427b88b9e1c94298e74b9d85cfad7e32f192c9bcf79d3df4c23896650895"
+    },
+    "event_detail/evt_a7617325ed083e150e1a": {
+      "bytes": 9117,
+      "count": null,
+      "kind": "event_detail",
+      "path": "event_detail/evt_a7617325ed083e150e1a.json",
+      "sha256": "a6a9ee78ada5e0eeb3a537f6bac9e115e6f4c2c847b25859456ff9ece8619ca7"
+    },
+    "event_detail/evt_b578accf492a29289b2e": {
+      "bytes": 9090,
+      "count": null,
+      "kind": "event_detail",
+      "path": "event_detail/evt_b578accf492a29289b2e.json",
+      "sha256": "e421b602db5fbde541403bbdbf27e19ac93d1137061616e5309e49836fb13df2"
+    },
+    "event_detail/evt_c9ee16e0c539eb65d8a5": {
+      "bytes": 9113,
+      "count": null,
+      "kind": "event_detail",
+      "path": "event_detail/evt_c9ee16e0c539eb65d8a5.json",
+      "sha256": "cb2bdfb9601b847a8bf732af038a8531f3e4279c53265bb28ff42a702b294aea"
     },
     "events": {
-      "bytes": 2058,
-      "count": 1,
+      "bytes": 10867,
+      "count": 6,
       "kind": "events",
       "path": "events.json",
-      "sha256": "8667b162d0dd67f8cdbcb745b97f8e6fef25fe541b9e5b3736580cf08dbed68e"
+      "sha256": "abac290b676c03c2b002990927641d0e5ab2620e0287e9be0339f5ece7c7f59f"
     },
     "markets": {
-      "bytes": 101743,
-      "count": 80,
+      "bytes": 121373,
+      "count": 95,
       "kind": "markets",
       "path": "markets.json",
-      "sha256": "5866964b460ec19c7dbdb609f5158b7c2eb0010286b22259cb3eecae14eaa5e0"
+      "sha256": "48610ded8acf41f46570ea472962fc9c7eb0e97a9f7cd186ddfd42f657263565"
     },
     "model_prices": {
-      "bytes": 68418,
-      "count": 80,
+      "bytes": 81279,
+      "count": 95,
       "kind": "model_prices",
       "path": "model_prices.json",
-      "sha256": "1b79e18439f93e61ff1355ff4ff96df09966bea618949a399a187534669469e3"
+      "sha256": "3f0f1f50d455f4d98148fd58938f633baf1d3bf9a39efdc370d245b07845acca"
     },
     "performance": {
       "bytes": 996,
       "count": null,
       "kind": "performance",
       "path": "performance.json",
-      "sha256": "cc4d53f69f5553903b8cf9bc98eafd3b3cabdfa0092262d694e81dab48c54286"
+      "sha256": "3f8fbf65c55087f920a7512a94176f5a0358339d5831b15f830f6b40cac00059"
     },
     "recommendations": {
-      "bytes": 177,
-      "count": 0,
+      "bytes": 3542,
+      "count": 2,
       "kind": "recommendations",
       "path": "recommendations.json",
-      "sha256": "be19204f30254cb6956276b98f4d2ba111d291905e443c2959a77b49728e6e2b"
+      "sha256": "e07e2145f24c4039abd850f78822cb3189e8ddca2d9bed1f912547c5befcf893"
     },
     "runs": {
       "bytes": 1171,
       "count": 1,
       "kind": "runs",
       "path": "runs.json",
-      "sha256": "61a1185b214bb6f2b70844f35334c2e585174d0e93f4c8b9d8b99ef5fab5232f"
+      "sha256": "6ce44424a9fd0aae45f59b60f40f7c3b3eab950c38ad0da25dd4998fc06259b2"
     },
     "settlements": {
       "bytes": 173,
       "count": 0,
       "kind": "settlements",
       "path": "settlements.json",
-      "sha256": "f58c6986bc4e5934a23433824cd7293eb5976e76075a228986ac5c6500ab92b4"
+      "sha256": "7b1946a78d637b93dad42855fd5379fab2c0ea3c81797d0c77b77fa5bfbac9d6"
     },
     "theses": {
       "bytes": 168,
       "count": 0,
       "kind": "theses",
       "path": "theses.json",
-      "sha256": "722e489d98bbc262b1e9646a56ed2771b74e6313c6cadc1e455a5e4af3752ce4"
+      "sha256": "5d75768d716e3af5ade3cf36a78831666a174ee23aac85f2fc4a4d5c92d58752"
     },
     "wagers": {
       "bytes": 168,
       "count": 0,
       "kind": "wagers",
       "path": "wagers.json",
-      "sha256": "46aff4ca04d5b5021136b46c5b7d77b2db5b73db153ba972293d5d4182e5ac1f"
+      "sha256": "847553f2b1e8b7692800327f9aa850485cfe78ef9b6bca6bfe4c27a42b39cfcb"
     }
   },
   "freshness": {
@@ -96,18 +131,18 @@
       "status": "FRESH"
     },
     "kalshi": {
-      "as_of": "2026-12-03T14:18:49Z",
+      "as_of": "2026-12-03T14:33:50Z",
       "status": "FRESH"
     },
     "model": {
-      "as_of": "2026-12-03T09:12:56Z",
+      "as_of": "2026-12-03T14:37:14Z",
       "status": "FRESH"
     }
   },
-  "generated_at": "2026-12-03T14:22:58Z",
+  "generated_at": "2026-12-03T14:38:09Z",
   "kind": "manifest",
   "model_version": "dc_laplace_v1",
-  "run_id": "run_a031058061b34518b8e2",
+  "run_id": "run_a2d37608764e3143f0e4",
   "schema_version": "edge_finder.app.v1",
   "source_branch": "data-archive",
   "source_repo": "chmoses98/soccer-edge-finder",
