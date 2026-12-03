@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261203T172601Z-b1f56f` · generated 2026-12-03T17:26:01.963263Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261203T174108Z-838b7e` · generated 2026-12-03T17:41:08.400693Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
 
-**Kalshi prices observed 2026-12-03T17:22:42.822632Z (CURRENT at publish; CURRENT until 2026-12-03T17:42:42.822632Z, STALE after 2026-12-03T17:52:42.822632Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-03T17:37:44.399335Z (CURRENT at publish; CURRENT until 2026-12-03T17:57:44.399335Z, STALE after 2026-12-03T18:07:44.399335Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-03T16:26:02.185891Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.09s
+model board generated 2026-12-03T17:41:07.058174Z · simulations this update: 2 · Odds API calls this update: 0 (credits 0) · reprice 0.09s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -17,6 +17,7 @@ model board generated 2026-12-03T16:26:02.185891Z · simulations this update: 0 
 | 2026-12-05T12:00:00Z | Toulouse vs Paris Saint-Germain (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | FC Augsburg vs 1. FC Köln (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | Bayern Munich vs SC Paderborn 07 (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
+| 2026-12-05T12:00:00Z | Eintracht Frankfurt vs Werder Bremen (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | SC Freiburg vs TSG Hoffenheim (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | RB Leipzig vs Mainz 05 (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | Bayer Leverkusen vs Borussia Mönchengladbach (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
@@ -26,6 +27,7 @@ model board generated 2026-12-03T16:26:02.185891Z · simulations this update: 0 
 | 2026-12-05T15:00:00Z | Chelsea vs Liverpool (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T15:00:00Z | Leeds United vs Ipswich Town (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T15:00:00Z | Manchester United vs Coventry City (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
+| 2026-12-05T15:00:00Z | Nottingham Forest vs Brighton & Hove Albion (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 
 ## Candidates on CURRENT prices (7; RESEARCH_ONLY = analysis, never a bet)
 
@@ -42,11 +44,11 @@ model board generated 2026-12-03T16:26:02.185891Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 210
-action_NO_QUOTE: 21
+action_NO_EDGE: 223
+action_NO_QUOTE: 20
 action_RESEARCH_CANDIDATE: 7
-contract_sides: 238
-fixtures: 14
+contract_sides: 250
+fixtures: 16
 fixtures_model_invalidated: 0
 fixtures_model_missing: 0
 ```
