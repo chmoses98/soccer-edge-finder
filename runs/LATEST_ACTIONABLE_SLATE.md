@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261204T160830Z-92a9d6` · generated 2026-12-04T16:08:30.201910Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261204T162336Z-a4d258` · generated 2026-12-04T16:23:36.474922Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
 
-**Kalshi prices observed 2026-12-04T16:04:56.415849Z (CURRENT at publish; CURRENT until 2026-12-04T16:24:56.415849Z, STALE after 2026-12-04T16:34:56.415849Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-04T16:19:58.142307Z (CURRENT at publish; CURRENT until 2026-12-04T16:39:58.142307Z, STALE after 2026-12-04T16:49:58.142307Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-04T15:23:31.668837Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.23s
+model board generated 2026-12-04T16:23:35.459474Z · simulations this update: 1 · Odds API calls this update: 0 (credits 0) · reprice 0.23s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -16,6 +16,7 @@ model board generated 2026-12-04T15:23:31.668837Z · simulations this update: 0 
 | 2026-12-05T12:00:00Z | Lille vs AJ Auxerre (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | AS Monaco vs Angers (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | Paris FC vs Le Mans (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
+| 2026-12-05T12:00:00Z | Rennes vs Brest (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | Strasbourg vs Lorient (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | Toulouse vs Paris Saint-Germain (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | Troyes vs Lyon (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
@@ -50,7 +51,7 @@ model board generated 2026-12-04T15:23:31.668837Z · simulations this update: 0 
 | 2026-12-06T12:00:00Z | Monza vs Como (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | Napoli vs Lecce (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 
-## Candidates on CURRENT prices (19; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (20; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -58,17 +59,18 @@ model board generated 2026-12-04T15:23:31.668837Z · simulations this update: 0 
 | Bournemouth vs Hull City | Result: home | no | 0.3000 | 0.553 [0.324, 0.771] | +0.239 | +0.083 | 0.38 | - | * | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: away | no | 0.3700 | 0.579 [0.392, 0.758] | +0.193 | +0.068 | 0.43 | - | * | RESEARCH_CANDIDATE |
 | Frosinone vs Inter Milan | Result: away | no | 0.3400 | 0.574 [0.328, 0.804] | +0.218 | +0.064 | 0.4 | - | * | RESEARCH_CANDIDATE |
+| Toulouse vs Paris Saint-Germain | Result: home | yes | 0.1300 | 0.313 [0.136, 0.515] | +0.175 | +0.046 | 0.17 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | btts | no | 0.3800 | 0.521 [0.402, 0.625] | +0.124 | +0.046 | 0.42 | - | * | RESEARCH_CANDIDATE |
 | Schalke 04 vs Borussia Dortmund | Result: away | no | 0.4000 | 0.603 [0.371, 0.810] | +0.186 | +0.042 | 0.44 | - | * | RESEARCH_CANDIDATE |
-| Toulouse vs Paris Saint-Germain | Result: home | yes | 0.1400 | 0.313 [0.136, 0.515] | +0.165 | +0.036 | 0.17 | - |  | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: away | yes | 0.1200 | 0.283 [0.115, 0.489] | +0.156 | +0.033 | 0.15 | - |  | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: home | yes | 0.1700 | 0.332 [0.168, 0.515] | +0.153 | +0.031 | 0.19 | - |  | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: away | no | 0.7200 | 0.830 [0.676, 0.951] | +0.096 | +0.014 | 0.73 | - | * | RESEARCH_CANDIDATE |
 | Frosinone vs Inter Milan | Result: home | yes | 0.1700 | 0.344 [0.132, 0.578] | +0.164 | +0.013 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.184, 0.364] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
+| New England Revolution vs Columbus Crew | Exact score 2-2 (home-away) | no | 0.9300 | 0.956 [0.940, 0.970] | +0.022 | +0.011 | 0.94 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs Toluca | Result: away | yes | 0.1600 | 0.255 [0.146, 0.375] | +0.085 | +0.010 | 0.16 | - | * | RESEARCH_CANDIDATE |
 | Toulouse vs Paris Saint-Germain | Result: draw | yes | 0.1800 | 0.239 [0.175, 0.307] | +0.049 | +0.007 | 0.18 | - |  | RESEARCH_CANDIDATE |
-| New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - | * | RESEARCH_CANDIDATE |
+| New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - |  | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: home | yes | 0.4800 | 0.649 [0.416, 0.856] | +0.152 | +0.006 | 0.48 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Total goals over 1.5 | no | 0.2000 | 0.301 [0.183, 0.418] | +0.090 | +0.002 | 0.2 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs Toluca | Result: home | no | 0.3600 | 0.476 [0.328, 0.626] | +0.100 | +0.001 | 0.36 | - |  | RESEARCH_CANDIDATE |
@@ -77,11 +79,11 @@ model board generated 2026-12-04T15:23:31.668837Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 318
-action_NO_QUOTE: 23
-action_RESEARCH_CANDIDATE: 19
-contract_sides: 360
-fixtures: 37
+action_NO_EDGE: 327
+action_NO_QUOTE: 19
+action_RESEARCH_CANDIDATE: 20
+contract_sides: 366
+fixtures: 38
 fixtures_model_invalidated: 0
 fixtures_model_missing: 0
 ```
