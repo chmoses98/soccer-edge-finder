@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261204T105104Z-be6532` · generated 2026-12-04T10:51:04.758757Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261204T110604Z-924b20` · generated 2026-12-04T11:06:04.790818Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-04T10:47:35.274679Z (CURRENT at publish; CURRENT until 2026-12-04T11:07:35.274679Z, STALE after 2026-12-04T11:17:35.274679Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-04T11:02:35.300470Z (CURRENT at publish; CURRENT until 2026-12-04T11:22:35.300470Z, STALE after 2026-12-04T11:32:35.300470Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-04T08:20:38.537118Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.07s
+model board generated 2026-12-04T08:20:38.537118Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.08s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -41,8 +41,8 @@ model board generated 2026-12-04T08:20:38.537118Z · simulations this update: 0 
 |---|---|---|---|---|---|---|---|---|---|---|
 | Toulouse vs Paris Saint-Germain | Result: away | no | 0.3200 | 0.552 [0.340, 0.758] | +0.217 | +0.078 | 0.39 | - | * | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: home | no | 0.3100 | 0.553 [0.324, 0.771] | +0.228 | +0.073 | 0.38 | - | * | RESEARCH_CANDIDATE |
+| Toulouse vs Paris Saint-Germain | Result: home | yes | 0.1300 | 0.313 [0.136, 0.515] | +0.175 | +0.046 | 0.17 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | btts | no | 0.3800 | 0.521 [0.402, 0.625] | +0.124 | +0.046 | 0.42 | - | * | RESEARCH_CANDIDATE |
-| Toulouse vs Paris Saint-Germain | Result: home | yes | 0.1400 | 0.313 [0.136, 0.515] | +0.165 | +0.036 | 0.17 | - |  | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: away | yes | 0.1200 | 0.283 [0.115, 0.489] | +0.156 | +0.033 | 0.15 | - |  | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: away | no | 0.7200 | 0.830 [0.676, 0.951] | +0.096 | +0.014 | 0.73 | - | * | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.184, 0.364] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
@@ -58,8 +58,8 @@ model board generated 2026-12-04T08:20:38.537118Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 231
-action_NO_QUOTE: 24
+action_NO_EDGE: 236
+action_NO_QUOTE: 19
 action_RESEARCH_CANDIDATE: 15
 contract_sides: 270
 fixtures: 22
