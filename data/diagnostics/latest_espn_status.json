@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-03T07:43:57.865562+00:00",
-  "events": 455,
-  "events_skipped_unmapped": 249,
-  "fixtures_mapped": 206,
+  "as_of": "2026-12-04T06:52:40.143677+00:00",
+  "events": 468,
+  "events_skipped_unmapped": 257,
+  "fixtures_mapped": 211,
   "health": {
     "reasons": [
       "weather_failures:3",
-      "weather_stopped:consecutive_failures:skipped=51"
+      "weather_stopped:consecutive_failures:skipped=89"
     ],
     "state": "DEGRADED"
   },
@@ -81,13 +81,13 @@
     "usa.usl.1"
   ],
   "lineups": {
-    "captured": 65,
-    "events": 65,
+    "captured": 50,
+    "events": 50,
     "failures": [],
-    "published_post": 51,
+    "published_post": 17,
     "published_pre_kickoff": 0,
     "unchanged": 0,
-    "unpublished": 14
+    "unpublished": 33
   },
   "map_proposals": {
     "den.1": {
@@ -363,13 +363,14 @@
     }
   },
   "map_version": "4",
-  "results_appended": 32,
+  "results_appended": 6,
   "scoreboard_failures": [],
   "scoreboard_failures_n": 0,
   "scoreboard_queries": 748,
   "unmapped_leagues": [
     "afc.champions",
     "aus.1",
+    "bel.1",
     "chi.1",
     "col.1",
     "den.1",
@@ -499,17 +500,17 @@
     "987": "Lillestrom"
   },
   "weather": {
-    "captured": 9,
-    "events": 64,
+    "captured": 0,
+    "events": 92,
     "failures": [
-      "401878749: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=London&count=5&language=en&form",
-      "401879213: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=London&count=5&language=en&form",
-      "401879216: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Bournemouth&count=5&language=en"
+      "401937453: fetch failed for https://api.open-meteo.com/v1/forecast?latitude=-34.6131&longitude=-58.3772&hourly=",
+      "401937487: fetch failed for https://api.open-meteo.com/v1/forecast?latitude=-32.9468&longitude=-60.6393&hourly=",
+      "401892130: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Sydney&count=5&language=en&form"
     ],
     "forecast_miss": 0,
-    "geocode_miss": 1,
+    "geocode_miss": 0,
     "no_venue": 0,
-    "skipped": 51,
+    "skipped": 89,
     "stopped": "consecutive_failures"
   }
 }
