@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261204T125108Z-49fd8a` · generated 2026-12-04T12:51:08.709839Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261204T130611Z-61034c` · generated 2026-12-04T13:06:11.877905Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
 
-**Kalshi prices observed 2026-12-04T12:47:40.034824Z (CURRENT at publish; CURRENT until 2026-12-04T13:07:40.034824Z, STALE after 2026-12-04T13:17:40.034824Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-04T13:02:40.060620Z (CURRENT at publish; CURRENT until 2026-12-04T13:22:40.060620Z, STALE after 2026-12-04T13:32:40.060620Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-04T11:36:08.061282Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.08s
+model board generated 2026-12-04T13:06:11.247453Z · simulations this update: 1 · Odds API calls this update: 0 (credits 0) · reprice 0.08s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -34,6 +34,7 @@ model board generated 2026-12-04T11:36:08.061282Z · simulations this update: 0 
 | 2026-12-05T15:00:00Z | Nottingham Forest vs Brighton & Hove Albion (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T00:30:00Z | New England Revolution vs Columbus Crew (usa.mls) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 61 | 1 |
 | 2026-12-06T03:00:00Z | Cruz Azul vs Toluca (mex.liga_mx) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
+| 2026-12-06T12:00:00Z | Osasuna vs Elche (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | Genoa vs Torino (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 
 ## Candidates on CURRENT prices (16; RESEARCH_ONLY = analysis, never a bet)
@@ -60,11 +61,11 @@ model board generated 2026-12-04T11:36:08.061282Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 241
+action_NO_EDGE: 247
 action_NO_QUOTE: 19
 action_RESEARCH_CANDIDATE: 16
-contract_sides: 276
-fixtures: 23
+contract_sides: 282
+fixtures: 24
 fixtures_model_invalidated: 0
 fixtures_model_missing: 0
 ```
