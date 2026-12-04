@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261204T022937Z-bc8cd6` · generated 2026-12-04T02:29:37.392192Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261204T024732Z-8c5c6d` · generated 2026-12-04T02:47:32.968991Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
 
-**Kalshi prices observed 2026-12-04T02:26:07.738537Z (CURRENT at publish; CURRENT until 2026-12-04T02:46:07.738537Z, STALE after 2026-12-04T02:56:07.738537Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-04T02:43:37.372701Z (CURRENT at publish; CURRENT until 2026-12-04T03:03:37.372701Z, STALE after 2026-12-04T03:13:37.372701Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-04T00:44:31.439547Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.13s
+model board generated 2026-12-04T02:47:17.438923Z · simulations this update: 20 · Odds API calls this update: 0 (credits 0) · reprice 0.23s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -35,27 +35,28 @@ model board generated 2026-12-04T00:44:31.439547Z · simulations this update: 0 
 | 2026-12-05T15:00:00Z | Nottingham Forest vs Brighton & Hove Albion (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T00:30:00Z | New England Revolution vs Columbus Crew (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 61 | 1 |
 
-## Candidates on CURRENT prices (10; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (11; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Toulouse vs Paris Saint-Germain | Result: away | no | 0.3200 | 0.551 [0.337, 0.756] | +0.216 | +0.078 | 0.39 | - | * | RESEARCH_CANDIDATE |
-| Bournemouth vs Hull City | Result: home | no | 0.3100 | 0.553 [0.321, 0.771] | +0.229 | +0.072 | 0.38 | - | * | RESEARCH_CANDIDATE |
-| Toulouse vs Paris Saint-Germain | Result: home | yes | 0.1400 | 0.312 [0.136, 0.512] | +0.164 | +0.037 | 0.17 | - |  | RESEARCH_CANDIDATE |
+| Toulouse vs Paris Saint-Germain | Result: away | no | 0.3200 | 0.552 [0.340, 0.758] | +0.217 | +0.078 | 0.39 | - | * | RESEARCH_CANDIDATE |
+| Bournemouth vs Hull City | Result: home | no | 0.3100 | 0.553 [0.324, 0.771] | +0.228 | +0.073 | 0.38 | - | * | RESEARCH_CANDIDATE |
+| Toulouse vs Paris Saint-Germain | Result: home | yes | 0.1400 | 0.313 [0.136, 0.515] | +0.165 | +0.036 | 0.17 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | btts | no | 0.3900 | 0.521 [0.402, 0.625] | +0.114 | +0.036 | 0.42 | - | * | RESEARCH_CANDIDATE |
-| Bournemouth vs Hull City | Result: away | yes | 0.1200 | 0.284 [0.115, 0.490] | +0.156 | +0.033 | 0.15 | - |  | RESEARCH_CANDIDATE |
-| New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0700 | 0.121 [0.078, 0.164] | +0.047 | +0.017 | 0.08 | - | * | RESEARCH_CANDIDATE |
-| FC Augsburg vs 1. FC Köln | Result: away | no | 0.7200 | 0.830 [0.659, 0.950] | +0.096 | +0.013 | 0.73 | - | * | RESEARCH_CANDIDATE |
-| Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.183, 0.363] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
-| Toulouse vs Paris Saint-Germain | Result: draw | yes | 0.1800 | 0.239 [0.175, 0.306] | +0.049 | +0.007 | 0.18 | - |  | RESEARCH_CANDIDATE |
-| FC Augsburg vs 1. FC Köln | Result: home | yes | 0.4800 | 0.649 [0.418, 0.859] | +0.151 | +0.005 | 0.48 | - |  | RESEARCH_CANDIDATE |
+| Bournemouth vs Hull City | Result: away | yes | 0.1200 | 0.283 [0.115, 0.489] | +0.156 | +0.033 | 0.15 | - |  | RESEARCH_CANDIDATE |
+| FC Augsburg vs 1. FC Köln | Result: away | no | 0.7200 | 0.830 [0.676, 0.951] | +0.096 | +0.014 | 0.73 | - | * | RESEARCH_CANDIDATE |
+| Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.184, 0.364] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
+| Toulouse vs Paris Saint-Germain | Result: draw | yes | 0.1800 | 0.239 [0.175, 0.307] | +0.049 | +0.007 | 0.18 | - |  | RESEARCH_CANDIDATE |
+| New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - | * | RESEARCH_CANDIDATE |
+| FC Augsburg vs 1. FC Köln | Result: home | yes | 0.4800 | 0.649 [0.416, 0.856] | +0.152 | +0.006 | 0.48 | - |  | RESEARCH_CANDIDATE |
+| Monterrey vs Guadalajara | away team total over 0.5 | no | 0.2500 | 0.337 [0.222, 0.448] | +0.074 | +0.002 | 0.25 | - | * | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_NO_EDGE: 347
-action_NO_QUOTE: 45
-action_RESEARCH_CANDIDATE: 10
+action_NO_EDGE: 349
+action_NO_QUOTE: 42
+action_RESEARCH_CANDIDATE: 11
 contract_sides: 402
 fixtures: 22
 fixtures_model_invalidated: 0
