@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261204T012934Z-cb58d1` · generated 2026-12-04T01:29:34.691300Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261204T014435Z-24976a` · generated 2026-12-04T01:44:35.825383Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-04T01:26:05.169401Z (CURRENT at publish; CURRENT until 2026-12-04T01:46:05.169401Z, STALE after 2026-12-04T01:56:05.169401Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-04T01:41:06.094919Z (CURRENT at publish; CURRENT until 2026-12-04T02:01:06.094919Z, STALE after 2026-12-04T02:11:06.094919Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-04T00:44:31.439547Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.13s
 
@@ -39,8 +39,8 @@ model board generated 2026-12-04T00:44:31.439547Z · simulations this update: 0 
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
+| Toulouse vs Paris Saint-Germain | Result: away | no | 0.3200 | 0.551 [0.337, 0.756] | +0.216 | +0.078 | 0.39 | - | * | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: home | no | 0.3100 | 0.553 [0.321, 0.771] | +0.229 | +0.072 | 0.38 | - | * | RESEARCH_CANDIDATE |
-| Toulouse vs Paris Saint-Germain | Result: away | no | 0.3300 | 0.551 [0.337, 0.756] | +0.206 | +0.068 | 0.39 | - | * | RESEARCH_CANDIDATE |
 | Toulouse vs Paris Saint-Germain | Result: home | yes | 0.1400 | 0.312 [0.136, 0.512] | +0.164 | +0.037 | 0.17 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | btts | no | 0.3900 | 0.521 [0.402, 0.625] | +0.114 | +0.036 | 0.42 | - | * | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: away | yes | 0.1200 | 0.284 [0.115, 0.490] | +0.156 | +0.033 | 0.15 | - |  | RESEARCH_CANDIDATE |
@@ -53,8 +53,8 @@ model board generated 2026-12-04T00:44:31.439547Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 344
-action_NO_QUOTE: 48
+action_NO_EDGE: 348
+action_NO_QUOTE: 44
 action_RESEARCH_CANDIDATE: 10
 contract_sides: 402
 fixtures: 22
