@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261204T115107Z-c05349` · generated 2026-12-04T11:51:07.309852Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261204T120607Z-4c5fba` · generated 2026-12-04T12:06:07.291269Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-04T11:47:37.783482Z (CURRENT at publish; CURRENT until 2026-12-04T12:07:37.783482Z, STALE after 2026-12-04T12:17:37.783482Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-04T12:02:37.809520Z (CURRENT at publish; CURRENT until 2026-12-04T12:22:37.809520Z, STALE after 2026-12-04T12:32:37.809520Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-04T11:36:08.061282Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.08s
 
@@ -34,15 +34,16 @@ model board generated 2026-12-04T11:36:08.061282Z · simulations this update: 0 
 | 2026-12-05T15:00:00Z | Nottingham Forest vs Brighton & Hove Albion (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T00:30:00Z | New England Revolution vs Columbus Crew (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 61 | 1 |
 | 2026-12-06T03:00:00Z | Cruz Azul vs Toluca (mex.liga_mx) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
+| 2026-12-06T12:00:00Z | Genoa vs Torino (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 
-## Candidates on CURRENT prices (15; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (16; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Toulouse vs Paris Saint-Germain | Result: away | no | 0.3200 | 0.552 [0.340, 0.758] | +0.217 | +0.078 | 0.39 | - | * | RESEARCH_CANDIDATE |
+| Toulouse vs Paris Saint-Germain | Result: away | no | 0.3100 | 0.552 [0.340, 0.758] | +0.227 | +0.088 | 0.39 | - | * | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: home | no | 0.3100 | 0.553 [0.324, 0.771] | +0.228 | +0.073 | 0.38 | - | * | RESEARCH_CANDIDATE |
-| Toulouse vs Paris Saint-Germain | Result: home | yes | 0.1300 | 0.313 [0.136, 0.515] | +0.175 | +0.046 | 0.17 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | btts | no | 0.3800 | 0.521 [0.402, 0.625] | +0.124 | +0.046 | 0.42 | - | * | RESEARCH_CANDIDATE |
+| Toulouse vs Paris Saint-Germain | Result: home | yes | 0.1400 | 0.313 [0.136, 0.515] | +0.165 | +0.036 | 0.17 | - |  | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: away | yes | 0.1200 | 0.283 [0.115, 0.489] | +0.156 | +0.033 | 0.15 | - |  | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: away | no | 0.7200 | 0.830 [0.676, 0.951] | +0.096 | +0.014 | 0.73 | - | * | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.184, 0.364] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
@@ -53,16 +54,17 @@ model board generated 2026-12-04T11:36:08.061282Z · simulations this update: 0 
 | Toulouse vs Paris Saint-Germain | Result: draw | yes | 0.1800 | 0.239 [0.175, 0.307] | +0.049 | +0.007 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - |  | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: home | yes | 0.4800 | 0.649 [0.416, 0.856] | +0.152 | +0.006 | 0.48 | - |  | RESEARCH_CANDIDATE |
+| Cruz Azul vs Toluca | home wins by more than 1.5 | no | 0.5800 | 0.691 [0.544, 0.822] | +0.094 | +0.003 | 0.58 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Total goals over 1.5 | no | 0.2000 | 0.301 [0.183, 0.418] | +0.090 | +0.002 | 0.2 | - | * | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_NO_EDGE: 236
+action_NO_EDGE: 241
 action_NO_QUOTE: 19
-action_RESEARCH_CANDIDATE: 15
-contract_sides: 270
-fixtures: 22
+action_RESEARCH_CANDIDATE: 16
+contract_sides: 276
+fixtures: 23
 fixtures_model_invalidated: 0
 fixtures_model_missing: 0
 ```
