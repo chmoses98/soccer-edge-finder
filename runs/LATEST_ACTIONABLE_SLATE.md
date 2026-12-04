@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261204T004442Z-44627c` · generated 2026-12-04T00:44:42.439387Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
+slate `slate-20261204T005928Z-559391` · generated 2026-12-04T00:59:28.172947Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-04T00:41:02.959366Z (CURRENT at publish; CURRENT until 2026-12-04T01:01:02.959366Z, STALE after 2026-12-04T01:11:02.959366Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-04T00:56:02.995646Z (CURRENT at publish; CURRENT until 2026-12-04T01:16:02.995646Z, STALE after 2026-12-04T01:26:02.995646Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-04T00:44:31.439547Z · simulations this update: 1 · Odds API calls this update: 0 (credits 0) · reprice 0.12s
+model board generated 2026-12-04T00:44:31.439547Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.12s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -41,8 +41,8 @@ model board generated 2026-12-04T00:44:31.439547Z · simulations this update: 1 
 |---|---|---|---|---|---|---|---|---|---|---|
 | Bournemouth vs Hull City | Result: home | no | 0.3100 | 0.553 [0.321, 0.771] | +0.229 | +0.072 | 0.38 | - | * | RESEARCH_CANDIDATE |
 | Toulouse vs Paris Saint-Germain | Result: away | no | 0.3300 | 0.551 [0.337, 0.756] | +0.206 | +0.068 | 0.39 | - | * | RESEARCH_CANDIDATE |
-| New England Revolution vs Columbus Crew | btts | no | 0.3800 | 0.521 [0.402, 0.625] | +0.124 | +0.046 | 0.42 | - | * | RESEARCH_CANDIDATE |
 | Toulouse vs Paris Saint-Germain | Result: home | yes | 0.1400 | 0.312 [0.136, 0.512] | +0.164 | +0.037 | 0.17 | - |  | RESEARCH_CANDIDATE |
+| New England Revolution vs Columbus Crew | btts | no | 0.3900 | 0.521 [0.402, 0.625] | +0.114 | +0.036 | 0.42 | - | * | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: away | yes | 0.1200 | 0.284 [0.115, 0.490] | +0.156 | +0.033 | 0.15 | - |  | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: away | no | 0.7200 | 0.830 [0.659, 0.950] | +0.096 | +0.013 | 0.73 | - | * | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.183, 0.363] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
@@ -51,8 +51,8 @@ model board generated 2026-12-04T00:44:31.439547Z · simulations this update: 1 
 ## Counts
 
 ```
-action_NO_EDGE: 335
-action_NO_QUOTE: 59
+action_NO_EDGE: 332
+action_NO_QUOTE: 62
 action_RESEARCH_CANDIDATE: 8
 contract_sides: 402
 fixtures: 22
