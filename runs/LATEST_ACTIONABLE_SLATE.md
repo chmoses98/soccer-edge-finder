@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261204T140755Z-0cd4e6` · generated 2026-12-04T14:07:55.061579Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
+slate `slate-20261204T142321Z-73e591` · generated 2026-12-04T14:23:21.913428Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-04T14:04:16.926693Z (CURRENT at publish; CURRENT until 2026-12-04T14:24:16.926693Z, STALE after 2026-12-04T14:34:16.926693Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-04T14:19:48.975358Z (CURRENT at publish; CURRENT until 2026-12-04T14:39:48.975358Z, STALE after 2026-12-04T14:49:48.975358Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-04T14:07:52.413475Z · simulations this update: 4 · Odds API calls this update: 0 (credits 0) · reprice 0.22s
+model board generated 2026-12-04T14:07:52.413475Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.23s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -48,7 +48,7 @@ model board generated 2026-12-04T14:07:52.413475Z · simulations this update: 4 
 | 2026-12-06T12:00:00Z | Monza vs Como (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | Napoli vs Lecce (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 
-## Candidates on CURRENT prices (20; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (18; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -62,23 +62,21 @@ model board generated 2026-12-04T14:07:52.413475Z · simulations this update: 4 
 | Frosinone vs Inter Milan | Result: home | yes | 0.1700 | 0.344 [0.132, 0.578] | +0.164 | +0.013 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.184, 0.364] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs Toluca | Result: home | no | 0.3500 | 0.476 [0.328, 0.626] | +0.110 | +0.011 | 0.36 | - | * | RESEARCH_CANDIDATE |
-| Cruz Azul vs Toluca | away wins by more than 1.5 | yes | 0.0500 | 0.109 [0.049, 0.181] | +0.056 | +0.011 | 0.06 | - | * | RESEARCH_CANDIDATE |
-| New England Revolution vs Columbus Crew | Exact score 2-2 (home-away) | no | 0.9300 | 0.956 [0.940, 0.970] | +0.022 | +0.011 | 0.94 | - | * | RESEARCH_CANDIDATE |
-| Cruz Azul vs Toluca | Result: away | yes | 0.1600 | 0.255 [0.146, 0.375] | +0.085 | +0.010 | 0.16 | - |  | RESEARCH_CANDIDATE |
 | Napoli vs Lecce | Result: home | no | 0.2700 | 0.418 [0.229, 0.604] | +0.134 | +0.008 | 0.27 | - | * | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | First-half exact score 0-0 (home-away) | yes | 0.2500 | 0.337 [0.228, 0.452] | +0.074 | +0.007 | 0.25 | - | * | RESEARCH_CANDIDATE |
 | Toulouse vs Paris Saint-Germain | Result: draw | yes | 0.1800 | 0.239 [0.175, 0.307] | +0.049 | +0.007 | 0.18 | - |  | RESEARCH_CANDIDATE |
-| New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - |  | RESEARCH_CANDIDATE |
+| New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - | * | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: home | yes | 0.4800 | 0.649 [0.416, 0.856] | +0.152 | +0.006 | 0.48 | - |  | RESEARCH_CANDIDATE |
 | Napoli vs Lecce | Result: draw | yes | 0.1700 | 0.237 [0.147, 0.326] | +0.058 | +0.003 | 0.17 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Total goals over 1.5 | no | 0.2000 | 0.301 [0.183, 0.418] | +0.090 | +0.002 | 0.2 | - | * | RESEARCH_CANDIDATE |
+| Cruz Azul vs Toluca | away wins by more than 1.5 | yes | 0.0600 | 0.109 [0.049, 0.181] | +0.045 | +0.001 | 0.06 | - | * | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_NO_EDGE: 307
-action_NO_QUOTE: 21
-action_RESEARCH_CANDIDATE: 20
+action_NO_EDGE: 304
+action_NO_QUOTE: 26
+action_RESEARCH_CANDIDATE: 18
 contract_sides: 348
 fixtures: 35
 fixtures_model_invalidated: 0
