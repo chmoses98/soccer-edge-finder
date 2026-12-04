@@ -413,3 +413,52 @@ These pass the robust-edge bar but their model family is RESEARCH_ONLY or SHADOW
 
 ## Events
 - Osasuna vs Elche (La Liga) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.66-1.25 · 1X2 46%/24%/30%
+
+{
+  "outputs": {
+    "json": "work/runs/_pending/run_output.v1.json",
+    "md": "work/runs/_pending/RUN_SOCCER.md",
+    "contracts": "work/runs/_pending/priced_contracts.json",
+    "coverage": "work/runs/_pending/coverage.json",
+    "diagnostics": "work/runs/_pending/coverage_diagnostics.json"
+  },
+  "simulated": [
+    "fx:esp.la_liga:2026-27:esp.osasuna:esp.elche:matchday_15"
+  ],
+  "repriced": [],
+  "archived_records": 3
+}
+[dispatch] holding 8.5 min (next window opens in 251.6 min)
+[dispatch] holding 0.7 min (next window opens in 243.0 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261204T132111Z",
+  "complete": true,
+  "discovered": 4244,
+  "written": 786,
+  "path": "work/snapshots/2026-12-04/cap-20261204T132111Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261204T132111Z-b3175e", "mode": "reprice_only", "fixtures": 24, "contract_sides": 282, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.079, "price_changes_vs_previous": 17}
+[dispatch] holding 9.7 min (next window opens in 237.0 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261204T133611Z",
+  "complete": true,
+  "discovered": 4229,
+  "written": 637,
+  "path": "work/snapshots/2026-12-04/cap-20261204T133611Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261204T133611Z-ab1ef7", "mode": "reprice_only", "fixtures": 24, "contract_sides": 282, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.083, "price_changes_vs_previous": 12}
+[dispatch] holding 8.0 min (next window opens in 222.0 min)
+{
+ "batches": 0,
+ "horizons_delivered": 0,
+ "missed_states": {},
+ "paid_calls": 0,
+ "credits_spent": 0,
+ "end_reason": "link_time_limit",
+ "chain_continue": true,
+ "delivered_total": 5002,
+ "missed_total": 716,
+ "delivery_rate_total": 0.8747813920951382
+}
