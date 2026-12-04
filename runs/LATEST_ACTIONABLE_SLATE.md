@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261204T152332Z-78874b` · generated 2026-12-04T15:23:32.605908Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
+slate `slate-20261204T153827Z-8507ed` · generated 2026-12-04T15:38:27.496339Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-04T15:19:53.685774Z (CURRENT at publish; CURRENT until 2026-12-04T15:39:53.685774Z, STALE after 2026-12-04T15:49:53.685774Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-04T15:34:53.775780Z (CURRENT at publish; CURRENT until 2026-12-04T15:54:53.775780Z, STALE after 2026-12-04T16:04:53.775780Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-04T15:23:31.668837Z · simulations this update: 1 · Odds API calls this update: 0 (credits 0) · reprice 0.23s
+model board generated 2026-12-04T15:23:31.668837Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.39s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -66,12 +66,12 @@ model board generated 2026-12-04T15:23:31.668837Z · simulations this update: 1 
 | FC Augsburg vs 1. FC Köln | Result: away | no | 0.7200 | 0.830 [0.676, 0.951] | +0.096 | +0.014 | 0.73 | - | * | RESEARCH_CANDIDATE |
 | Frosinone vs Inter Milan | Result: home | yes | 0.1700 | 0.344 [0.132, 0.578] | +0.164 | +0.013 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.184, 0.364] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
-| Cruz Azul vs Toluca | Result: home | no | 0.3500 | 0.476 [0.328, 0.626] | +0.110 | +0.011 | 0.36 | - | * | RESEARCH_CANDIDATE |
-| Cruz Azul vs Toluca | Result: away | yes | 0.1600 | 0.255 [0.146, 0.375] | +0.085 | +0.010 | 0.16 | - |  | RESEARCH_CANDIDATE |
+| Cruz Azul vs Toluca | Result: away | yes | 0.1600 | 0.255 [0.146, 0.375] | +0.085 | +0.010 | 0.16 | - | * | RESEARCH_CANDIDATE |
 | Toulouse vs Paris Saint-Germain | Result: draw | yes | 0.1800 | 0.239 [0.175, 0.307] | +0.049 | +0.007 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - | * | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: home | yes | 0.4800 | 0.649 [0.416, 0.856] | +0.152 | +0.006 | 0.48 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Total goals over 1.5 | no | 0.2000 | 0.301 [0.183, 0.418] | +0.090 | +0.002 | 0.2 | - | * | RESEARCH_CANDIDATE |
+| Cruz Azul vs Toluca | Result: home | no | 0.3600 | 0.476 [0.328, 0.626] | +0.100 | +0.001 | 0.36 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs Toluca | away wins by more than 1.5 | yes | 0.0600 | 0.109 [0.049, 0.181] | +0.045 | +0.001 | 0.06 | - | * | RESEARCH_CANDIDATE |
 
 ## Counts
