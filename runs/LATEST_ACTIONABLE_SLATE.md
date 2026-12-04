@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261204T143826Z-8bfa27` · generated 2026-12-04T14:38:26.619042Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
+slate `slate-20261204T145323Z-b71b6a` · generated 2026-12-04T14:53:23.171372Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-04T14:34:49.015393Z (CURRENT at publish; CURRENT until 2026-12-04T14:54:49.015393Z, STALE after 2026-12-04T15:04:49.015393Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-04T14:49:51.471432Z (CURRENT at publish; CURRENT until 2026-12-04T15:09:51.471432Z, STALE after 2026-12-04T15:19:51.471432Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-04T14:38:25.684953Z · simulations this update: 1 · Odds API calls this update: 0 (credits 0) · reprice 0.23s
+model board generated 2026-12-04T14:38:25.684953Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.22s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -49,23 +49,22 @@ model board generated 2026-12-04T14:38:25.684953Z · simulations this update: 1 
 | 2026-12-06T12:00:00Z | Monza vs Como (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | Napoli vs Lecce (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 
-## Candidates on CURRENT prices (19; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (18; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Toulouse vs Paris Saint-Germain | Result: away | no | 0.3100 | 0.552 [0.340, 0.758] | +0.227 | +0.088 | 0.39 | - | * | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: home | no | 0.3100 | 0.553 [0.324, 0.771] | +0.228 | +0.073 | 0.38 | - | * | RESEARCH_CANDIDATE |
 | Frosinone vs Inter Milan | Result: away | no | 0.3400 | 0.574 [0.328, 0.804] | +0.218 | +0.064 | 0.4 | - | * | RESEARCH_CANDIDATE |
-| Toulouse vs Paris Saint-Germain | Result: home | yes | 0.1300 | 0.313 [0.136, 0.515] | +0.175 | +0.046 | 0.17 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | btts | no | 0.3800 | 0.521 [0.402, 0.625] | +0.124 | +0.046 | 0.42 | - | * | RESEARCH_CANDIDATE |
 | Schalke 04 vs Borussia Dortmund | Result: away | no | 0.4000 | 0.603 [0.371, 0.810] | +0.186 | +0.042 | 0.44 | - | * | RESEARCH_CANDIDATE |
+| Toulouse vs Paris Saint-Germain | Result: home | yes | 0.1400 | 0.313 [0.136, 0.515] | +0.165 | +0.036 | 0.17 | - |  | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: away | yes | 0.1200 | 0.283 [0.115, 0.489] | +0.156 | +0.033 | 0.15 | - |  | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: away | no | 0.7200 | 0.830 [0.676, 0.951] | +0.096 | +0.014 | 0.73 | - | * | RESEARCH_CANDIDATE |
 | Frosinone vs Inter Milan | Result: home | yes | 0.1700 | 0.344 [0.132, 0.578] | +0.164 | +0.013 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.184, 0.364] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs Toluca | Result: home | no | 0.3500 | 0.476 [0.328, 0.626] | +0.110 | +0.011 | 0.36 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs Toluca | Result: away | yes | 0.1600 | 0.255 [0.146, 0.375] | +0.085 | +0.010 | 0.16 | - |  | RESEARCH_CANDIDATE |
-| Napoli vs Lecce | Result: home | no | 0.2700 | 0.418 [0.229, 0.604] | +0.134 | +0.008 | 0.27 | - | * | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | First-half exact score 0-0 (home-away) | yes | 0.2500 | 0.337 [0.228, 0.452] | +0.074 | +0.007 | 0.25 | - | * | RESEARCH_CANDIDATE |
 | Toulouse vs Paris Saint-Germain | Result: draw | yes | 0.1800 | 0.239 [0.175, 0.307] | +0.049 | +0.007 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - | * | RESEARCH_CANDIDATE |
@@ -76,9 +75,9 @@ model board generated 2026-12-04T14:38:25.684953Z · simulations this update: 1 
 ## Counts
 
 ```
-action_NO_EDGE: 309
-action_NO_QUOTE: 26
-action_RESEARCH_CANDIDATE: 19
+action_NO_EDGE: 312
+action_NO_QUOTE: 24
+action_RESEARCH_CANDIDATE: 18
 contract_sides: 354
 fixtures: 36
 fixtures_model_invalidated: 0
