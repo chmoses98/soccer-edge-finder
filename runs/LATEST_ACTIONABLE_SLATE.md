@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261204T132111Z-b3175e` · generated 2026-12-04T13:21:11.855577Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261204T133611Z-ab1ef7` · generated 2026-12-04T13:36:11.971406Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-04T13:17:41.672966Z (CURRENT at publish; CURRENT until 2026-12-04T13:37:41.672966Z, STALE after 2026-12-04T13:47:41.672966Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-04T13:32:41.699090Z (CURRENT at publish; CURRENT until 2026-12-04T13:52:41.699090Z, STALE after 2026-12-04T14:02:41.699090Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-04T13:06:11.247453Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.08s
 
@@ -52,11 +52,11 @@ model board generated 2026-12-04T13:06:11.247453Z · simulations this update: 0 
 | Cruz Azul vs Toluca | away wins by more than 1.5 | yes | 0.0500 | 0.109 [0.049, 0.181] | +0.056 | +0.011 | 0.06 | - | * | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Exact score 2-2 (home-away) | no | 0.9300 | 0.956 [0.940, 0.970] | +0.022 | +0.011 | 0.94 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs Toluca | Result: away | yes | 0.1600 | 0.255 [0.146, 0.375] | +0.085 | +0.010 | 0.16 | - |  | RESEARCH_CANDIDATE |
+| New England Revolution vs Columbus Crew | First-half exact score 0-0 (home-away) | yes | 0.2500 | 0.337 [0.228, 0.452] | +0.074 | +0.007 | 0.25 | - | * | RESEARCH_CANDIDATE |
 | Toulouse vs Paris Saint-Germain | Result: draw | yes | 0.1800 | 0.239 [0.175, 0.307] | +0.049 | +0.007 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - |  | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: home | yes | 0.4800 | 0.649 [0.416, 0.856] | +0.152 | +0.006 | 0.48 | - |  | RESEARCH_CANDIDATE |
-| New England Revolution vs Columbus Crew | Total goals over 2.5 | no | 0.4200 | 0.548 [0.400, 0.686] | +0.111 | +0.004 | 0.42 | - | * | RESEARCH_CANDIDATE |
-| New England Revolution vs Columbus Crew | Total goals over 1.5 | no | 0.2000 | 0.301 [0.183, 0.418] | +0.090 | +0.002 | 0.2 | - |  | RESEARCH_CANDIDATE |
+| New England Revolution vs Columbus Crew | Total goals over 1.5 | no | 0.2000 | 0.301 [0.183, 0.418] | +0.090 | +0.002 | 0.2 | - | * | RESEARCH_CANDIDATE |
 
 ## Counts
 
