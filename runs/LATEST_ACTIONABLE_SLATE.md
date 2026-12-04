@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261204T082048Z-3e570a` · generated 2026-12-04T08:20:48.029988Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
+slate `slate-20261204T083531Z-a2554d` · generated 2026-12-04T08:35:31.502289Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-04T08:17:01.847172Z (CURRENT at publish; CURRENT until 2026-12-04T08:37:01.847172Z, STALE after 2026-12-04T08:47:01.847172Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-04T08:32:01.877828Z (CURRENT at publish; CURRENT until 2026-12-04T08:52:01.877828Z, STALE after 2026-12-04T09:02:01.877828Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-04T08:20:38.537118Z · simulations this update: 20 · Odds API calls this update: 0 (credits 0) · reprice 0.08s
+model board generated 2026-12-04T08:20:38.537118Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.08s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -35,7 +35,7 @@ model board generated 2026-12-04T08:20:38.537118Z · simulations this update: 20
 | 2026-12-06T00:30:00Z | New England Revolution vs Columbus Crew (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 61 | 1 |
 | 2026-12-06T03:00:00Z | Cruz Azul vs Toluca (mex.liga_mx) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
 
-## Candidates on CURRENT prices (17; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (16; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -52,7 +52,6 @@ model board generated 2026-12-04T08:20:38.537118Z · simulations this update: 20
 | Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.184, 0.364] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs Toluca | away wins by more than 1.5 | yes | 0.0500 | 0.109 [0.049, 0.181] | +0.056 | +0.011 | 0.06 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Exact score 2-2 (home-away) | no | 0.9300 | 0.956 [0.940, 0.970] | +0.022 | +0.011 | 0.94 | - | * | RESEARCH_CANDIDATE |
-| New England Revolution vs Columbus Crew | First-half exact score 0-0 (home-away) | yes | 0.2500 | 0.337 [0.228, 0.452] | +0.074 | +0.007 | 0.25 | - | * | RESEARCH_CANDIDATE |
 | Toulouse vs Paris Saint-Germain | Result: draw | yes | 0.1800 | 0.239 [0.175, 0.307] | +0.049 | +0.007 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - |  | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: home | yes | 0.4800 | 0.649 [0.416, 0.856] | +0.152 | +0.006 | 0.48 | - |  | RESEARCH_CANDIDATE |
@@ -60,9 +59,9 @@ model board generated 2026-12-04T08:20:38.537118Z · simulations this update: 20
 ## Counts
 
 ```
-action_NO_EDGE: 233
+action_NO_EDGE: 234
 action_NO_QUOTE: 20
-action_RESEARCH_CANDIDATE: 17
+action_RESEARCH_CANDIDATE: 16
 contract_sides: 270
 fixtures: 22
 fixtures_model_invalidated: 0
