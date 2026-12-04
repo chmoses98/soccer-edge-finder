@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261204T123607Z-249b2d` · generated 2026-12-04T12:36:07.948735Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261204T125108Z-49fd8a` · generated 2026-12-04T12:51:08.709839Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-04T12:32:39.237529Z (CURRENT at publish; CURRENT until 2026-12-04T12:52:39.237529Z, STALE after 2026-12-04T13:02:39.237529Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-04T12:47:40.034824Z (CURRENT at publish; CURRENT until 2026-12-04T13:07:40.034824Z, STALE after 2026-12-04T13:17:40.034824Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-04T11:36:08.061282Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.08s
 
@@ -32,11 +32,11 @@ model board generated 2026-12-04T11:36:08.061282Z · simulations this update: 0 
 | 2026-12-05T15:00:00Z | Leeds United vs Ipswich Town (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T15:00:00Z | Manchester United vs Coventry City (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T15:00:00Z | Nottingham Forest vs Brighton & Hove Albion (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
-| 2026-12-06T00:30:00Z | New England Revolution vs Columbus Crew (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 61 | 1 |
+| 2026-12-06T00:30:00Z | New England Revolution vs Columbus Crew (usa.mls) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 61 | 1 |
 | 2026-12-06T03:00:00Z | Cruz Azul vs Toluca (mex.liga_mx) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-12-06T12:00:00Z | Genoa vs Torino (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 
-## Candidates on CURRENT prices (17; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (16; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -55,15 +55,14 @@ model board generated 2026-12-04T11:36:08.061282Z · simulations this update: 0 
 | New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - |  | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: home | yes | 0.4800 | 0.649 [0.416, 0.856] | +0.152 | +0.006 | 0.48 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Total goals over 2.5 | no | 0.4200 | 0.548 [0.400, 0.686] | +0.111 | +0.004 | 0.42 | - | * | RESEARCH_CANDIDATE |
-| Cruz Azul vs Toluca | home wins by more than 1.5 | no | 0.5800 | 0.691 [0.544, 0.822] | +0.094 | +0.003 | 0.58 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Total goals over 1.5 | no | 0.2000 | 0.301 [0.183, 0.418] | +0.090 | +0.002 | 0.2 | - |  | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_NO_EDGE: 240
+action_NO_EDGE: 241
 action_NO_QUOTE: 19
-action_RESEARCH_CANDIDATE: 17
+action_RESEARCH_CANDIDATE: 16
 contract_sides: 276
 fixtures: 23
 fixtures_model_invalidated: 0
