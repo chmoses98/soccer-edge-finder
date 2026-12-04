@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261203T235923Z-aadff1` · generated 2026-12-03T23:59:23.197713Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261204T001425Z-3b5f12` · generated 2026-12-04T00:14:25.681105Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-03T23:56:00.323716Z (CURRENT at publish; CURRENT until 2026-12-04T00:16:00.323716Z, STALE after 2026-12-04T00:26:00.323716Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-04T00:11:02.122150Z (CURRENT at publish; CURRENT until 2026-12-04T00:31:02.122150Z, STALE after 2026-12-04T00:41:02.122150Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-03T21:13:54.915593Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.10s
 
@@ -40,8 +40,8 @@ model board generated 2026-12-03T21:13:54.915593Z · simulations this update: 0 
 |---|---|---|---|---|---|---|---|---|---|---|
 | Bournemouth vs Hull City | Result: home | no | 0.3100 | 0.553 [0.321, 0.771] | +0.229 | +0.072 | 0.38 | - | * | RESEARCH_CANDIDATE |
 | Toulouse vs Paris Saint-Germain | Result: away | no | 0.3300 | 0.551 [0.337, 0.756] | +0.206 | +0.068 | 0.39 | - | * | RESEARCH_CANDIDATE |
+| Toulouse vs Paris Saint-Germain | Result: home | yes | 0.1400 | 0.312 [0.136, 0.512] | +0.164 | +0.037 | 0.17 | - |  | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: away | yes | 0.1200 | 0.284 [0.115, 0.490] | +0.156 | +0.033 | 0.15 | - |  | RESEARCH_CANDIDATE |
-| Toulouse vs Paris Saint-Germain | Result: home | yes | 0.1500 | 0.312 [0.136, 0.512] | +0.153 | +0.027 | 0.17 | - |  | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: away | no | 0.7200 | 0.830 [0.659, 0.950] | +0.096 | +0.013 | 0.73 | - | * | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.183, 0.363] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: home | yes | 0.4800 | 0.649 [0.418, 0.859] | +0.151 | +0.005 | 0.48 | - |  | RESEARCH_CANDIDATE |
@@ -49,8 +49,8 @@ model board generated 2026-12-03T21:13:54.915593Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 252
-action_NO_QUOTE: 21
+action_NO_EDGE: 251
+action_NO_QUOTE: 22
 action_RESEARCH_CANDIDATE: 7
 contract_sides: 280
 fixtures: 21
