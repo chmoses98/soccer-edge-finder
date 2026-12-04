@@ -1,23 +1,23 @@
 {
  "schema": "dispatch_reliability_v1",
- "generated_at": "2026-12-04T09:41:41Z",
+ "generated_at": "2026-12-04T13:50:33Z",
  "cadence": {
   "external_heartbeat_minutes": null,
   "github_backup_minutes": 60
  },
  "last_wake": {
-  "started_at": "2026-12-04T09:39:15Z",
-  "trigger_source": "github-schedule-backup",
+  "started_at": "2026-12-04T13:48:13Z",
+  "trigger_source": "chain",
   "status": "OK",
   "no_action_reason": null
  },
  "last_24h": {
   "span_hours": 24.0,
-  "heartbeats_actual": 12,
+  "heartbeats_actual": 13,
   "heartbeats_by_source": {
    "chain": 5,
    "github-schedule-backup": 2,
-   "workflow-run": 5
+   "workflow-run": 6
   },
   "heartbeats_failed": 0,
   "heartbeats_no_work_due": 0,
@@ -45,11 +45,11 @@
  },
  "last_7d": {
   "span_hours": 168.0,
-  "heartbeats_actual": 48,
+  "heartbeats_actual": 50,
   "heartbeats_by_source": {
-   "chain": 17,
+   "chain": 18,
    "github-schedule-backup": 7,
-   "workflow-run": 24
+   "workflow-run": 25
   },
   "heartbeats_failed": 0,
   "heartbeats_no_work_due": 0,
@@ -59,7 +59,7 @@
   "github_backup_expected": 168,
   "github_backup_actual": 7,
   "github_backup_success": 0.041666666666666664,
-  "capture_runs": 16,
+  "capture_runs": 17,
   "capture_runs_failed": 0,
   "paid_calls": 0,
   "credits_spent": 0,
