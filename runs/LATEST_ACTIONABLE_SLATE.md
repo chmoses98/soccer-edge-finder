@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261204T083531Z-a2554d` · generated 2026-12-04T08:35:31.502289Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261204T085059Z-22044a` · generated 2026-12-04T08:50:59.750513Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-04T08:32:01.877828Z (CURRENT at publish; CURRENT until 2026-12-04T08:52:01.877828Z, STALE after 2026-12-04T09:02:01.877828Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-04T08:47:30.118107Z (CURRENT at publish; CURRENT until 2026-12-04T09:07:30.118107Z, STALE after 2026-12-04T09:17:30.118107Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-04T08:20:38.537118Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.08s
 
@@ -35,7 +35,7 @@ model board generated 2026-12-04T08:20:38.537118Z · simulations this update: 0 
 | 2026-12-06T00:30:00Z | New England Revolution vs Columbus Crew (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 61 | 1 |
 | 2026-12-06T03:00:00Z | Cruz Azul vs Toluca (mex.liga_mx) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
 
-## Candidates on CURRENT prices (16; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (17; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -55,13 +55,14 @@ model board generated 2026-12-04T08:20:38.537118Z · simulations this update: 0 
 | Toulouse vs Paris Saint-Germain | Result: draw | yes | 0.1800 | 0.239 [0.175, 0.307] | +0.049 | +0.007 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - |  | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: home | yes | 0.4800 | 0.649 [0.416, 0.856] | +0.152 | +0.006 | 0.48 | - |  | RESEARCH_CANDIDATE |
+| New England Revolution vs Columbus Crew | Total goals over 1.5 | no | 0.2000 | 0.301 [0.183, 0.418] | +0.090 | +0.002 | 0.2 | - | * | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_NO_EDGE: 234
+action_NO_EDGE: 233
 action_NO_QUOTE: 20
-action_RESEARCH_CANDIDATE: 16
+action_RESEARCH_CANDIDATE: 17
 contract_sides: 270
 fixtures: 22
 fixtures_model_invalidated: 0
