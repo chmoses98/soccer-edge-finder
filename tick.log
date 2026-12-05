@@ -107,3 +107,152 @@ These pass the robust-edge bar but their model family is RESEARCH_ONLY or SHADOW
 - AS Monaco vs Angers (Ligue 1) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.97-0.79 · 1X2 62%/22%/16%
 - Paris FC vs Le Mans (Ligue 1) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.93-1.03 · 1X2 56%/22%/22%
 - Strasbourg vs Lorient (Ligue 1) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.91-1.18 · 1X2 53%/22%/25%
+
+{
+  "outputs": {
+    "json": "work/runs/_pending/run_output.v1.json",
+    "md": "work/runs/_pending/RUN_SOCCER.md",
+    "contracts": "work/runs/_pending/priced_contracts.json",
+    "coverage": "work/runs/_pending/coverage.json",
+    "diagnostics": "work/runs/_pending/coverage_diagnostics.json"
+  },
+  "simulated": [],
+  "repriced": [
+    "fx:esp.la_liga:2026-27:esp.osasuna:esp.elche:matchday_15",
+    "fx:esp.la_liga:2026-27:esp.athletic_bilbao:esp.real_madrid:matchday_15",
+    "fx:esp.la_liga:2026-27:esp.getafe:esp.valencia:matchday_15",
+    "fx:esp.la_liga:2026-27:esp.atletico_madrid:esp.real_betis:matchday_15",
+    "fx:esp.la_liga:2026-27:esp.racing_santander:esp.deportivo:matchday_15",
+    "fx:esp.la_liga:2026-27:esp.rayo_vallecano:esp.levante:matchday_15",
+    "fx:esp.la_liga:2026-27:esp.villarreal:esp.real_sociedad:matchday_15",
+    "fx:esp.la_liga:2026-27:esp.barcelona:esp.celta_vigo:matchday_15",
+    "fx:ita.serie_a:2026-27:ita.genoa:ita.torino:matchday_14",
+    "fx:ita.serie_a:2026-27:ita.lazio:ita.atalanta:matchday_14",
+    "fx:ita.serie_a:2026-27:ita.juventus:ita.udinese:matchday_14",
+    "fx:ita.serie_a:2026-27:ita.milan:ita.parma:matchday_14",
+    "fx:ita.serie_a:2026-27:ita.monza:ita.como:matchday_14",
+    "fx:ita.serie_a:2026-27:ita.frosinone:ita.inter:matchday_14",
+    "fx:ita.serie_a:2026-27:ita.napoli:ita.lecce:matchday_14",
+    "fx:eng.premier_league:2026-27:eng.everton:eng.fulham:matchday_14",
+    "fx:eng.premier_league:2026-27:eng.newcastle:eng.sunderland:matchday_14",
+    "fx:eng.premier_league:2026-27:eng.tottenham:eng.arsenal:matchday_14",
+    "fx:eng.premier_league:2026-27:eng.bournemouth:eng.hull:matchday_14",
+    "fx:eng.premier_league:2026-27:eng.aston_villa:eng.crystal_palace:matchday_14",
+    "fx:eng.premier_league:2026-27:eng.brentford:eng.man_city:matchday_14",
+    "fx:eng.premier_league:2026-27:eng.chelsea:eng.liverpool:matchday_14",
+    "fx:eng.premier_league:2026-27:eng.leeds:eng.ipswich:matchday_14",
+    "fx:eng.premier_league:2026-27:eng.man_united:eng.coventry:matchday_14",
+    "fx:eng.premier_league:2026-27:eng.nottm_forest:eng.brighton:matchday_14",
+    "fx:ger.bundesliga:2026-27:ger.schalke:ger.dortmund:matchday_12",
+    "fx:ger.bundesliga:2026-27:ger.elversberg:ger.stuttgart:matchday_12",
+    "fx:ger.bundesliga:2026-27:ger.leipzig:ger.mainz:matchday_12",
+    "fx:ger.bundesliga:2026-27:ger.leverkusen:ger.gladbach:matchday_12",
+    "fx:ger.bundesliga:2026-27:ger.freiburg:ger.hoffenheim:matchday_12",
+    "fx:ger.bundesliga:2026-27:ger.augsburg:ger.koln:matchday_12",
+    "fx:ger.bundesliga:2026-27:ger.union_berlin:ger.hamburg:matchday_12",
+    "fx:ger.bundesliga:2026-27:ger.frankfurt:ger.werder_bremen:matchday_12",
+    "fx:fra.ligue_1:2026-27:fra.troyes:fra.lyon:matchday_13",
+    "fx:fra.ligue_1:2026-27:fra.rennes:fra.brest:matchday_13",
+    "fx:fra.ligue_1:2026-27:fra.marseille:fra.nice:matchday_13",
+    "fx:fra.ligue_1:2026-27:fra.lille:fra.auxerre:matchday_13",
+    "fx:fra.ligue_1:2026-27:fra.lens:fra.le_havre:matchday_13",
+    "fx:fra.ligue_1:2026-27:fra.monaco:fra.angers:matchday_13",
+    "fx:fra.ligue_1:2026-27:fra.paris_fc:fra.le_mans:matchday_13",
+    "fx:fra.ligue_1:2026-27:fra.strasbourg:fra.lorient:matchday_13"
+  ],
+  "archived_records": 123
+}
+[dispatch] holding 8.3 min (next window opens in 183.0 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261205T072854Z",
+  "complete": true,
+  "discovered": 4780,
+  "written": 830,
+  "path": "work/snapshots/2026-12-05/cap-20261205T072854Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261205T072854Z-ba8150", "mode": "reprice_only", "fixtures": 49, "contract_sides": 708, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.348, "price_changes_vs_previous": 12}
+[dispatch] holding 8.2 min (next window opens in 167.9 min)
+[dispatch] holding 0.5 min (next window opens in 159.7 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261205T074424Z",
+  "complete": true,
+  "discovered": 4780,
+  "written": 979,
+  "path": "work/snapshots/2026-12-05/cap-20261205T074424Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261205T074425Z-262374", "mode": "reprice_only", "fixtures": 49, "contract_sides": 708, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.507, "price_changes_vs_previous": 15}
+[dispatch] holding 8.9 min (next window opens in 153.1 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261205T075925Z",
+  "complete": true,
+  "discovered": 4780,
+  "written": 746,
+  "path": "work/snapshots/2026-12-05/cap-20261205T075925Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261205T075925Z-37182b", "mode": "reprice_only", "fixtures": 49, "contract_sides": 708, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.352, "price_changes_vs_previous": 16}
+[dispatch] holding 8.3 min (next window opens in 138.1 min)
+[dispatch] holding 0.6 min (next window opens in 129.7 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261205T081425Z",
+  "complete": true,
+  "discovered": 4780,
+  "written": 1020,
+  "path": "work/snapshots/2026-12-05/cap-20261205T081425Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261205T081426Z-ecf3a8", "mode": "reprice_only", "fixtures": 49, "contract_sides": 708, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.352, "price_changes_vs_previous": 26}
+[dispatch] holding 8.9 min (next window opens in 123.0 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261205T082925Z",
+  "complete": true,
+  "discovered": 4780,
+  "written": 871,
+  "path": "work/snapshots/2026-12-05/cap-20261205T082925Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261205T082926Z-2f3db5", "mode": "reprice_only", "fixtures": 49, "contract_sides": 708, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.352, "price_changes_vs_previous": 17}
+[dispatch] holding 7.7 min (next window opens in 107.4 min)
+[dispatch] holding 0.6 min (next window opens in 99.7 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261205T084427Z",
+  "complete": true,
+  "discovered": 4780,
+  "written": 815,
+  "path": "work/snapshots/2026-12-05/cap-20261205T084427Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261205T084428Z-3a26e0", "mode": "reprice_only", "fixtures": 49, "contract_sides": 708, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.356, "price_changes_vs_previous": 20}
+[dispatch] holding 8.9 min (next window opens in 93.0 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261205T085927Z",
+  "complete": true,
+  "discovered": 4780,
+  "written": 729,
+  "path": "work/snapshots/2026-12-05/cap-20261205T085927Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261205T085928Z-98f53c", "mode": "reprice_only", "fixtures": 49, "contract_sides": 708, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.363, "price_changes_vs_previous": 5}
+[dispatch] holding 8.3 min (next window opens in 78.0 min)
+[dispatch] holding 0.6 min (next window opens in 69.7 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261205T091428Z",
+  "complete": true,
+  "discovered": 4780,
+  "written": 1285,
+  "path": "work/snapshots/2026-12-05/cap-20261205T091428Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261205T091429Z-d2a79b", "mode": "reprice_only", "fixtures": 49, "contract_sides": 708, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.345, "price_changes_vs_previous": 11}
+[dispatch] holding 8.9 min (next window opens in 63.0 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261205T092928Z",
+  "complete": true,
+  "discovered": 4780,
+  "written": 1099,
+  "path": "work/snapshots/2026-12-05/cap-20261205T092928Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261205T092929Z-b27e1c", "mode": "reprice_only", "fixtures": 49, "contract_sides": 708, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.522, "price_changes_vs_previous": 18}
