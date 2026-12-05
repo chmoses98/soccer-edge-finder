@@ -1,12 +1,21 @@
+[dispatch] holding 29.9 min (next window opens in 854.7 min)
+[dispatch] holding 30.0 min (next window opens in 824.8 min)
+[dispatch] holding 30.0 min (next window opens in 794.8 min)
+[dispatch] holding 30.0 min (next window opens in 764.8 min)
+[dispatch] holding 30.0 min (next window opens in 734.8 min)
+[dispatch] holding 30.0 min (next window opens in 704.7 min)
+[dispatch] holding 30.0 min (next window opens in 674.7 min)
+[dispatch] holding 30.0 min (next window opens in 644.7 min)
+[dispatch] holding 30.0 min (next window opens in 614.7 min)
 [capture] fast mode: 253 series with markets at last full discovery; new series are always swept
 {
-  "batch": "cap-20261204T135247Z",
+  "batch": "cap-20261205T003854Z",
   "complete": true,
-  "discovered": 4229,
-  "written": 770,
-  "path": "work/snapshots/2026-12-04/cap-20261204T135247Z.jsonl"
+  "discovered": 4690,
+  "written": 2766,
+  "path": "work/snapshots/2026-12-05/cap-20261205T003854Z.jsonl"
 }
-[data] historical: 3298 matches from club_football_match_data; flags=['ok']
+[data] historical: 3275 matches from club_football_match_data; flags=['ok']
 [data] eng.premier_league 2026-27: 380 fixtures, 45 results (25 new vs historical)
 [data] esp.la_liga 2026-27: 380 fixtures, 64 results (36 new vs historical)
 [data] ger.bundesliga 2026-27: 306 fixtures, 33 results (25 new vs historical)
@@ -23,629 +32,88 @@
 [data] uefa.euro_qualifiers: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
 [kalshi] fast mode: sweeping 253 series with markets at the last full discovery
 [kalshi] fast reconciliation: {"complete_relative_to_full": true, "evidence_level": "series"}
-[kalshi] {"run_id": "disc-20261204T134916Z-03f090", "complete": true, "series_total": 17408, "series_by_ownership": {"not_soccer": 15692, "soccer": 1578, "ambiguous": 138}, "series_swept": 448, "series_ambiguous_unswept": 136, "series_skipped_fast_mode": 1132, "series_ambiguous_unswept_tickers": ["KX1HOMEGAME", "KX1STHOMEGAME", "KXACQUIREMANU", "KXAFCA", "KXAFCAC1H", "KXAFCAC1HBTTS", "KXAFCAC1HSPREAD", "KXAFCAC1HTOTAL", "KXAFCACADVANCE", "KXAFCACBTTS", "KXAFCACFTTS", "KXAFCACGAME", "KXAFCACMOV", "KXAFCACSCORE", "KXAFCACSPREAD", "KXAFCACTEAMTOTAL", "KXAFCACTOTAL", "KXAFCCL1H", "KXAFCCL1HBTTS", "KXAFCCL1HSPREAD", "KXAFCCL1HTOTAL", "KXAFCCL2ADVANCE", "KXAFCCL2BTTS", "KXAFCCL2SPREAD", "KXAFCCL2TOTAL", "KXAFCCLADVANCE", "KXAFCCLBTTS", "KXAFCCLFTTS", "KXAFCCLGAME", "KXAFCCLMOF", "KXAFCCLMOV", "KXAFCCLSCORE", "KXAFCCLSPREAD", "KXAFCCLTEAMTOTAL", "KXAFCCLTOTAL", "KXAFCON", "KXAFCON1H", "KXAFCON1HBTTS", "KXAFCON1HSPREAD", "KXAFCON1HTOTAL", "KXAFCONADVANCE", "KXAFCONBTTS", "KXAFCONFTTS", "KXAFCONGAME", "KXAFCONMOV", "KXAFCONSCORE", "KXAFCONSPREAD", "KXAFCONTEAMTOTAL", "KXAFCONTOTAL", "KXAFLGAME", "KXALEAGUE1H", "KXALEAGUE1HBTTS", "KXALEAGUE1HSPREAD", "KXALEAGUE1HTOTAL", "KXALEAGUEADVANCE", "KXALEAGUEBTTS", "KXALEAGUEGAME", "KXALEAGUESPREAD", "KXALEAGUETEAMTOTAL", "KXALEAGUETOTAL", "KXALLSVENSKANADVANCE", "KXALLSVENSKANBTTS", "KXALLSVENSKANGAME", "KXALLSVENSKANSPREAD", "KXALLSVENSKANTOTAL", "KXALMVP", "KXAPFDDHADVANCE", "KXARCHIVETEST", "KXARGNACBADVANCE", "KXARGPREMDIVADVANCE", "KXARGPREMDIVBTTS", "KXARGPREMDIVGAME", "KXARGPREMDIVSPREAD", "KXARGPREMDIVTOTAL", "KXARKCOACH", "KXARODGRETIRE", "KXARSENALCUPS", "KXASEANADVANCE", "KXASEANBTTS", "KXASEANGAME", "KXASEANSPREAD", "KXASEANTOTAL", "KXATLCOACH", "KXAUBCOACH", "KXBABYNAMEBOY", "KXBABYNAMEGIRL", "KXBALLERLEAGUE", "KXBALLERLEAGUEGAME", "KXBALOGUNPLAY", "KXBELGIANPLADVANCE", "KXBELGIANPLBTTS", "KXBELGIANPLGAME", "KXBELGIANPLSPREAD", "KXBELGIANPLTOTAL", "KXBOLPDIVADVANCE", "KXBOLPDIVGAME", "KXBRASILEIRO1H", "KXBRASILEIRO1HBTTS", "KXBRASILEIRO1HSPREAD", "KXBRASILEIRO1HTOTAL", "KXBRASILEIROADVANCE", "KXBRASILEIROBADVANCE", "KXBRASILEIROBTEAMTOTAL", "KXBRASILEIROC1H", "KXBRASILEIROC1HBTTS", "KXBRASILEIROC1HSPREAD", "KXBRASILEIROC1HTOTAL", "KXBRASILEIROCADVANCE", "KXBRASILEIROCTEAMTOTAL", "KXBRASILEIROFTTS", "KXBRASILEIROMOV", "KXBRASILEIRORELEGATION", "KXBRASILEIROSCORE", "KXBRASILEIROTEAMTOTAL", "KXBRASILEIROTOP", "KXBUNDESLIGA1H", "KXBUNDESLIGA1HBTTS", "KXBUNDESLIGA1HSCORE", "KXBUNDESLIGA1HSPREAD", "KXBUNDESLIGA1HTOTAL", "KXBUNDESLIGA2ADVANCE", "KXBUNDESLIGA2BTTS", "KXBUNDESLIGA2GAME", "KXBUNDESLIGA2H", "KXBUNDESLIGA2HBTTS", "KXBUNDESLIGA2HSPREAD", "KXBUNDESLIGA2HTOTAL", "KXBUNDESLIGA2SPREAD", "KXBUNDESLIGA2TOTAL", "KXBUNDESLIGAADVANCE", "KXBUNDESLIGABTTS", "KXBUNDESLIGACORNERS", "KXBUNDESLIGAFIRSTGOAL", "KXBUNDESLIGAFTTS", "KXBUNDESLIGAGOAL", "KXBUNDESLIGAMOV", "KXBUNDESLIGASCORE", "KXBUNDESLIGASPREAD", "KXBUNDESLIGATCORNERS", "KXBUNDESLIGATEAMTOTAL", "KXBUNDESLIGATOP4", "KXBUNDESLIGATOTAL", "KXCALCOACH", "KXCANIMAKETHIS", "KXCANPLADVANCE", "KXCANPLBTTS", "KXCANPLSPREAD", "KXCANPLTOTAL", "KXCCARCOACH", "KXCFLGAME", "KXCFLSPREAD", "KXCFLTOTAL", "KXCHLLDPADVANCE", "KXCHLLDPBTTS", "KXCHLLDPGAME", "KXCHLLDPSPREAD", "KXCHLLDPTOTAL", "KXCHNL1ADVANCE", "KXCHNL1BTTS", "KXCHNL1SPREAD", "KXCHNL1TOTAL", "KXCHNSLADVANCE", "KXCHNSLBTTS", "KXCHNSLGAME", "KXCHNSLSPREAD", "KXCHNSLTOTAL", "KXCLUBFBTTS", "KXCLUBFGAME", "KXCLUBFSPREAD", "KXCLUBFTOTAL", "KXCLUBWC", "KXCLUBWC1H", "KXCLUBWC1HBTTS", "KXCLUBWC1HSCORE", "KXCLUBWC1HSPREAD", "KXCLUBWC1HTOTAL", "KXCLUBWC2H", "KXCLUBWC2HBTTS", "KXCLUBWC2HSPREAD", "KXCLUBWC2HTOTAL", "KXCLUBWCADVANCE", "KXCLUBWCBTTS", "KXCLUBWCFTTS", "KXCLUBWCGA", "KXCLUBWCGAME", "KXCLUBWCGB", "KXCLUBWCGC", "KXCLUBWCGD", "KXCLUBWCGE", "KXCLUBWCGF", "KXCLUBWCGG", "KXCLUBWCGH", "KXCLUBWCMOF", "KXCLUBWCMOV", "KXCLUBWCSCORE", "KXCLUBWCSPREAD", "KXCLUBWCTEAMTOTAL", "KXCLUBWCTOTAL", "KXCOACHONDATE", "KXCOACHOUTOLEMISS"], "events_discovered": 17350, "contracts_discovered": 4229, "contracts_duplicate_seen": 0, "contracts_by_family": {"btts": 36, "competition_head_to_head": 20, "competition_host": 23, "competition_last_place": 132, "competition_points_margin": 30, "competition_promotion": 24, "competition_qualification": 106, "competition_relegation": 96, "competition_team_points": 384, "competition_top_n": 288, "competition_trophies": 32, "competition_winner": 877, "exact_score": 60, "first_half_btts": 2, "first_half_exact_score": 30, "first_half_handicap": 4, "first_half_result": 6, "first_half_total": 8, "first_to_score": 6, "handicap": 143, "match_result_3way": 747, "player_award": 81, "player_season_leader": 214, "season_player_total": 53, "second_half_result": 6, "soccer_special": 341, "team_total": 12, "total_goals": 213, "tournament_advancement": 164, "unknown": 91}, "contracts_by_competition_code": {"?": 555, "AFCCL2": 3, "APFDDH": 34, "ARGNACB": 6, "ARGPREMDIV": 30, "AUTBUNDES": 29, "BELCHALL": 40, "BELGIANPL": 18, "BOTOLA": 6, "BRASILEIRO": 40, "BULFL": 29, "BUNDESLIGA": 225, "CONCACAFGC": 23, "CONCACAFNL": 41, "COPAAMERICA": 22, "COPADELREY": 23, "COPADOBRASIL": 16, "DENSUPERLIGA": 12, "DFBPOKAL": 21, "DIMAYOR": 12, "EFL": 32, "EFLCHAMPIONSHIP": 24, "EFLL1": 17, "EFLL2": 6, "EFLTROPHY": 18, "EKSTRAKLASA": 18, "ENGNL": 48, "EPL": 400, "EREDIVISIE": 18, "FA": 24, "FIFAW": 24, "HUNNB1": 18, "INDSL": 37, "INTLFRIENDLY": 3, "ISRNL": 83, "KNVB": 21, "LALIGA": 273, "LALIGA2": 44, "LIGAF": 15, "LIGAMX": 121, "LIGAMX2H": 6, "LIGAPORTUGAL": 18, "LIGAPORTUGAL2": 40, "LIGUE1": 223, "MLS": 141, "MLS2H": 6, "MLSEAST": 9, "MLSWEST": 9, "PERLIGA1": 21, "PREMIERLEAGUE": 20, "QSTARS": 35, "ROML1": 35, "SAPSL": 32, "SCOCHAMP": 26, "SERIEA": 252, "SOCCER": 2, "SUPERLIG": 18, "SVK1L": 18, "TACAPORT": 20, "THAIL1": 16, "UCL": 354, "UCLLEAGUE": 16, "UECL": 36, "UEFAEURO": 60, "UEFANL": 32, "UEL": 36, "UKRPL": 65, "URYPD": 19, "USLSLW": 17, "VENFUTVE": 14, "WC": 172, "WCW": 32}, "contracts_unknown_family": 91, "request_count": 836, "retry_count": 0, "milestones_note": "milestones type=soccer_tournament_multi_leg: 24740 rows, complete=True"}
-[reference] {"groups": 90, "unmapped_fixture_groups": 40, "incomplete_groups": 0, "snapshots": 180, "provider_notes": ["43 rows, 25 skipped (unmapped division/team)", "skipped_by_division={'E2': 12, 'E3': 11, 'SC1': 2}", "unknown_teams={}", "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"], "written": 0}
-[timings] {"assemble_fit_s": 8.67, "discovery_s": 0.0, "simulate_price_archive_s": 16.96, "total_s": 27.21, "mode": "fast+prefetched_sweep"}
-[board] 29 fixtures written by this run; 31 on the board -> work/runs/latest.model_board.v1.json
-[slate] {"slate_id": "slate-20261204T135315Z-c4dccc", "mode": "model_refresh_and_reprice", "fixtures": 31, "contract_sides": 324, "simulations_run": 29, "odds_api_calls": 0, "reprice_runtime_s": 0.207, "price_changes_vs_previous": 8}
-# RUN SOCCER — 2026-12-04
-Run `run-20261204T135258Z-12e475` generated 2026-12-04T13:53:15.113668Z · filters: {'leagues': [], 'games': ['fx:eng.premier_league:2026-27:eng.aston_villa:eng.crystal_palace', 'fx:eng.premier_league:2026-27:eng.bournemouth:eng.hull', 'fx:eng.premier_league:2026-27:eng.brentford:eng.man_city', 'fx:eng.premier_league:2026-27:eng.chelsea:eng.liverpool', 'fx:eng.premier_league:2026-27:eng.leeds:eng.ipswich', 'fx:eng.premier_league:2026-27:eng.man_united:eng.coventry', 'fx:eng.premier_league:2026-27:eng.nottm_forest:eng.brighton', 'fx:esp.la_liga:2026-27:esp.alaves:esp.espanyol', 'fx:esp.la_liga:2026-27:esp.barcelona:esp.celta_vigo', 'fx:esp.la_liga:2026-27:esp.osasuna:esp.elche', 'fx:esp.la_liga:2026-27:esp.racing_santander:esp.deportivo', 'fx:esp.la_liga:2026-27:esp.rayo_vallecano:esp.levante', 'fx:esp.la_liga:2026-27:esp.villarreal:esp.real_sociedad', 'fx:fra.ligue_1:2026-27:fra.lens:fra.le_havre', 'fx:fra.ligue_1:2026-27:fra.lille:fra.auxerre', 'fx:fra.ligue_1:2026-27:fra.monaco:fra.angers', 'fx:fra.ligue_1:2026-27:fra.paris_fc:fra.le_mans', 'fx:fra.ligue_1:2026-27:fra.strasbourg:fra.lorient', 'fx:fra.ligue_1:2026-27:fra.toulouse:fra.psg', 'fx:ger.bundesliga:2026-27:ger.augsburg:ger.koln', 'fx:ger.bundesliga:2026-27:ger.bayern:ger.paderborn', 'fx:ger.bundesliga:2026-27:ger.frankfurt:ger.werder_bremen', 'fx:ger.bundesliga:2026-27:ger.freiburg:ger.hoffenheim', 'fx:ger.bundesliga:2026-27:ger.leipzig:ger.mainz', 'fx:ger.bundesliga:2026-27:ger.leverkusen:ger.gladbach', 'fx:ger.bundesliga:2026-27:ger.union_berlin:ger.hamburg', 'fx:ita.serie_a:2026-27:ita.bologna:ita.roma', 'fx:ita.serie_a:2026-27:ita.frosinone:ita.inter', 'fx:ita.serie_a:2026-27:ita.genoa:ita.torino', 'fx:ita.serie_a:2026-27:ita.monza:ita.como', 'fx:ita.serie_a:2026-27:ita.napoli:ita.lecce'], 'window_hours': 49, 'confirmed_lineups_only': False}
+[kalshi] {"run_id": "disc-20261205T003519Z-0f65b3", "complete": true, "series_total": 17445, "series_by_ownership": {"not_soccer": 15727, "ambiguous": 138, "soccer": 1580}, "series_swept": 450, "series_ambiguous_unswept": 136, "series_skipped_fast_mode": 1132, "series_ambiguous_unswept_tickers": ["KX1HOMEGAME", "KX1STHOMEGAME", "KXACQUIREMANU", "KXAFCA", "KXAFCAC1H", "KXAFCAC1HBTTS", "KXAFCAC1HSPREAD", "KXAFCAC1HTOTAL", "KXAFCACADVANCE", "KXAFCACBTTS", "KXAFCACFTTS", "KXAFCACGAME", "KXAFCACMOV", "KXAFCACSCORE", "KXAFCACSPREAD", "KXAFCACTEAMTOTAL", "KXAFCACTOTAL", "KXAFCCL1H", "KXAFCCL1HBTTS", "KXAFCCL1HSPREAD", "KXAFCCL1HTOTAL", "KXAFCCL2ADVANCE", "KXAFCCL2BTTS", "KXAFCCL2SPREAD", "KXAFCCL2TOTAL", "KXAFCCLADVANCE", "KXAFCCLBTTS", "KXAFCCLFTTS", "KXAFCCLGAME", "KXAFCCLMOF", "KXAFCCLMOV", "KXAFCCLSCORE", "KXAFCCLSPREAD", "KXAFCCLTEAMTOTAL", "KXAFCCLTOTAL", "KXAFCON", "KXAFCON1H", "KXAFCON1HBTTS", "KXAFCON1HSPREAD", "KXAFCON1HTOTAL", "KXAFCONADVANCE", "KXAFCONBTTS", "KXAFCONFTTS", "KXAFCONGAME", "KXAFCONMOV", "KXAFCONSCORE", "KXAFCONSPREAD", "KXAFCONTEAMTOTAL", "KXAFCONTOTAL", "KXAFLGAME", "KXALEAGUE1H", "KXALEAGUE1HBTTS", "KXALEAGUE1HSPREAD", "KXALEAGUE1HTOTAL", "KXALEAGUEADVANCE", "KXALEAGUEBTTS", "KXALEAGUEGAME", "KXALEAGUESPREAD", "KXALEAGUETEAMTOTAL", "KXALEAGUETOTAL", "KXALLSVENSKANADVANCE", "KXALLSVENSKANBTTS", "KXALLSVENSKANGAME", "KXALLSVENSKANSPREAD", "KXALLSVENSKANTOTAL", "KXALMVP", "KXAPFDDHADVANCE", "KXARCHIVETEST", "KXARGNACBADVANCE", "KXARGPREMDIVADVANCE", "KXARGPREMDIVBTTS", "KXARGPREMDIVGAME", "KXARGPREMDIVSPREAD", "KXARGPREMDIVTOTAL", "KXARKCOACH", "KXARODGRETIRE", "KXARSENALCUPS", "KXASEANADVANCE", "KXASEANBTTS", "KXASEANGAME", "KXASEANSPREAD", "KXASEANTOTAL", "KXATLCOACH", "KXAUBCOACH", "KXBABYNAMEBOY", "KXBABYNAMEGIRL", "KXBALLERLEAGUE", "KXBALLERLEAGUEGAME", "KXBALOGUNPLAY", "KXBELGIANPLADVANCE", "KXBELGIANPLBTTS", "KXBELGIANPLGAME", "KXBELGIANPLSPREAD", "KXBELGIANPLTOTAL", "KXBOLPDIVADVANCE", "KXBOLPDIVGAME", "KXBRASILEIRO1H", "KXBRASILEIRO1HBTTS", "KXBRASILEIRO1HSPREAD", "KXBRASILEIRO1HTOTAL", "KXBRASILEIROADVANCE", "KXBRASILEIROBADVANCE", "KXBRASILEIROBTEAMTOTAL", "KXBRASILEIROC1H", "KXBRASILEIROC1HBTTS", "KXBRASILEIROC1HSPREAD", "KXBRASILEIROC1HTOTAL", "KXBRASILEIROCADVANCE", "KXBRASILEIROCTEAMTOTAL", "KXBRASILEIROFTTS", "KXBRASILEIROMOV", "KXBRASILEIRORELEGATION", "KXBRASILEIROSCORE", "KXBRASILEIROTEAMTOTAL", "KXBRASILEIROTOP", "KXBUNDESLIGA1H", "KXBUNDESLIGA1HBTTS", "KXBUNDESLIGA1HSCORE", "KXBUNDESLIGA1HSPREAD", "KXBUNDESLIGA1HTOTAL", "KXBUNDESLIGA2ADVANCE", "KXBUNDESLIGA2BTTS", "KXBUNDESLIGA2GAME", "KXBUNDESLIGA2H", "KXBUNDESLIGA2HBTTS", "KXBUNDESLIGA2HSPREAD", "KXBUNDESLIGA2HTOTAL", "KXBUNDESLIGA2SPREAD", "KXBUNDESLIGA2TOTAL", "KXBUNDESLIGAADVANCE", "KXBUNDESLIGABTTS", "KXBUNDESLIGACORNERS", "KXBUNDESLIGAFIRSTGOAL", "KXBUNDESLIGAFTTS", "KXBUNDESLIGAGOAL", "KXBUNDESLIGAMOV", "KXBUNDESLIGASCORE", "KXBUNDESLIGASPREAD", "KXBUNDESLIGATCORNERS", "KXBUNDESLIGATEAMTOTAL", "KXBUNDESLIGATOP4", "KXBUNDESLIGATOTAL", "KXCALCOACH", "KXCANIMAKETHIS", "KXCANPLADVANCE", "KXCANPLBTTS", "KXCANPLSPREAD", "KXCANPLTOTAL", "KXCCARCOACH", "KXCFLGAME", "KXCFLSPREAD", "KXCFLTOTAL", "KXCHLLDPADVANCE", "KXCHLLDPBTTS", "KXCHLLDPGAME", "KXCHLLDPSPREAD", "KXCHLLDPTOTAL", "KXCHNL1ADVANCE", "KXCHNL1BTTS", "KXCHNL1SPREAD", "KXCHNL1TOTAL", "KXCHNSLADVANCE", "KXCHNSLBTTS", "KXCHNSLGAME", "KXCHNSLSPREAD", "KXCHNSLTOTAL", "KXCLUBFBTTS", "KXCLUBFGAME", "KXCLUBFSPREAD", "KXCLUBFTOTAL", "KXCLUBWC", "KXCLUBWC1H", "KXCLUBWC1HBTTS", "KXCLUBWC1HSCORE", "KXCLUBWC1HSPREAD", "KXCLUBWC1HTOTAL", "KXCLUBWC2H", "KXCLUBWC2HBTTS", "KXCLUBWC2HSPREAD", "KXCLUBWC2HTOTAL", "KXCLUBWCADVANCE", "KXCLUBWCBTTS", "KXCLUBWCFTTS", "KXCLUBWCGA", "KXCLUBWCGAME", "KXCLUBWCGB", "KXCLUBWCGC", "KXCLUBWCGD", "KXCLUBWCGE", "KXCLUBWCGF", "KXCLUBWCGG", "KXCLUBWCGH", "KXCLUBWCMOF", "KXCLUBWCMOV", "KXCLUBWCSCORE", "KXCLUBWCSPREAD", "KXCLUBWCTEAMTOTAL", "KXCLUBWCTOTAL", "KXCOACHONDATE", "KXCOACHOUTOLEMISS"], "events_discovered": 18526, "contracts_discovered": 4690, "contracts_duplicate_seen": 0, "contracts_by_family": {"btts": 57, "competition_head_to_head": 20, "competition_host": 23, "competition_last_place": 132, "competition_points_margin": 30, "competition_promotion": 24, "competition_qualification": 106, "competition_relegation": 96, "competition_team_points": 384, "competition_top_n": 288, "competition_trophies": 32, "competition_winner": 877, "exact_score": 150, "first_half_btts": 5, "first_half_exact_score": 75, "first_half_handicap": 10, "first_half_result": 15, "first_half_total": 20, "first_to_score": 15, "handicap": 218, "match_result_3way": 783, "match_winner_2way": 14, "player_award": 81, "player_season_leader": 214, "season_player_total": 53, "second_half_result": 15, "soccer_special": 341, "team_total": 30, "total_goals": 327, "tournament_advancement": 164, "unknown": 91}, "contracts_by_competition_code": {"?": 555, "AFCCL2": 12, "APFDDH": 42, "ARGNACB": 6, "ARGPREMDIV": 30, "AUTBUNDES": 37, "BELCHALL": 34, "BELGIANPL": 18, "BOTOLA": 6, "BRASILEIRO": 40, "BULFL": 40, "BUNDESLIGA": 237, "CONCACAFGC": 23, "CONCACAFNL": 41, "COPAAMERICA": 22, "COPADELREY": 23, "COPADOBRASIL": 16, "DENSUPERLIGA": 12, "DFBPOKAL": 21, "DIMAYOR": 40, "EFL": 32, "EFLCHAMPIONSHIP": 24, "EFLL1": 17, "EFLL2": 28, "EFLTROPHY": 35, "EKSTRAKLASA": 18, "ENGNL": 45, "EPL": 415, "EREDIVISIE": 18, "FA": 24, "FIFAW": 24, "HUNNB1": 51, "INDSL": 40, "INTLFRIENDLY": 3, "ISRNL": 23, "KNVB": 21, "LALIGA": 282, "LALIGA2": 80, "LIGAF": 24, "LIGAMX": 121, "LIGAMX2H": 6, "LIGAMXW": 3, "LIGAPORTUGAL": 18, "LIGAPORTUGAL2": 26, "LIGUE1": 220, "MLS": 342, "MLS2H": 24, "MLSEAST": 9, "MLSWEST": 9, "PERLIGA1": 21, "PREMIERLEAGUE": 20, "QSTARS": 22, "ROML1": 43, "SAPSL": 62, "SCOCHAMP": 56, "SERIEA": 258, "SOCCER": 2, "SUPERLIG": 18, "SVK1L": 62, "TACAPORT": 20, "THAIL1": 16, "UCL": 354, "UCLLEAGUE": 16, "UECL": 36, "UEFAEURO": 60, "UEFANL": 32, "UEL": 36, "UKRPL": 54, "URYPD": 19, "USLSLW": 28, "VENFUTVE": 14, "WC": 172, "WCW": 32}, "contracts_unknown_family": 91, "request_count": 856, "retry_count": 0, "milestones_note": "milestones type=soccer_tournament_multi_leg: 24826 rows, complete=True"}
+[reference] {"groups": 450, "unmapped_fixture_groups": 220, "incomplete_groups": 0, "snapshots": 828, "provider_notes": ["164 rows, 74 skipped (unmapped division/team)", "skipped_by_division={'D2': 9, 'E2': 1, 'E3': 2, 'EC': 8, 'F2': 9, 'G1': 6, 'I2': 10, 'N1': 2, 'SC1': 5, 'SC2': 5, 'SC3': 5, 'SP2': 11, 'T1': 1}", "unknown_teams={'N1:Nijmegen': 1, 'N1:For Sittard': 1, 'T1:Goztep': 1}", "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"], "written": 828}
+[timings] {"assemble_fit_s": 9.05, "discovery_s": 0.0, "simulate_price_archive_s": 46.56, "total_s": 57.46, "mode": "fast+prefetched_sweep"}
+[board] 43 fixtures written by this run; 48 on the board -> work/runs/latest.model_board.v1.json
+[slate] {"slate_id": "slate-20261205T003953Z-6518a7", "mode": "model_refresh_and_reprice", "fixtures": 48, "contract_sides": 680, "simulations_run": 43, "odds_api_calls": 0, "reprice_runtime_s": 0.402, "price_changes_vs_previous": 25}
+# RUN SOCCER — 2026-12-05
+Run `run-20261205T003906Z-d42a23` generated 2026-12-05T00:39:53.214677Z · filters: {'leagues': [], 'games': ['fx:arg.primera:2026:arg.river_plate:arg.independiente', 'fx:eng.premier_league:2026-27:eng.aston_villa:eng.crystal_palace', 'fx:eng.premier_league:2026-27:eng.bournemouth:eng.hull', 'fx:eng.premier_league:2026-27:eng.brentford:eng.man_city', 'fx:eng.premier_league:2026-27:eng.chelsea:eng.liverpool', 'fx:eng.premier_league:2026-27:eng.everton:eng.fulham', 'fx:eng.premier_league:2026-27:eng.leeds:eng.ipswich', 'fx:eng.premier_league:2026-27:eng.man_united:eng.coventry', 'fx:eng.premier_league:2026-27:eng.newcastle:eng.sunderland', 'fx:eng.premier_league:2026-27:eng.nottm_forest:eng.brighton', 'fx:eng.premier_league:2026-27:eng.tottenham:eng.arsenal', 'fx:esp.la_liga:2026-27:esp.athletic_bilbao:esp.real_madrid', 'fx:esp.la_liga:2026-27:esp.atletico_madrid:esp.real_betis', 'fx:esp.la_liga:2026-27:esp.barcelona:esp.celta_vigo', 'fx:esp.la_liga:2026-27:esp.getafe:esp.valencia', 'fx:esp.la_liga:2026-27:esp.osasuna:esp.elche', 'fx:esp.la_liga:2026-27:esp.racing_santander:esp.deportivo', 'fx:esp.la_liga:2026-27:esp.rayo_vallecano:esp.levante', 'fx:esp.la_liga:2026-27:esp.villarreal:esp.real_sociedad', 'fx:fra.ligue_1:2026-27:fra.lens:fra.le_havre', 'fx:fra.ligue_1:2026-27:fra.lille:fra.auxerre', 'fx:fra.ligue_1:2026-27:fra.marseille:fra.nice', 'fx:fra.ligue_1:2026-27:fra.monaco:fra.angers', 'fx:fra.ligue_1:2026-27:fra.paris_fc:fra.le_mans', 'fx:fra.ligue_1:2026-27:fra.rennes:fra.brest', 'fx:fra.ligue_1:2026-27:fra.strasbourg:fra.lorient', 'fx:fra.ligue_1:2026-27:fra.troyes:fra.lyon', 'fx:ger.bundesliga:2026-27:ger.augsburg:ger.koln', 'fx:ger.bundesliga:2026-27:ger.elversberg:ger.stuttgart', 'fx:ger.bundesliga:2026-27:ger.frankfurt:ger.werder_bremen', 'fx:ger.bundesliga:2026-27:ger.freiburg:ger.hoffenheim', 'fx:ger.bundesliga:2026-27:ger.leipzig:ger.mainz', 'fx:ger.bundesliga:2026-27:ger.leverkusen:ger.gladbach', 'fx:ger.bundesliga:2026-27:ger.schalke:ger.dortmund', 'fx:ger.bundesliga:2026-27:ger.union_berlin:ger.hamburg', 'fx:ita.serie_a:2026-27:ita.frosinone:ita.inter', 'fx:ita.serie_a:2026-27:ita.genoa:ita.torino', 'fx:ita.serie_a:2026-27:ita.juventus:ita.udinese', 'fx:ita.serie_a:2026-27:ita.lazio:ita.atalanta', 'fx:ita.serie_a:2026-27:ita.milan:ita.parma', 'fx:ita.serie_a:2026-27:ita.monza:ita.como', 'fx:ita.serie_a:2026-27:ita.napoli:ita.lecce', 'fx:usa.mls:2026:usa.fc_dallas:usa.st_louis_city', 'fx:usa.mls:2026:usa.vancouver_whitecaps:usa.san_jose_earthquakes'], 'window_hours': 48, 'confirmed_lineups_only': False}
 
 ## Coverage
-- contracts discovered: **4229** (discovery complete: True)
-- contracts evaluated: 87 · excluded mechanically: 1186 · unsupported/unknown: 2956
+- contracts discovered: **4690** (discovery complete: True)
+- contracts evaluated: 236 · excluded mechanically: 1498 · unsupported/unknown: 2956
 - **unaccounted contracts: 0**
-- by disposition: priced=87, ambiguous_ownership=3, unknown_family=91, unsupported_family=2865, unmapped_event=752, no_fixture=24, filtered_by_operator=407
-- competitions discovered: AFCCL2, APFDDH, ARGNACB, ARGPREMDIV, AUTBUNDES, BELCHALL, BELGIANPL, BOTOLA, BRASILEIRO, BULFL, BUNDESLIGA, CONCACAFGC, CONCACAFNL, COPAAMERICA, COPADELREY, COPADOBRASIL, DENSUPERLIGA, DFBPOKAL, DIMAYOR, EFL, EFLCHAMPIONSHIP, EFLL1, EFLL2, EFLTROPHY, EKSTRAKLASA, ENGNL, EPL, EREDIVISIE, FA, FIFAW, HUNNB1, INDSL, INTLFRIENDLY, ISRNL, KNVB, LALIGA, LALIGA2, LIGAF, LIGAMX, LIGAMX2H, LIGAPORTUGAL, LIGAPORTUGAL2, LIGUE1, MLS, MLS2H, MLSEAST, MLSWEST, PERLIGA1, PREMIERLEAGUE, QSTARS, ROML1, SAPSL, SCOCHAMP, SERIEA, SOCCER, SUPERLIG, SVK1L, TACAPORT, THAIL1, UCL, UCLLEAGUE, UECL, UEFAEURO, UEFANL, UEL, UKRPL, URYPD, USLSLW, VENFUTVE, WC, WCW
+- by disposition: priced=236, ambiguous_ownership=12, unknown_family=91, unsupported_family=2865, unmapped_event=964, unmapped_team=48, no_fixture=18, filtered_by_operator=455, unpriceable=1
+- competitions discovered: AFCCL2, APFDDH, ARGNACB, ARGPREMDIV, AUTBUNDES, BELCHALL, BELGIANPL, BOTOLA, BRASILEIRO, BULFL, BUNDESLIGA, CONCACAFGC, CONCACAFNL, COPAAMERICA, COPADELREY, COPADOBRASIL, DENSUPERLIGA, DFBPOKAL, DIMAYOR, EFL, EFLCHAMPIONSHIP, EFLL1, EFLL2, EFLTROPHY, EKSTRAKLASA, ENGNL, EPL, EREDIVISIE, FA, FIFAW, HUNNB1, INDSL, INTLFRIENDLY, ISRNL, KNVB, LALIGA, LALIGA2, LIGAF, LIGAMX, LIGAMX2H, LIGAMXW, LIGAPORTUGAL, LIGAPORTUGAL2, LIGUE1, MLS, MLS2H, MLSEAST, MLSWEST, PERLIGA1, PREMIERLEAGUE, QSTARS, ROML1, SAPSL, SCOCHAMP, SERIEA, SOCCER, SUPERLIG, SVK1L, TACAPORT, THAIL1, UCL, UCLLEAGUE, UECL, UEFAEURO, UEFANL, UEL, UKRPL, URYPD, USLSLW, VENFUTVE, WC, WCW
 
 ## Freshness
-- as_of: 2026-12-04T13:52:58.217265Z; market_observed_at: 2026-12-04T13:49:16.882299Z; fixtures_observed_at: 2026-12-04T13:52:54.801555Z; results_observed_at: 2026-12-04T13:52:47.979350Z; model_fitted_at: 2026-12-04T13:52:55.131154Z; temporal_guard: {'decision_time': '2026-12-04T13:52:58.217265Z', 'checked': {'fixtures': 1, 'market_snapshots': 2, 'reference_odds': 1, 'results': 15}, 'latest_observed_at': {'fixtures': '2026-12-04T13:52:54.801555Z', 'market_snapshots': '2026-12-04T13:52:47.032755Z', 'reference_odds': '2026-12-04T13:52:56.970064Z', 'results': '2026-12-04T13:52:56.638506Z'}, 'violations': [], 'ok': True}
+- as_of: 2026-12-05T00:39:06.764292Z; market_observed_at: 2026-12-05T00:35:19.705133Z; fixtures_observed_at: 2026-12-05T00:39:03.060236Z; results_observed_at: 2026-12-05T00:38:55.880453Z; model_fitted_at: 2026-12-05T00:39:03.574765Z; temporal_guard: {'decision_time': '2026-12-05T00:39:06.764292Z', 'checked': {'fixtures': 1, 'market_snapshots': 2, 'reference_odds': 1, 'results': 15}, 'latest_observed_at': {'fixtures': '2026-12-05T00:39:03.060236Z', 'market_snapshots': '2026-12-05T00:38:54.636916Z', 'reference_odds': '2026-12-05T00:39:05.107235Z', 'results': '2026-12-05T00:39:04.920200Z'}, 'violations': [], 'ok': True}
 - no freshness violations
 
 ## Recommendations
 **NO BETS** — no contract met the robust-edge bar under an authority level that permits recommendations.
 
-## Shadow / research-only expressions (9)
+## Shadow / research-only expressions (10)
 These pass the robust-edge bar but their model family is RESEARCH_ONLY or SHADOW. They are NOT recommendations.
-- Toulouse vs Paris Saint-Germain · Result: away · NO @ 0.3100 · fair 55.2% [34.0%–75.8%] · edge +22.7% · P(+) 92% · RESEARCH_ONLY · `KXLIGUE1GAME-26DEC04TFCPSG-PSG`
-- Bournemouth vs Hull City · Result: home · NO @ 0.3100 · fair 55.3% [32.4%–77.1%] · edge +22.8% · P(+) 90% · RESEARCH_ONLY · `KXEPLGAME-26DEC05BOUHUL-BOU`
-- Frosinone vs Inter Milan · Result: away · NO @ 0.3400 · fair 57.4% [32.8%–80.4%] · edge +21.8% · P(+) 87% · RESEARCH_ONLY · `KXSERIEAGAME-26DEC05FROINT-INT`
-- Bournemouth vs Hull City · Result: away · YES @ 0.1200 · fair 28.3% [11.5%–48.9%] · edge +15.6% · P(+) 88% · RESEARCH_ONLY · `KXEPLGAME-26DEC05BOUHUL-HUL`
-- FC Augsburg vs 1. FC Köln · Result: away · NO @ 0.7200 · fair 83.0% [67.6%–95.1%] · edge +9.6% · P(+) 82% · RESEARCH_ONLY · `KXBUNDESLIGAGAME-26DEC05FCAKOE-KOE`
-- Bournemouth vs Hull City · Result: draw · YES @ 0.1900 · fair 27.0% [18.4%–36.4%] · edge +6.9% · P(+) 84% · RESEARCH_ONLY · `KXEPLGAME-26DEC05BOUHUL-TIE`
-- Toulouse vs Paris Saint-Germain · Result: draw · YES @ 0.1800 · fair 23.9% [17.5%–30.7%] · edge +4.9% · P(+) 84% · RESEARCH_ONLY · `KXLIGUE1GAME-26DEC04TFCPSG-TIE`
-- Napoli vs Lecce · Result: home · NO @ 0.2700 · fair 41.8% [22.9%–60.4%] · edge +13.4% · P(+) 81% · RESEARCH_ONLY · `KXSERIEAGAME-26DEC05NAPLEC-NAP`
-- FC Barcelona vs Celta Vigo · Result: draw · YES @ 0.0900 · fair 15.3% [7.5%–23.1%] · edge +5.7% · P(+) 81% · RESEARCH_ONLY · `KXLALIGAGAME-26DEC05BARRCC-TIE`
+- AC Milan vs Parma · Result: home · NO @ 0.2100 · fair 44.6% [25.4%–62.7%] · edge +22.5% · P(+) 94% · RESEARCH_ONLY · `KXSERIEAGAME-26DEC06ACMPAR-ACM`
+- Bournemouth vs Hull City · Result: home · NO @ 0.3000 · fair 55.3% [32.2%–77.4%] · edge +23.8% · P(+) 91% · RESEARCH_ONLY · `KXEPLGAME-26DEC05BOUHUL-BOU`
+- SV Elversberg vs VfB Stuttgart · Result: away · NO @ 0.4900 · fair 72.6% [49.2%–91.8%] · edge +21.8% · P(+) 88% · RESEARCH_ONLY · `KXBUNDESLIGAGAME-26DEC06SVEVFB-VFB`
+- Athletic Club vs Real Madrid · Result: away · NO @ 0.3700 · fair 57.9% [39.2%–76.1%] · edge +19.3% · P(+) 91% · RESEARCH_ONLY · `KXLALIGAGAME-26DEC06ATHRMA-RMA`
+- Frosinone vs Inter Milan · Result: away · NO @ 0.3400 · fair 57.4% [32.9%–80.4%] · edge +21.8% · P(+) 87% · RESEARCH_ONLY · `KXSERIEAGAME-26DEC05FROINT-INT`
+- AC Milan vs Parma · Result: away · YES @ 0.0700 · fair 19.1% [8.3%–31.7%] · edge +11.7% · P(+) 92% · RESEARCH_ONLY · `KXSERIEAGAME-26DEC06ACMPAR-PAR`
+- Bournemouth vs Hull City · Result: away · YES @ 0.1200 · fair 28.3% [11.6%–48.7%] · edge +15.6% · P(+) 88% · RESEARCH_ONLY · `KXEPLGAME-26DEC05BOUHUL-HUL`
+- Schalke 04 vs Borussia Dortmund · Result: away · NO @ 0.4100 · fair 60.4% [37.2%–81.0%] · edge +17.7% · P(+) 84% · RESEARCH_ONLY · `KXBUNDESLIGAGAME-26DEC06SCHBVB-BVB`
+- FC Augsburg vs 1. FC Köln · Result: away · NO @ 0.7200 · fair 82.9% [67.2%–95.2%] · edge +9.5% · P(+) 82% · RESEARCH_ONLY · `KXBUNDESLIGAGAME-26DEC05FCAKOE-KOE`
+- Bournemouth vs Hull City · Result: draw · YES @ 0.1900 · fair 27.0% [18.2%–36.3%] · edge +6.9% · P(+) 84% · RESEARCH_ONLY · `KXEPLGAME-26DEC05BOUHUL-TIE`
 
 ## Expressions removed by the reducer (4)
+- `KXSERIEAGAME-26DEC06ACMPAR-TIE` yes: dominated by KXSERIEAGAME-26DEC06ACMPAR-ACM/no (corr +0.66)
 - `KXSERIEAGAME-26DEC05FROINT-FRO` yes: dominated by KXSERIEAGAME-26DEC05FROINT-INT/no (corr +0.63)
-- `KXSERIEAGAME-26DEC05NAPLEC-TIE` yes: dominated by KXSERIEAGAME-26DEC05NAPLEC-NAP/no (corr +0.66)
-- `KXBUNDESLIGAGAME-26DEC05FCAKOE-FCA` yes: redundant with KXBUNDESLIGAGAME-26DEC05FCAKOE-KOE/no (corr +0.61); best expression kept
-- `KXLIGUE1GAME-26DEC04TFCPSG-TFC` yes: dominated by KXLIGUE1GAME-26DEC04TFCPSG-PSG/no (corr +0.61)
+- `KXLALIGAGAME-26DEC06ATHRMA-ATH` yes: dominated by KXLALIGAGAME-26DEC06ATHRMA-RMA/no (corr +0.61)
+- `KXBUNDESLIGAGAME-26DEC06SVEVFB-SVE` yes: redundant with KXBUNDESLIGAGAME-26DEC06SVEVFB-VFB/no (corr +0.63); best expression kept
 
 ## Events
+- Genoa vs Torino (Serie A) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.37-1.13 · 1X2 42%/26%/32%
+- Lazio vs Atalanta (Serie A) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.26-0.95 · 1X2 43%/28%/29%
+- Juventus vs Udinese (Serie A) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.72-0.92 · 1X2 55%/23%/22%
+- AC Milan vs Parma (Serie A) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.57-0.75 · 1X2 56%/26%/19%
+- Monza vs Como (Serie A) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.17-1.96 · 1X2 24%/21%/54%
+- Frosinone vs Inter Milan (Serie A) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.39-1.60 · 1X2 34%/23%/43%
+- Napoli vs Lecce (Serie A) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.71-0.78 · 1X2 58%/24%/18%
 - Osasuna vs Elche (La Liga) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.66-1.25 · 1X2 46%/24%/30%
+- Athletic Club vs Real Madrid (La Liga) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.30-1.50 · 1X2 33%/24%/42%
+- Getafe vs Valencia (La Liga) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.22-0.77 · 1X2 46%/30%/24%
+- Atlético Madrid vs Real Betis (La Liga) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.74-1.02 · 1X2 53%/24%/23%
 - Racing Santander vs Deportivo La Coruña (La Liga) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.65-1.65 · 1X2 39%/22%/39%
 - Rayo Vallecano vs Levante (La Liga) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.90-1.14 · 1X2 54%/22%/24%
 - Villarreal vs Real Sociedad (La Liga) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.28-1.21 · 1X2 60%/19%/21%
 - FC Barcelona vs Celta Vigo (La Liga) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.68-0.84 · 1X2 74%/15%/11%
+- FC Dallas vs St. Louis City SC (Major League Soccer) 2026-12-06T20:30:00Z · markets 33/33 evaluated · lineups unknown · xG 2.00-1.11 · 1X2 57%/21%/22%
+- Vancouver Whitecaps vs San Jose Earthquakes (Major League Soccer) 2026-12-06T23:30:00Z · markets 80/81 evaluated · lineups unknown · xG 2.47-0.77 · 1X2 73%/16%/11%
+- Everton vs Fulham (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.57-0.90 · 1X2 52%/25%/23%
+- Newcastle United vs Sunderland (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.93-1.07 · 1X2 56%/22%/22%
+- Tottenham Hotspur vs Arsenal (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 0.92-1.56 · 1X2 23%/26%/51%
 - Bournemouth vs Hull City (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.40-1.01 · 1X2 45%/27%/28%
-- Aston Villa vs Crystal Palace (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.04-1.13 · 1X2 56%/21%/23%
-- Brentford vs Manchester City (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.39-1.35 · 1X2 38%/25%/36%
-- Chelsea vs Liverpool (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.66-1.48 · 1X2 42%/23%/35%
-- Leeds United vs Ipswich Town (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.04-0.92 · 1X2 60%/21%/18%
-- Manchester United vs Coventry City (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.07-0.69 · 1X2 66%/21%/13%
-- Nottingham Forest vs Brighton & Hove Albion (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.35-1.35 · 1X2 37%/25%/38%
-- Genoa vs Torino (Serie A) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.37-1.13 · 1X2 42%/26%/32%
-- Monza vs Como (Serie A) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.16-1.96 · 1X2 24%/21%/54%
-- Frosinone vs Inter Milan (Serie A) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.39-1.61 · 1X2 34%/23%/43%
-- Napoli vs Lecce (Serie A) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.72-0.77 · 1X2 58%/24%/18%
-- RB Leipzig vs Mainz 05 (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.04-1.06 · 1X2 58%/21%/21%
-- Bayer Leverkusen vs Borussia Mönchengladbach (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.87-0.89 · 1X2 75%/14%/11%
-- SC Freiburg vs TSG Hoffenheim (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.41-1.15 · 1X2 63%/18%/19%
-- FC Augsburg vs 1. FC Köln (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.42-1.05 · 1X2 65%/18%/17%
-- Union Berlin vs Hamburger SV (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.86-1.11 · 1X2 53%/23%/24%
-- Eintracht Frankfurt vs Werder Bremen (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.12-1.20 · 1X2 57%/20%/23%
-- Bayern Munich vs SC Paderborn 07 (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.82-0.63 · 1X2 78%/14%/8%
+- Aston Villa vs Crystal Palace (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.05-1.13 · 1X2 57%/21%/22%
+- Brentford vs Manchester City (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.39-1.34 · 1X2 38%/25%/36%
+- Chelsea vs Liverpool (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.66-1.47 · 1X2 42%/23%/35%
+- Leeds United vs Ipswich Town (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.03-0.91 · 1X2 61%/21%/18%
+- Manchester United vs Coventry City (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.07-0.70 · 1X2 66%/21%/14%
+- Nottingham Forest vs Brighton & Hove Albion (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.36-1.36 · 1X2 37%/25%/37%
+- Troyes vs Lyon (Ligue 1) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.08-1.69 · 1X2 26%/24%/50%
+- Rennes vs Brest (Ligue 1) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.07-1.17 · 1X2 56%/21%/23%
+- Marseille vs Nice (Ligue 1) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.81-0.88 · 1X2 57%/23%/20%
 - Lille vs AJ Auxerre (Ligue 1) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.79-0.82 · 1X2 59%/23%/18%
 - Lens vs Le Havre (Ligue 1) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.03-0.91 · 1X2 61%/21%/18%
 - AS Monaco vs Angers (Ligue 1) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.97-0.79 · 1X2 62%/22%/16%
 - Paris FC vs Le Mans (Ligue 1) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.93-1.03 · 1X2 56%/22%/22%
 - Strasbourg vs Lorient (Ligue 1) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.91-1.18 · 1X2 53%/22%/25%
-- Toulouse vs Paris Saint-Germain (Ligue 1) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.29-1.62 · 1X2 31%/24%/45%
-
-{
-  "outputs": {
-    "json": "work/runs/_pending/run_output.v1.json",
-    "md": "work/runs/_pending/RUN_SOCCER.md",
-    "contracts": "work/runs/_pending/priced_contracts.json",
-    "coverage": "work/runs/_pending/coverage.json",
-    "diagnostics": "work/runs/_pending/coverage_diagnostics.json"
-  },
-  "simulated": [
-    "fx:esp.la_liga:2026-27:esp.racing_santander:esp.deportivo:matchday_15",
-    "fx:esp.la_liga:2026-27:esp.rayo_vallecano:esp.levante:matchday_15",
-    "fx:esp.la_liga:2026-27:esp.villarreal:esp.real_sociedad:matchday_15",
-    "fx:esp.la_liga:2026-27:esp.barcelona:esp.celta_vigo:matchday_15",
-    "fx:ita.serie_a:2026-27:ita.monza:ita.como:matchday_14",
-    "fx:ita.serie_a:2026-27:ita.frosinone:ita.inter:matchday_14",
-    "fx:ita.serie_a:2026-27:ita.napoli:ita.lecce:matchday_14"
-  ],
-  "repriced": [
-    "fx:esp.la_liga:2026-27:esp.osasuna:esp.elche:matchday_15",
-    "fx:eng.premier_league:2026-27:eng.bournemouth:eng.hull:matchday_14",
-    "fx:eng.premier_league:2026-27:eng.aston_villa:eng.crystal_palace:matchday_14",
-    "fx:eng.premier_league:2026-27:eng.brentford:eng.man_city:matchday_14",
-    "fx:eng.premier_league:2026-27:eng.chelsea:eng.liverpool:matchday_14",
-    "fx:eng.premier_league:2026-27:eng.leeds:eng.ipswich:matchday_14",
-    "fx:eng.premier_league:2026-27:eng.man_united:eng.coventry:matchday_14",
-    "fx:eng.premier_league:2026-27:eng.nottm_forest:eng.brighton:matchday_14",
-    "fx:ita.serie_a:2026-27:ita.genoa:ita.torino:matchday_14",
-    "fx:ger.bundesliga:2026-27:ger.leipzig:ger.mainz:matchday_12",
-    "fx:ger.bundesliga:2026-27:ger.leverkusen:ger.gladbach:matchday_12",
-    "fx:ger.bundesliga:2026-27:ger.freiburg:ger.hoffenheim:matchday_12",
-    "fx:ger.bundesliga:2026-27:ger.augsburg:ger.koln:matchday_12",
-    "fx:ger.bundesliga:2026-27:ger.union_berlin:ger.hamburg:matchday_12",
-    "fx:ger.bundesliga:2026-27:ger.frankfurt:ger.werder_bremen:matchday_12",
-    "fx:ger.bundesliga:2026-27:ger.bayern:ger.paderborn:matchday_12",
-    "fx:fra.ligue_1:2026-27:fra.lille:fra.auxerre:matchday_13",
-    "fx:fra.ligue_1:2026-27:fra.lens:fra.le_havre:matchday_13",
-    "fx:fra.ligue_1:2026-27:fra.monaco:fra.angers:matchday_13",
-    "fx:fra.ligue_1:2026-27:fra.paris_fc:fra.le_mans:matchday_13",
-    "fx:fra.ligue_1:2026-27:fra.strasbourg:fra.lorient:matchday_13",
-    "fx:fra.ligue_1:2026-27:fra.toulouse:fra.psg:matchday_13"
-  ],
-  "archived_records": 87
-}
-[dispatch] holding 7.6 min (next window opens in 203.3 min)
-[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
-{
-  "batch": "cap-20261204T140747Z",
-  "complete": true,
-  "discovered": 4242,
-  "written": 800,
-  "path": "work/snapshots/2026-12-04/cap-20261204T140747Z.jsonl"
-}
-[data] historical: 3298 matches from club_football_match_data; flags=['ok']
-[data] eng.premier_league 2026-27: 380 fixtures, 45 results (25 new vs historical)
-[data] esp.la_liga 2026-27: 380 fixtures, 64 results (36 new vs historical)
-[data] ger.bundesliga 2026-27: 306 fixtures, 33 results (25 new vs historical)
-[data] ita.serie_a 2026-27: 380 fixtures, 50 results (30 new vs historical)
-[data] fra.ligue_1 2026-27: 306 fixtures, 41 results (24 new vs historical)
-[data] usa.mls: espn 7 fixtures, 1300 pooled results (usa.1)
-[data] mex.liga_mx: espn 4 fixtures, 767 pooled results (mex.1)
-[data] bra.serie_a: espn 10 fixtures, 759 pooled results (bra.1)
-[data] arg.primera: espn 2 fixtures, 1239 pooled results (arg.1)
-[data] uefa.nations_league: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] fifa.friendly: espn 1 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] concacaf.nations_league: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] fifa.world_cup_qualifiers: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] uefa.euro_qualifiers: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[kalshi] fast mode: sweeping 253 series with markets at the last full discovery
-[kalshi] fast reconciliation: {"complete_relative_to_full": true, "evidence_level": "series"}
-[kalshi] {"run_id": "disc-20261204T140416Z-a58fdc", "complete": true, "series_total": 17408, "series_by_ownership": {"not_soccer": 15692, "soccer": 1578, "ambiguous": 138}, "series_swept": 448, "series_ambiguous_unswept": 136, "series_skipped_fast_mode": 1132, "series_ambiguous_unswept_tickers": ["KX1HOMEGAME", "KX1STHOMEGAME", "KXACQUIREMANU", "KXAFCA", "KXAFCAC1H", "KXAFCAC1HBTTS", "KXAFCAC1HSPREAD", "KXAFCAC1HTOTAL", "KXAFCACADVANCE", "KXAFCACBTTS", "KXAFCACFTTS", "KXAFCACGAME", "KXAFCACMOV", "KXAFCACSCORE", "KXAFCACSPREAD", "KXAFCACTEAMTOTAL", "KXAFCACTOTAL", "KXAFCCL1H", "KXAFCCL1HBTTS", "KXAFCCL1HSPREAD", "KXAFCCL1HTOTAL", "KXAFCCL2ADVANCE", "KXAFCCL2BTTS", "KXAFCCL2SPREAD", "KXAFCCL2TOTAL", "KXAFCCLADVANCE", "KXAFCCLBTTS", "KXAFCCLFTTS", "KXAFCCLGAME", "KXAFCCLMOF", "KXAFCCLMOV", "KXAFCCLSCORE", "KXAFCCLSPREAD", "KXAFCCLTEAMTOTAL", "KXAFCCLTOTAL", "KXAFCON", "KXAFCON1H", "KXAFCON1HBTTS", "KXAFCON1HSPREAD", "KXAFCON1HTOTAL", "KXAFCONADVANCE", "KXAFCONBTTS", "KXAFCONFTTS", "KXAFCONGAME", "KXAFCONMOV", "KXAFCONSCORE", "KXAFCONSPREAD", "KXAFCONTEAMTOTAL", "KXAFCONTOTAL", "KXAFLGAME", "KXALEAGUE1H", "KXALEAGUE1HBTTS", "KXALEAGUE1HSPREAD", "KXALEAGUE1HTOTAL", "KXALEAGUEADVANCE", "KXALEAGUEBTTS", "KXALEAGUEGAME", "KXALEAGUESPREAD", "KXALEAGUETEAMTOTAL", "KXALEAGUETOTAL", "KXALLSVENSKANADVANCE", "KXALLSVENSKANBTTS", "KXALLSVENSKANGAME", "KXALLSVENSKANSPREAD", "KXALLSVENSKANTOTAL", "KXALMVP", "KXAPFDDHADVANCE", "KXARCHIVETEST", "KXARGNACBADVANCE", "KXARGPREMDIVADVANCE", "KXARGPREMDIVBTTS", "KXARGPREMDIVGAME", "KXARGPREMDIVSPREAD", "KXARGPREMDIVTOTAL", "KXARKCOACH", "KXARODGRETIRE", "KXARSENALCUPS", "KXASEANADVANCE", "KXASEANBTTS", "KXASEANGAME", "KXASEANSPREAD", "KXASEANTOTAL", "KXATLCOACH", "KXAUBCOACH", "KXBABYNAMEBOY", "KXBABYNAMEGIRL", "KXBALLERLEAGUE", "KXBALLERLEAGUEGAME", "KXBALOGUNPLAY", "KXBELGIANPLADVANCE", "KXBELGIANPLBTTS", "KXBELGIANPLGAME", "KXBELGIANPLSPREAD", "KXBELGIANPLTOTAL", "KXBOLPDIVADVANCE", "KXBOLPDIVGAME", "KXBRASILEIRO1H", "KXBRASILEIRO1HBTTS", "KXBRASILEIRO1HSPREAD", "KXBRASILEIRO1HTOTAL", "KXBRASILEIROADVANCE", "KXBRASILEIROBADVANCE", "KXBRASILEIROBTEAMTOTAL", "KXBRASILEIROC1H", "KXBRASILEIROC1HBTTS", "KXBRASILEIROC1HSPREAD", "KXBRASILEIROC1HTOTAL", "KXBRASILEIROCADVANCE", "KXBRASILEIROCTEAMTOTAL", "KXBRASILEIROFTTS", "KXBRASILEIROMOV", "KXBRASILEIRORELEGATION", "KXBRASILEIROSCORE", "KXBRASILEIROTEAMTOTAL", "KXBRASILEIROTOP", "KXBUNDESLIGA1H", "KXBUNDESLIGA1HBTTS", "KXBUNDESLIGA1HSCORE", "KXBUNDESLIGA1HSPREAD", "KXBUNDESLIGA1HTOTAL", "KXBUNDESLIGA2ADVANCE", "KXBUNDESLIGA2BTTS", "KXBUNDESLIGA2GAME", "KXBUNDESLIGA2H", "KXBUNDESLIGA2HBTTS", "KXBUNDESLIGA2HSPREAD", "KXBUNDESLIGA2HTOTAL", "KXBUNDESLIGA2SPREAD", "KXBUNDESLIGA2TOTAL", "KXBUNDESLIGAADVANCE", "KXBUNDESLIGABTTS", "KXBUNDESLIGACORNERS", "KXBUNDESLIGAFIRSTGOAL", "KXBUNDESLIGAFTTS", "KXBUNDESLIGAGOAL", "KXBUNDESLIGAMOV", "KXBUNDESLIGASCORE", "KXBUNDESLIGASPREAD", "KXBUNDESLIGATCORNERS", "KXBUNDESLIGATEAMTOTAL", "KXBUNDESLIGATOP4", "KXBUNDESLIGATOTAL", "KXCALCOACH", "KXCANIMAKETHIS", "KXCANPLADVANCE", "KXCANPLBTTS", "KXCANPLSPREAD", "KXCANPLTOTAL", "KXCCARCOACH", "KXCFLGAME", "KXCFLSPREAD", "KXCFLTOTAL", "KXCHLLDPADVANCE", "KXCHLLDPBTTS", "KXCHLLDPGAME", "KXCHLLDPSPREAD", "KXCHLLDPTOTAL", "KXCHNL1ADVANCE", "KXCHNL1BTTS", "KXCHNL1SPREAD", "KXCHNL1TOTAL", "KXCHNSLADVANCE", "KXCHNSLBTTS", "KXCHNSLGAME", "KXCHNSLSPREAD", "KXCHNSLTOTAL", "KXCLUBFBTTS", "KXCLUBFGAME", "KXCLUBFSPREAD", "KXCLUBFTOTAL", "KXCLUBWC", "KXCLUBWC1H", "KXCLUBWC1HBTTS", "KXCLUBWC1HSCORE", "KXCLUBWC1HSPREAD", "KXCLUBWC1HTOTAL", "KXCLUBWC2H", "KXCLUBWC2HBTTS", "KXCLUBWC2HSPREAD", "KXCLUBWC2HTOTAL", "KXCLUBWCADVANCE", "KXCLUBWCBTTS", "KXCLUBWCFTTS", "KXCLUBWCGA", "KXCLUBWCGAME", "KXCLUBWCGB", "KXCLUBWCGC", "KXCLUBWCGD", "KXCLUBWCGE", "KXCLUBWCGF", "KXCLUBWCGG", "KXCLUBWCGH", "KXCLUBWCMOF", "KXCLUBWCMOV", "KXCLUBWCSCORE", "KXCLUBWCSPREAD", "KXCLUBWCTEAMTOTAL", "KXCLUBWCTOTAL", "KXCOACHONDATE", "KXCOACHOUTOLEMISS"], "events_discovered": 17390, "contracts_discovered": 4242, "contracts_duplicate_seen": 0, "contracts_by_family": {"btts": 35, "competition_head_to_head": 20, "competition_host": 23, "competition_last_place": 132, "competition_points_margin": 30, "competition_promotion": 24, "competition_qualification": 106, "competition_relegation": 96, "competition_team_points": 384, "competition_top_n": 288, "competition_trophies": 32, "competition_winner": 877, "exact_score": 60, "first_half_btts": 2, "first_half_exact_score": 30, "first_half_handicap": 4, "first_half_result": 6, "first_half_total": 8, "first_to_score": 6, "handicap": 151, "match_result_3way": 747, "player_award": 81, "player_season_leader": 214, "season_player_total": 53, "second_half_result": 6, "soccer_special": 341, "team_total": 12, "total_goals": 219, "tournament_advancement": 164, "unknown": 91}, "contracts_by_competition_code": {"?": 555, "AFCCL2": 3, "APFDDH": 34, "ARGNACB": 6, "ARGPREMDIV": 30, "AUTBUNDES": 29, "BELCHALL": 40, "BELGIANPL": 18, "BOTOLA": 6, "BRASILEIRO": 40, "BULFL": 29, "BUNDESLIGA": 225, "CONCACAFGC": 23, "CONCACAFNL": 41, "COPAAMERICA": 22, "COPADELREY": 23, "COPADOBRASIL": 16, "DENSUPERLIGA": 12, "DFBPOKAL": 21, "DIMAYOR": 12, "EFL": 32, "EFLCHAMPIONSHIP": 24, "EFLL1": 17, "EFLL2": 6, "EFLTROPHY": 18, "EKSTRAKLASA": 18, "ENGNL": 48, "EPL": 400, "EREDIVISIE": 18, "FA": 24, "FIFAW": 24, "HUNNB1": 22, "INDSL": 47, "INTLFRIENDLY": 3, "ISRNL": 83, "KNVB": 21, "LALIGA": 273, "LALIGA2": 44, "LIGAF": 15, "LIGAMX": 121, "LIGAMX2H": 6, "LIGAPORTUGAL": 18, "LIGAPORTUGAL2": 40, "LIGUE1": 223, "MLS": 141, "MLS2H": 6, "MLSEAST": 9, "MLSWEST": 9, "PERLIGA1": 21, "PREMIERLEAGUE": 20, "QSTARS": 34, "ROML1": 35, "SAPSL": 32, "SCOCHAMP": 26, "SERIEA": 252, "SOCCER": 2, "SUPERLIG": 18, "SVK1L": 18, "TACAPORT": 20, "THAIL1": 16, "UCL": 354, "UCLLEAGUE": 16, "UECL": 36, "UEFAEURO": 60, "UEFANL": 32, "UEL": 36, "UKRPL": 65, "URYPD": 19, "USLSLW": 17, "VENFUTVE": 14, "WC": 172, "WCW": 32}, "contracts_unknown_family": 91, "request_count": 837, "retry_count": 0, "milestones_note": "milestones type=soccer_tournament_multi_leg: 24740 rows, complete=True"}
-[reference] {"groups": 90, "unmapped_fixture_groups": 40, "incomplete_groups": 0, "snapshots": 180, "provider_notes": ["43 rows, 25 skipped (unmapped division/team)", "skipped_by_division={'E2': 12, 'E3': 11, 'SC1': 2}", "unknown_teams={}", "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"], "written": 0}
-[timings] {"assemble_fit_s": 3.78, "discovery_s": 0.0, "simulate_price_archive_s": 2.56, "total_s": 6.54, "mode": "fast+prefetched_sweep"}
-[board] 4 fixtures written by this run; 35 on the board -> work/runs/latest.model_board.v1.json
-[slate] {"slate_id": "slate-20261204T140755Z-0cd4e6", "mode": "model_refresh_and_reprice", "fixtures": 35, "contract_sides": 348, "simulations_run": 4, "odds_api_calls": 0, "reprice_runtime_s": 0.22, "price_changes_vs_previous": 16}
-# RUN SOCCER — 2026-12-04
-Run `run-20261204T140752Z-fbe40c` generated 2026-12-04T14:07:54.938464Z · filters: {'leagues': [], 'games': ['fx:eng.premier_league:2026-27:eng.everton:eng.fulham', 'fx:eng.premier_league:2026-27:eng.newcastle:eng.sunderland', 'fx:fra.ligue_1:2026-27:fra.troyes:fra.lyon', 'fx:ita.serie_a:2026-27:ita.lazio:ita.atalanta'], 'window_hours': 49, 'confirmed_lineups_only': False}
-
-## Coverage
-- contracts discovered: **4242** (discovery complete: True)
-- contracts evaluated: 12 · excluded mechanically: 1274 · unsupported/unknown: 2956
-- **unaccounted contracts: 0**
-- by disposition: priced=12, ambiguous_ownership=3, unknown_family=91, unsupported_family=2865, unmapped_event=765, no_fixture=24, filtered_by_operator=482
-- competitions discovered: AFCCL2, APFDDH, ARGNACB, ARGPREMDIV, AUTBUNDES, BELCHALL, BELGIANPL, BOTOLA, BRASILEIRO, BULFL, BUNDESLIGA, CONCACAFGC, CONCACAFNL, COPAAMERICA, COPADELREY, COPADOBRASIL, DENSUPERLIGA, DFBPOKAL, DIMAYOR, EFL, EFLCHAMPIONSHIP, EFLL1, EFLL2, EFLTROPHY, EKSTRAKLASA, ENGNL, EPL, EREDIVISIE, FA, FIFAW, HUNNB1, INDSL, INTLFRIENDLY, ISRNL, KNVB, LALIGA, LALIGA2, LIGAF, LIGAMX, LIGAMX2H, LIGAPORTUGAL, LIGAPORTUGAL2, LIGUE1, MLS, MLS2H, MLSEAST, MLSWEST, PERLIGA1, PREMIERLEAGUE, QSTARS, ROML1, SAPSL, SCOCHAMP, SERIEA, SOCCER, SUPERLIG, SVK1L, TACAPORT, THAIL1, UCL, UCLLEAGUE, UECL, UEFAEURO, UEFANL, UEL, UKRPL, URYPD, USLSLW, VENFUTVE, WC, WCW
-
-## Freshness
-- as_of: 2026-12-04T14:07:52.413475Z; market_observed_at: 2026-12-04T14:04:16.926693Z; fixtures_observed_at: 2026-12-04T13:52:54.801555Z; results_observed_at: 2026-12-04T13:52:47.979350Z; model_fitted_at: 2026-12-04T14:07:50.734735Z; temporal_guard: {'decision_time': '2026-12-04T14:07:52.413475Z', 'checked': {'fixtures': 1, 'market_snapshots': 2, 'reference_odds': 1, 'results': 15}, 'latest_observed_at': {'fixtures': '2026-12-04T13:52:54.801555Z', 'market_snapshots': '2026-12-04T14:07:47.480409Z', 'reference_odds': '2026-12-04T13:52:56.970064Z', 'results': '2026-12-04T14:07:52.223706Z'}, 'violations': [], 'ok': True}
-- no freshness violations
-
-## Recommendations
-**NO BETS** — no contract met the robust-edge bar under an authority level that permits recommendations.
-
-## Shadow / research-only expressions (0)
-These pass the robust-edge bar but their model family is RESEARCH_ONLY or SHADOW. They are NOT recommendations.
-
-## Events
-- Lazio vs Atalanta (Serie A) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.26-0.95 · 1X2 43%/28%/29%
-- Troyes vs Lyon (Ligue 1) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.08-1.69 · 1X2 26%/24%/50%
-- Everton vs Fulham (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.57-0.89 · 1X2 52%/25%/23%
-- Newcastle United vs Sunderland (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.93-1.07 · 1X2 56%/22%/22%
-
-{
-  "outputs": {
-    "json": "work/runs/_pending/run_output.v1.json",
-    "md": "work/runs/_pending/RUN_SOCCER.md",
-    "contracts": "work/runs/_pending/priced_contracts.json",
-    "coverage": "work/runs/_pending/coverage.json",
-    "diagnostics": "work/runs/_pending/coverage_diagnostics.json"
-  },
-  "simulated": [
-    "fx:ita.serie_a:2026-27:ita.lazio:ita.atalanta:matchday_14",
-    "fx:fra.ligue_1:2026-27:fra.troyes:fra.lyon:matchday_13",
-    "fx:eng.premier_league:2026-27:eng.everton:eng.fulham:matchday_14",
-    "fx:eng.premier_league:2026-27:eng.newcastle:eng.sunderland:matchday_14"
-  ],
-  "repriced": [],
-  "archived_records": 12
-}
-[dispatch] holding 7.6 min (next window opens in 188.3 min)
-[dispatch] holding 0.5 min (next window opens in 180.8 min)
-[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
-{
-  "batch": "cap-20261204T142321Z",
-  "complete": true,
-  "discovered": 4273,
-  "written": 989,
-  "path": "work/snapshots/2026-12-04/cap-20261204T142321Z.jsonl"
-}
-[slate] {"slate_id": "slate-20261204T142321Z-73e591", "mode": "reprice_only", "fixtures": 35, "contract_sides": 348, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.228, "price_changes_vs_previous": 40}
-[dispatch] holding 8.5 min (next window opens in 173.7 min)
-[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
-{
-  "batch": "cap-20261204T143820Z",
-  "complete": true,
-  "discovered": 4273,
-  "written": 944,
-  "path": "work/snapshots/2026-12-04/cap-20261204T143820Z.jsonl"
-}
-[data] historical: 3298 matches from club_football_match_data; flags=['ok']
-[data] eng.premier_league 2026-27: 380 fixtures, 45 results (25 new vs historical)
-[data] esp.la_liga 2026-27: 380 fixtures, 64 results (36 new vs historical)
-[data] ger.bundesliga 2026-27: 306 fixtures, 33 results (25 new vs historical)
-[data] ita.serie_a 2026-27: 380 fixtures, 50 results (30 new vs historical)
-[data] fra.ligue_1 2026-27: 306 fixtures, 41 results (24 new vs historical)
-[data] usa.mls: espn 7 fixtures, 1300 pooled results (usa.1)
-[data] mex.liga_mx: espn 4 fixtures, 767 pooled results (mex.1)
-[data] bra.serie_a: espn 10 fixtures, 759 pooled results (bra.1)
-[data] arg.primera: espn 2 fixtures, 1239 pooled results (arg.1)
-[data] uefa.nations_league: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] fifa.friendly: espn 1 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] concacaf.nations_league: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] fifa.world_cup_qualifiers: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] uefa.euro_qualifiers: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[kalshi] fast mode: sweeping 253 series with markets at the last full discovery
-[kalshi] fast reconciliation: {"complete_relative_to_full": true, "evidence_level": "series"}
-[kalshi] {"run_id": "disc-20261204T143449Z-253184", "complete": true, "series_total": 17408, "series_by_ownership": {"not_soccer": 15692, "soccer": 1578, "ambiguous": 138}, "series_swept": 448, "series_ambiguous_unswept": 136, "series_skipped_fast_mode": 1132, "series_ambiguous_unswept_tickers": ["KX1HOMEGAME", "KX1STHOMEGAME", "KXACQUIREMANU", "KXAFCA", "KXAFCAC1H", "KXAFCAC1HBTTS", "KXAFCAC1HSPREAD", "KXAFCAC1HTOTAL", "KXAFCACADVANCE", "KXAFCACBTTS", "KXAFCACFTTS", "KXAFCACGAME", "KXAFCACMOV", "KXAFCACSCORE", "KXAFCACSPREAD", "KXAFCACTEAMTOTAL", "KXAFCACTOTAL", "KXAFCCL1H", "KXAFCCL1HBTTS", "KXAFCCL1HSPREAD", "KXAFCCL1HTOTAL", "KXAFCCL2ADVANCE", "KXAFCCL2BTTS", "KXAFCCL2SPREAD", "KXAFCCL2TOTAL", "KXAFCCLADVANCE", "KXAFCCLBTTS", "KXAFCCLFTTS", "KXAFCCLGAME", "KXAFCCLMOF", "KXAFCCLMOV", "KXAFCCLSCORE", "KXAFCCLSPREAD", "KXAFCCLTEAMTOTAL", "KXAFCCLTOTAL", "KXAFCON", "KXAFCON1H", "KXAFCON1HBTTS", "KXAFCON1HSPREAD", "KXAFCON1HTOTAL", "KXAFCONADVANCE", "KXAFCONBTTS", "KXAFCONFTTS", "KXAFCONGAME", "KXAFCONMOV", "KXAFCONSCORE", "KXAFCONSPREAD", "KXAFCONTEAMTOTAL", "KXAFCONTOTAL", "KXAFLGAME", "KXALEAGUE1H", "KXALEAGUE1HBTTS", "KXALEAGUE1HSPREAD", "KXALEAGUE1HTOTAL", "KXALEAGUEADVANCE", "KXALEAGUEBTTS", "KXALEAGUEGAME", "KXALEAGUESPREAD", "KXALEAGUETEAMTOTAL", "KXALEAGUETOTAL", "KXALLSVENSKANADVANCE", "KXALLSVENSKANBTTS", "KXALLSVENSKANGAME", "KXALLSVENSKANSPREAD", "KXALLSVENSKANTOTAL", "KXALMVP", "KXAPFDDHADVANCE", "KXARCHIVETEST", "KXARGNACBADVANCE", "KXARGPREMDIVADVANCE", "KXARGPREMDIVBTTS", "KXARGPREMDIVGAME", "KXARGPREMDIVSPREAD", "KXARGPREMDIVTOTAL", "KXARKCOACH", "KXARODGRETIRE", "KXARSENALCUPS", "KXASEANADVANCE", "KXASEANBTTS", "KXASEANGAME", "KXASEANSPREAD", "KXASEANTOTAL", "KXATLCOACH", "KXAUBCOACH", "KXBABYNAMEBOY", "KXBABYNAMEGIRL", "KXBALLERLEAGUE", "KXBALLERLEAGUEGAME", "KXBALOGUNPLAY", "KXBELGIANPLADVANCE", "KXBELGIANPLBTTS", "KXBELGIANPLGAME", "KXBELGIANPLSPREAD", "KXBELGIANPLTOTAL", "KXBOLPDIVADVANCE", "KXBOLPDIVGAME", "KXBRASILEIRO1H", "KXBRASILEIRO1HBTTS", "KXBRASILEIRO1HSPREAD", "KXBRASILEIRO1HTOTAL", "KXBRASILEIROADVANCE", "KXBRASILEIROBADVANCE", "KXBRASILEIROBTEAMTOTAL", "KXBRASILEIROC1H", "KXBRASILEIROC1HBTTS", "KXBRASILEIROC1HSPREAD", "KXBRASILEIROC1HTOTAL", "KXBRASILEIROCADVANCE", "KXBRASILEIROCTEAMTOTAL", "KXBRASILEIROFTTS", "KXBRASILEIROMOV", "KXBRASILEIRORELEGATION", "KXBRASILEIROSCORE", "KXBRASILEIROTEAMTOTAL", "KXBRASILEIROTOP", "KXBUNDESLIGA1H", "KXBUNDESLIGA1HBTTS", "KXBUNDESLIGA1HSCORE", "KXBUNDESLIGA1HSPREAD", "KXBUNDESLIGA1HTOTAL", "KXBUNDESLIGA2ADVANCE", "KXBUNDESLIGA2BTTS", "KXBUNDESLIGA2GAME", "KXBUNDESLIGA2H", "KXBUNDESLIGA2HBTTS", "KXBUNDESLIGA2HSPREAD", "KXBUNDESLIGA2HTOTAL", "KXBUNDESLIGA2SPREAD", "KXBUNDESLIGA2TOTAL", "KXBUNDESLIGAADVANCE", "KXBUNDESLIGABTTS", "KXBUNDESLIGACORNERS", "KXBUNDESLIGAFIRSTGOAL", "KXBUNDESLIGAFTTS", "KXBUNDESLIGAGOAL", "KXBUNDESLIGAMOV", "KXBUNDESLIGASCORE", "KXBUNDESLIGASPREAD", "KXBUNDESLIGATCORNERS", "KXBUNDESLIGATEAMTOTAL", "KXBUNDESLIGATOP4", "KXBUNDESLIGATOTAL", "KXCALCOACH", "KXCANIMAKETHIS", "KXCANPLADVANCE", "KXCANPLBTTS", "KXCANPLSPREAD", "KXCANPLTOTAL", "KXCCARCOACH", "KXCFLGAME", "KXCFLSPREAD", "KXCFLTOTAL", "KXCHLLDPADVANCE", "KXCHLLDPBTTS", "KXCHLLDPGAME", "KXCHLLDPSPREAD", "KXCHLLDPTOTAL", "KXCHNL1ADVANCE", "KXCHNL1BTTS", "KXCHNL1SPREAD", "KXCHNL1TOTAL", "KXCHNSLADVANCE", "KXCHNSLBTTS", "KXCHNSLGAME", "KXCHNSLSPREAD", "KXCHNSLTOTAL", "KXCLUBFBTTS", "KXCLUBFGAME", "KXCLUBFSPREAD", "KXCLUBFTOTAL", "KXCLUBWC", "KXCLUBWC1H", "KXCLUBWC1HBTTS", "KXCLUBWC1HSCORE", "KXCLUBWC1HSPREAD", "KXCLUBWC1HTOTAL", "KXCLUBWC2H", "KXCLUBWC2HBTTS", "KXCLUBWC2HSPREAD", "KXCLUBWC2HTOTAL", "KXCLUBWCADVANCE", "KXCLUBWCBTTS", "KXCLUBWCFTTS", "KXCLUBWCGA", "KXCLUBWCGAME", "KXCLUBWCGB", "KXCLUBWCGC", "KXCLUBWCGD", "KXCLUBWCGE", "KXCLUBWCGF", "KXCLUBWCGG", "KXCLUBWCGH", "KXCLUBWCMOF", "KXCLUBWCMOV", "KXCLUBWCSCORE", "KXCLUBWCSPREAD", "KXCLUBWCTEAMTOTAL", "KXCLUBWCTOTAL", "KXCOACHONDATE", "KXCOACHOUTOLEMISS"], "events_discovered": 17473, "contracts_discovered": 4273, "contracts_duplicate_seen": 0, "contracts_by_family": {"btts": 39, "competition_head_to_head": 20, "competition_host": 23, "competition_last_place": 132, "competition_points_margin": 30, "competition_promotion": 24, "competition_qualification": 106, "competition_relegation": 96, "competition_team_points": 384, "competition_top_n": 288, "competition_trophies": 32, "competition_winner": 877, "exact_score": 60, "first_half_btts": 2, "first_half_exact_score": 30, "first_half_handicap": 4, "first_half_result": 6, "first_half_total": 8, "first_to_score": 6, "handicap": 160, "match_result_3way": 747, "player_award": 81, "player_season_leader": 214, "season_player_total": 53, "second_half_result": 6, "soccer_special": 341, "team_total": 12, "total_goals": 237, "tournament_advancement": 164, "unknown": 91}, "contracts_by_competition_code": {"?": 555, "AFCCL2": 3, "APFDDH": 34, "ARGNACB": 6, "ARGPREMDIV": 30, "AUTBUNDES": 29, "BELCHALL": 40, "BELGIANPL": 18, "BOTOLA": 6, "BRASILEIRO": 40, "BULFL": 29, "BUNDESLIGA": 225, "CONCACAFGC": 23, "CONCACAFNL": 41, "COPAAMERICA": 22, "COPADELREY": 23, "COPADOBRASIL": 16, "DENSUPERLIGA": 12, "DFBPOKAL": 21, "DIMAYOR": 12, "EFL": 32, "EFLCHAMPIONSHIP": 24, "EFLL1": 17, "EFLL2": 6, "EFLTROPHY": 18, "EKSTRAKLASA": 18, "ENGNL": 48, "EPL": 400, "EREDIVISIE": 18, "FA": 24, "FIFAW": 24, "HUNNB1": 29, "INDSL": 48, "INTLFRIENDLY": 3, "ISRNL": 85, "KNVB": 21, "LALIGA": 273, "LALIGA2": 44, "LIGAF": 15, "LIGAMX": 121, "LIGAMX2H": 6, "LIGAPORTUGAL": 18, "LIGAPORTUGAL2": 40, "LIGUE1": 223, "MLS": 141, "MLS2H": 6, "MLSEAST": 9, "MLSWEST": 9, "PERLIGA1": 21, "PREMIERLEAGUE": 20, "QSTARS": 33, "ROML1": 35, "SAPSL": 54, "SCOCHAMP": 26, "SERIEA": 252, "SOCCER": 2, "SUPERLIG": 18, "SVK1L": 18, "TACAPORT": 20, "THAIL1": 16, "UCL": 354, "UCLLEAGUE": 16, "UECL": 36, "UEFAEURO": 60, "UEFANL": 32, "UEL": 36, "UKRPL": 65, "URYPD": 19, "USLSLW": 17, "VENFUTVE": 14, "WC": 172, "WCW": 32}, "contracts_unknown_family": 91, "request_count": 839, "retry_count": 0, "milestones_note": "milestones type=soccer_tournament_multi_leg: 24740 rows, complete=True"}
-[reference] {"groups": 90, "unmapped_fixture_groups": 40, "incomplete_groups": 0, "snapshots": 180, "provider_notes": ["43 rows, 25 skipped (unmapped division/team)", "skipped_by_division={'E2': 12, 'E3': 11, 'SC1': 2}", "unknown_teams={}", "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"], "written": 0}
-[timings] {"assemble_fit_s": 3.83, "discovery_s": 0.01, "simulate_price_archive_s": 0.83, "total_s": 4.86, "mode": "fast+prefetched_sweep"}
-[board] 1 fixtures written by this run; 36 on the board -> work/runs/latest.model_board.v1.json
-[slate] {"slate_id": "slate-20261204T143826Z-8bfa27", "mode": "model_refresh_and_reprice", "fixtures": 36, "contract_sides": 354, "simulations_run": 1, "odds_api_calls": 0, "reprice_runtime_s": 0.227, "price_changes_vs_previous": 15}
-# RUN SOCCER — 2026-12-04
-Run `run-20261204T143825Z-9f9c40` generated 2026-12-04T14:38:26.480076Z · filters: {'leagues': [], 'games': ['fx:ger.bundesliga:2026-27:ger.schalke:ger.dortmund'], 'window_hours': 49, 'confirmed_lineups_only': False}
-
-## Coverage
-- contracts discovered: **4273** (discovery complete: True)
-- contracts evaluated: 3 · excluded mechanically: 1314 · unsupported/unknown: 2956
-- **unaccounted contracts: 0**
-- by disposition: priced=3, ambiguous_ownership=3, unknown_family=91, unsupported_family=2865, unmapped_event=796, no_fixture=24, filtered_by_operator=491
-- competitions discovered: AFCCL2, APFDDH, ARGNACB, ARGPREMDIV, AUTBUNDES, BELCHALL, BELGIANPL, BOTOLA, BRASILEIRO, BULFL, BUNDESLIGA, CONCACAFGC, CONCACAFNL, COPAAMERICA, COPADELREY, COPADOBRASIL, DENSUPERLIGA, DFBPOKAL, DIMAYOR, EFL, EFLCHAMPIONSHIP, EFLL1, EFLL2, EFLTROPHY, EKSTRAKLASA, ENGNL, EPL, EREDIVISIE, FA, FIFAW, HUNNB1, INDSL, INTLFRIENDLY, ISRNL, KNVB, LALIGA, LALIGA2, LIGAF, LIGAMX, LIGAMX2H, LIGAPORTUGAL, LIGAPORTUGAL2, LIGUE1, MLS, MLS2H, MLSEAST, MLSWEST, PERLIGA1, PREMIERLEAGUE, QSTARS, ROML1, SAPSL, SCOCHAMP, SERIEA, SOCCER, SUPERLIG, SVK1L, TACAPORT, THAIL1, UCL, UCLLEAGUE, UECL, UEFAEURO, UEFANL, UEL, UKRPL, URYPD, USLSLW, VENFUTVE, WC, WCW
-
-## Freshness
-- as_of: 2026-12-04T14:38:25.684953Z; market_observed_at: 2026-12-04T14:34:49.015393Z; fixtures_observed_at: 2026-12-04T13:52:54.801555Z; results_observed_at: 2026-12-04T13:52:47.979350Z; model_fitted_at: 2026-12-04T14:38:23.990548Z; temporal_guard: {'decision_time': '2026-12-04T14:38:25.684953Z', 'checked': {'fixtures': 1, 'market_snapshots': 2, 'reference_odds': 1, 'results': 15}, 'latest_observed_at': {'fixtures': '2026-12-04T13:52:54.801555Z', 'market_snapshots': '2026-12-04T14:38:20.679729Z', 'reference_odds': '2026-12-04T13:52:56.970064Z', 'results': '2026-12-04T14:38:25.484308Z'}, 'violations': [], 'ok': True}
-- no freshness violations
-
-## Recommendations
-**NO BETS** — no contract met the robust-edge bar under an authority level that permits recommendations.
-
-## Shadow / research-only expressions (1)
-These pass the robust-edge bar but their model family is RESEARCH_ONLY or SHADOW. They are NOT recommendations.
-- Schalke 04 vs Borussia Dortmund · Result: away · NO @ 0.4000 · fair 60.3% [37.1%–81.0%] · edge +18.6% · P(+) 85% · RESEARCH_ONLY · `KXBUNDESLIGAGAME-26DEC06SCHBVB-BVB`
-
-## Events
-- Schalke 04 vs Borussia Dortmund (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.07-1.22 · 1X2 33%/28%/40%
-
-{
-  "outputs": {
-    "json": "work/runs/_pending/run_output.v1.json",
-    "md": "work/runs/_pending/RUN_SOCCER.md",
-    "contracts": "work/runs/_pending/priced_contracts.json",
-    "coverage": "work/runs/_pending/coverage.json",
-    "diagnostics": "work/runs/_pending/coverage_diagnostics.json"
-  },
-  "simulated": [
-    "fx:ger.bundesliga:2026-27:ger.schalke:ger.dortmund:matchday_12"
-  ],
-  "repriced": [],
-  "archived_records": 3
-}
-[dispatch] holding 7.2 min (next window opens in 157.9 min)
-[dispatch] holding 0.6 min (next window opens in 150.8 min)
-[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
-{
-  "batch": "cap-20261204T145322Z",
-  "complete": true,
-  "discovered": 4255,
-  "written": 919,
-  "path": "work/snapshots/2026-12-04/cap-20261204T145322Z.jsonl"
-}
-[slate] {"slate_id": "slate-20261204T145323Z-b71b6a", "mode": "reprice_only", "fixtures": 36, "contract_sides": 354, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.222, "price_changes_vs_previous": 18}
-[dispatch] holding 8.6 min (next window opens in 143.7 min)
-[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
-{
-  "batch": "cap-20261204T150823Z",
-  "complete": true,
-  "discovered": 4249,
-  "written": 893,
-  "path": "work/snapshots/2026-12-04/cap-20261204T150823Z.jsonl"
-}
-[slate] {"slate_id": "slate-20261204T150824Z-5486ed", "mode": "reprice_only", "fixtures": 36, "contract_sides": 354, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.23, "price_changes_vs_previous": 5}
-[dispatch] holding 7.9 min (next window opens in 128.7 min)
-[dispatch] holding 0.6 min (next window opens in 120.8 min)
-[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
-{
-  "batch": "cap-20261204T152326Z",
-  "complete": true,
-  "discovered": 4332,
-  "written": 924,
-  "path": "work/snapshots/2026-12-04/cap-20261204T152326Z.jsonl"
-}
-[data] historical: 3298 matches from club_football_match_data; flags=['ok']
-[data] eng.premier_league 2026-27: 380 fixtures, 45 results (25 new vs historical)
-[data] esp.la_liga 2026-27: 380 fixtures, 64 results (36 new vs historical)
-[data] ger.bundesliga 2026-27: 306 fixtures, 33 results (25 new vs historical)
-[data] ita.serie_a 2026-27: 380 fixtures, 50 results (30 new vs historical)
-[data] fra.ligue_1 2026-27: 306 fixtures, 41 results (24 new vs historical)
-[data] usa.mls: espn 7 fixtures, 1300 pooled results (usa.1)
-[data] mex.liga_mx: espn 4 fixtures, 767 pooled results (mex.1)
-[data] bra.serie_a: espn 10 fixtures, 759 pooled results (bra.1)
-[data] arg.primera: espn 2 fixtures, 1239 pooled results (arg.1)
-[data] uefa.nations_league: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] fifa.friendly: espn 1 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] concacaf.nations_league: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] fifa.world_cup_qualifiers: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] uefa.euro_qualifiers: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[kalshi] fast mode: sweeping 253 series with markets at the last full discovery
-[kalshi] fast reconciliation: {"complete_relative_to_full": true, "evidence_level": "series"}
-[kalshi] {"run_id": "disc-20261204T151953Z-09ae60", "complete": true, "series_total": 17408, "series_by_ownership": {"not_soccer": 15692, "soccer": 1578, "ambiguous": 138}, "series_swept": 448, "series_ambiguous_unswept": 136, "series_skipped_fast_mode": 1132, "series_ambiguous_unswept_tickers": ["KX1HOMEGAME", "KX1STHOMEGAME", "KXACQUIREMANU", "KXAFCA", "KXAFCAC1H", "KXAFCAC1HBTTS", "KXAFCAC1HSPREAD", "KXAFCAC1HTOTAL", "KXAFCACADVANCE", "KXAFCACBTTS", "KXAFCACFTTS", "KXAFCACGAME", "KXAFCACMOV", "KXAFCACSCORE", "KXAFCACSPREAD", "KXAFCACTEAMTOTAL", "KXAFCACTOTAL", "KXAFCCL1H", "KXAFCCL1HBTTS", "KXAFCCL1HSPREAD", "KXAFCCL1HTOTAL", "KXAFCCL2ADVANCE", "KXAFCCL2BTTS", "KXAFCCL2SPREAD", "KXAFCCL2TOTAL", "KXAFCCLADVANCE", "KXAFCCLBTTS", "KXAFCCLFTTS", "KXAFCCLGAME", "KXAFCCLMOF", "KXAFCCLMOV", "KXAFCCLSCORE", "KXAFCCLSPREAD", "KXAFCCLTEAMTOTAL", "KXAFCCLTOTAL", "KXAFCON", "KXAFCON1H", "KXAFCON1HBTTS", "KXAFCON1HSPREAD", "KXAFCON1HTOTAL", "KXAFCONADVANCE", "KXAFCONBTTS", "KXAFCONFTTS", "KXAFCONGAME", "KXAFCONMOV", "KXAFCONSCORE", "KXAFCONSPREAD", "KXAFCONTEAMTOTAL", "KXAFCONTOTAL", "KXAFLGAME", "KXALEAGUE1H", "KXALEAGUE1HBTTS", "KXALEAGUE1HSPREAD", "KXALEAGUE1HTOTAL", "KXALEAGUEADVANCE", "KXALEAGUEBTTS", "KXALEAGUEGAME", "KXALEAGUESPREAD", "KXALEAGUETEAMTOTAL", "KXALEAGUETOTAL", "KXALLSVENSKANADVANCE", "KXALLSVENSKANBTTS", "KXALLSVENSKANGAME", "KXALLSVENSKANSPREAD", "KXALLSVENSKANTOTAL", "KXALMVP", "KXAPFDDHADVANCE", "KXARCHIVETEST", "KXARGNACBADVANCE", "KXARGPREMDIVADVANCE", "KXARGPREMDIVBTTS", "KXARGPREMDIVGAME", "KXARGPREMDIVSPREAD", "KXARGPREMDIVTOTAL", "KXARKCOACH", "KXARODGRETIRE", "KXARSENALCUPS", "KXASEANADVANCE", "KXASEANBTTS", "KXASEANGAME", "KXASEANSPREAD", "KXASEANTOTAL", "KXATLCOACH", "KXAUBCOACH", "KXBABYNAMEBOY", "KXBABYNAMEGIRL", "KXBALLERLEAGUE", "KXBALLERLEAGUEGAME", "KXBALOGUNPLAY", "KXBELGIANPLADVANCE", "KXBELGIANPLBTTS", "KXBELGIANPLGAME", "KXBELGIANPLSPREAD", "KXBELGIANPLTOTAL", "KXBOLPDIVADVANCE", "KXBOLPDIVGAME", "KXBRASILEIRO1H", "KXBRASILEIRO1HBTTS", "KXBRASILEIRO1HSPREAD", "KXBRASILEIRO1HTOTAL", "KXBRASILEIROADVANCE", "KXBRASILEIROBADVANCE", "KXBRASILEIROBTEAMTOTAL", "KXBRASILEIROC1H", "KXBRASILEIROC1HBTTS", "KXBRASILEIROC1HSPREAD", "KXBRASILEIROC1HTOTAL", "KXBRASILEIROCADVANCE", "KXBRASILEIROCTEAMTOTAL", "KXBRASILEIROFTTS", "KXBRASILEIROMOV", "KXBRASILEIRORELEGATION", "KXBRASILEIROSCORE", "KXBRASILEIROTEAMTOTAL", "KXBRASILEIROTOP", "KXBUNDESLIGA1H", "KXBUNDESLIGA1HBTTS", "KXBUNDESLIGA1HSCORE", "KXBUNDESLIGA1HSPREAD", "KXBUNDESLIGA1HTOTAL", "KXBUNDESLIGA2ADVANCE", "KXBUNDESLIGA2BTTS", "KXBUNDESLIGA2GAME", "KXBUNDESLIGA2H", "KXBUNDESLIGA2HBTTS", "KXBUNDESLIGA2HSPREAD", "KXBUNDESLIGA2HTOTAL", "KXBUNDESLIGA2SPREAD", "KXBUNDESLIGA2TOTAL", "KXBUNDESLIGAADVANCE", "KXBUNDESLIGABTTS", "KXBUNDESLIGACORNERS", "KXBUNDESLIGAFIRSTGOAL", "KXBUNDESLIGAFTTS", "KXBUNDESLIGAGOAL", "KXBUNDESLIGAMOV", "KXBUNDESLIGASCORE", "KXBUNDESLIGASPREAD", "KXBUNDESLIGATCORNERS", "KXBUNDESLIGATEAMTOTAL", "KXBUNDESLIGATOP4", "KXBUNDESLIGATOTAL", "KXCALCOACH", "KXCANIMAKETHIS", "KXCANPLADVANCE", "KXCANPLBTTS", "KXCANPLSPREAD", "KXCANPLTOTAL", "KXCCARCOACH", "KXCFLGAME", "KXCFLSPREAD", "KXCFLTOTAL", "KXCHLLDPADVANCE", "KXCHLLDPBTTS", "KXCHLLDPGAME", "KXCHLLDPSPREAD", "KXCHLLDPTOTAL", "KXCHNL1ADVANCE", "KXCHNL1BTTS", "KXCHNL1SPREAD", "KXCHNL1TOTAL", "KXCHNSLADVANCE", "KXCHNSLBTTS", "KXCHNSLGAME", "KXCHNSLSPREAD", "KXCHNSLTOTAL", "KXCLUBFBTTS", "KXCLUBFGAME", "KXCLUBFSPREAD", "KXCLUBFTOTAL", "KXCLUBWC", "KXCLUBWC1H", "KXCLUBWC1HBTTS", "KXCLUBWC1HSCORE", "KXCLUBWC1HSPREAD", "KXCLUBWC1HTOTAL", "KXCLUBWC2H", "KXCLUBWC2HBTTS", "KXCLUBWC2HSPREAD", "KXCLUBWC2HTOTAL", "KXCLUBWCADVANCE", "KXCLUBWCBTTS", "KXCLUBWCFTTS", "KXCLUBWCGA", "KXCLUBWCGAME", "KXCLUBWCGB", "KXCLUBWCGC", "KXCLUBWCGD", "KXCLUBWCGE", "KXCLUBWCGF", "KXCLUBWCGG", "KXCLUBWCGH", "KXCLUBWCMOF", "KXCLUBWCMOV", "KXCLUBWCSCORE", "KXCLUBWCSPREAD", "KXCLUBWCTEAMTOTAL", "KXCLUBWCTOTAL", "KXCOACHONDATE", "KXCOACHOUTOLEMISS"], "events_discovered": 17707, "contracts_discovered": 4332, "contracts_duplicate_seen": 0, "contracts_by_family": {"btts": 47, "competition_head_to_head": 20, "competition_host": 23, "competition_last_place": 132, "competition_points_margin": 30, "competition_promotion": 24, "competition_qualification": 106, "competition_relegation": 96, "competition_team_points": 384, "competition_top_n": 288, "competition_trophies": 32, "competition_winner": 877, "exact_score": 60, "first_half_btts": 2, "first_half_exact_score": 30, "first_half_handicap": 4, "first_half_result": 6, "first_half_total": 8, "first_to_score": 6, "handicap": 184, "match_result_3way": 735, "player_award": 81, "player_season_leader": 214, "season_player_total": 53, "second_half_result": 6, "soccer_special": 341, "team_total": 12, "total_goals": 276, "tournament_advancement": 164, "unknown": 91}, "contracts_by_competition_code": {"?": 555, "AFCCL2": 3, "APFDDH": 34, "ARGNACB": 6, "ARGPREMDIV": 30, "AUTBUNDES": 29, "BELCHALL": 62, "BELGIANPL": 18, "BOTOLA": 6, "BRASILEIRO": 40, "BULFL": 29, "BUNDESLIGA": 225, "CONCACAFGC": 23, "CONCACAFNL": 41, "COPAAMERICA": 22, "COPADELREY": 23, "COPADOBRASIL": 16, "DENSUPERLIGA": 12, "DFBPOKAL": 21, "DIMAYOR": 12, "EFL": 32, "EFLCHAMPIONSHIP": 24, "EFLL1": 17, "EFLL2": 28, "EFLTROPHY": 18, "EKSTRAKLASA": 18, "ENGNL": 48, "EPL": 400, "EREDIVISIE": 18, "FA": 24, "FIFAW": 24, "HUNNB1": 29, "INDSL": 48, "INTLFRIENDLY": 3, "ISRNL": 23, "KNVB": 21, "LALIGA": 273, "LALIGA2": 44, "LIGAF": 15, "LIGAMX": 121, "LIGAMX2H": 6, "LIGAPORTUGAL": 18, "LIGAPORTUGAL2": 40, "LIGUE1": 223, "MLS": 141, "MLS2H": 6, "MLSEAST": 9, "MLSWEST": 9, "PERLIGA1": 21, "PREMIERLEAGUE": 20, "QSTARS": 22, "ROML1": 46, "SAPSL": 54, "SCOCHAMP": 70, "SERIEA": 252, "SOCCER": 2, "SUPERLIG": 18, "SVK1L": 51, "TACAPORT": 20, "THAIL1": 16, "UCL": 354, "UCLLEAGUE": 16, "UECL": 36, "UEFAEURO": 60, "UEFANL": 32, "UEL": 36, "UKRPL": 65, "URYPD": 19, "USLSLW": 17, "VENFUTVE": 14, "WC": 172, "WCW": 32}, "contracts_unknown_family": 91, "request_count": 845, "retry_count": 0, "milestones_note": "milestones type=soccer_tournament_multi_leg: 24740 rows, complete=True"}
-[reference] {"groups": 90, "unmapped_fixture_groups": 40, "incomplete_groups": 0, "snapshots": 180, "provider_notes": ["43 rows, 25 skipped (unmapped division/team)", "skipped_by_division={'E2': 12, 'E3': 11, 'SC1': 2}", "unknown_teams={}", "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"], "written": 0}
-[timings] {"assemble_fit_s": 3.82, "discovery_s": 0.01, "simulate_price_archive_s": 0.84, "total_s": 4.86, "mode": "fast+prefetched_sweep"}
-[board] 1 fixtures written by this run; 37 on the board -> work/runs/latest.model_board.v1.json
-[slate] {"slate_id": "slate-20261204T152332Z-78874b", "mode": "model_refresh_and_reprice", "fixtures": 37, "contract_sides": 360, "simulations_run": 1, "odds_api_calls": 0, "reprice_runtime_s": 0.232, "price_changes_vs_previous": 14}
-# RUN SOCCER — 2026-12-04
-Run `run-20261204T152331Z-2e219c` generated 2026-12-04T15:23:32.465576Z · filters: {'leagues': [], 'games': ['fx:esp.la_liga:2026-27:esp.athletic_bilbao:esp.real_madrid'], 'window_hours': 49, 'confirmed_lineups_only': False}
-
-## Coverage
-- contracts discovered: **4332** (discovery complete: True)
-- contracts evaluated: 3 · excluded mechanically: 1373 · unsupported/unknown: 2956
-- **unaccounted contracts: 0**
-- by disposition: priced=3, ambiguous_ownership=3, unknown_family=91, unsupported_family=2865, unmapped_event=855, no_fixture=24, filtered_by_operator=491
-- competitions discovered: AFCCL2, APFDDH, ARGNACB, ARGPREMDIV, AUTBUNDES, BELCHALL, BELGIANPL, BOTOLA, BRASILEIRO, BULFL, BUNDESLIGA, CONCACAFGC, CONCACAFNL, COPAAMERICA, COPADELREY, COPADOBRASIL, DENSUPERLIGA, DFBPOKAL, DIMAYOR, EFL, EFLCHAMPIONSHIP, EFLL1, EFLL2, EFLTROPHY, EKSTRAKLASA, ENGNL, EPL, EREDIVISIE, FA, FIFAW, HUNNB1, INDSL, INTLFRIENDLY, ISRNL, KNVB, LALIGA, LALIGA2, LIGAF, LIGAMX, LIGAMX2H, LIGAPORTUGAL, LIGAPORTUGAL2, LIGUE1, MLS, MLS2H, MLSEAST, MLSWEST, PERLIGA1, PREMIERLEAGUE, QSTARS, ROML1, SAPSL, SCOCHAMP, SERIEA, SOCCER, SUPERLIG, SVK1L, TACAPORT, THAIL1, UCL, UCLLEAGUE, UECL, UEFAEURO, UEFANL, UEL, UKRPL, URYPD, USLSLW, VENFUTVE, WC, WCW
-
-## Freshness
-- as_of: 2026-12-04T15:23:31.668837Z; market_observed_at: 2026-12-04T15:19:53.685774Z; fixtures_observed_at: 2026-12-04T13:52:54.801555Z; results_observed_at: 2026-12-04T13:52:47.979350Z; model_fitted_at: 2026-12-04T15:23:29.974460Z; temporal_guard: {'decision_time': '2026-12-04T15:23:31.668837Z', 'checked': {'fixtures': 1, 'market_snapshots': 2, 'reference_odds': 1, 'results': 15}, 'latest_observed_at': {'fixtures': '2026-12-04T13:52:54.801555Z', 'market_snapshots': '2026-12-04T15:23:26.634165Z', 'reference_odds': '2026-12-04T13:52:56.970064Z', 'results': '2026-12-04T15:23:31.466970Z'}, 'violations': [], 'ok': True}
-- no freshness violations
-
-## Recommendations
-**NO BETS** — no contract met the robust-edge bar under an authority level that permits recommendations.
-
-## Shadow / research-only expressions (1)
-These pass the robust-edge bar but their model family is RESEARCH_ONLY or SHADOW. They are NOT recommendations.
-- Athletic Club vs Real Madrid · Result: away · NO @ 0.3700 · fair 57.9% [39.2%–75.8%] · edge +19.3% · P(+) 91% · RESEARCH_ONLY · `KXLALIGAGAME-26DEC06ATHRMA-RMA`
-
-## Expressions removed by the reducer (1)
-- `KXLALIGAGAME-26DEC06ATHRMA-ATH` yes: dominated by KXLALIGAGAME-26DEC06ATHRMA-RMA/no (corr +0.60)
-
-## Events
-- Athletic Club vs Real Madrid (La Liga) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.30-1.50 · 1X2 33%/25%/42%
-
-{
-  "outputs": {
-    "json": "work/runs/_pending/run_output.v1.json",
-    "md": "work/runs/_pending/RUN_SOCCER.md",
-    "contracts": "work/runs/_pending/priced_contracts.json",
-    "coverage": "work/runs/_pending/coverage.json",
-    "diagnostics": "work/runs/_pending/coverage_diagnostics.json"
-  },
-  "simulated": [
-    "fx:esp.la_liga:2026-27:esp.athletic_bilbao:esp.real_madrid:matchday_15"
-  ],
-  "repriced": [],
-  "archived_records": 3
-}
-[dispatch] holding 7.6 min (next window opens in 112.7 min)
-[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
-{
-  "batch": "cap-20261204T153826Z",
-  "complete": true,
-  "discovered": 4334,
-  "written": 878,
-  "path": "work/snapshots/2026-12-04/cap-20261204T153826Z.jsonl"
-}
-[slate] {"slate_id": "slate-20261204T153827Z-8507ed", "mode": "reprice_only", "fixtures": 37, "contract_sides": 360, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.392, "price_changes_vs_previous": 10}
-[dispatch] holding 8.0 min (next window opens in 98.7 min)
-[dispatch] holding 0.7 min (next window opens in 90.8 min)
-[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
-{
-  "batch": "cap-20261204T155329Z",
-  "complete": true,
-  "discovered": 4335,
-  "written": 1024,
-  "path": "work/snapshots/2026-12-04/cap-20261204T155329Z.jsonl"
-}
-[slate] {"slate_id": "slate-20261204T155329Z-a45ae6", "mode": "reprice_only", "fixtures": 37, "contract_sides": 360, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.234, "price_changes_vs_previous": 11}
-[dispatch] holding 8.4 min (next window opens in 83.4 min)
-[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
-{
-  "batch": "cap-20261204T160829Z",
-  "complete": true,
-  "discovered": 4334,
-  "written": 1078,
-  "path": "work/snapshots/2026-12-04/cap-20261204T160829Z.jsonl"
-}
-[slate] {"slate_id": "slate-20261204T160830Z-92a9d6", "mode": "reprice_only", "fixtures": 37, "contract_sides": 360, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.23, "price_changes_vs_previous": 25}
-[dispatch] holding 7.8 min (next window opens in 68.6 min)
-[dispatch] holding 0.7 min (next window opens in 60.8 min)
-[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
-{
-  "batch": "cap-20261204T162330Z",
-  "complete": true,
-  "discovered": 4400,
-  "written": 878,
-  "path": "work/snapshots/2026-12-04/cap-20261204T162330Z.jsonl"
-}
-[data] historical: 3298 matches from club_football_match_data; flags=['ok']
-[data] eng.premier_league 2026-27: 380 fixtures, 45 results (25 new vs historical)
-[data] esp.la_liga 2026-27: 380 fixtures, 64 results (36 new vs historical)
-[data] ger.bundesliga 2026-27: 306 fixtures, 33 results (25 new vs historical)
-[data] ita.serie_a 2026-27: 380 fixtures, 50 results (30 new vs historical)
-[data] fra.ligue_1 2026-27: 306 fixtures, 41 results (24 new vs historical)
-[data] usa.mls: espn 7 fixtures, 1300 pooled results (usa.1)
-[data] mex.liga_mx: espn 4 fixtures, 767 pooled results (mex.1)
-[data] bra.serie_a: espn 10 fixtures, 759 pooled results (bra.1)
-[data] arg.primera: espn 2 fixtures, 1239 pooled results (arg.1)
-[data] uefa.nations_league: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] fifa.friendly: espn 1 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] concacaf.nations_league: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] fifa.world_cup_qualifiers: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] uefa.euro_qualifiers: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[kalshi] fast mode: sweeping 253 series with markets at the last full discovery
-[kalshi] fast reconciliation: {"complete_relative_to_full": true, "evidence_level": "series"}
-[kalshi] {"run_id": "disc-20261204T161958Z-335a6c", "complete": true, "series_total": 17416, "series_by_ownership": {"not_soccer": 15700, "soccer": 1578, "ambiguous": 138}, "series_swept": 448, "series_ambiguous_unswept": 136, "series_skipped_fast_mode": 1132, "series_ambiguous_unswept_tickers": ["KX1HOMEGAME", "KX1STHOMEGAME", "KXACQUIREMANU", "KXAFCA", "KXAFCAC1H", "KXAFCAC1HBTTS", "KXAFCAC1HSPREAD", "KXAFCAC1HTOTAL", "KXAFCACADVANCE", "KXAFCACBTTS", "KXAFCACFTTS", "KXAFCACGAME", "KXAFCACMOV", "KXAFCACSCORE", "KXAFCACSPREAD", "KXAFCACTEAMTOTAL", "KXAFCACTOTAL", "KXAFCCL1H", "KXAFCCL1HBTTS", "KXAFCCL1HSPREAD", "KXAFCCL1HTOTAL", "KXAFCCL2ADVANCE", "KXAFCCL2BTTS", "KXAFCCL2SPREAD", "KXAFCCL2TOTAL", "KXAFCCLADVANCE", "KXAFCCLBTTS", "KXAFCCLFTTS", "KXAFCCLGAME", "KXAFCCLMOF", "KXAFCCLMOV", "KXAFCCLSCORE", "KXAFCCLSPREAD", "KXAFCCLTEAMTOTAL", "KXAFCCLTOTAL", "KXAFCON", "KXAFCON1H", "KXAFCON1HBTTS", "KXAFCON1HSPREAD", "KXAFCON1HTOTAL", "KXAFCONADVANCE", "KXAFCONBTTS", "KXAFCONFTTS", "KXAFCONGAME", "KXAFCONMOV", "KXAFCONSCORE", "KXAFCONSPREAD", "KXAFCONTEAMTOTAL", "KXAFCONTOTAL", "KXAFLGAME", "KXALEAGUE1H", "KXALEAGUE1HBTTS", "KXALEAGUE1HSPREAD", "KXALEAGUE1HTOTAL", "KXALEAGUEADVANCE", "KXALEAGUEBTTS", "KXALEAGUEGAME", "KXALEAGUESPREAD", "KXALEAGUETEAMTOTAL", "KXALEAGUETOTAL", "KXALLSVENSKANADVANCE", "KXALLSVENSKANBTTS", "KXALLSVENSKANGAME", "KXALLSVENSKANSPREAD", "KXALLSVENSKANTOTAL", "KXALMVP", "KXAPFDDHADVANCE", "KXARCHIVETEST", "KXARGNACBADVANCE", "KXARGPREMDIVADVANCE", "KXARGPREMDIVBTTS", "KXARGPREMDIVGAME", "KXARGPREMDIVSPREAD", "KXARGPREMDIVTOTAL", "KXARKCOACH", "KXARODGRETIRE", "KXARSENALCUPS", "KXASEANADVANCE", "KXASEANBTTS", "KXASEANGAME", "KXASEANSPREAD", "KXASEANTOTAL", "KXATLCOACH", "KXAUBCOACH", "KXBABYNAMEBOY", "KXBABYNAMEGIRL", "KXBALLERLEAGUE", "KXBALLERLEAGUEGAME", "KXBALOGUNPLAY", "KXBELGIANPLADVANCE", "KXBELGIANPLBTTS", "KXBELGIANPLGAME", "KXBELGIANPLSPREAD", "KXBELGIANPLTOTAL", "KXBOLPDIVADVANCE", "KXBOLPDIVGAME", "KXBRASILEIRO1H", "KXBRASILEIRO1HBTTS", "KXBRASILEIRO1HSPREAD", "KXBRASILEIRO1HTOTAL", "KXBRASILEIROADVANCE", "KXBRASILEIROBADVANCE", "KXBRASILEIROBTEAMTOTAL", "KXBRASILEIROC1H", "KXBRASILEIROC1HBTTS", "KXBRASILEIROC1HSPREAD", "KXBRASILEIROC1HTOTAL", "KXBRASILEIROCADVANCE", "KXBRASILEIROCTEAMTOTAL", "KXBRASILEIROFTTS", "KXBRASILEIROMOV", "KXBRASILEIRORELEGATION", "KXBRASILEIROSCORE", "KXBRASILEIROTEAMTOTAL", "KXBRASILEIROTOP", "KXBUNDESLIGA1H", "KXBUNDESLIGA1HBTTS", "KXBUNDESLIGA1HSCORE", "KXBUNDESLIGA1HSPREAD", "KXBUNDESLIGA1HTOTAL", "KXBUNDESLIGA2ADVANCE", "KXBUNDESLIGA2BTTS", "KXBUNDESLIGA2GAME", "KXBUNDESLIGA2H", "KXBUNDESLIGA2HBTTS", "KXBUNDESLIGA2HSPREAD", "KXBUNDESLIGA2HTOTAL", "KXBUNDESLIGA2SPREAD", "KXBUNDESLIGA2TOTAL", "KXBUNDESLIGAADVANCE", "KXBUNDESLIGABTTS", "KXBUNDESLIGACORNERS", "KXBUNDESLIGAFIRSTGOAL", "KXBUNDESLIGAFTTS", "KXBUNDESLIGAGOAL", "KXBUNDESLIGAMOV", "KXBUNDESLIGASCORE", "KXBUNDESLIGASPREAD", "KXBUNDESLIGATCORNERS", "KXBUNDESLIGATEAMTOTAL", "KXBUNDESLIGATOP4", "KXBUNDESLIGATOTAL", "KXCALCOACH", "KXCANIMAKETHIS", "KXCANPLADVANCE", "KXCANPLBTTS", "KXCANPLSPREAD", "KXCANPLTOTAL", "KXCCARCOACH", "KXCFLGAME", "KXCFLSPREAD", "KXCFLTOTAL", "KXCHLLDPADVANCE", "KXCHLLDPBTTS", "KXCHLLDPGAME", "KXCHLLDPSPREAD", "KXCHLLDPTOTAL", "KXCHNL1ADVANCE", "KXCHNL1BTTS", "KXCHNL1SPREAD", "KXCHNL1TOTAL", "KXCHNSLADVANCE", "KXCHNSLBTTS", "KXCHNSLGAME", "KXCHNSLSPREAD", "KXCHNSLTOTAL", "KXCLUBFBTTS", "KXCLUBFGAME", "KXCLUBFSPREAD", "KXCLUBFTOTAL", "KXCLUBWC", "KXCLUBWC1H", "KXCLUBWC1HBTTS", "KXCLUBWC1HSCORE", "KXCLUBWC1HSPREAD", "KXCLUBWC1HTOTAL", "KXCLUBWC2H", "KXCLUBWC2HBTTS", "KXCLUBWC2HSPREAD", "KXCLUBWC2HTOTAL", "KXCLUBWCADVANCE", "KXCLUBWCBTTS", "KXCLUBWCFTTS", "KXCLUBWCGA", "KXCLUBWCGAME", "KXCLUBWCGB", "KXCLUBWCGC", "KXCLUBWCGD", "KXCLUBWCGE", "KXCLUBWCGF", "KXCLUBWCGG", "KXCLUBWCGH", "KXCLUBWCMOF", "KXCLUBWCMOV", "KXCLUBWCSCORE", "KXCLUBWCSPREAD", "KXCLUBWCTEAMTOTAL", "KXCLUBWCTOTAL", "KXCOACHONDATE", "KXCOACHOUTOLEMISS"], "events_discovered": 17728, "contracts_discovered": 4400, "contracts_duplicate_seen": 0, "contracts_by_family": {"btts": 52, "competition_head_to_head": 20, "competition_host": 23, "competition_last_place": 132, "competition_points_margin": 30, "competition_promotion": 24, "competition_qualification": 106, "competition_relegation": 96, "competition_team_points": 384, "competition_top_n": 288, "competition_trophies": 32, "competition_winner": 877, "exact_score": 60, "first_half_btts": 2, "first_half_exact_score": 30, "first_half_handicap": 4, "first_half_result": 6, "first_half_total": 8, "first_to_score": 6, "handicap": 212, "match_result_3way": 732, "player_award": 81, "player_season_leader": 214, "season_player_total": 53, "second_half_result": 6, "soccer_special": 341, "team_total": 12, "total_goals": 314, "tournament_advancement": 164, "unknown": 91}, "contracts_by_competition_code": {"?": 555, "AFCCL2": 3, "APFDDH": 34, "ARGNACB": 6, "ARGPREMDIV": 30, "AUTBUNDES": 40, "BELCHALL": 62, "BELGIANPL": 18, "BOTOLA": 6, "BRASILEIRO": 40, "BULFL": 40, "BUNDESLIGA": 225, "CONCACAFGC": 23, "CONCACAFNL": 41, "COPAAMERICA": 22, "COPADELREY": 23, "COPADOBRASIL": 16, "DENSUPERLIGA": 12, "DFBPOKAL": 21, "DIMAYOR": 12, "EFL": 32, "EFLCHAMPIONSHIP": 24, "EFLL1": 17, "EFLL2": 28, "EFLTROPHY": 18, "EKSTRAKLASA": 18, "ENGNL": 48, "EPL": 400, "EREDIVISIE": 18, "FA": 24, "FIFAW": 24, "HUNNB1": 40, "INDSL": 34, "INTLFRIENDLY": 3, "ISRNL": 23, "KNVB": 21, "LALIGA": 273, "LALIGA2": 55, "LIGAF": 15, "LIGAMX": 121, "LIGAMX2H": 6, "LIGAPORTUGAL": 18, "LIGAPORTUGAL2": 40, "LIGUE1": 223, "MLS": 141, "MLS2H": 6, "MLSEAST": 9, "MLSWEST": 9, "PERLIGA1": 21, "PREMIERLEAGUE": 20, "QSTARS": 35, "ROML1": 46, "SAPSL": 76, "SCOCHAMP": 70, "SERIEA": 252, "SOCCER": 2, "SUPERLIG": 18, "SVK1L": 51, "TACAPORT": 20, "THAIL1": 16, "UCL": 354, "UCLLEAGUE": 16, "UECL": 36, "UEFAEURO": 60, "UEFANL": 32, "UEL": 36, "UKRPL": 68, "URYPD": 19, "USLSLW": 17, "VENFUTVE": 14, "WC": 172, "WCW": 32}, "contracts_unknown_family": 91, "request_count": 845, "retry_count": 0, "milestones_note": "milestones type=soccer_tournament_multi_leg: 24740 rows, complete=True"}
-[reference] {"groups": 90, "unmapped_fixture_groups": 40, "incomplete_groups": 0, "snapshots": 180, "provider_notes": ["43 rows, 25 skipped (unmapped division/team)", "skipped_by_division={'E2': 12, 'E3': 11, 'SC1': 2}", "unknown_teams={}", "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"], "written": 0}
-[timings] {"assemble_fit_s": 3.48, "discovery_s": 0.0, "simulate_price_archive_s": 0.92, "total_s": 4.6, "mode": "fast+prefetched_sweep"}
-[board] 1 fixtures written by this run; 38 on the board -> work/runs/latest.model_board.v1.json
-[slate] {"slate_id": "slate-20261204T162336Z-a4d258", "mode": "model_refresh_and_reprice", "fixtures": 38, "contract_sides": 366, "simulations_run": 1, "odds_api_calls": 0, "reprice_runtime_s": 0.235, "price_changes_vs_previous": 36}
-# RUN SOCCER — 2026-12-04
-Run `run-20261204T162335Z-f101d4` generated 2026-12-04T16:23:36.343866Z · filters: {'leagues': [], 'games': ['fx:fra.ligue_1:2026-27:fra.rennes:fra.brest'], 'window_hours': 49, 'confirmed_lineups_only': False}
-
-## Coverage
-- contracts discovered: **4400** (discovery complete: True)
-- contracts evaluated: 3 · excluded mechanically: 1441 · unsupported/unknown: 2956
-- **unaccounted contracts: 0**
-- by disposition: priced=3, ambiguous_ownership=3, unknown_family=91, unsupported_family=2865, unmapped_event=923, no_fixture=24, filtered_by_operator=491
-- competitions discovered: AFCCL2, APFDDH, ARGNACB, ARGPREMDIV, AUTBUNDES, BELCHALL, BELGIANPL, BOTOLA, BRASILEIRO, BULFL, BUNDESLIGA, CONCACAFGC, CONCACAFNL, COPAAMERICA, COPADELREY, COPADOBRASIL, DENSUPERLIGA, DFBPOKAL, DIMAYOR, EFL, EFLCHAMPIONSHIP, EFLL1, EFLL2, EFLTROPHY, EKSTRAKLASA, ENGNL, EPL, EREDIVISIE, FA, FIFAW, HUNNB1, INDSL, INTLFRIENDLY, ISRNL, KNVB, LALIGA, LALIGA2, LIGAF, LIGAMX, LIGAMX2H, LIGAPORTUGAL, LIGAPORTUGAL2, LIGUE1, MLS, MLS2H, MLSEAST, MLSWEST, PERLIGA1, PREMIERLEAGUE, QSTARS, ROML1, SAPSL, SCOCHAMP, SERIEA, SOCCER, SUPERLIG, SVK1L, TACAPORT, THAIL1, UCL, UCLLEAGUE, UECL, UEFAEURO, UEFANL, UEL, UKRPL, URYPD, USLSLW, VENFUTVE, WC, WCW
-
-## Freshness
-- as_of: 2026-12-04T16:23:35.459474Z; market_observed_at: 2026-12-04T16:19:58.142307Z; fixtures_observed_at: 2026-12-04T13:52:54.801555Z; results_observed_at: 2026-12-04T13:52:47.979350Z; model_fitted_at: 2026-12-04T16:23:33.914135Z; temporal_guard: {'decision_time': '2026-12-04T16:23:35.459474Z', 'checked': {'fixtures': 1, 'market_snapshots': 2, 'reference_odds': 1, 'results': 15}, 'latest_observed_at': {'fixtures': '2026-12-04T13:52:54.801555Z', 'market_snapshots': '2026-12-04T16:23:30.785331Z', 'reference_odds': '2026-12-04T13:52:56.970064Z', 'results': '2026-12-04T16:23:35.268639Z'}, 'violations': [], 'ok': True}
-- no freshness violations
-
-## Recommendations
-**NO BETS** — no contract met the robust-edge bar under an authority level that permits recommendations.
-
-## Shadow / research-only expressions (0)
-These pass the robust-edge bar but their model family is RESEARCH_ONLY or SHADOW. They are NOT recommendations.
-
-## Events
-- Rennes vs Brest (Ligue 1) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.07-1.17 · 1X2 56%/21%/23%
-
-{
-  "outputs": {
-    "json": "work/runs/_pending/run_output.v1.json",
-    "md": "work/runs/_pending/RUN_SOCCER.md",
-    "contracts": "work/runs/_pending/priced_contracts.json",
-    "coverage": "work/runs/_pending/coverage.json",
-    "diagnostics": "work/runs/_pending/coverage_diagnostics.json"
-  },
-  "simulated": [
-    "fx:fra.ligue_1:2026-27:fra.rennes:fra.brest:matchday_13"
-  ],
-  "repriced": [],
-  "archived_records": 3
-}
-[dispatch] holding 7.7 min (next window opens in 52.8 min)
-[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
-{
-  "batch": "cap-20261204T163831Z",
-  "complete": true,
-  "discovered": 4400,
-  "written": 1411,
-  "path": "work/snapshots/2026-12-04/cap-20261204T163831Z.jsonl"
-}
-[data] historical: 3298 matches from club_football_match_data; flags=['ok']
-[data] eng.premier_league 2026-27: 380 fixtures, 45 results (25 new vs historical)
-[data] esp.la_liga 2026-27: 380 fixtures, 64 results (36 new vs historical)
-[data] ger.bundesliga 2026-27: 306 fixtures, 33 results (25 new vs historical)
-[data] ita.serie_a 2026-27: 380 fixtures, 50 results (30 new vs historical)
-[data] fra.ligue_1 2026-27: 306 fixtures, 41 results (24 new vs historical)
-[data] usa.mls: espn 7 fixtures, 1300 pooled results (usa.1)
-[data] mex.liga_mx: espn 4 fixtures, 767 pooled results (mex.1)
-[data] bra.serie_a: espn 10 fixtures, 759 pooled results (bra.1)
-[data] arg.primera: espn 2 fixtures, 1239 pooled results (arg.1)
-[data] uefa.nations_league: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] fifa.friendly: espn 1 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] concacaf.nations_league: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] fifa.world_cup_qualifiers: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] uefa.euro_qualifiers: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[kalshi] fast mode: sweeping 253 series with markets at the last full discovery
-[kalshi] fast reconciliation: {"complete_relative_to_full": true, "evidence_level": "series"}
-[kalshi] {"run_id": "disc-20261204T163458Z-741356", "complete": true, "series_total": 17421, "series_by_ownership": {"not_soccer": 15705, "soccer": 1578, "ambiguous": 138}, "series_swept": 448, "series_ambiguous_unswept": 136, "series_skipped_fast_mode": 1132, "series_ambiguous_unswept_tickers": ["KX1HOMEGAME", "KX1STHOMEGAME", "KXACQUIREMANU", "KXAFCA", "KXAFCAC1H", "KXAFCAC1HBTTS", "KXAFCAC1HSPREAD", "KXAFCAC1HTOTAL", "KXAFCACADVANCE", "KXAFCACBTTS", "KXAFCACFTTS", "KXAFCACGAME", "KXAFCACMOV", "KXAFCACSCORE", "KXAFCACSPREAD", "KXAFCACTEAMTOTAL", "KXAFCACTOTAL", "KXAFCCL1H", "KXAFCCL1HBTTS", "KXAFCCL1HSPREAD", "KXAFCCL1HTOTAL", "KXAFCCL2ADVANCE", "KXAFCCL2BTTS", "KXAFCCL2SPREAD", "KXAFCCL2TOTAL", "KXAFCCLADVANCE", "KXAFCCLBTTS", "KXAFCCLFTTS", "KXAFCCLGAME", "KXAFCCLMOF", "KXAFCCLMOV", "KXAFCCLSCORE", "KXAFCCLSPREAD", "KXAFCCLTEAMTOTAL", "KXAFCCLTOTAL", "KXAFCON", "KXAFCON1H", "KXAFCON1HBTTS", "KXAFCON1HSPREAD", "KXAFCON1HTOTAL", "KXAFCONADVANCE", "KXAFCONBTTS", "KXAFCONFTTS", "KXAFCONGAME", "KXAFCONMOV", "KXAFCONSCORE", "KXAFCONSPREAD", "KXAFCONTEAMTOTAL", "KXAFCONTOTAL", "KXAFLGAME", "KXALEAGUE1H", "KXALEAGUE1HBTTS", "KXALEAGUE1HSPREAD", "KXALEAGUE1HTOTAL", "KXALEAGUEADVANCE", "KXALEAGUEBTTS", "KXALEAGUEGAME", "KXALEAGUESPREAD", "KXALEAGUETEAMTOTAL", "KXALEAGUETOTAL", "KXALLSVENSKANADVANCE", "KXALLSVENSKANBTTS", "KXALLSVENSKANGAME", "KXALLSVENSKANSPREAD", "KXALLSVENSKANTOTAL", "KXALMVP", "KXAPFDDHADVANCE", "KXARCHIVETEST", "KXARGNACBADVANCE", "KXARGPREMDIVADVANCE", "KXARGPREMDIVBTTS", "KXARGPREMDIVGAME", "KXARGPREMDIVSPREAD", "KXARGPREMDIVTOTAL", "KXARKCOACH", "KXARODGRETIRE", "KXARSENALCUPS", "KXASEANADVANCE", "KXASEANBTTS", "KXASEANGAME", "KXASEANSPREAD", "KXASEANTOTAL", "KXATLCOACH", "KXAUBCOACH", "KXBABYNAMEBOY", "KXBABYNAMEGIRL", "KXBALLERLEAGUE", "KXBALLERLEAGUEGAME", "KXBALOGUNPLAY", "KXBELGIANPLADVANCE", "KXBELGIANPLBTTS", "KXBELGIANPLGAME", "KXBELGIANPLSPREAD", "KXBELGIANPLTOTAL", "KXBOLPDIVADVANCE", "KXBOLPDIVGAME", "KXBRASILEIRO1H", "KXBRASILEIRO1HBTTS", "KXBRASILEIRO1HSPREAD", "KXBRASILEIRO1HTOTAL", "KXBRASILEIROADVANCE", "KXBRASILEIROBADVANCE", "KXBRASILEIROBTEAMTOTAL", "KXBRASILEIROC1H", "KXBRASILEIROC1HBTTS", "KXBRASILEIROC1HSPREAD", "KXBRASILEIROC1HTOTAL", "KXBRASILEIROCADVANCE", "KXBRASILEIROCTEAMTOTAL", "KXBRASILEIROFTTS", "KXBRASILEIROMOV", "KXBRASILEIRORELEGATION", "KXBRASILEIROSCORE", "KXBRASILEIROTEAMTOTAL", "KXBRASILEIROTOP", "KXBUNDESLIGA1H", "KXBUNDESLIGA1HBTTS", "KXBUNDESLIGA1HSCORE", "KXBUNDESLIGA1HSPREAD", "KXBUNDESLIGA1HTOTAL", "KXBUNDESLIGA2ADVANCE", "KXBUNDESLIGA2BTTS", "KXBUNDESLIGA2GAME", "KXBUNDESLIGA2H", "KXBUNDESLIGA2HBTTS", "KXBUNDESLIGA2HSPREAD", "KXBUNDESLIGA2HTOTAL", "KXBUNDESLIGA2SPREAD", "KXBUNDESLIGA2TOTAL", "KXBUNDESLIGAADVANCE", "KXBUNDESLIGABTTS", "KXBUNDESLIGACORNERS", "KXBUNDESLIGAFIRSTGOAL", "KXBUNDESLIGAFTTS", "KXBUNDESLIGAGOAL", "KXBUNDESLIGAMOV", "KXBUNDESLIGASCORE", "KXBUNDESLIGASPREAD", "KXBUNDESLIGATCORNERS", "KXBUNDESLIGATEAMTOTAL", "KXBUNDESLIGATOP4", "KXBUNDESLIGATOTAL", "KXCALCOACH", "KXCANIMAKETHIS", "KXCANPLADVANCE", "KXCANPLBTTS", "KXCANPLSPREAD", "KXCANPLTOTAL", "KXCCARCOACH", "KXCFLGAME", "KXCFLSPREAD", "KXCFLTOTAL", "KXCHLLDPADVANCE", "KXCHLLDPBTTS", "KXCHLLDPGAME", "KXCHLLDPSPREAD", "KXCHLLDPTOTAL", "KXCHNL1ADVANCE", "KXCHNL1BTTS", "KXCHNL1SPREAD", "KXCHNL1TOTAL", "KXCHNSLADVANCE", "KXCHNSLBTTS", "KXCHNSLGAME", "KXCHNSLSPREAD", "KXCHNSLTOTAL", "KXCLUBFBTTS", "KXCLUBFGAME", "KXCLUBFSPREAD", "KXCLUBFTOTAL", "KXCLUBWC", "KXCLUBWC1H", "KXCLUBWC1HBTTS", "KXCLUBWC1HSCORE", "KXCLUBWC1HSPREAD", "KXCLUBWC1HTOTAL", "KXCLUBWC2H", "KXCLUBWC2HBTTS", "KXCLUBWC2HSPREAD", "KXCLUBWC2HTOTAL", "KXCLUBWCADVANCE", "KXCLUBWCBTTS", "KXCLUBWCFTTS", "KXCLUBWCGA", "KXCLUBWCGAME", "KXCLUBWCGB", "KXCLUBWCGC", "KXCLUBWCGD", "KXCLUBWCGE", "KXCLUBWCGF", "KXCLUBWCGG", "KXCLUBWCGH", "KXCLUBWCMOF", "KXCLUBWCMOV", "KXCLUBWCSCORE", "KXCLUBWCSPREAD", "KXCLUBWCTEAMTOTAL", "KXCLUBWCTOTAL", "KXCOACHONDATE", "KXCOACHOUTOLEMISS"], "events_discovered": 17728, "contracts_discovered": 4400, "contracts_duplicate_seen": 0, "contracts_by_family": {"btts": 52, "competition_head_to_head": 20, "competition_host": 23, "competition_last_place": 132, "competition_points_margin": 30, "competition_promotion": 24, "competition_qualification": 106, "competition_relegation": 96, "competition_team_points": 384, "competition_top_n": 288, "competition_trophies": 32, "competition_winner": 877, "exact_score": 60, "first_half_btts": 2, "first_half_exact_score": 30, "first_half_handicap": 4, "first_half_result": 6, "first_half_total": 8, "first_to_score": 6, "handicap": 212, "match_result_3way": 732, "player_award": 81, "player_season_leader": 214, "season_player_total": 53, "second_half_result": 6, "soccer_special": 341, "team_total": 12, "total_goals": 314, "tournament_advancement": 164, "unknown": 91}, "contracts_by_competition_code": {"?": 555, "AFCCL2": 3, "APFDDH": 34, "ARGNACB": 6, "ARGPREMDIV": 30, "AUTBUNDES": 40, "BELCHALL": 62, "BELGIANPL": 18, "BOTOLA": 6, "BRASILEIRO": 40, "BULFL": 40, "BUNDESLIGA": 225, "CONCACAFGC": 23, "CONCACAFNL": 41, "COPAAMERICA": 22, "COPADELREY": 23, "COPADOBRASIL": 16, "DENSUPERLIGA": 12, "DFBPOKAL": 21, "DIMAYOR": 12, "EFL": 32, "EFLCHAMPIONSHIP": 24, "EFLL1": 17, "EFLL2": 28, "EFLTROPHY": 18, "EKSTRAKLASA": 18, "ENGNL": 48, "EPL": 400, "EREDIVISIE": 18, "FA": 24, "FIFAW": 24, "HUNNB1": 40, "INDSL": 34, "INTLFRIENDLY": 3, "ISRNL": 23, "KNVB": 21, "LALIGA": 273, "LALIGA2": 55, "LIGAF": 15, "LIGAMX": 121, "LIGAMX2H": 6, "LIGAPORTUGAL": 18, "LIGAPORTUGAL2": 40, "LIGUE1": 223, "MLS": 141, "MLS2H": 6, "MLSEAST": 9, "MLSWEST": 9, "PERLIGA1": 21, "PREMIERLEAGUE": 20, "QSTARS": 35, "ROML1": 46, "SAPSL": 76, "SCOCHAMP": 70, "SERIEA": 252, "SOCCER": 2, "SUPERLIG": 18, "SVK1L": 51, "TACAPORT": 20, "THAIL1": 16, "UCL": 354, "UCLLEAGUE": 16, "UECL": 36, "UEFAEURO": 60, "UEFANL": 32, "UEL": 36, "UKRPL": 68, "URYPD": 19, "USLSLW": 17, "VENFUTVE": 14, "WC": 172, "WCW": 32}, "contracts_unknown_family": 91, "request_count": 845, "retry_count": 0, "milestones_note": "milestones type=soccer_tournament_multi_leg: 24740 rows, complete=True"}
-[reference] {"groups": 90, "unmapped_fixture_groups": 40, "incomplete_groups": 0, "snapshots": 180, "provider_notes": ["43 rows, 25 skipped (unmapped division/team)", "skipped_by_division={'E2': 12, 'E3': 11, 'SC1': 2}", "unknown_teams={}", "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"], "written": 0}
-[timings] {"assemble_fit_s": 3.48, "discovery_s": 0.0, "simulate_price_archive_s": 1.41, "total_s": 5.09, "mode": "fast+prefetched_sweep"}
-[board] 2 fixtures written by this run; 40 on the board -> work/runs/latest.model_board.v1.json
-[slate] {"slate_id": "slate-20261204T163837Z-01ab69", "mode": "model_refresh_and_reprice", "fixtures": 40, "contract_sides": 378, "simulations_run": 2, "odds_api_calls": 0, "reprice_runtime_s": 0.236, "price_changes_vs_previous": 36}
-# RUN SOCCER — 2026-12-04
-Run `run-20261204T163836Z-ee6b6c` generated 2026-12-04T16:38:37.696309Z · filters: {'leagues': [], 'games': ['fx:eng.premier_league:2026-27:eng.tottenham:eng.arsenal', 'fx:ger.bundesliga:2026-27:ger.elversberg:ger.stuttgart'], 'window_hours': 49, 'confirmed_lineups_only': False}
-
-## Coverage
-- contracts discovered: **4400** (discovery complete: True)
-- contracts evaluated: 6 · excluded mechanically: 1438 · unsupported/unknown: 2956
-- **unaccounted contracts: 0**
-- by disposition: priced=6, ambiguous_ownership=3, unknown_family=91, unsupported_family=2865, unmapped_event=923, no_fixture=24, filtered_by_operator=488
-- competitions discovered: AFCCL2, APFDDH, ARGNACB, ARGPREMDIV, AUTBUNDES, BELCHALL, BELGIANPL, BOTOLA, BRASILEIRO, BULFL, BUNDESLIGA, CONCACAFGC, CONCACAFNL, COPAAMERICA, COPADELREY, COPADOBRASIL, DENSUPERLIGA, DFBPOKAL, DIMAYOR, EFL, EFLCHAMPIONSHIP, EFLL1, EFLL2, EFLTROPHY, EKSTRAKLASA, ENGNL, EPL, EREDIVISIE, FA, FIFAW, HUNNB1, INDSL, INTLFRIENDLY, ISRNL, KNVB, LALIGA, LALIGA2, LIGAF, LIGAMX, LIGAMX2H, LIGAPORTUGAL, LIGAPORTUGAL2, LIGUE1, MLS, MLS2H, MLSEAST, MLSWEST, PERLIGA1, PREMIERLEAGUE, QSTARS, ROML1, SAPSL, SCOCHAMP, SERIEA, SOCCER, SUPERLIG, SVK1L, TACAPORT, THAIL1, UCL, UCLLEAGUE, UECL, UEFAEURO, UEFANL, UEL, UKRPL, URYPD, USLSLW, VENFUTVE, WC, WCW
-
-## Freshness
-- as_of: 2026-12-04T16:38:36.321945Z; market_observed_at: 2026-12-04T16:34:58.220711Z; fixtures_observed_at: 2026-12-04T13:52:54.801555Z; results_observed_at: 2026-12-04T13:52:47.979350Z; model_fitted_at: 2026-12-04T16:38:34.758247Z; temporal_guard: {'decision_time': '2026-12-04T16:38:36.321945Z', 'checked': {'fixtures': 1, 'market_snapshots': 2, 'reference_odds': 1, 'results': 15}, 'latest_observed_at': {'fixtures': '2026-12-04T13:52:54.801555Z', 'market_snapshots': '2026-12-04T16:38:31.586270Z', 'reference_odds': '2026-12-04T13:52:56.970064Z', 'results': '2026-12-04T16:38:36.123022Z'}, 'violations': [], 'ok': True}
-- no freshness violations
-
-## Recommendations
-**NO BETS** — no contract met the robust-edge bar under an authority level that permits recommendations.
-
-## Shadow / research-only expressions (1)
-These pass the robust-edge bar but their model family is RESEARCH_ONLY or SHADOW. They are NOT recommendations.
-- SV Elversberg vs VfB Stuttgart · Result: away · NO @ 0.4900 · fair 72.6% [49.3%–91.8%] · edge +21.9% · P(+) 88% · RESEARCH_ONLY · `KXBUNDESLIGAGAME-26DEC06SVEVFB-VFB`
-
-## Expressions removed by the reducer (1)
-- `KXBUNDESLIGAGAME-26DEC06SVEVFB-SVE` yes: redundant with KXBUNDESLIGAGAME-26DEC06SVEVFB-VFB/no (corr +0.63); best expression kept
-
-## Events
-- Tottenham Hotspur vs Arsenal (Premier League) 2026-12-05T15:00:00Z · markets 3/3 evaluated · lineups unknown · xG 0.92-1.56 · 1X2 23%/26%/51%
-- SV Elversberg vs VfB Stuttgart (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.00-1.33 · 1X2 52%/21%/27%
-
-{
-  "outputs": {
-    "json": "work/runs/_pending/run_output.v1.json",
-    "md": "work/runs/_pending/RUN_SOCCER.md",
-    "contracts": "work/runs/_pending/priced_contracts.json",
-    "coverage": "work/runs/_pending/coverage.json",
-    "diagnostics": "work/runs/_pending/coverage_diagnostics.json"
-  },
-  "simulated": [
-    "fx:eng.premier_league:2026-27:eng.tottenham:eng.arsenal:matchday_14",
-    "fx:ger.bundesliga:2026-27:ger.elversberg:ger.stuttgart:matchday_12"
-  ],
-  "repriced": [],
-  "archived_records": 6
-}
-[dispatch] holding 7.0 min (next window opens in 37.8 min)
-[dispatch] holding 0.8 min (next window opens in 30.8 min)
-[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
-{
-  "batch": "cap-20261204T165334Z",
-  "complete": true,
-  "discovered": 4400,
-  "written": 730,
-  "path": "work/snapshots/2026-12-04/cap-20261204T165334Z.jsonl"
-}
-[slate] {"slate_id": "slate-20261204T165335Z-951a1f", "mode": "reprice_only", "fixtures": 40, "contract_sides": 378, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.241, "price_changes_vs_previous": 8}
-[dispatch] holding 8.5 min (next window opens in 23.5 min)
-[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
-{
-  "batch": "cap-20261204T170834Z",
-  "complete": true,
-  "discovered": 4421,
-  "written": 846,
-  "path": "work/snapshots/2026-12-04/cap-20261204T170834Z.jsonl"
-}
-[data] historical: 3298 matches from club_football_match_data; flags=['ok']
-[data] eng.premier_league 2026-27: 380 fixtures, 45 results (25 new vs historical)
-[data] esp.la_liga 2026-27: 380 fixtures, 64 results (36 new vs historical)
-[data] ger.bundesliga 2026-27: 306 fixtures, 33 results (25 new vs historical)
-[data] ita.serie_a 2026-27: 380 fixtures, 50 results (30 new vs historical)
-[data] fra.ligue_1 2026-27: 306 fixtures, 41 results (24 new vs historical)
-[data] usa.mls: espn 7 fixtures, 1300 pooled results (usa.1)
-[data] mex.liga_mx: espn 4 fixtures, 767 pooled results (mex.1)
-[data] bra.serie_a: espn 10 fixtures, 759 pooled results (bra.1)
-[data] arg.primera: espn 2 fixtures, 1239 pooled results (arg.1)
-[data] uefa.nations_league: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] fifa.friendly: espn 1 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] concacaf.nations_league: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] fifa.world_cup_qualifiers: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[data] uefa.euro_qualifiers: espn 0 fixtures, 1241 pooled results (uefa.nations,fifa.friendly,fifa.worldq.uefa,fifa.worldq.conmebol,fifa.worldq.concacaf,fifa.worldq.afc,fifa.worldq.caf,uefa.euroq,concacaf.nations.league)
-[kalshi] fast mode: sweeping 253 series with markets at the last full discovery
-[kalshi] fast reconciliation: {"complete_relative_to_full": true, "evidence_level": "series"}
-[kalshi] {"run_id": "disc-20261204T170501Z-cbab99", "complete": true, "series_total": 17423, "series_by_ownership": {"not_soccer": 15707, "soccer": 1578, "ambiguous": 138}, "series_swept": 448, "series_ambiguous_unswept": 136, "series_skipped_fast_mode": 1132, "series_ambiguous_unswept_tickers": ["KX1HOMEGAME", "KX1STHOMEGAME", "KXACQUIREMANU", "KXAFCA", "KXAFCAC1H", "KXAFCAC1HBTTS", "KXAFCAC1HSPREAD", "KXAFCAC1HTOTAL", "KXAFCACADVANCE", "KXAFCACBTTS", "KXAFCACFTTS", "KXAFCACGAME", "KXAFCACMOV", "KXAFCACSCORE", "KXAFCACSPREAD", "KXAFCACTEAMTOTAL", "KXAFCACTOTAL", "KXAFCCL1H", "KXAFCCL1HBTTS", "KXAFCCL1HSPREAD", "KXAFCCL1HTOTAL", "KXAFCCL2ADVANCE", "KXAFCCL2BTTS", "KXAFCCL2SPREAD", "KXAFCCL2TOTAL", "KXAFCCLADVANCE", "KXAFCCLBTTS", "KXAFCCLFTTS", "KXAFCCLGAME", "KXAFCCLMOF", "KXAFCCLMOV", "KXAFCCLSCORE", "KXAFCCLSPREAD", "KXAFCCLTEAMTOTAL", "KXAFCCLTOTAL", "KXAFCON", "KXAFCON1H", "KXAFCON1HBTTS", "KXAFCON1HSPREAD", "KXAFCON1HTOTAL", "KXAFCONADVANCE", "KXAFCONBTTS", "KXAFCONFTTS", "KXAFCONGAME", "KXAFCONMOV", "KXAFCONSCORE", "KXAFCONSPREAD", "KXAFCONTEAMTOTAL", "KXAFCONTOTAL", "KXAFLGAME", "KXALEAGUE1H", "KXALEAGUE1HBTTS", "KXALEAGUE1HSPREAD", "KXALEAGUE1HTOTAL", "KXALEAGUEADVANCE", "KXALEAGUEBTTS", "KXALEAGUEGAME", "KXALEAGUESPREAD", "KXALEAGUETEAMTOTAL", "KXALEAGUETOTAL", "KXALLSVENSKANADVANCE", "KXALLSVENSKANBTTS", "KXALLSVENSKANGAME", "KXALLSVENSKANSPREAD", "KXALLSVENSKANTOTAL", "KXALMVP", "KXAPFDDHADVANCE", "KXARCHIVETEST", "KXARGNACBADVANCE", "KXARGPREMDIVADVANCE", "KXARGPREMDIVBTTS", "KXARGPREMDIVGAME", "KXARGPREMDIVSPREAD", "KXARGPREMDIVTOTAL", "KXARKCOACH", "KXARODGRETIRE", "KXARSENALCUPS", "KXASEANADVANCE", "KXASEANBTTS", "KXASEANGAME", "KXASEANSPREAD", "KXASEANTOTAL", "KXATLCOACH", "KXAUBCOACH", "KXBABYNAMEBOY", "KXBABYNAMEGIRL", "KXBALLERLEAGUE", "KXBALLERLEAGUEGAME", "KXBALOGUNPLAY", "KXBELGIANPLADVANCE", "KXBELGIANPLBTTS", "KXBELGIANPLGAME", "KXBELGIANPLSPREAD", "KXBELGIANPLTOTAL", "KXBOLPDIVADVANCE", "KXBOLPDIVGAME", "KXBRASILEIRO1H", "KXBRASILEIRO1HBTTS", "KXBRASILEIRO1HSPREAD", "KXBRASILEIRO1HTOTAL", "KXBRASILEIROADVANCE", "KXBRASILEIROBADVANCE", "KXBRASILEIROBTEAMTOTAL", "KXBRASILEIROC1H", "KXBRASILEIROC1HBTTS", "KXBRASILEIROC1HSPREAD", "KXBRASILEIROC1HTOTAL", "KXBRASILEIROCADVANCE", "KXBRASILEIROCTEAMTOTAL", "KXBRASILEIROFTTS", "KXBRASILEIROMOV", "KXBRASILEIRORELEGATION", "KXBRASILEIROSCORE", "KXBRASILEIROTEAMTOTAL", "KXBRASILEIROTOP", "KXBUNDESLIGA1H", "KXBUNDESLIGA1HBTTS", "KXBUNDESLIGA1HSCORE", "KXBUNDESLIGA1HSPREAD", "KXBUNDESLIGA1HTOTAL", "KXBUNDESLIGA2ADVANCE", "KXBUNDESLIGA2BTTS", "KXBUNDESLIGA2GAME", "KXBUNDESLIGA2H", "KXBUNDESLIGA2HBTTS", "KXBUNDESLIGA2HSPREAD", "KXBUNDESLIGA2HTOTAL", "KXBUNDESLIGA2SPREAD", "KXBUNDESLIGA2TOTAL", "KXBUNDESLIGAADVANCE", "KXBUNDESLIGABTTS", "KXBUNDESLIGACORNERS", "KXBUNDESLIGAFIRSTGOAL", "KXBUNDESLIGAFTTS", "KXBUNDESLIGAGOAL", "KXBUNDESLIGAMOV", "KXBUNDESLIGASCORE", "KXBUNDESLIGASPREAD", "KXBUNDESLIGATCORNERS", "KXBUNDESLIGATEAMTOTAL", "KXBUNDESLIGATOP4", "KXBUNDESLIGATOTAL", "KXCALCOACH", "KXCANIMAKETHIS", "KXCANPLADVANCE", "KXCANPLBTTS", "KXCANPLSPREAD", "KXCANPLTOTAL", "KXCCARCOACH", "KXCFLGAME", "KXCFLSPREAD", "KXCFLTOTAL", "KXCHLLDPADVANCE", "KXCHLLDPBTTS", "KXCHLLDPGAME", "KXCHLLDPSPREAD", "KXCHLLDPTOTAL", "KXCHNL1ADVANCE", "KXCHNL1BTTS", "KXCHNL1SPREAD", "KXCHNL1TOTAL", "KXCHNSLADVANCE", "KXCHNSLBTTS", "KXCHNSLGAME", "KXCHNSLSPREAD", "KXCHNSLTOTAL", "KXCLUBFBTTS", "KXCLUBFGAME", "KXCLUBFSPREAD", "KXCLUBFTOTAL", "KXCLUBWC", "KXCLUBWC1H", "KXCLUBWC1HBTTS", "KXCLUBWC1HSCORE", "KXCLUBWC1HSPREAD", "KXCLUBWC1HTOTAL", "KXCLUBWC2H", "KXCLUBWC2HBTTS", "KXCLUBWC2HSPREAD", "KXCLUBWC2HTOTAL", "KXCLUBWCADVANCE", "KXCLUBWCBTTS", "KXCLUBWCFTTS", "KXCLUBWCGA", "KXCLUBWCGAME", "KXCLUBWCGB", "KXCLUBWCGC", "KXCLUBWCGD", "KXCLUBWCGE", "KXCLUBWCGF", "KXCLUBWCGG", "KXCLUBWCGH", "KXCLUBWCMOF", "KXCLUBWCMOV", "KXCLUBWCSCORE", "KXCLUBWCSPREAD", "KXCLUBWCTEAMTOTAL", "KXCLUBWCTOTAL", "KXCOACHONDATE", "KXCOACHOUTOLEMISS"], "events_discovered": 17737, "contracts_discovered": 4421, "contracts_duplicate_seen": 0, "contracts_by_family": {"btts": 53, "competition_head_to_head": 20, "competition_host": 23, "competition_last_place": 132, "competition_points_margin": 30, "competition_promotion": 24, "competition_qualification": 106, "competition_relegation": 96, "competition_team_points": 384, "competition_top_n": 288, "competition_trophies": 32, "competition_winner": 877, "exact_score": 60, "first_half_btts": 2, "first_half_exact_score": 30, "first_half_handicap": 4, "first_half_result": 9, "first_half_total": 8, "first_to_score": 6, "handicap": 214, "match_result_3way": 732, "player_award": 81, "player_season_leader": 214, "season_player_total": 53, "second_half_result": 6, "soccer_special": 341, "team_total": 18, "total_goals": 323, "tournament_advancement": 164, "unknown": 91}, "contracts_by_competition_code": {"?": 555, "AFCCL2": 3, "APFDDH": 34, "ARGNACB": 6, "ARGPREMDIV": 30, "AUTBUNDES": 40, "BELCHALL": 62, "BELGIANPL": 18, "BOTOLA": 6, "BRASILEIRO": 40, "BULFL": 40, "BUNDESLIGA": 225, "CONCACAFGC": 23, "CONCACAFNL": 41, "COPAAMERICA": 22, "COPADELREY": 23, "COPADOBRASIL": 16, "DENSUPERLIGA": 12, "DFBPOKAL": 21, "DIMAYOR": 12, "EFL": 32, "EFLCHAMPIONSHIP": 24, "EFLL1": 17, "EFLL2": 28, "EFLTROPHY": 18, "EKSTRAKLASA": 18, "ENGNL": 48, "EPL": 400, "EREDIVISIE": 18, "FA": 24, "FIFAW": 24, "HUNNB1": 40, "INDSL": 34, "INTLFRIENDLY": 3, "ISRNL": 23, "KNVB": 21, "LALIGA": 273, "LALIGA2": 55, "LIGAF": 15, "LIGAMX": 121, "LIGAMX2H": 6, "LIGAPORTUGAL": 18, "LIGAPORTUGAL2": 40, "LIGUE1": 223, "MLS": 150, "MLS2H": 11, "MLSEAST": 9, "MLSWEST": 9, "PERLIGA1": 21, "PREMIERLEAGUE": 20, "QSTARS": 35, "ROML1": 46, "SAPSL": 76, "SCOCHAMP": 70, "SERIEA": 252, "SOCCER": 2, "SUPERLIG": 18, "SVK1L": 58, "TACAPORT": 20, "THAIL1": 16, "UCL": 354, "UCLLEAGUE": 16, "UECL": 36, "UEFAEURO": 60, "UEFANL": 32, "UEL": 36, "UKRPL": 68, "URYPD": 19, "USLSLW": 17, "VENFUTVE": 14, "WC": 172, "WCW": 32}, "contracts_unknown_family": 91, "request_count": 845, "retry_count": 0, "milestones_note": "milestones type=soccer_tournament_multi_leg: 24740 rows, complete=True"}
-[reference] {"groups": 90, "unmapped_fixture_groups": 40, "incomplete_groups": 0, "snapshots": 180, "provider_notes": ["43 rows, 25 skipped (unmapped division/team)", "skipped_by_division={'E2': 12, 'E3': 11, 'SC1': 2}", "unknown_teams={}", "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"], "written": 0}
-[timings] {"assemble_fit_s": 3.96, "discovery_s": 0.01, "simulate_price_archive_s": 5.84, "total_s": 10.05, "mode": "fast+prefetched_sweep"}
-[board] 2 fixtures written by this run; 42 on the board -> work/runs/latest.model_board.v1.json
-[slate] {"slate_id": "slate-20261204T170845Z-cdc373", "mode": "model_refresh_and_reprice", "fixtures": 42, "contract_sides": 430, "simulations_run": 2, "odds_api_calls": 0, "reprice_runtime_s": 0.277, "price_changes_vs_previous": 33}
-# RUN SOCCER — 2026-12-04
-Run `run-20261204T170839Z-4c468f` generated 2026-12-04T17:08:45.792002Z · filters: {'leagues': [], 'games': ['fx:ita.serie_a:2026-27:ita.juventus:ita.udinese', 'fx:usa.mls:2026:usa.charlotte:usa.cincinnati'], 'window_hours': 49, 'confirmed_lineups_only': False}
-
-## Coverage
-- contracts discovered: **4421** (discovery complete: True)
-- contracts evaluated: 26 · excluded mechanically: 1439 · unsupported/unknown: 2956
-- **unaccounted contracts: 0**
-- by disposition: priced=26, ambiguous_ownership=3, unknown_family=91, unsupported_family=2865, unmapped_event=935, no_fixture=24, filtered_by_operator=477
-- competitions discovered: AFCCL2, APFDDH, ARGNACB, ARGPREMDIV, AUTBUNDES, BELCHALL, BELGIANPL, BOTOLA, BRASILEIRO, BULFL, BUNDESLIGA, CONCACAFGC, CONCACAFNL, COPAAMERICA, COPADELREY, COPADOBRASIL, DENSUPERLIGA, DFBPOKAL, DIMAYOR, EFL, EFLCHAMPIONSHIP, EFLL1, EFLL2, EFLTROPHY, EKSTRAKLASA, ENGNL, EPL, EREDIVISIE, FA, FIFAW, HUNNB1, INDSL, INTLFRIENDLY, ISRNL, KNVB, LALIGA, LALIGA2, LIGAF, LIGAMX, LIGAMX2H, LIGAPORTUGAL, LIGAPORTUGAL2, LIGUE1, MLS, MLS2H, MLSEAST, MLSWEST, PERLIGA1, PREMIERLEAGUE, QSTARS, ROML1, SAPSL, SCOCHAMP, SERIEA, SOCCER, SUPERLIG, SVK1L, TACAPORT, THAIL1, UCL, UCLLEAGUE, UECL, UEFAEURO, UEFANL, UEL, UKRPL, URYPD, USLSLW, VENFUTVE, WC, WCW
-
-## Freshness
-- as_of: 2026-12-04T17:08:39.998928Z; market_observed_at: 2026-12-04T17:05:01.432825Z; fixtures_observed_at: 2026-12-04T13:52:54.801555Z; results_observed_at: 2026-12-04T13:52:47.979350Z; model_fitted_at: 2026-12-04T17:08:38.140071Z; temporal_guard: {'decision_time': '2026-12-04T17:08:39.998928Z', 'checked': {'fixtures': 1, 'market_snapshots': 2, 'reference_odds': 1, 'results': 15}, 'latest_observed_at': {'fixtures': '2026-12-04T13:52:54.801555Z', 'market_snapshots': '2026-12-04T17:08:34.783155Z', 'reference_odds': '2026-12-04T13:52:56.970064Z', 'results': '2026-12-04T17:08:39.752013Z'}, 'violations': [], 'ok': True}
-- no freshness violations
-
-## Recommendations
-**NO BETS** — no contract met the robust-edge bar under an authority level that permits recommendations.
-
-## Shadow / research-only expressions (3)
-These pass the robust-edge bar but their model family is RESEARCH_ONLY or SHADOW. They are NOT recommendations.
-- Charlotte FC vs FC Cincinnati · Result: home · YES @ 0.4400 · fair 64.9% [49.8%–79.2%] · edge +19.1% · P(+) 94% · RESEARCH_ONLY · `KXMLSGAME-26DEC06CLTCIN-CLT`
-- Charlotte FC vs FC Cincinnati · away wins by more than 1.5 · NO @ 0.8600 · fair 93.5% [88.6%–97.7%] · edge +6.7% · P(+) 94% · RESEARCH_ONLY · `KXMLSSPREAD-26DEC06CLTCIN-CIN2`
-- Charlotte FC vs FC Cincinnati · btts · NO @ 0.3300 · fair 41.5% [30.7%–52.2%] · edge +7.0% · P(+) 80% · RESEARCH_ONLY · `KXMLSBTTS-26DEC06CLTCIN-BTTS`
-
-## Expressions removed by the reducer (4)
-- `KXMLSSPREAD-26DEC06CLTCIN-CLT2` yes: dominated by KXMLSGAME-26DEC06CLTCIN-CLT/yes (corr +0.64)
-- `KXMLSGAME-26DEC06CLTCIN-CIN` no: dominated by KXMLSGAME-26DEC06CLTCIN-CLT/yes (corr +0.62)
-- `KXMLSSPREAD-26DEC06CLTCIN-CLT3` yes: dominated by KXMLSGAME-26DEC06CLTCIN-CLT/yes (corr +0.43)
-- `KXMLSGAME-26DEC06CLTCIN-TIE` no: dominated by KXMLSGAME-26DEC06CLTCIN-CLT/yes (corr +0.63)
-
-## Events
-- Juventus vs Udinese (Serie A) 2026-12-06T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.72-0.92 · 1X2 55%/23%/22%
-- Charlotte FC vs FC Cincinnati (Major League Soccer) 2026-12-06T17:00:00Z · markets 23/23 evaluated · lineups unknown · xG 2.38-1.11 · 1X2 65%/18%/17%
-
-{
-  "outputs": {
-    "json": "work/runs/_pending/run_output.v1.json",
-    "md": "work/runs/_pending/RUN_SOCCER.md",
-    "contracts": "work/runs/_pending/priced_contracts.json",
-    "coverage": "work/runs/_pending/coverage.json",
-    "diagnostics": "work/runs/_pending/coverage_diagnostics.json"
-  },
-  "simulated": [
-    "fx:ita.serie_a:2026-27:ita.juventus:ita.udinese:matchday_14",
-    "fx:usa.mls:2026:usa.charlotte:usa.cincinnati"
-  ],
-  "repriced": [],
-  "archived_records": 26
-}
+- Schalke 04 vs Borussia Dortmund (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.07-1.23 · 1X2 33%/28%/40%
+- SV Elversberg vs VfB Stuttgart (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.00-1.32 · 1X2 51%/21%/27%
+- RB Leipzig vs Mainz 05 (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.04-1.06 · 1X2 58%/21%/21%
+- Bayer Leverkusen vs Borussia Mönchengladbach (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.87-0.89 · 1X2 75%/14%/11%
+- SC Freiburg vs TSG Hoffenheim (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.41-1.15 · 1X2 63%/18%/19%
+- FC Augsburg vs 1. FC Köln (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.42-1.05 · 1X2 65%/18%/17%
+- Union Berlin vs Hamburger SV (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 1.85-1.12 · 1X2 53%/23%/25%
+- Eintracht Frankfurt vs Werder Bremen (Bundesliga) 2026-12-05T12:00:00Z · markets 3/3 evaluated · lineups unknown · xG 2.11-1.20 · 1X2 56%/20%/23%
