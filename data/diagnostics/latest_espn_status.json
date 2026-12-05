@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-05T01:03:35.022819+00:00",
+  "as_of": "2026-12-05T10:52:54.935168+00:00",
   "events": 520,
   "events_skipped_unmapped": 264,
   "fixtures_mapped": 256,
   "health": {
     "reasons": [
-      "weather_failures:6",
-      "weather_stopped:consecutive_failures:skipped=51"
+      "weather_failures:3",
+      "weather_stopped:consecutive_failures:skipped=71"
     ],
     "state": "DEGRADED"
   },
@@ -81,13 +81,13 @@
     "usa.usl.1"
   ],
   "lineups": {
-    "captured": 143,
-    "events": 143,
+    "captured": 141,
+    "events": 148,
     "failures": [],
     "published_post": 34,
-    "published_pre_kickoff": 1,
-    "unchanged": 0,
-    "unpublished": 108
+    "published_pre_kickoff": 0,
+    "unchanged": 7,
+    "unpublished": 114
   },
   "map_proposals": {
     "den.1": {
@@ -338,7 +338,7 @@
     }
   },
   "map_version": "4",
-  "results_appended": 10,
+  "results_appended": 0,
   "scoreboard_failures": [],
   "scoreboard_failures_n": 0,
   "scoreboard_queries": 748,
@@ -458,20 +458,17 @@
     "987": "Lillestrom"
   },
   "weather": {
-    "captured": 28,
+    "captured": 12,
     "events": 87,
     "failures": [
-      "401874729: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Viborg&count=5&language=en&form",
-      "401879216: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Bournemouth&count=5&language=en",
-      "401879215: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Birmingham&count=5&language=en&",
-      "401879210: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Manchester&count=5&language=en&",
-      "401878747: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Nottingham&count=5&language=en&",
-      "401879214: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Brentford&count=5&language=en&f"
+      "401850715: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Estadio%20La%20Portada&count=5&",
+      "401850713: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Santiago&count=5&language=en&fo",
+      "401850711: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Concepci\u00f3n&count=5&language=en&"
     ],
     "forecast_miss": 0,
-    "geocode_miss": 2,
+    "geocode_miss": 1,
     "no_venue": 0,
-    "skipped": 51,
+    "skipped": 71,
     "stopped": "consecutive_failures"
   }
 }
