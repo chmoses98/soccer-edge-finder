@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T150628Z-b3dfac` · generated 2026-12-05T15:06:28.614213Z · trigger `kickoff_chain:T-15` · mode `reprice_only`
+slate `slate-20261205T151216Z-da390b` · generated 2026-12-05T15:12:16.388537Z · trigger `kickoff_chain:T-5` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-05T15:02:51.544313Z (CURRENT at publish; CURRENT until 2026-12-05T15:22:51.544313Z, STALE after 2026-12-05T15:32:51.544313Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T15:08:40.021609Z (CURRENT at publish; CURRENT until 2026-12-05T15:28:40.021609Z, STALE after 2026-12-05T15:38:40.021609Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.20s
 
@@ -38,10 +38,10 @@ model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Monza vs Como | Result: away | yes | 0.2500 | 0.547 [0.318, 0.775] | +0.284 | +0.121 | 0.36 | - | * | RESEARCH_CANDIDATE |
+| Monza vs Como | Result: away | yes | 0.2300 | 0.547 [0.318, 0.775] | +0.305 | +0.141 | 0.36 | - | * | RESEARCH_CANDIDATE |
+| Monza vs Como | Result: home | no | 0.5300 | 0.759 [0.568, 0.920] | +0.212 | +0.104 | 0.63 | - |  | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: home | no | 0.2100 | 0.446 [0.254, 0.627] | +0.225 | +0.097 | 0.3 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: home | yes | 0.4400 | 0.649 [0.498, 0.792] | +0.191 | +0.094 | 0.53 | - | * | RESEARCH_CANDIDATE |
-| Monza vs Como | Result: home | no | 0.5500 | 0.759 [0.568, 0.920] | +0.192 | +0.084 | 0.63 | - |  | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: away | no | 0.3600 | 0.579 [0.392, 0.761] | +0.203 | +0.080 | 0.43 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home wins by more than 1.5 | yes | 0.2300 | 0.433 [0.273, 0.603] | +0.191 | +0.077 | 0.3 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: away | no | 0.6900 | 0.828 [0.729, 0.918] | +0.123 | +0.066 | 0.75 | - |  | RESEARCH_CANDIDATE |
@@ -57,8 +57,8 @@ model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 
 | Charlotte FC vs FC Cincinnati | away team total over 0.5 | no | 0.2300 | 0.345 [0.235, 0.460] | +0.102 | +0.029 | 0.25 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 2.5 | no | 0.8200 | 0.895 [0.822, 0.956] | +0.064 | +0.025 | 0.84 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: home | yes | 0.3600 | 0.486 [0.358, 0.612] | +0.110 | +0.024 | 0.38 | - |  | RESEARCH_CANDIDATE |
-| Monza vs Como | Result: draw | no | 0.7000 | 0.788 [0.710, 0.866] | +0.073 | +0.023 | 0.72 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 2.5 | no | 0.9500 | 0.980 [0.961, 0.995] | +0.026 | +0.017 | 0.96 | - |  | RESEARCH_CANDIDATE |
+| Monza vs Como | Result: draw | no | 0.7100 | 0.788 [0.710, 0.866] | +0.063 | +0.013 | 0.72 | - |  | RESEARCH_CANDIDATE |
 | Frosinone vs Inter Milan | Result: home | yes | 0.1700 | 0.344 [0.133, 0.578] | +0.164 | +0.012 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: draw | no | 0.7600 | 0.820 [0.766, 0.877] | +0.048 | +0.011 | 0.77 | - |  | RESEARCH_CANDIDATE |
 | Napoli vs Lecce | Result: draw | yes | 0.1700 | 0.237 [0.147, 0.326] | +0.058 | +0.003 | 0.17 | - | * | RESEARCH_CANDIDATE |
@@ -67,8 +67,8 @@ model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 
 
 ```
 action_MODEL_STALE: 126
-action_NO_EDGE: 334
-action_NO_QUOTE: 56
+action_NO_EDGE: 333
+action_NO_QUOTE: 57
 action_RESEARCH_CANDIDATE: 24
 contract_sides: 540
 fixtures: 21
