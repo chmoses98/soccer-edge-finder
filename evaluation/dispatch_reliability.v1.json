@@ -1,23 +1,23 @@
 {
  "schema": "dispatch_reliability_v1",
- "generated_at": "2026-12-04T17:13:12Z",
+ "generated_at": "2026-12-05T00:08:10Z",
  "cadence": {
   "external_heartbeat_minutes": null,
   "github_backup_minutes": 60
  },
  "last_wake": {
-  "started_at": "2026-12-04T17:11:10Z",
+  "started_at": "2026-12-05T00:05:37Z",
   "trigger_source": "workflow-run",
   "status": "OK",
   "no_action_reason": null
  },
  "last_24h": {
   "span_hours": 24.0,
-  "heartbeats_actual": 13,
+  "heartbeats_actual": 15,
   "heartbeats_by_source": {
    "chain": 4,
    "github-schedule-backup": 2,
-   "workflow-run": 7
+   "workflow-run": 9
   },
   "heartbeats_failed": 0,
   "heartbeats_no_work_due": 0,
@@ -27,29 +27,27 @@
   "github_backup_expected": 24,
   "github_backup_actual": 2,
   "github_backup_success": 0.08333333333333333,
-  "capture_runs": 3,
-  "capture_runs_failed": 0,
+  "capture_runs": 5,
+  "capture_runs_failed": 1,
   "paid_calls": 0,
   "credits_spent": 0,
-  "fixtures_with_horizons": 1,
-  "horizons_eligible": 5,
-  "horizons_delivered": 5,
+  "fixtures_with_horizons": 0,
+  "horizons_eligible": 0,
+  "horizons_delivered": 0,
   "horizons_missed": 0,
-  "horizon_states": {
-   "DELIVERED": 5
-  },
-  "capture_success_rate": 1.0,
-  "close_fixtures_eligible": 1,
-  "close_fixtures_delivered": 1,
-  "close_success_rate": 1.0
+  "horizon_states": {},
+  "capture_success_rate": null,
+  "close_fixtures_eligible": 0,
+  "close_fixtures_delivered": 0,
+  "close_success_rate": null
  },
  "last_7d": {
   "span_hours": 168.0,
-  "heartbeats_actual": 51,
+  "heartbeats_actual": 56,
   "heartbeats_by_source": {
-   "chain": 18,
-   "github-schedule-backup": 7,
-   "workflow-run": 26
+   "chain": 19,
+   "github-schedule-backup": 8,
+   "workflow-run": 29
   },
   "heartbeats_failed": 0,
   "heartbeats_no_work_due": 0,
@@ -57,25 +55,25 @@
   "external_heartbeats_actual": 0,
   "external_trigger_success": null,
   "github_backup_expected": 168,
-  "github_backup_actual": 7,
-  "github_backup_success": 0.041666666666666664,
-  "capture_runs": 17,
-  "capture_runs_failed": 0,
+  "github_backup_actual": 8,
+  "github_backup_success": 0.047619047619047616,
+  "capture_runs": 20,
+  "capture_runs_failed": 1,
   "paid_calls": 0,
   "credits_spent": 0,
-  "fixtures_with_horizons": 92,
-  "horizons_eligible": 452,
-  "horizons_delivered": 341,
+  "fixtures_with_horizons": 84,
+  "horizons_eligible": 411,
+  "horizons_delivered": 300,
   "horizons_missed": 111,
   "horizon_states": {
-   "DELIVERED": 341,
+   "DELIVERED": 300,
    "MISSED_BEFORE_WAKE": 84,
    "MISSED_EXECUTION_FAILURE": 27
   },
-  "capture_success_rate": 0.754424778761062,
-  "close_fixtures_eligible": 89,
-  "close_fixtures_delivered": 63,
-  "close_success_rate": 0.7078651685393258
+  "capture_success_rate": 0.7299270072992701,
+  "close_fixtures_eligible": 81,
+  "close_fixtures_delivered": 55,
+  "close_success_rate": 0.6790123456790124
  },
  "definition": "capture_success_rate = delivered / eligible horizons whose window closed in the span (NOT_APPLICABLE excluded); close_success_rate = fixtures with a T-15 or T-5 delivery / fixtures whose close windows closed in the span"
 }
