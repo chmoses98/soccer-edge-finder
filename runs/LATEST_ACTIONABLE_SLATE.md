@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T154837Z-3fb579` · generated 2026-12-05T15:48:37.214245Z · trigger `kickoff_chain:T-30` · mode `reprice_only`
+slate `slate-20261205T160042Z-560154` · generated 2026-12-05T16:00:42.097371Z · trigger `kickoff_chain:T-60` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-05T15:45:00.079166Z (CURRENT at publish; CURRENT until 2026-12-05T16:05:00.079166Z, STALE after 2026-12-05T16:15:00.079166Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T15:57:04.655293Z (CURRENT at publish; CURRENT until 2026-12-05T16:17:04.655293Z, STALE after 2026-12-05T16:27:04.655293Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-05T15:38:51.875528Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.20s
 
@@ -38,22 +38,21 @@ model board generated 2026-12-05T15:38:51.875528Z · simulations this update: 0 
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Monza vs Como | Result: home | no | 0.0300 | 0.759 [0.568, 0.920] | +0.727 | +0.619 | 0.63 | - | * | RESEARCH_CANDIDATE |
+| Monza vs Como | Result: home | no | 0.0100 | 0.759 [0.568, 0.920] | +0.748 | +0.641 | 0.63 | - | * | RESEARCH_CANDIDATE |
 | Monza vs Como | Result: away | yes | 0.0100 | 0.547 [0.318, 0.775] | +0.536 | +0.373 | 0.36 | - |  | RESEARCH_CANDIDATE |
-| Monza vs Como | Result: draw | yes | 0.0300 | 0.212 [0.134, 0.290] | +0.180 | +0.132 | 0.15 | - |  | RESEARCH_CANDIDATE |
+| Monza vs Como | Result: draw | yes | 0.0100 | 0.212 [0.134, 0.290] | +0.201 | +0.153 | 0.15 | - |  | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: home | no | 0.2100 | 0.446 [0.254, 0.627] | +0.225 | +0.097 | 0.3 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: home | yes | 0.4400 | 0.649 [0.498, 0.792] | +0.191 | +0.094 | 0.53 | - | * | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: away | no | 0.3600 | 0.579 [0.392, 0.761] | +0.203 | +0.080 | 0.43 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home wins by more than 1.5 | yes | 0.2300 | 0.433 [0.273, 0.603] | +0.191 | +0.077 | 0.3 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: away | no | 0.6900 | 0.828 [0.729, 0.918] | +0.123 | +0.066 | 0.75 | - |  | RESEARCH_CANDIDATE |
-| Rayo Vallecano vs Levante | Result: home | no | 0.2500 | 0.459 [0.257, 0.660] | +0.195 | +0.056 | 0.3 | - | * | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: draw | yes | 0.1400 | 0.255 [0.163, 0.341] | +0.107 | +0.049 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 1.5 | no | 0.5600 | 0.700 [0.575, 0.817] | +0.123 | +0.048 | 0.6 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: away | no | 0.7200 | 0.828 [0.738, 0.912] | +0.094 | +0.046 | 0.76 | - | * | RESEARCH_CANDIDATE |
 | Frosinone vs Inter Milan | Result: away | no | 0.3600 | 0.574 [0.329, 0.804] | +0.198 | +0.043 | 0.4 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 1.5 | no | 0.8600 | 0.935 [0.886, 0.977] | +0.067 | +0.041 | 0.9 | - |  | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: away | yes | 0.0700 | 0.191 [0.083, 0.317] | +0.117 | +0.036 | 0.1 | - |  | RESEARCH_CANDIDATE |
-| Rayo Vallecano vs Levante | Result: away | yes | 0.0900 | 0.237 [0.100, 0.400] | +0.141 | +0.035 | 0.12 | - |  | RESEARCH_CANDIDATE |
+| Rayo Vallecano vs Levante | Result: away | yes | 0.0900 | 0.237 [0.100, 0.400] | +0.141 | +0.035 | 0.12 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home wins by more than 2.5 | yes | 0.1100 | 0.250 [0.121, 0.399] | +0.133 | +0.034 | 0.14 | - |  | RESEARCH_CANDIDATE |
 | Guadalajara vs Monterrey | btts | no | 0.4600 | 0.581 [0.472, 0.687] | +0.103 | +0.030 | 0.49 | - | * | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: home | yes | 0.1700 | 0.333 [0.167, 0.525] | +0.153 | +0.030 | 0.19 | - |  | RESEARCH_CANDIDATE |
@@ -61,23 +60,22 @@ model board generated 2026-12-05T15:38:51.875528Z · simulations this update: 0 
 | Charlotte FC vs FC Cincinnati | away team total over 2.5 | no | 0.8200 | 0.895 [0.822, 0.956] | +0.064 | +0.025 | 0.84 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: home | yes | 0.3600 | 0.486 [0.358, 0.612] | +0.110 | +0.024 | 0.38 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 2.5 | no | 0.9500 | 0.980 [0.961, 0.995] | +0.026 | +0.017 | 0.96 | - |  | RESEARCH_CANDIDATE |
-| Frosinone vs Inter Milan | Result: home | yes | 0.1700 | 0.344 [0.133, 0.578] | +0.164 | +0.012 | 0.18 | - |  | RESEARCH_CANDIDATE |
+| Rayo Vallecano vs Levante | Result: home | no | 0.2900 | 0.459 [0.257, 0.660] | +0.154 | +0.015 | 0.3 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: draw | no | 0.7600 | 0.820 [0.766, 0.877] | +0.048 | +0.011 | 0.77 | - |  | RESEARCH_CANDIDATE |
 | Napoli vs Lecce | Result: draw | yes | 0.1700 | 0.237 [0.147, 0.326] | +0.058 | +0.003 | 0.17 | - | * | RESEARCH_CANDIDATE |
+| Frosinone vs Inter Milan | Result: home | yes | 0.1800 | 0.344 [0.133, 0.578] | +0.154 | +0.002 | 0.18 | - |  | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_MODEL_STALE: 126
-action_NO_EDGE: 329
-action_NO_QUOTE: 59
+action_MODEL_STALE: 127
+action_NO_EDGE: 326
+action_NO_QUOTE: 61
 action_RESEARCH_CANDIDATE: 26
 contract_sides: 540
 fixtures: 21
 fixtures_model_invalidated: 0
 fixtures_model_missing: 0
 ```
-
-Removed (kicked off): 10
 
 Each input has its own timestamp and freshness (model, kalshi, reference, lineup, context). Recompute at READ time: a price is CURRENT only before its `action_valid_until` (= kalshi.current_until); after that treat it as STALE_PRICE / NO ACTION and run REFRESH SOCCER SLATE. Only action == ACTIONABLE permits a bet (bet_permitted). Every model family is RESEARCH_ONLY, so RESEARCH_CANDIDATE is analysis only. Never pair a probability from this file with a price from another file or another time.
