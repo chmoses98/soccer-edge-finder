@@ -1,7 +1,7 @@
 {
  "counts": {
   "DISPATCHER_CLOSE_NO_ATTEMPT": 986,
-  "MISSED_DISPATCHER_CLOSE": 144,
+  "MISSED_DISPATCHER_CLOSE": 148,
   "PINNACLE_QUOTED_NOTHING": 2,
   "PINNACLE_VALID_CLOSE": 1
  },
@@ -1901,6 +1901,11 @@
    "close_horizon_delivered": true,
    "batch_id": null
   },
+  "fx:esp.la_liga:2026-27:esp.alaves:esp.espanyol": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
+   "batch_id": null
+  },
   "fx:esp.la_liga:2026-27:esp.alaves:esp.malaga": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
@@ -2996,6 +3001,11 @@
    "close_horizon_delivered": true,
    "batch_id": null
   },
+  "fx:fra.ligue_1:2026-27:fra.toulouse:fra.psg": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
+   "batch_id": null
+  },
   "fx:fra.ligue_1:2026-27:fra.toulouse:fra.rennes": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
@@ -3114,6 +3124,11 @@
   "fx:ger.bundesliga:2026-27:ger.bayern:ger.leipzig:matchday_6": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:ger.bundesliga:2026-27:ger.bayern:ger.paderborn": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
    "batch_id": null
   },
   "fx:ger.bundesliga:2026-27:ger.dortmund:ger.elversberg": {
@@ -3699,6 +3714,11 @@
   "fx:ita.serie_a:2026-27:ita.bologna:ita.monza:matchday_10": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:ita.serie_a:2026-27:ita.bologna:ita.roma": {
+   "state": "MISSED_DISPATCHER_CLOSE",
+   "close_horizon_delivered": false,
    "batch_id": null
   },
   "fx:ita.serie_a:2026-27:ita.bologna:ita.udinese": {
