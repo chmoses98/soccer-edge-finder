@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T132845Z-c3b26c` · generated 2026-12-05T13:28:45.063333Z · trigger `kickoff_chain:T-60` · mode `reprice_only`
+slate `slate-20261205T133432Z-8bf6ed` · generated 2026-12-05T13:34:32.174019Z · trigger `kickoff_chain:T-30` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-05T13:25:04.127966Z (CURRENT at publish; CURRENT until 2026-12-05T13:45:04.127966Z, STALE after 2026-12-05T13:55:04.127966Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T13:30:55.277205Z (CURRENT at publish; CURRENT until 2026-12-05T13:50:55.277205Z, STALE after 2026-12-05T14:00:55.277205Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.25s
 
@@ -58,23 +58,23 @@ model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 
 | AC Milan vs Parma | Result: draw | yes | 0.1400 | 0.255 [0.163, 0.341] | +0.107 | +0.049 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 1.5 | no | 0.5600 | 0.700 [0.575, 0.817] | +0.123 | +0.048 | 0.6 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: away | no | 0.7200 | 0.828 [0.738, 0.912] | +0.094 | +0.046 | 0.76 | - | * | RESEARCH_CANDIDATE |
-| Chelsea vs Liverpool | Result: away | yes | 0.1700 | 0.352 [0.171, 0.553] | +0.172 | +0.045 | 0.21 | - | * | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: away | yes | 0.1100 | 0.283 [0.116, 0.487] | +0.167 | +0.042 | 0.14 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 1.5 | no | 0.8600 | 0.935 [0.886, 0.977] | +0.067 | +0.041 | 0.9 | - |  | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: away | yes | 0.0700 | 0.191 [0.083, 0.317] | +0.117 | +0.036 | 0.1 | - |  | RESEARCH_CANDIDATE |
+| Chelsea vs Liverpool | Result: away | yes | 0.1800 | 0.352 [0.171, 0.553] | +0.161 | +0.034 | 0.21 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home wins by more than 2.5 | yes | 0.1100 | 0.250 [0.121, 0.399] | +0.133 | +0.034 | 0.14 | - |  | RESEARCH_CANDIDATE |
-| Racing Santander vs Deportivo La Coruña | Result: away | yes | 0.1800 | 0.391 [0.164, 0.649] | +0.201 | +0.032 | 0.21 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Monterrey | btts | no | 0.4600 | 0.581 [0.472, 0.687] | +0.103 | +0.030 | 0.49 | - | * | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: home | yes | 0.1700 | 0.333 [0.167, 0.525] | +0.153 | +0.030 | 0.19 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 0.5 | no | 0.2300 | 0.345 [0.235, 0.460] | +0.102 | +0.029 | 0.25 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 2.5 | no | 0.8200 | 0.895 [0.822, 0.956] | +0.064 | +0.025 | 0.84 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: home | yes | 0.3600 | 0.486 [0.358, 0.612] | +0.110 | +0.024 | 0.38 | - |  | RESEARCH_CANDIDATE |
-| Racing Santander vs Deportivo La Coruña | Result: home | no | 0.4100 | 0.610 [0.350, 0.843] | +0.183 | +0.019 | 0.42 | - |  | RESEARCH_CANDIDATE |
+| Racing Santander vs Deportivo La Coruña | Result: away | yes | 0.1900 | 0.391 [0.164, 0.649] | +0.190 | +0.022 | 0.21 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 2.5 | no | 0.9500 | 0.980 [0.961, 0.995] | +0.026 | +0.017 | 0.96 | - |  | RESEARCH_CANDIDATE |
 | Frosinone vs Inter Milan | Result: home | yes | 0.1700 | 0.344 [0.133, 0.578] | +0.164 | +0.012 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.182, 0.363] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: draw | no | 0.7600 | 0.820 [0.766, 0.877] | +0.048 | +0.011 | 0.77 | - |  | RESEARCH_CANDIDATE |
 | Chelsea vs Liverpool | Result: home | no | 0.4200 | 0.581 [0.368, 0.780] | +0.144 | +0.009 | 0.42 | - |  | RESEARCH_CANDIDATE |
+| Racing Santander vs Deportivo La Coruña | Result: home | no | 0.4200 | 0.610 [0.350, 0.843] | +0.173 | +0.009 | 0.42 | - |  | RESEARCH_CANDIDATE |
 | Napoli vs Lecce | Result: draw | yes | 0.1700 | 0.237 [0.147, 0.326] | +0.058 | +0.003 | 0.17 | - | * | RESEARCH_CANDIDATE |
 
 ## Counts
