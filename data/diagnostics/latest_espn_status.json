@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-04T17:05:56.648286+00:00",
-  "events": 468,
-  "events_skipped_unmapped": 257,
-  "fixtures_mapped": 211,
+  "as_of": "2026-12-05T01:03:35.022819+00:00",
+  "events": 520,
+  "events_skipped_unmapped": 264,
+  "fixtures_mapped": 256,
   "health": {
     "reasons": [
-      "weather_failures:3",
-      "weather_stopped:consecutive_failures:skipped=76"
+      "weather_failures:6",
+      "weather_stopped:consecutive_failures:skipped=51"
     ],
     "state": "DEGRADED"
   },
@@ -81,13 +81,13 @@
     "usa.usl.1"
   ],
   "lineups": {
-    "captured": 126,
-    "events": 126,
+    "captured": 143,
+    "events": 143,
     "failures": [],
-    "published_post": 18,
-    "published_pre_kickoff": 3,
+    "published_post": 34,
+    "published_pre_kickoff": 1,
     "unchanged": 0,
-    "unpublished": 105
+    "unpublished": 108
   },
   "map_proposals": {
     "den.1": {
@@ -207,16 +207,12 @@
         "3842": "esp.cadiz",
         "6832": "esp.almeria",
         "84": "esp.mallorca",
-        "95": "esp.valladolid",
-        "98": "esp.las_palmas",
-        "9812": "esp.girona"
+        "95": "esp.valladolid"
       },
       "unresolved": {
         "11487": "CD Sabadell",
         "12597": "Burgos",
-        "20179": "FC Andorra",
         "245": "Tenerife",
-        "2737": "Albacete",
         "3752": "Eibar",
         "3788": "Sporting Gij\u00f3n",
         "4438": "Castell\u00f3n",
@@ -232,70 +228,49 @@
         "3842": "esp.cadiz",
         "6832": "esp.almeria",
         "84": "esp.mallorca",
-        "95": "esp.valladolid",
-        "98": "esp.las_palmas",
-        "9812": "esp.girona"
+        "95": "esp.valladolid"
       },
       "unresolved": {
-        "100": "Numancia",
         "10629": "Cultural Leonesa",
         "11487": "CD Sabadell",
         "12587": "Amorebieta",
         "12597": "Burgos",
-        "131470": "Reus FC Reddis",
         "17565": "Zamora CF",
-        "17570": "Gimn\u00e1stica Torrelavega",
-        "20179": "FC Andorra",
         "20821": "Coria",
-        "21290": "CE Europa",
         "21717": "Atl\u00e9tico Paso",
         "22080": "Arosa",
-        "22430": "CD Extremadura",
         "22439": "Real \u00c1vila",
         "245": "Tenerife",
-        "2737": "Albacete",
         "3752": "Eibar",
         "3788": "Sporting Gij\u00f3n",
         "4438": "Castell\u00f3n",
         "4515": "Mirand\u00e9s",
         "5401": "Real Jaen CF",
         "5404": "Ceuta",
-        "5413": "Huesca",
-        "5419": "FC Cartagena",
         "5424": "Sant Andreu",
-        "5463": "Ponferradina",
         "5464": "Portugalete",
         "6856": "Sestao",
         "7320": "Eldense",
         "9028": "Rayo Majadahonda",
-        "91": "Real Zaragoza",
-        "9449": "Antequera CF"
+        "91": "Real Zaragoza"
       }
     },
     "ger.2": {
       "ambiguous": {},
       "proposed": {
-        "121": "ger.bochum",
-        "3812": "ger.darmstadt",
-        "7884": "ger.holstein_kiel"
+        "121": "ger.bochum"
       },
       "unresolved": {
-        "129": "Hertha Berlin",
-        "130": "Kaiserslautern",
-        "7017": "Dynamo Dresden"
+        "130": "Kaiserslautern"
       }
     },
     "ger.dfb_pokal": {
       "ambiguous": {},
       "proposed": {
-        "121": "ger.bochum",
-        "3812": "ger.darmstadt",
-        "7884": "ger.holstein_kiel"
+        "121": "ger.bochum"
       },
       "unresolved": {
-        "129": "Hertha Berlin",
-        "130": "Kaiserslautern",
-        "7017": "Dynamo Dresden"
+        "130": "Kaiserslautern"
       }
     },
     "ita.2": {
@@ -363,7 +338,7 @@
     }
   },
   "map_version": "4",
-  "results_appended": 2,
+  "results_appended": 10,
   "scoreboard_failures": [],
   "scoreboard_failures_n": 0,
   "scoreboard_queries": 748,
@@ -388,44 +363,36 @@
     "uru.1"
   ],
   "unmapped_team_ids": {
-    "100": "Numancia",
     "1010": "OFI Crete",
     "10629": "Cultural Leonesa",
     "11487": "CD Sabadell",
     "121": "VfL Bochum",
     "12587": "Amorebieta",
     "12597": "Burgos",
-    "129": "Hertha Berlin",
     "130": "Kaiserslautern",
     "13083": "Hapoel Be'er",
-    "131470": "Reus FC Reddis",
     "132144": "Salisbury FC",
     "132948": "Plymouth Parkway",
     "133370": "Wimborne Town",
     "13884": "AFC Fylde",
     "17534": "Legan\u00e9s",
     "17565": "Zamora CF",
-    "17570": "Gimn\u00e1stica Torrelavega",
     "19246": "Riga FC",
     "20024": "Ararat-Armenia",
     "20025": "Iberia 1999",
     "20028": "Kauno Zalgiris",
-    "20179": "FC Andorra",
     "20301": "Mj\u00e4llby AIF",
     "20703": "Inter D'Escaldes",
     "20821": "Coria",
-    "21290": "CE Europa",
     "21615": "Torreense",
     "21717": "Atl\u00e9tico Paso",
     "21922": "Sabah FK",
     "21943": "Egnatia",
     "22080": "Arosa",
-    "22430": "CD Extremadura",
     "22439": "Real \u00c1vila",
     "245": "Tenerife",
     "2567": "Burton Albion",
     "2588": "Guiseley",
-    "2737": "Albacete",
     "280": "Barnet",
     "285": "Stevenage",
     "293": "Dover Athletic",
@@ -455,7 +422,6 @@
     "375": "Leicester City",
     "3752": "Eibar",
     "3788": "Sporting Gij\u00f3n",
-    "3812": "SV Darmstadt 98",
     "3842": "C\u00e1diz",
     "386": "Grimsby Town",
     "387": "Bradford City",
@@ -472,20 +438,15 @@
     "510": "Viking FK",
     "5401": "Real Jaen CF",
     "5404": "Ceuta",
-    "5413": "Huesca",
-    "5419": "FC Cartagena",
     "5424": "Sant Andreu",
-    "5463": "Ponferradina",
     "5464": "Portugalete",
     "620": "SK Brann",
     "635": "Newport County",
     "642": "Barrow",
     "6832": "Almer\u00eda",
     "6856": "Sestao",
-    "7017": "Dynamo Dresden",
     "7320": "Eldense",
     "7853": "AGF",
-    "7884": "Holstein Kiel",
     "8089": "Universitatea Craiova",
     "8169": "KuPS Kuopio",
     "84": "Mallorca",
@@ -493,24 +454,24 @@
     "909": "F.C. K\u00f8benhavn",
     "91": "Real Zaragoza",
     "936": "Sint-Truidense",
-    "9449": "Antequera CF",
     "95": "Real Valladolid",
-    "98": "Las Palmas",
-    "9812": "Girona",
     "987": "Lillestrom"
   },
   "weather": {
-    "captured": 16,
-    "events": 96,
+    "captured": 28,
+    "events": 87,
     "failures": [
-      "401937615: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Cali&count=5&language=en&format",
-      "401937613: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Medellin&count=5&language=en&fo",
-      "401937614: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Manizales&count=5&language=en&f"
+      "401874729: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Viborg&count=5&language=en&form",
+      "401879216: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Bournemouth&count=5&language=en",
+      "401879215: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Birmingham&count=5&language=en&",
+      "401879210: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Manchester&count=5&language=en&",
+      "401878747: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Nottingham&count=5&language=en&",
+      "401879214: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Brentford&count=5&language=en&f"
     ],
     "forecast_miss": 0,
-    "geocode_miss": 1,
+    "geocode_miss": 2,
     "no_venue": 0,
-    "skipped": 76,
+    "skipped": 51,
     "stopped": "consecutive_failures"
   }
 }
