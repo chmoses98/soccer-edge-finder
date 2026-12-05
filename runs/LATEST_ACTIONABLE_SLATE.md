@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T162715Z-978777` · generated 2026-12-05T16:27:15.792013Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261205T163324Z-a8e8e5` · generated 2026-12-05T16:33:24.074611Z · trigger `kickoff_chain:T-60/T-30` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-05T16:23:40.484927Z (CURRENT at publish; CURRENT until 2026-12-05T16:43:40.484927Z, STALE after 2026-12-05T16:53:40.484927Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T16:29:41.391220Z (CURRENT at publish; CURRENT until 2026-12-05T16:49:41.391220Z, STALE after 2026-12-05T16:59:41.391220Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-05T15:38:51.875528Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.23s
 
@@ -65,9 +65,9 @@ model board generated 2026-12-05T15:38:51.875528Z · simulations this update: 0 
 ## Counts
 
 ```
-action_MODEL_STALE: 126
+action_MODEL_STALE: 127
 action_NO_EDGE: 328
-action_NO_QUOTE: 63
+action_NO_QUOTE: 62
 action_RESEARCH_CANDIDATE: 23
 contract_sides: 540
 fixtures: 21
