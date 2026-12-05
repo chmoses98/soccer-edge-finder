@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T082926Z-2f3db5` · generated 2026-12-05T08:29:26.634353Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261205T084428Z-3a26e0` · generated 2026-12-05T08:44:28.639499Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-05T08:25:51.595524Z (CURRENT at publish; CURRENT until 2026-12-05T08:45:51.595524Z, STALE after 2026-12-05T08:55:51.595524Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T08:40:53.488171Z (CURRENT at publish; CURRENT until 2026-12-05T09:00:53.488171Z, STALE after 2026-12-05T09:10:53.488171Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.35s
+model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.36s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -62,34 +62,34 @@ model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 
 | 2026-12-06T23:30:00Z | Vancouver Whitecaps vs San Jose Earthquakes (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 80 | 1 |
 | 2026-12-07T02:07:00Z | Guadalajara vs Monterrey (mex.liga_mx) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
 
-## Candidates on CURRENT prices (33; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (32; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
 | AC Milan vs Parma | Result: home | no | 0.2100 | 0.446 [0.254, 0.627] | +0.225 | +0.097 | 0.3 | - | * | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: home | no | 0.2900 | 0.553 [0.322, 0.774] | +0.249 | +0.094 | 0.38 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: home | yes | 0.4400 | 0.649 [0.498, 0.792] | +0.191 | +0.094 | 0.53 | - | * | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | home wins by more than 1.5 | yes | 0.2300 | 0.433 [0.273, 0.603] | +0.191 | +0.077 | 0.3 | - | * | RESEARCH_CANDIDATE |
 | SV Elversberg vs VfB Stuttgart | Result: away | no | 0.4900 | 0.726 [0.492, 0.918] | +0.218 | +0.075 | 0.56 | - | * | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: away | no | 0.3700 | 0.579 [0.392, 0.761] | +0.193 | +0.070 | 0.43 | - | * | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | home wins by more than 1.5 | yes | 0.2400 | 0.433 [0.273, 0.603] | +0.181 | +0.067 | 0.3 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: away | no | 0.6900 | 0.828 [0.729, 0.918] | +0.123 | +0.066 | 0.75 | - |  | RESEARCH_CANDIDATE |
 | Frosinone vs Inter Milan | Result: away | no | 0.3400 | 0.574 [0.329, 0.804] | +0.218 | +0.064 | 0.4 | - | * | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: draw | yes | 0.1400 | 0.255 [0.163, 0.341] | +0.107 | +0.049 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 1.5 | no | 0.5600 | 0.700 [0.575, 0.817] | +0.123 | +0.048 | 0.6 | - | * | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | home wins by more than 2.5 | yes | 0.1000 | 0.250 [0.121, 0.399] | +0.144 | +0.045 | 0.14 | - |  | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: away | yes | 0.1100 | 0.283 [0.116, 0.487] | +0.167 | +0.042 | 0.14 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 1.5 | no | 0.8600 | 0.935 [0.886, 0.977] | +0.067 | +0.041 | 0.9 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: away | no | 0.7300 | 0.828 [0.738, 0.912] | +0.084 | +0.036 | 0.76 | - | * | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | btts | no | 0.3900 | 0.521 [0.402, 0.625] | +0.114 | +0.036 | 0.42 | - | * | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: away | yes | 0.0700 | 0.191 [0.083, 0.317] | +0.117 | +0.036 | 0.1 | - |  | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | home wins by more than 2.5 | yes | 0.1100 | 0.250 [0.121, 0.399] | +0.133 | +0.034 | 0.14 | - |  | RESEARCH_CANDIDATE |
 | SV Elversberg vs VfB Stuttgart | Result: home | yes | 0.2800 | 0.514 [0.255, 0.788] | +0.220 | +0.034 | 0.31 | - |  | RESEARCH_CANDIDATE |
 | Guadalajara vs Monterrey | btts | no | 0.4600 | 0.581 [0.472, 0.687] | +0.103 | +0.030 | 0.49 | - | * | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: home | yes | 0.1700 | 0.333 [0.167, 0.525] | +0.153 | +0.030 | 0.19 | - |  | RESEARCH_CANDIDATE |
 | Schalke 04 vs Borussia Dortmund | Result: away | no | 0.4100 | 0.604 [0.372, 0.810] | +0.177 | +0.029 | 0.43 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 0.5 | no | 0.2300 | 0.345 [0.235, 0.460] | +0.102 | +0.029 | 0.25 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 2.5 | no | 0.8200 | 0.895 [0.822, 0.956] | +0.064 | +0.025 | 0.84 | - |  | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | First-half result: home | yes | 0.3600 | 0.486 [0.358, 0.612] | +0.110 | +0.024 | 0.38 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 2.5 | no | 0.9500 | 0.980 [0.961, 0.995] | +0.026 | +0.017 | 0.96 | - |  | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | First-half result: home | yes | 0.3700 | 0.486 [0.358, 0.612] | +0.099 | +0.014 | 0.38 | - |  | RESEARCH_CANDIDATE |
 | Frosinone vs Inter Milan | Result: home | yes | 0.1700 | 0.344 [0.133, 0.578] | +0.164 | +0.012 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.182, 0.363] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: draw | no | 0.7600 | 0.820 [0.766, 0.877] | +0.048 | +0.011 | 0.77 | - |  | RESEARCH_CANDIDATE |
@@ -97,15 +97,14 @@ model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 
 | New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - |  | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: away | no | 0.7300 | 0.829 [0.672, 0.952] | +0.085 | +0.005 | 0.73 | - | * | RESEARCH_CANDIDATE |
 | Napoli vs Lecce | Result: draw | yes | 0.1700 | 0.237 [0.147, 0.326] | +0.058 | +0.003 | 0.17 | - | * | RESEARCH_CANDIDATE |
-| New England Revolution vs Columbus Crew | away wins by more than 1.5 | no | 0.8400 | 0.891 [0.824, 0.949] | +0.042 | +0.003 | 0.84 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | btts | no | 0.3300 | 0.415 [0.307, 0.522] | +0.070 | +0.002 | 0.33 | - | * | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_NO_EDGE: 615
+action_NO_EDGE: 616
 action_NO_QUOTE: 60
-action_RESEARCH_CANDIDATE: 33
+action_RESEARCH_CANDIDATE: 32
 contract_sides: 708
 fixtures: 49
 fixtures_model_invalidated: 0
