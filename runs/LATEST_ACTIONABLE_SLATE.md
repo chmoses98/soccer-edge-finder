@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T105939Z-0ab1cb` · generated 2026-12-05T10:59:39.712273Z · trigger `kickoff_chain:T-120` · mode `reprice_only`
+slate `slate-20261205T111435Z-7e5598` · generated 2026-12-05T11:14:35.666412Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-05T10:55:59.521265Z (CURRENT at publish; CURRENT until 2026-12-05T11:15:59.521265Z, STALE after 2026-12-05T11:25:59.521265Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T11:11:00.737327Z (CURRENT at publish; CURRENT until 2026-12-05T11:31:00.737327Z, STALE after 2026-12-05T11:41:00.737327Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.37s
+model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.36s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -40,8 +40,8 @@ model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 
 | 2026-12-05T15:00:00Z | Newcastle United vs Sunderland (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T15:00:00Z | Nottingham Forest vs Brighton & Hove Albion (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T15:00:00Z | Tottenham Hotspur vs Arsenal (eng.premier_league) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
-| 2026-12-06T00:30:00Z | New England Revolution vs Columbus Crew (usa.mls) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 61 | 1 |
-| 2026-12-06T03:00:00Z | Cruz Azul vs Toluca (mex.liga_mx) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
+| 2026-12-06T00:30:00Z | New England Revolution vs Columbus Crew (usa.mls) | VALID (AGING) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 61 | 1 |
+| 2026-12-06T03:00:00Z | Cruz Azul vs Toluca (mex.liga_mx) | VALID (AGING) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-12-06T12:00:00Z | Athletic Club vs Real Madrid (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | Atlético Madrid vs Real Betis (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | FC Barcelona vs Celta Vigo (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
