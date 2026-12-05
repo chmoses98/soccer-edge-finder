@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T195834Z-07f032` · generated 2026-12-05T19:58:34.242258Z · trigger `kickoff_chain:T-5` · mode `reprice_only`
+slate `slate-20261205T201336Z-f17307` · generated 2026-12-05T20:13:36.402367Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
 
-**Kalshi prices observed 2026-12-05T19:55:02.113360Z (CURRENT at publish; CURRENT until 2026-12-05T20:15:02.113360Z, STALE after 2026-12-05T20:25:02.113360Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T20:10:02.146013Z (CURRENT at publish; CURRENT until 2026-12-05T20:30:02.146013Z, STALE after 2026-12-05T20:40:02.146013Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-05T18:23:41.014375Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.30s
+model board generated 2026-12-05T20:13:34.821942Z · simulations this update: 2 · Odds API calls this update: 0 (credits 0) · reprice 0.30s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -21,9 +21,9 @@ model board generated 2026-12-05T18:23:41.014375Z · simulations this update: 0 
 | 2026-12-06T12:00:00Z | Osasuna vs Elche (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | Racing Santander vs Deportivo La Coruña (esp.la_liga) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | Rayo Vallecano vs Levante (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 61 | 0 |
-| 2026-12-06T12:00:00Z | Sevilla vs Málaga (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
+| 2026-12-06T12:00:00Z | Sevilla vs Málaga (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | Villarreal vs Real Sociedad (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 33 | 0 |
-| 2026-12-06T12:00:00Z | Fiorentina vs Cagliari (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
+| 2026-12-06T12:00:00Z | Fiorentina vs Cagliari (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | Frosinone vs Inter Milan (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 33 | 0 |
 | 2026-12-06T12:00:00Z | Genoa vs Torino (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | Juventus vs Udinese (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
@@ -81,10 +81,10 @@ model board generated 2026-12-05T18:23:41.014375Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 783
-action_NO_QUOTE: 466
+action_NO_EDGE: 780
+action_NO_QUOTE: 425
 action_RESEARCH_CANDIDATE: 35
-contract_sides: 1284
+contract_sides: 1240
 fixtures: 25
 fixtures_model_invalidated: 0
 fixtures_model_missing: 0
