@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T20:47:52.610974Z",
+  "as_of": "2026-12-05T23:27:22.845927Z",
   "by_competition": {
     "afc.champions": {
       "fixtures": 8,
@@ -26,9 +26,9 @@
       "with_xi_ge_20min": 0
     },
     "chi.1": {
-      "fixtures": 6,
-      "median_lead_minutes": null,
-      "with_pre_kickoff_xi": 0,
+      "fixtures": 10,
+      "median_lead_minutes": 18.570223175000002,
+      "with_pre_kickoff_xi": 4,
       "with_xi_ge_20min": 0
     },
     "col.1": {
@@ -3387,7 +3387,7 @@
       "competition": "chi.1",
       "espn_event_id": "401850709",
       "final_state": "confirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": 1114.472421,
       "observed_before_kickoff": true,
       "scheduled_kickoff_utc": "2026-12-05T21:00:00+00:00",
@@ -3399,7 +3399,7 @@
       "competition": "chi.1",
       "espn_event_id": "401850710",
       "final_state": "confirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": 1114.266016,
       "observed_before_kickoff": true,
       "scheduled_kickoff_utc": "2026-12-05T21:00:00+00:00",
@@ -3411,7 +3411,7 @@
       "competition": "chi.1",
       "espn_event_id": "401850715",
       "final_state": "confirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": 1114.160765,
       "observed_before_kickoff": true,
       "scheduled_kickoff_utc": "2026-12-05T21:00:00+00:00",
@@ -3423,7 +3423,7 @@
       "competition": "chi.1",
       "espn_event_id": "401850713",
       "final_state": "confirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": 1113.988284,
       "observed_before_kickoff": true,
       "scheduled_kickoff_utc": "2026-12-05T21:00:00+00:00",
@@ -4379,7 +4379,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "usa.1",
       "espn_event_id": "401937601",
       "final_state": "unconfirmed",
@@ -4415,22 +4415,22 @@
       "xi_first_observed_at": null
     }
   ],
-  "fixtures_kickoff_passed": 274,
+  "fixtures_kickoff_passed": 278,
   "fixtures_tracked": 350,
   "lead_time_minutes": {
     "max": 57.910687149999994,
-    "median": 25.582611783333334,
+    "median": 25.579402366666667,
     "min": 17.526259383333336,
-    "n": 35,
-    "p10": 22.353022493333334,
-    "p90": 45.64513322666671
+    "n": 39,
+    "p10": 18.57385233333333,
+    "p90": 34.76778038666675
   },
   "post_kickoff_first_xi": 219,
   "schema": "lineup_lead_time_v1",
-  "share_pre_kickoff_xi": 0.12773722627737227,
-  "share_xi_ge_20min": 0.12408759124087591,
+  "share_pre_kickoff_xi": 0.14028776978417265,
+  "share_xi_ge_20min": 0.1223021582733813,
   "target": "audit \u00a7I1: >= 90% of priced fixtures with a confirmed XI captured >= 20 min before kickoff",
-  "with_any_xi": 254,
-  "with_pre_kickoff_xi": 35,
+  "with_any_xi": 258,
+  "with_pre_kickoff_xi": 39,
   "with_xi_ge_20min_before_kickoff": 34
 }
