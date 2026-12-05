@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T055726Z-4d6f3c` · generated 2026-12-05T05:57:26.215976Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261205T061227Z-1523e2` · generated 2026-12-05T06:12:27.069358Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-05T05:53:50.968223Z (CURRENT at publish; CURRENT until 2026-12-05T06:13:50.968223Z, STALE after 2026-12-05T06:23:50.968223Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T06:08:52.078891Z (CURRENT at publish; CURRENT until 2026-12-05T06:28:52.078891Z, STALE after 2026-12-05T06:38:52.078891Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-05T02:12:18.379207Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.22s
+model board generated 2026-12-05T02:12:18.379207Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.44s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -62,7 +62,7 @@ model board generated 2026-12-05T02:12:18.379207Z · simulations this update: 0 
 | 2026-12-06T23:30:00Z | Vancouver Whitecaps vs San Jose Earthquakes (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 80 | 1 |
 | 2026-12-07T02:07:00Z | Guadalajara vs Monterrey (mex.liga_mx) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
 
-## Candidates on CURRENT prices (31; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (32; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -96,14 +96,15 @@ model board generated 2026-12-05T02:12:18.379207Z · simulations this update: 0 
 | New England Revolution vs Columbus Crew | Exact score 2-2 (home-away) | no | 0.9300 | 0.956 [0.940, 0.970] | +0.022 | +0.011 | 0.94 | - | * | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - |  | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: away | no | 0.7300 | 0.829 [0.672, 0.952] | +0.085 | +0.005 | 0.73 | - | * | RESEARCH_CANDIDATE |
+| Napoli vs Lecce | Result: draw | yes | 0.1700 | 0.237 [0.147, 0.326] | +0.058 | +0.003 | 0.17 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | btts | no | 0.3300 | 0.415 [0.307, 0.522] | +0.070 | +0.002 | 0.33 | - | * | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_NO_EDGE: 617
+action_NO_EDGE: 616
 action_NO_QUOTE: 60
-action_RESEARCH_CANDIDATE: 31
+action_RESEARCH_CANDIDATE: 32
 contract_sides: 708
 fixtures: 49
 fixtures_model_invalidated: 0
