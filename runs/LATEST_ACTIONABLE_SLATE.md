@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T144828Z-418b10` · generated 2026-12-05T14:48:28.003234Z · trigger `kickoff_chain:T-30/T-15` · mode `reprice_only`
+slate `slate-20261205T145452Z-dfd54a` · generated 2026-12-05T14:54:52.462154Z · trigger `kickoff_chain:T-120` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-05T14:44:49.814650Z (CURRENT at publish; CURRENT until 2026-12-05T15:04:49.814650Z, STALE after 2026-12-05T15:14:49.814650Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T14:51:15.074156Z (CURRENT at publish; CURRENT until 2026-12-05T15:11:15.074156Z, STALE after 2026-12-05T15:21:15.074156Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.25s
 
@@ -48,12 +48,13 @@ model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Racing Santander vs Deportivo La Coruña | Result: away | no | 0.1200 | 0.609 [0.351, 0.836] | +0.481 | +0.320 | 0.43 | - | * | RESEARCH_CANDIDATE |
+| Racing Santander vs Deportivo La Coruña | Result: away | no | 0.0500 | 0.609 [0.351, 0.836] | +0.556 | +0.394 | 0.43 | - | * | RESEARCH_CANDIDATE |
 | Racing Santander vs Deportivo La Coruña | Result: home | yes | 0.0100 | 0.390 [0.157, 0.650] | +0.379 | +0.204 | 0.2 | - |  | RESEARCH_CANDIDATE |
+| Racing Santander vs Deportivo La Coruña | Result: draw | yes | 0.0500 | 0.219 [0.144, 0.294] | +0.166 | +0.121 | 0.16 | - |  | RESEARCH_CANDIDATE |
+| Monza vs Como | Result: away | yes | 0.2600 | 0.547 [0.318, 0.775] | +0.274 | +0.110 | 0.36 | - | * | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: home | no | 0.2800 | 0.553 [0.322, 0.774] | +0.259 | +0.105 | 0.38 | - | * | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: home | no | 0.2100 | 0.446 [0.254, 0.627] | +0.225 | +0.097 | 0.3 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: home | yes | 0.4400 | 0.649 [0.498, 0.792] | +0.191 | +0.094 | 0.53 | - | * | RESEARCH_CANDIDATE |
-| Monza vs Como | Result: away | yes | 0.2800 | 0.547 [0.318, 0.775] | +0.253 | +0.090 | 0.36 | - | * | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: away | no | 0.3600 | 0.579 [0.392, 0.761] | +0.203 | +0.080 | 0.43 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home wins by more than 1.5 | yes | 0.2300 | 0.433 [0.273, 0.603] | +0.191 | +0.077 | 0.3 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: away | no | 0.6900 | 0.828 [0.729, 0.918] | +0.123 | +0.066 | 0.75 | - |  | RESEARCH_CANDIDATE |
@@ -61,19 +62,18 @@ model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 
 | Bournemouth vs Hull City | Result: away | yes | 0.1000 | 0.283 [0.116, 0.487] | +0.177 | +0.053 | 0.14 | - |  | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: draw | yes | 0.1400 | 0.255 [0.163, 0.341] | +0.107 | +0.049 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 1.5 | no | 0.5600 | 0.700 [0.575, 0.817] | +0.123 | +0.048 | 0.6 | - | * | RESEARCH_CANDIDATE |
-| Racing Santander vs Deportivo La Coruña | Result: draw | yes | 0.1200 | 0.219 [0.144, 0.294] | +0.092 | +0.047 | 0.16 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: away | no | 0.7200 | 0.828 [0.738, 0.912] | +0.094 | +0.046 | 0.76 | - | * | RESEARCH_CANDIDATE |
 | Frosinone vs Inter Milan | Result: away | no | 0.3600 | 0.574 [0.329, 0.804] | +0.198 | +0.043 | 0.4 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 1.5 | no | 0.8600 | 0.935 [0.886, 0.977] | +0.067 | +0.041 | 0.9 | - |  | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: away | yes | 0.0700 | 0.191 [0.083, 0.317] | +0.117 | +0.036 | 0.1 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home wins by more than 2.5 | yes | 0.1100 | 0.250 [0.121, 0.399] | +0.133 | +0.034 | 0.14 | - |  | RESEARCH_CANDIDATE |
+| Guadalajara vs Monterrey | btts | no | 0.4600 | 0.581 [0.472, 0.687] | +0.103 | +0.030 | 0.49 | - | * | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: home | yes | 0.1700 | 0.333 [0.167, 0.525] | +0.153 | +0.030 | 0.19 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 0.5 | no | 0.2300 | 0.345 [0.235, 0.460] | +0.102 | +0.029 | 0.25 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 2.5 | no | 0.8200 | 0.895 [0.822, 0.956] | +0.064 | +0.025 | 0.84 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: home | yes | 0.3600 | 0.486 [0.358, 0.612] | +0.110 | +0.024 | 0.38 | - |  | RESEARCH_CANDIDATE |
-| Guadalajara vs Monterrey | btts | no | 0.4700 | 0.581 [0.472, 0.687] | +0.093 | +0.020 | 0.49 | - | * | RESEARCH_CANDIDATE |
+| Monza vs Como | Result: draw | no | 0.7000 | 0.788 [0.710, 0.866] | +0.073 | +0.023 | 0.72 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 2.5 | no | 0.9500 | 0.980 [0.961, 0.995] | +0.026 | +0.017 | 0.96 | - |  | RESEARCH_CANDIDATE |
-| Monza vs Como | Result: draw | no | 0.7100 | 0.788 [0.710, 0.866] | +0.063 | +0.013 | 0.72 | - |  | RESEARCH_CANDIDATE |
 | Frosinone vs Inter Milan | Result: home | yes | 0.1700 | 0.344 [0.133, 0.578] | +0.164 | +0.012 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.182, 0.363] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: draw | no | 0.7600 | 0.820 [0.766, 0.877] | +0.048 | +0.011 | 0.77 | - |  | RESEARCH_CANDIDATE |
@@ -83,8 +83,8 @@ model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 
 
 ```
 action_MODEL_STALE: 98
-action_NO_EDGE: 415
-action_NO_QUOTE: 57
+action_NO_EDGE: 416
+action_NO_QUOTE: 56
 action_RESEARCH_CANDIDATE: 30
 contract_sides: 600
 fixtures: 31
