@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T164817Z-4d2fb6` · generated 2026-12-05T16:48:17.896068Z · trigger `kickoff_chain:T-15` · mode `reprice_only`
+slate `slate-20261205T165834Z-f29497` · generated 2026-12-05T16:58:34.427647Z · trigger `kickoff_chain:T-5` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-05T16:44:40.006780Z (CURRENT at publish; CURRENT until 2026-12-05T17:04:40.006780Z, STALE after 2026-12-05T17:14:40.006780Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T16:55:00.085138Z (CURRENT at publish; CURRENT until 2026-12-05T17:15:00.085138Z, STALE after 2026-12-05T17:25:00.085138Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-05T15:38:51.875528Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.22s
 
@@ -38,15 +38,15 @@ model board generated 2026-12-05T15:38:51.875528Z · simulations this update: 0 
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Rayo Vallecano vs Levante | Result: home | no | 0.0500 | 0.459 [0.257, 0.660] | +0.405 | +0.266 | 0.3 | - | * | RESEARCH_CANDIDATE |
-| Rayo Vallecano vs Levante | Result: draw | yes | 0.0400 | 0.221 [0.154, 0.287] | +0.179 | +0.137 | 0.16 | - |  | RESEARCH_CANDIDATE |
-| Rayo Vallecano vs Levante | Result: away | yes | 0.0100 | 0.237 [0.100, 0.400] | +0.226 | +0.120 | 0.12 | - |  | RESEARCH_CANDIDATE |
+| Rayo Vallecano vs Levante | Result: home | no | 0.1400 | 0.459 [0.257, 0.660] | +0.310 | +0.171 | 0.3 | - | * | RESEARCH_CANDIDATE |
+| Rayo Vallecano vs Levante | Result: away | yes | 0.0200 | 0.237 [0.100, 0.400] | +0.216 | +0.109 | 0.12 | - |  | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: home | no | 0.2100 | 0.446 [0.254, 0.627] | +0.225 | +0.097 | 0.3 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: home | yes | 0.4400 | 0.649 [0.498, 0.792] | +0.191 | +0.094 | 0.53 | - | * | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: away | no | 0.3600 | 0.579 [0.392, 0.761] | +0.203 | +0.080 | 0.43 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home wins by more than 1.5 | yes | 0.2300 | 0.433 [0.273, 0.603] | +0.191 | +0.077 | 0.3 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: away | no | 0.6800 | 0.828 [0.729, 0.918] | +0.133 | +0.076 | 0.75 | - |  | RESEARCH_CANDIDATE |
-| Frosinone vs Inter Milan | Result: away | no | 0.3500 | 0.574 [0.329, 0.804] | +0.208 | +0.054 | 0.4 | - | * | RESEARCH_CANDIDATE |
+| Frosinone vs Inter Milan | Result: away | no | 0.3400 | 0.574 [0.329, 0.804] | +0.218 | +0.064 | 0.4 | - | * | RESEARCH_CANDIDATE |
+| Rayo Vallecano vs Levante | Result: draw | yes | 0.1200 | 0.221 [0.154, 0.287] | +0.094 | +0.052 | 0.16 | - |  | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: draw | yes | 0.1400 | 0.255 [0.163, 0.341] | +0.107 | +0.049 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 1.5 | no | 0.5600 | 0.700 [0.575, 0.817] | +0.123 | +0.048 | 0.6 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: away | no | 0.7200 | 0.828 [0.738, 0.912] | +0.094 | +0.046 | 0.76 | - | * | RESEARCH_CANDIDATE |
@@ -66,9 +66,9 @@ model board generated 2026-12-05T15:38:51.875528Z · simulations this update: 0 
 ## Counts
 
 ```
-action_MODEL_STALE: 126
-action_NO_EDGE: 326
-action_NO_QUOTE: 64
+action_MODEL_STALE: 127
+action_NO_EDGE: 327
+action_NO_QUOTE: 62
 action_RESEARCH_CANDIDATE: 24
 contract_sides: 540
 fixtures: 21
