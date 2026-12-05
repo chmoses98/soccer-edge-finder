@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T151803Z-b6db53` · generated 2026-12-05T15:18:03.937083Z · trigger `kickoff_chain:T-60` · mode `reprice_only`
+slate `slate-20261205T152353Z-6c2f76` · generated 2026-12-05T15:23:53.912182Z · trigger `kickoff_chain:T-120` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-05T15:14:26.062228Z (CURRENT at publish; CURRENT until 2026-12-05T15:34:26.062228Z, STALE after 2026-12-05T15:44:26.062228Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T15:20:13.329001Z (CURRENT at publish; CURRENT until 2026-12-05T15:40:13.329001Z, STALE after 2026-12-05T15:50:13.329001Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.20s
 
@@ -38,8 +38,8 @@ model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Monza vs Como | Result: away | yes | 0.2200 | 0.547 [0.318, 0.775] | +0.315 | +0.152 | 0.36 | - | * | RESEARCH_CANDIDATE |
-| Monza vs Como | Result: home | no | 0.5300 | 0.759 [0.568, 0.920] | +0.212 | +0.104 | 0.63 | - |  | RESEARCH_CANDIDATE |
+| Monza vs Como | Result: home | no | 0.2000 | 0.759 [0.568, 0.920] | +0.548 | +0.440 | 0.63 | - | * | RESEARCH_CANDIDATE |
+| Monza vs Como | Result: away | yes | 0.0600 | 0.547 [0.318, 0.775] | +0.483 | +0.320 | 0.36 | - |  | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: home | no | 0.2100 | 0.446 [0.254, 0.627] | +0.225 | +0.097 | 0.3 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: home | yes | 0.4400 | 0.649 [0.498, 0.792] | +0.191 | +0.094 | 0.53 | - | * | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: away | no | 0.3600 | 0.579 [0.392, 0.761] | +0.203 | +0.080 | 0.43 | - | * | RESEARCH_CANDIDATE |
@@ -52,13 +52,13 @@ model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 
 | Charlotte FC vs FC Cincinnati | away wins by more than 1.5 | no | 0.8600 | 0.935 [0.886, 0.977] | +0.067 | +0.041 | 0.9 | - |  | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: away | yes | 0.0700 | 0.191 [0.083, 0.317] | +0.117 | +0.036 | 0.1 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home wins by more than 2.5 | yes | 0.1100 | 0.250 [0.121, 0.399] | +0.133 | +0.034 | 0.14 | - |  | RESEARCH_CANDIDATE |
-| Monza vs Como | Result: draw | no | 0.6900 | 0.788 [0.710, 0.866] | +0.083 | +0.033 | 0.72 | - |  | RESEARCH_CANDIDATE |
 | Guadalajara vs Monterrey | btts | no | 0.4600 | 0.581 [0.472, 0.687] | +0.103 | +0.030 | 0.49 | - | * | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: home | yes | 0.1700 | 0.333 [0.167, 0.525] | +0.153 | +0.030 | 0.19 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 0.5 | no | 0.2300 | 0.345 [0.235, 0.460] | +0.102 | +0.029 | 0.25 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 2.5 | no | 0.8200 | 0.895 [0.822, 0.956] | +0.064 | +0.025 | 0.84 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: home | yes | 0.3600 | 0.486 [0.358, 0.612] | +0.110 | +0.024 | 0.38 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 2.5 | no | 0.9500 | 0.980 [0.961, 0.995] | +0.026 | +0.017 | 0.96 | - |  | RESEARCH_CANDIDATE |
+| Monza vs Como | Result: draw | yes | 0.1400 | 0.212 [0.134, 0.290] | +0.064 | +0.016 | 0.15 | - |  | RESEARCH_CANDIDATE |
 | Frosinone vs Inter Milan | Result: home | yes | 0.1700 | 0.344 [0.133, 0.578] | +0.164 | +0.012 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: draw | no | 0.7600 | 0.820 [0.766, 0.877] | +0.048 | +0.011 | 0.77 | - |  | RESEARCH_CANDIDATE |
 | Napoli vs Lecce | Result: draw | yes | 0.1700 | 0.237 [0.147, 0.326] | +0.058 | +0.003 | 0.17 | - | * | RESEARCH_CANDIDATE |
@@ -66,9 +66,9 @@ model board generated 2026-12-05T07:14:04.223388Z · simulations this update: 0 
 ## Counts
 
 ```
-action_MODEL_STALE: 126
+action_MODEL_STALE: 127
 action_NO_EDGE: 333
-action_NO_QUOTE: 57
+action_NO_QUOTE: 56
 action_RESEARCH_CANDIDATE: 24
 contract_sides: 540
 fixtures: 21
