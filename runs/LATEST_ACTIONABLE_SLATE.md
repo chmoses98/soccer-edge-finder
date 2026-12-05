@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T204333Z-f04908` · generated 2026-12-05T20:43:33.490716Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261205T205835Z-4f6756` · generated 2026-12-05T20:58:35.169560Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-05T20:40:04.141621Z (CURRENT at publish; CURRENT until 2026-12-05T21:00:04.141621Z, STALE after 2026-12-05T21:10:04.141621Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T20:55:05.888081Z (CURRENT at publish; CURRENT until 2026-12-05T21:15:05.888081Z, STALE after 2026-12-05T21:25:05.888081Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-05T20:13:34.821942Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.30s
 
@@ -12,8 +12,8 @@ model board generated 2026-12-05T20:13:34.821942Z · simulations this update: 0 
 
 | kickoff | fixture | model | lineup | reference | context | priced | no model |
 |---|---|---|---|---|---|---|---|
-| 2026-12-06T00:30:00Z | New England Revolution vs Columbus Crew (usa.mls) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
-| 2026-12-06T03:00:00Z | Cruz Azul vs Toluca (mex.liga_mx) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
+| 2026-12-06T00:30:00Z | New England Revolution vs Columbus Crew (usa.mls) | VALID (CURRENT) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 82 | 1 |
+| 2026-12-06T03:00:00Z | Cruz Azul vs Toluca (mex.liga_mx) | VALID (CURRENT) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 82 | 1 |
 | 2026-12-06T12:00:00Z | Athletic Club vs Real Madrid (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | Atlético Madrid vs Real Betis (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | FC Barcelona vs Celta Vigo (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
@@ -32,13 +32,13 @@ model board generated 2026-12-05T20:13:34.821942Z · simulations this update: 0 
 | 2026-12-06T12:00:00Z | Monza vs Como (ita.serie_a) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | Napoli vs Lecce (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | Venezia vs Sassuolo (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
-| 2026-12-06T17:00:00Z | Charlotte FC vs FC Cincinnati (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 82 | 1 |
-| 2026-12-06T20:30:00Z | FC Dallas vs St. Louis City SC (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 35 | 0 |
-| 2026-12-06T22:00:00Z | River Plate vs Independiente (arg.primera) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
+| 2026-12-06T17:00:00Z | Charlotte FC vs FC Cincinnati (usa.mls) | VALID (CURRENT) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 82 | 1 |
+| 2026-12-06T20:30:00Z | FC Dallas vs St. Louis City SC (usa.mls) | VALID (CURRENT) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 35 | 0 |
+| 2026-12-06T22:00:00Z | River Plate vs Independiente (arg.primera) | VALID (CURRENT) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T23:30:00Z | Vancouver Whitecaps vs San Jose Earthquakes (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 82 | 1 |
 | 2026-12-07T02:07:00Z | Guadalajara vs Monterrey (mex.liga_mx) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 82 | 1 |
 
-## Candidates on CURRENT prices (37; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (40; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -55,19 +55,22 @@ model board generated 2026-12-05T20:13:34.821942Z · simulations this update: 0 
 | Charlotte FC vs FC Cincinnati | away team total over 0.5 | no | 0.2100 | 0.345 [0.235, 0.461] | +0.123 | +0.049 | 0.25 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: away | no | 0.7200 | 0.828 [0.738, 0.902] | +0.094 | +0.046 | 0.76 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home wins by more than 2.5 | yes | 0.1000 | 0.250 [0.121, 0.400] | +0.144 | +0.044 | 0.14 | - |  | RESEARCH_CANDIDATE |
+| Napoli vs Lecce | Result: home | yes | 0.4000 | 0.581 [0.397, 0.771] | +0.165 | +0.043 | 0.44 | - | * | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: draw | yes | 0.1500 | 0.255 [0.163, 0.341] | +0.096 | +0.039 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: away | yes | 0.0700 | 0.191 [0.083, 0.317] | +0.117 | +0.036 | 0.1 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 2.5 | no | 0.8100 | 0.895 [0.822, 0.956] | +0.074 | +0.035 | 0.84 | - |  | RESEARCH_CANDIDATE |
+| FC Barcelona vs Celta Vigo | Result: home | no | 0.1100 | 0.260 [0.112, 0.426] | +0.143 | +0.035 | 0.14 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: home | yes | 0.3500 | 0.486 [0.358, 0.622] | +0.120 | +0.034 | 0.38 | - |  | RESEARCH_CANDIDATE |
 | Venezia vs Sassuolo | Result: away | yes | 0.2900 | 0.494 [0.262, 0.740] | +0.189 | +0.031 | 0.32 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Monterrey | btts | no | 0.4600 | 0.581 [0.472, 0.687] | +0.103 | +0.030 | 0.49 | - | * | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: home | yes | 0.1700 | 0.333 [0.167, 0.525] | +0.153 | +0.030 | 0.19 | - |  | RESEARCH_CANDIDATE |
-| Napoli vs Lecce | Result: home | yes | 0.4200 | 0.581 [0.397, 0.771] | +0.144 | +0.023 | 0.44 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First half: home wins by more than 1.5 | yes | 0.1100 | 0.205 [0.108, 0.322] | +0.088 | +0.021 | 0.13 | - | * | RESEARCH_CANDIDATE |
+| FC Barcelona vs Celta Vigo | Result: away | yes | 0.0300 | 0.107 [0.036, 0.197] | +0.075 | +0.019 | 0.04 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 2.5 | no | 0.9500 | 0.980 [0.961, 0.995] | +0.026 | +0.017 | 0.96 | - |  | RESEARCH_CANDIDATE |
 | Venezia vs Sassuolo | Result: home | no | 0.5600 | 0.715 [0.499, 0.897] | +0.138 | +0.016 | 0.57 | - |  | RESEARCH_CANDIDATE |
 | Fiorentina vs Cagliari | Result: away | yes | 0.2000 | 0.342 [0.181, 0.509] | +0.131 | +0.014 | 0.21 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home team total over 2.5 | yes | 0.2700 | 0.420 [0.247, 0.606] | +0.136 | +0.014 | 0.28 | - |  | RESEARCH_CANDIDATE |
+| Napoli vs Lecce | Result: draw | no | 0.6800 | 0.763 [0.674, 0.853] | +0.067 | +0.014 | 0.69 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 2-0 (home-away) | yes | 0.0500 | 0.086 [0.056, 0.115] | +0.033 | +0.013 | 0.06 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Second-half result: home | yes | 0.4100 | 0.535 [0.388, 0.682] | +0.109 | +0.013 | 0.42 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home team total over 1.5 | yes | 0.5400 | 0.670 [0.512, 0.820] | +0.112 | +0.011 | 0.55 | - |  | RESEARCH_CANDIDATE |
@@ -75,17 +78,17 @@ model board generated 2026-12-05T20:13:34.821942Z · simulations this update: 0 
 | New England Revolution vs Columbus Crew | away team total over 0.5 | no | 0.2600 | 0.359 [0.250, 0.470] | +0.086 | +0.009 | 0.26 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 1-2 (home-away) | no | 0.9300 | 0.956 [0.935, 0.976] | +0.022 | +0.008 | 0.93 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 3-0 (home-away) | yes | 0.0400 | 0.067 [0.042, 0.094] | +0.024 | +0.007 | 0.04 | - |  | RESEARCH_CANDIDATE |
-| Napoli vs Lecce | Result: away | no | 0.7200 | 0.819 [0.692, 0.926] | +0.085 | +0.007 | 0.72 | - |  | RESEARCH_CANDIDATE |
 | Guadalajara vs Monterrey | away team total over 0.5 | no | 0.3600 | 0.457 [0.345, 0.571] | +0.081 | +0.006 | 0.36 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First half: away wins by more than 1.5 | no | 0.9300 | 0.961 [0.929, 0.991] | +0.027 | +0.005 | 0.93 | - |  | RESEARCH_CANDIDATE |
+| FC Barcelona vs Celta Vigo | Result: draw | yes | 0.0900 | 0.153 [0.075, 0.232] | +0.057 | +0.004 | 0.09 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | away team total over 1.5 | no | 0.6200 | 0.717 [0.597, 0.825] | +0.080 | +0.003 | 0.62 | - |  | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_NO_EDGE: 795
-action_NO_QUOTE: 408
-action_RESEARCH_CANDIDATE: 37
+action_NO_EDGE: 797
+action_NO_QUOTE: 403
+action_RESEARCH_CANDIDATE: 40
 contract_sides: 1240
 fixtures: 25
 fixtures_model_invalidated: 0
