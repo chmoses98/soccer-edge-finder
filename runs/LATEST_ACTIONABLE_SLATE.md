@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T015646Z-ceaa9f` · generated 2026-12-05T01:56:46.527748Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261205T021221Z-8953c1` · generated 2026-12-05T02:12:21.477790Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
 
-**Kalshi prices observed 2026-12-05T01:53:10.861747Z (CURRENT at publish; CURRENT until 2026-12-05T02:13:10.861747Z, STALE after 2026-12-05T02:23:10.861747Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T02:08:39.801785Z (CURRENT at publish; CURRENT until 2026-12-05T02:28:39.801785Z, STALE after 2026-12-05T02:38:39.801785Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-05T01:41:55.199518Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.20s
+model board generated 2026-12-05T02:12:18.379207Z · simulations this update: 1 · Odds API calls this update: 0 (credits 0) · reprice 0.23s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -60,6 +60,7 @@ model board generated 2026-12-05T01:41:55.199518Z · simulations this update: 0 
 | 2026-12-06T17:00:00Z | Charlotte FC vs FC Cincinnati (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 23 | 0 |
 | 2026-12-06T20:30:00Z | FC Dallas vs St. Louis City SC (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 33 | 0 |
 | 2026-12-06T23:30:00Z | Vancouver Whitecaps vs San Jose Earthquakes (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 80 | 1 |
+| 2026-12-07T02:07:00Z | Guadalajara vs Monterrey (mex.liga_mx) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 14 | 0 |
 
 ## Candidates on CURRENT prices (32; RESEARCH_ONLY = analysis, never a bet)
 
@@ -86,26 +87,26 @@ model board generated 2026-12-05T01:41:55.199518Z · simulations this update: 0 
 | Schalke 04 vs Borussia Dortmund | Result: away | no | 0.4100 | 0.604 [0.372, 0.810] | +0.177 | +0.029 | 0.43 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 0.5 | no | 0.2300 | 0.345 [0.235, 0.460] | +0.102 | +0.029 | 0.25 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 2.5 | no | 0.8200 | 0.895 [0.822, 0.956] | +0.064 | +0.025 | 0.84 | - |  | RESEARCH_CANDIDATE |
+| Guadalajara vs Monterrey | btts | no | 0.4700 | 0.581 [0.472, 0.687] | +0.093 | +0.020 | 0.49 | - | * | RESEARCH_CANDIDATE |
 | FC Augsburg vs 1. FC Köln | Result: away | no | 0.7200 | 0.829 [0.672, 0.952] | +0.095 | +0.015 | 0.73 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: home | yes | 0.3700 | 0.486 [0.358, 0.612] | +0.099 | +0.014 | 0.38 | - |  | RESEARCH_CANDIDATE |
 | Frosinone vs Inter Milan | Result: home | yes | 0.1700 | 0.344 [0.133, 0.578] | +0.164 | +0.012 | 0.18 | - |  | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.182, 0.363] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: draw | no | 0.7600 | 0.820 [0.766, 0.877] | +0.048 | +0.011 | 0.77 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Exact score 2-2 (home-away) | no | 0.9300 | 0.956 [0.940, 0.970] | +0.022 | +0.011 | 0.94 | - | * | RESEARCH_CANDIDATE |
-| Cruz Azul vs Toluca | Result: away | yes | 0.1600 | 0.255 [0.146, 0.375] | +0.085 | +0.010 | 0.16 | - | * | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Total goals over 1.5 | no | 0.2000 | 0.301 [0.183, 0.418] | +0.090 | +0.002 | 0.2 | - | * | RESEARCH_CANDIDATE |
-| Cruz Azul vs Toluca | Result: home | no | 0.3600 | 0.476 [0.328, 0.626] | +0.100 | +0.001 | 0.36 | - |  | RESEARCH_CANDIDATE |
+| Cruz Azul vs Toluca | Result: home | no | 0.3600 | 0.476 [0.328, 0.626] | +0.100 | +0.001 | 0.36 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs Toluca | away wins by more than 1.5 | yes | 0.0600 | 0.109 [0.049, 0.181] | +0.045 | +0.001 | 0.06 | - | * | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_NO_EDGE: 594
-action_NO_QUOTE: 54
+action_NO_EDGE: 613
+action_NO_QUOTE: 63
 action_RESEARCH_CANDIDATE: 32
-contract_sides: 680
-fixtures: 48
+contract_sides: 708
+fixtures: 49
 fixtures_model_invalidated: 0
 fixtures_model_missing: 0
 ```
