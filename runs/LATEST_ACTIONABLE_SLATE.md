@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T010931Z-58923f` · generated 2026-12-05T01:09:31.616485Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
+slate `slate-20261205T012427Z-11b256` · generated 2026-12-05T01:24:27.616341Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-05T01:05:51.486829Z (CURRENT at publish; CURRENT until 2026-12-05T01:25:51.486829Z, STALE after 2026-12-05T01:35:51.486829Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T01:20:51.501657Z (CURRENT at publish; CURRENT until 2026-12-05T01:40:51.501657Z, STALE after 2026-12-05T01:50:51.501657Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-05T00:39:06.764292Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.40s
 
@@ -61,7 +61,7 @@ model board generated 2026-12-05T00:39:06.764292Z · simulations this update: 0 
 | 2026-12-06T20:30:00Z | FC Dallas vs St. Louis City SC (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 33 | 0 |
 | 2026-12-06T23:30:00Z | Vancouver Whitecaps vs San Jose Earthquakes (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 80 | 1 |
 
-## Candidates on CURRENT prices (33; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (32; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -95,16 +95,15 @@ model board generated 2026-12-05T00:39:06.764292Z · simulations this update: 0 
 | Cruz Azul vs Toluca | Result: away | yes | 0.1600 | 0.255 [0.146, 0.375] | +0.085 | +0.010 | 0.16 | - | * | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Total goals over 1.5 | no | 0.2000 | 0.301 [0.183, 0.418] | +0.090 | +0.002 | 0.2 | - | * | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | btts | no | 0.3300 | 0.415 [0.307, 0.522] | +0.070 | +0.002 | 0.33 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs Toluca | Result: home | no | 0.3600 | 0.476 [0.328, 0.626] | +0.100 | +0.001 | 0.36 | - |  | RESEARCH_CANDIDATE |
 | Cruz Azul vs Toluca | away wins by more than 1.5 | yes | 0.0600 | 0.109 [0.049, 0.181] | +0.045 | +0.001 | 0.06 | - | * | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_NO_EDGE: 593
-action_NO_QUOTE: 54
-action_RESEARCH_CANDIDATE: 33
+action_NO_EDGE: 584
+action_NO_QUOTE: 64
+action_RESEARCH_CANDIDATE: 32
 contract_sides: 680
 fixtures: 48
 fixtures_model_invalidated: 0
