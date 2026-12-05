@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T191414Z-51edcb` · generated 2026-12-05T19:14:14.306770Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261205T191953Z-894d13` · generated 2026-12-05T19:19:53.317962Z · trigger `kickoff_chain:T-30` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-05T19:10:43.910546Z (CURRENT at publish; CURRENT until 2026-12-05T19:30:43.910546Z, STALE after 2026-12-05T19:40:43.910546Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T19:16:19.898677Z (CURRENT at publish; CURRENT until 2026-12-05T19:36:19.898677Z, STALE after 2026-12-05T19:46:19.898677Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-05T18:23:41.014375Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.47s
+model board generated 2026-12-05T18:23:41.014375Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.31s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -42,7 +42,8 @@ model board generated 2026-12-05T18:23:41.014375Z · simulations this update: 0 
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Villarreal vs Real Sociedad | Result: home | no | 0.1400 | 0.400 [0.216, 0.586] | +0.251 | +0.122 | 0.25 | - | * | RESEARCH_CANDIDATE |
+| Villarreal vs Real Sociedad | Result: home | no | 0.0100 | 0.400 [0.216, 0.586] | +0.389 | +0.260 | 0.25 | - | * | RESEARCH_CANDIDATE |
+| Villarreal vs Real Sociedad | Result: draw | yes | 0.0100 | 0.193 [0.124, 0.255] | +0.182 | +0.140 | 0.14 | - |  | RESEARCH_CANDIDATE |
 | Villarreal vs Real Sociedad | Result: away | yes | 0.0100 | 0.207 [0.085, 0.354] | +0.196 | +0.105 | 0.1 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: home | yes | 0.4300 | 0.649 [0.498, 0.792] | +0.201 | +0.104 | 0.53 | - | * | RESEARCH_CANDIDATE |
 | AC Milan vs Parma | Result: home | no | 0.2200 | 0.446 [0.254, 0.627] | +0.214 | +0.087 | 0.3 | - | * | RESEARCH_CANDIDATE |
@@ -71,7 +72,6 @@ model board generated 2026-12-05T18:23:41.014375Z · simulations this update: 0 
 | Charlotte FC vs FC Cincinnati | home team total over 2.5 | yes | 0.2700 | 0.420 [0.247, 0.606] | +0.136 | +0.014 | 0.28 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 2-0 (home-away) | yes | 0.0500 | 0.086 [0.056, 0.115] | +0.033 | +0.013 | 0.06 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Second-half result: home | yes | 0.4100 | 0.535 [0.388, 0.682] | +0.109 | +0.013 | 0.42 | - | * | RESEARCH_CANDIDATE |
-| Villarreal vs Real Sociedad | Result: draw | yes | 0.1300 | 0.193 [0.124, 0.255] | +0.055 | +0.012 | 0.14 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home team total over 1.5 | yes | 0.5400 | 0.670 [0.512, 0.820] | +0.112 | +0.011 | 0.55 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: draw | no | 0.7600 | 0.820 [0.766, 0.877] | +0.047 | +0.011 | 0.77 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | away team total over 0.5 | no | 0.2600 | 0.359 [0.250, 0.470] | +0.086 | +0.009 | 0.26 | - | * | RESEARCH_CANDIDATE |
@@ -86,8 +86,8 @@ model board generated 2026-12-05T18:23:41.014375Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 781
-action_NO_QUOTE: 463
+action_NO_EDGE: 779
+action_NO_QUOTE: 465
 action_RESEARCH_CANDIDATE: 40
 contract_sides: 1284
 fixtures: 25
