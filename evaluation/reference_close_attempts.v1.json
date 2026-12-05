@@ -1,9 +1,9 @@
 {
  "counts": {
-  "DISPATCHER_CLOSE_NO_ATTEMPT": 986,
+  "DISPATCHER_CLOSE_NO_ATTEMPT": 989,
   "MISSED_DISPATCHER_CLOSE": 148,
-  "PINNACLE_VALID_CLOSE": 1,
-  "PINNACLE_QUOTED_NOTHING": 2
+  "PINNACLE_QUOTED_NOTHING": 2,
+  "PINNACLE_VALID_CLOSE": 1
  },
  "fixtures": {
   "fx:arg.primera:2026:arg.aldosivi:arg.belgrano": {
@@ -1386,6 +1386,11 @@
    "close_horizon_delivered": true,
    "batch_id": null
   },
+  "fx:eng.premier_league:2026-27:eng.chelsea:eng.liverpool": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
   "fx:eng.premier_league:2026-27:eng.chelsea:eng.man_united": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
@@ -2177,6 +2182,11 @@
    "batch_id": null
   },
   "fx:esp.la_liga:2026-27:esp.osasuna:esp.racing_santander:matchday_9": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:esp.la_liga:2026-27:esp.racing_santander:esp.deportivo": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
    "batch_id": null
@@ -4062,6 +4072,11 @@
    "batch_id": null
   },
   "fx:ita.serie_a:2026-27:ita.monza:ita.cagliari:matchday_7": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:ita.serie_a:2026-27:ita.monza:ita.como": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
    "batch_id": null

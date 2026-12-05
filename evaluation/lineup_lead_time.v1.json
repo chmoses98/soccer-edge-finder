@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T10:38:40.688613Z",
+  "as_of": "2026-12-05T13:53:03.474123Z",
   "by_competition": {
     "afc.champions": {
       "fixtures": 8,
@@ -44,13 +44,13 @@
       "with_xi_ge_20min": 0
     },
     "eng.1": {
-      "fixtures": 10,
-      "median_lead_minutes": 43.61989555833333,
-      "with_pre_kickoff_xi": 2,
-      "with_xi_ge_20min": 2
+      "fixtures": 11,
+      "median_lead_minutes": 29.329103966666665,
+      "with_pre_kickoff_xi": 3,
+      "with_xi_ge_20min": 3
     },
     "eng.2": {
-      "fixtures": 1,
+      "fixtures": 5,
       "median_lead_minutes": null,
       "with_pre_kickoff_xi": 0,
       "with_xi_ge_20min": 0
@@ -68,7 +68,7 @@
       "with_xi_ge_20min": 0
     },
     "eng.5": {
-      "fixtures": 1,
+      "fixtures": 2,
       "median_lead_minutes": null,
       "with_pre_kickoff_xi": 0,
       "with_xi_ge_20min": 0
@@ -80,13 +80,13 @@
       "with_xi_ge_20min": 0
     },
     "esp.1": {
-      "fixtures": 5,
-      "median_lead_minutes": 56.52248606666667,
-      "with_pre_kickoff_xi": 1,
-      "with_xi_ge_20min": 1
+      "fixtures": 6,
+      "median_lead_minutes": 42.730692491666666,
+      "with_pre_kickoff_xi": 2,
+      "with_xi_ge_20min": 2
     },
     "esp.2": {
-      "fixtures": 2,
+      "fixtures": 3,
       "median_lead_minutes": null,
       "with_pre_kickoff_xi": 0,
       "with_xi_ge_20min": 0
@@ -104,7 +104,7 @@
       "with_xi_ge_20min": 0
     },
     "fra.2": {
-      "fixtures": 6,
+      "fixtures": 7,
       "median_lead_minutes": null,
       "with_pre_kickoff_xi": 0,
       "with_xi_ge_20min": 0
@@ -116,7 +116,7 @@
       "with_xi_ge_20min": 0
     },
     "ger.2": {
-      "fixtures": 2,
+      "fixtures": 5,
       "median_lead_minutes": 22.346832983333336,
       "with_pre_kickoff_xi": 2,
       "with_xi_ge_20min": 2
@@ -152,7 +152,7 @@
       "with_xi_ge_20min": 0
     },
     "ksa.1": {
-      "fixtures": 7,
+      "fixtures": 8,
       "median_lead_minutes": 22.299961399999997,
       "with_pre_kickoff_xi": 1,
       "with_xi_ge_20min": 1
@@ -194,7 +194,7 @@
       "with_xi_ge_20min": 0
     },
     "tur.1": {
-      "fixtures": 4,
+      "fixtures": 5,
       "median_lead_minutes": 17.526259383333336,
       "with_pre_kickoff_xi": 1,
       "with_xi_ge_20min": 0
@@ -1931,7 +1931,7 @@
       "xi_first_observed_at": "2026-12-04T06:54:06.350614+00:00"
     },
     {
-      "capture_attempts": 4,
+      "capture_attempts": 5,
       "competition": "jpn.1",
       "espn_event_id": "401877522",
       "final_state": "post_hoc",
@@ -2003,19 +2003,19 @@
       "xi_first_observed_at": "2026-12-04T06:54:05.841854+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "aus.1",
       "espn_event_id": "401892130",
-      "final_state": "unconfirmed",
+      "final_state": "post_hoc",
       "kickoff_passed": true,
-      "lead_time_seconds": null,
+      "lead_time_seconds": -8058.90232,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T08:40:00+00:00",
       "source": "espn_site_api",
-      "xi_first_observed_at": null
+      "xi_first_observed_at": "2026-12-05T10:54:18.902320+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "den.1",
       "espn_event_id": "401874722",
       "final_state": "unconfirmed",
@@ -2027,16 +2027,16 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 6,
       "competition": "eng.1",
       "espn_event_id": "401879213",
-      "final_state": "unconfirmed",
-      "kickoff_passed": false,
-      "lead_time_seconds": null,
-      "observed_before_kickoff": false,
+      "final_state": "post_hoc",
+      "kickoff_passed": true,
+      "lead_time_seconds": 1446.69466,
+      "observed_before_kickoff": true,
       "scheduled_kickoff_utc": "2026-12-05T12:30:00+00:00",
       "source": "espn_site_api",
-      "xi_first_observed_at": null
+      "xi_first_observed_at": "2026-12-05T12:05:53.305340+00:00"
     },
     {
       "capture_attempts": 3,
@@ -2099,7 +2099,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "eng.2",
       "espn_event_id": "401880116",
       "final_state": "post_hoc",
@@ -2111,11 +2111,11 @@
       "xi_first_observed_at": "2026-12-05T01:05:12.518015+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.2",
       "espn_event_id": "401880124",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T12:30:00+00:00",
@@ -2123,11 +2123,11 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.2",
       "espn_event_id": "401880123",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T12:30:00+00:00",
@@ -2135,11 +2135,11 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.2",
       "espn_event_id": "401880119",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T12:30:00+00:00",
@@ -2147,11 +2147,11 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.2",
       "espn_event_id": "401880114",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T12:30:00+00:00",
@@ -2159,7 +2159,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.2",
       "espn_event_id": "401880121",
       "final_state": "unconfirmed",
@@ -2171,7 +2171,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.2",
       "espn_event_id": "401880120",
       "final_state": "unconfirmed",
@@ -2183,7 +2183,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.2",
       "espn_event_id": "401880118",
       "final_state": "unconfirmed",
@@ -2195,7 +2195,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.2",
       "espn_event_id": "401880117",
       "final_state": "unconfirmed",
@@ -2207,7 +2207,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.2",
       "espn_event_id": "401880115",
       "final_state": "unconfirmed",
@@ -2219,7 +2219,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.2",
       "espn_event_id": "401880113",
       "final_state": "unconfirmed",
@@ -2231,7 +2231,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.3",
       "espn_event_id": "401880748",
       "final_state": "unconfirmed",
@@ -2243,7 +2243,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.4",
       "espn_event_id": "401881230",
       "final_state": "unconfirmed",
@@ -2255,7 +2255,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.4",
       "espn_event_id": "401881337",
       "final_state": "unconfirmed",
@@ -2267,7 +2267,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "eng.5",
       "espn_event_id": "401889168",
       "final_state": "post_hoc",
@@ -2279,11 +2279,11 @@
       "xi_first_observed_at": "2026-12-05T01:05:12.750659+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.5",
       "espn_event_id": "401889414",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T12:30:00+00:00",
@@ -2291,7 +2291,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.5",
       "espn_event_id": "401889166",
       "final_state": "unconfirmed",
@@ -2303,7 +2303,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.5",
       "espn_event_id": "401889164",
       "final_state": "unconfirmed",
@@ -2315,7 +2315,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.5",
       "espn_event_id": "401889163",
       "final_state": "unconfirmed",
@@ -2327,7 +2327,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.5",
       "espn_event_id": "401889161",
       "final_state": "unconfirmed",
@@ -2339,7 +2339,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.5",
       "espn_event_id": "401889160",
       "final_state": "unconfirmed",
@@ -2351,7 +2351,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.5",
       "espn_event_id": "401889159",
       "final_state": "unconfirmed",
@@ -2363,7 +2363,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "eng.fa",
       "espn_event_id": "401933793",
       "final_state": "post_hoc",
@@ -2375,7 +2375,7 @@
       "xi_first_observed_at": "2026-12-05T01:05:13.234654+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "eng.fa",
       "espn_event_id": "401933818",
       "final_state": "post_hoc",
@@ -2387,7 +2387,7 @@
       "xi_first_observed_at": "2026-12-05T01:05:12.886787+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.fa",
       "espn_event_id": "401933817",
       "final_state": "unconfirmed",
@@ -2399,7 +2399,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.fa",
       "espn_event_id": "401933790",
       "final_state": "unconfirmed",
@@ -2411,7 +2411,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.fa",
       "espn_event_id": "401933816",
       "final_state": "unconfirmed",
@@ -2423,7 +2423,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.fa",
       "espn_event_id": "401933797",
       "final_state": "unconfirmed",
@@ -2435,7 +2435,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.fa",
       "espn_event_id": "401933788",
       "final_state": "unconfirmed",
@@ -2447,7 +2447,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.fa",
       "espn_event_id": "401933819",
       "final_state": "unconfirmed",
@@ -2459,7 +2459,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.fa",
       "espn_event_id": "401933798",
       "final_state": "unconfirmed",
@@ -2471,7 +2471,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.fa",
       "espn_event_id": "401933802",
       "final_state": "unconfirmed",
@@ -2483,7 +2483,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.fa",
       "espn_event_id": "401933796",
       "final_state": "unconfirmed",
@@ -2495,7 +2495,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.fa",
       "espn_event_id": "401933800",
       "final_state": "unconfirmed",
@@ -2507,7 +2507,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.fa",
       "espn_event_id": "401933799",
       "final_state": "unconfirmed",
@@ -2519,7 +2519,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "eng.fa",
       "espn_event_id": "401933789",
       "final_state": "unconfirmed",
@@ -2531,7 +2531,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "esp.1",
       "espn_event_id": "401882786",
       "final_state": "post_hoc",
@@ -2543,19 +2543,19 @@
       "xi_first_observed_at": "2026-12-05T01:05:12.638310+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 6,
       "competition": "esp.1",
       "espn_event_id": "401882780",
-      "final_state": "unconfirmed",
-      "kickoff_passed": false,
-      "lead_time_seconds": null,
-      "observed_before_kickoff": false,
+      "final_state": "post_hoc",
+      "kickoff_passed": true,
+      "lead_time_seconds": 1736.333935,
+      "observed_before_kickoff": true,
       "scheduled_kickoff_utc": "2026-12-05T13:00:00+00:00",
       "source": "espn_site_api",
-      "xi_first_observed_at": null
+      "xi_first_observed_at": "2026-12-05T12:31:03.666065+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 4,
       "competition": "esp.1",
       "espn_event_id": "401882779",
       "final_state": "unconfirmed",
@@ -2567,7 +2567,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 4,
       "competition": "esp.1",
       "espn_event_id": "401882777",
       "final_state": "unconfirmed",
@@ -2579,11 +2579,11 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "esp.2",
       "espn_event_id": "401883096",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T13:00:00+00:00",
@@ -2591,7 +2591,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "esp.2",
       "espn_event_id": "401882291",
       "final_state": "unconfirmed",
@@ -2603,7 +2603,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "esp.2",
       "espn_event_id": "401882294",
       "final_state": "unconfirmed",
@@ -2615,7 +2615,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "fra.1",
       "espn_event_id": "401876378",
       "final_state": "post_hoc",
@@ -2627,7 +2627,7 @@
       "xi_first_observed_at": "2026-12-05T01:05:13.017234+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "fra.1",
       "espn_event_id": "401876384",
       "final_state": "unconfirmed",
@@ -2639,7 +2639,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "fra.2",
       "espn_event_id": "401876682",
       "final_state": "post_hoc",
@@ -2651,7 +2651,7 @@
       "xi_first_observed_at": "2026-12-05T01:05:13.624160+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "fra.2",
       "espn_event_id": "401876681",
       "final_state": "post_hoc",
@@ -2663,7 +2663,7 @@
       "xi_first_observed_at": "2026-12-05T01:05:13.736093+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "fra.2",
       "espn_event_id": "401876680",
       "final_state": "post_hoc",
@@ -2675,7 +2675,7 @@
       "xi_first_observed_at": "2026-12-05T01:05:13.846733+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "fra.2",
       "espn_event_id": "401876679",
       "final_state": "post_hoc",
@@ -2687,7 +2687,7 @@
       "xi_first_observed_at": "2026-12-05T01:05:13.948949+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "fra.2",
       "espn_event_id": "401876677",
       "final_state": "post_hoc",
@@ -2699,7 +2699,7 @@
       "xi_first_observed_at": "2026-12-05T01:05:14.018983+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "fra.2",
       "espn_event_id": "401876676",
       "final_state": "post_hoc",
@@ -2711,11 +2711,11 @@
       "xi_first_observed_at": "2026-12-05T01:05:14.153374+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "fra.2",
       "espn_event_id": "401876678",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T13:00:00+00:00",
@@ -2723,7 +2723,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "ger.1",
       "espn_event_id": "401884718",
       "final_state": "post_hoc",
@@ -2735,7 +2735,7 @@
       "xi_first_observed_at": "2026-12-05T01:05:13.338649+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 4,
       "competition": "ger.1",
       "espn_event_id": "401884712",
       "final_state": "unconfirmed",
@@ -2747,7 +2747,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 4,
       "competition": "ger.1",
       "espn_event_id": "401884716",
       "final_state": "unconfirmed",
@@ -2759,7 +2759,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 4,
       "competition": "ger.1",
       "espn_event_id": "401884713",
       "final_state": "unconfirmed",
@@ -2771,7 +2771,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 4,
       "competition": "ger.1",
       "espn_event_id": "401884717",
       "final_state": "unconfirmed",
@@ -2783,7 +2783,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 4,
       "competition": "ger.1",
       "espn_event_id": "401884715",
       "final_state": "unconfirmed",
@@ -2795,7 +2795,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 4,
       "competition": "ger.1",
       "espn_event_id": "401884714",
       "final_state": "unconfirmed",
@@ -2807,7 +2807,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "ger.2",
       "espn_event_id": "401885031",
       "final_state": "post_hoc",
@@ -2819,7 +2819,7 @@
       "xi_first_observed_at": "2026-12-04T17:07:39.040776+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "ger.2",
       "espn_event_id": "401885030",
       "final_state": "post_hoc",
@@ -2831,35 +2831,11 @@
       "xi_first_observed_at": "2026-12-04T17:07:39.339266+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "ger.2",
       "espn_event_id": "401885033",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
-      "lead_time_seconds": null,
-      "observed_before_kickoff": false,
-      "scheduled_kickoff_utc": "2026-12-05T12:00:00+00:00",
-      "source": "espn_site_api",
-      "xi_first_observed_at": null
-    },
-    {
-      "capture_attempts": 2,
-      "competition": "ger.2",
-      "espn_event_id": "401885034",
-      "final_state": "unconfirmed",
-      "kickoff_passed": false,
-      "lead_time_seconds": null,
-      "observed_before_kickoff": false,
-      "scheduled_kickoff_utc": "2026-12-05T12:00:00+00:00",
-      "source": "espn_site_api",
-      "xi_first_observed_at": null
-    },
-    {
-      "capture_attempts": 2,
-      "competition": "ger.2",
-      "espn_event_id": "401885032",
-      "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T12:00:00+00:00",
@@ -2868,6 +2844,30 @@
     },
     {
       "capture_attempts": 3,
+      "competition": "ger.2",
+      "espn_event_id": "401885034",
+      "final_state": "unconfirmed",
+      "kickoff_passed": true,
+      "lead_time_seconds": null,
+      "observed_before_kickoff": false,
+      "scheduled_kickoff_utc": "2026-12-05T12:00:00+00:00",
+      "source": "espn_site_api",
+      "xi_first_observed_at": null
+    },
+    {
+      "capture_attempts": 3,
+      "competition": "ger.2",
+      "espn_event_id": "401885032",
+      "final_state": "unconfirmed",
+      "kickoff_passed": true,
+      "lead_time_seconds": null,
+      "observed_before_kickoff": false,
+      "scheduled_kickoff_utc": "2026-12-05T12:00:00+00:00",
+      "source": "espn_site_api",
+      "xi_first_observed_at": null
+    },
+    {
+      "capture_attempts": 4,
       "competition": "ita.1",
       "espn_event_id": "401874984",
       "final_state": "post_hoc",
@@ -2879,19 +2879,19 @@
       "xi_first_observed_at": "2026-12-05T01:05:13.121370+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 5,
       "competition": "ita.1",
       "espn_event_id": "401874975",
-      "final_state": "unconfirmed",
+      "final_state": "confirmed",
       "kickoff_passed": false,
-      "lead_time_seconds": null,
-      "observed_before_kickoff": false,
+      "lead_time_seconds": 1528.244426,
+      "observed_before_kickoff": true,
       "scheduled_kickoff_utc": "2026-12-05T14:00:00+00:00",
       "source": "espn_site_api",
-      "xi_first_observed_at": null
+      "xi_first_observed_at": "2026-12-05T13:34:31.755574+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 4,
       "competition": "ita.1",
       "espn_event_id": "401875023",
       "final_state": "unconfirmed",
@@ -2903,7 +2903,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "ita.2",
       "espn_event_id": "401899511",
       "final_state": "post_hoc",
@@ -2915,7 +2915,7 @@
       "xi_first_observed_at": "2026-12-05T01:05:13.494819+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "ita.2",
       "espn_event_id": "401899518",
       "final_state": "unconfirmed",
@@ -2927,7 +2927,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "ita.2",
       "espn_event_id": "401899514",
       "final_state": "unconfirmed",
@@ -2939,7 +2939,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "ita.2",
       "espn_event_id": "401899513",
       "final_state": "unconfirmed",
@@ -2951,7 +2951,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "ita.2",
       "espn_event_id": "401899512",
       "final_state": "unconfirmed",
@@ -2963,7 +2963,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "ita.2",
       "espn_event_id": "401899515",
       "final_state": "unconfirmed",
@@ -2975,67 +2975,67 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "jpn.1",
       "espn_event_id": "401877514",
-      "final_state": "unconfirmed",
+      "final_state": "post_hoc",
       "kickoff_passed": true,
-      "lead_time_seconds": null,
+      "lead_time_seconds": -24872.744636,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T04:00:00+00:00",
       "source": "espn_site_api",
-      "xi_first_observed_at": null
+      "xi_first_observed_at": "2026-12-05T10:54:32.744636+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "jpn.1",
       "espn_event_id": "401877513",
-      "final_state": "unconfirmed",
+      "final_state": "post_hoc",
       "kickoff_passed": true,
-      "lead_time_seconds": null,
+      "lead_time_seconds": -21272.491609,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T05:00:00+00:00",
       "source": "espn_site_api",
-      "xi_first_observed_at": null
+      "xi_first_observed_at": "2026-12-05T10:54:32.491609+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "jpn.1",
       "espn_event_id": "401877515",
-      "final_state": "unconfirmed",
+      "final_state": "post_hoc",
       "kickoff_passed": true,
-      "lead_time_seconds": null,
+      "lead_time_seconds": -21272.613053,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T05:00:00+00:00",
       "source": "espn_site_api",
-      "xi_first_observed_at": null
+      "xi_first_observed_at": "2026-12-05T10:54:32.613053+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "jpn.1",
       "espn_event_id": "401877520",
-      "final_state": "unconfirmed",
+      "final_state": "post_hoc",
       "kickoff_passed": true,
-      "lead_time_seconds": null,
+      "lead_time_seconds": -17672.277503,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T06:00:00+00:00",
       "source": "espn_site_api",
-      "xi_first_observed_at": null
+      "xi_first_observed_at": "2026-12-05T10:54:32.277503+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "jpn.1",
       "espn_event_id": "401877509",
-      "final_state": "unconfirmed",
+      "final_state": "post_hoc",
       "kickoff_passed": true,
-      "lead_time_seconds": null,
+      "lead_time_seconds": -17672.385386,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T06:00:00+00:00",
       "source": "espn_site_api",
-      "xi_first_observed_at": null
+      "xi_first_observed_at": "2026-12-05T10:54:32.385386+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "ksa.1",
       "espn_event_id": "401900863",
       "final_state": "post_hoc",
@@ -3047,7 +3047,7 @@
       "xi_first_observed_at": "2026-12-04T17:07:45.260871+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "ksa.1",
       "espn_event_id": "401900866",
       "final_state": "post_hoc",
@@ -3059,7 +3059,7 @@
       "xi_first_observed_at": "2026-12-04T17:07:45.136824+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "ksa.1",
       "espn_event_id": "401900869",
       "final_state": "post_hoc",
@@ -3071,7 +3071,7 @@
       "xi_first_observed_at": "2026-12-04T17:07:41.864792+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "ksa.1",
       "espn_event_id": "401900441",
       "final_state": "post_hoc",
@@ -3083,11 +3083,11 @@
       "xi_first_observed_at": "2026-12-04T17:07:42.002316+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "ksa.1",
       "espn_event_id": "401900868",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T12:15:00+00:00",
@@ -3095,7 +3095,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "ksa.1",
       "espn_event_id": "401900865",
       "final_state": "unconfirmed",
@@ -3107,7 +3107,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "ned.1",
       "espn_event_id": "401875522",
       "final_state": "post_hoc",
@@ -3119,7 +3119,7 @@
       "xi_first_observed_at": "2026-12-05T01:05:14.249285+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "ned.1",
       "espn_event_id": "401875521",
       "final_state": "unconfirmed",
@@ -3131,7 +3131,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "ned.1",
       "espn_event_id": "401875523",
       "final_state": "unconfirmed",
@@ -3143,7 +3143,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "ned.1",
       "espn_event_id": "401875527",
       "final_state": "unconfirmed",
@@ -3155,7 +3155,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "nor.1",
       "espn_event_id": "401843502",
       "final_state": "post_hoc",
@@ -3167,7 +3167,7 @@
       "xi_first_observed_at": "2026-12-05T01:05:14.431322+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "nor.1",
       "espn_event_id": "401843506",
       "final_state": "unconfirmed",
@@ -3179,7 +3179,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "nor.1",
       "espn_event_id": "401843500",
       "final_state": "unconfirmed",
@@ -3191,10 +3191,10 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "per.1",
       "espn_event_id": "401936434",
-      "final_state": "confirmed",
+      "final_state": "post_hoc",
       "kickoff_passed": true,
       "lead_time_seconds": 1489.611531,
       "observed_before_kickoff": true,
@@ -3203,7 +3203,7 @@
       "xi_first_observed_at": "2026-12-05T01:05:10.388469+00:00"
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "por.1",
       "espn_event_id": "401885376",
       "final_state": "post_hoc",
@@ -3215,7 +3215,7 @@
       "xi_first_observed_at": "2026-12-05T01:05:12.361174+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "por.1",
       "espn_event_id": "401885379",
       "final_state": "unconfirmed",
@@ -3227,7 +3227,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "por.1",
       "espn_event_id": "401885377",
       "final_state": "unconfirmed",
@@ -3239,7 +3239,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "sco.1",
       "espn_event_id": "401878320",
       "final_state": "unconfirmed",
@@ -3251,7 +3251,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "sco.1",
       "espn_event_id": "401878319",
       "final_state": "unconfirmed",
@@ -3263,7 +3263,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "sco.1",
       "espn_event_id": "401878318",
       "final_state": "unconfirmed",
@@ -3275,7 +3275,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "sco.1",
       "espn_event_id": "401878316",
       "final_state": "unconfirmed",
@@ -3287,7 +3287,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "sco.1",
       "espn_event_id": "401878315",
       "final_state": "unconfirmed",
@@ -3299,7 +3299,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 3,
+      "capture_attempts": 4,
       "competition": "tur.1",
       "espn_event_id": "401888231",
       "final_state": "post_hoc",
@@ -3311,23 +3311,23 @@
       "xi_first_observed_at": "2026-12-04T17:07:44.634830+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "tur.1",
       "espn_event_id": "401888232",
-      "final_state": "unconfirmed",
+      "final_state": "post_hoc",
       "kickoff_passed": true,
-      "lead_time_seconds": null,
+      "lead_time_seconds": -1471.704933,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T10:30:00+00:00",
       "source": "espn_site_api",
-      "xi_first_observed_at": null
+      "xi_first_observed_at": "2026-12-05T10:54:31.704933+00:00"
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "tur.1",
       "espn_event_id": "401888365",
       "final_state": "unconfirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": null,
       "observed_before_kickoff": false,
       "scheduled_kickoff_utc": "2026-12-05T13:00:00+00:00",
@@ -3335,7 +3335,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 2,
+      "capture_attempts": 3,
       "competition": "tur.1",
       "espn_event_id": "401888234",
       "final_state": "unconfirmed",
@@ -3347,7 +3347,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 1,
+      "capture_attempts": 2,
       "competition": "aus.1",
       "espn_event_id": "401892131",
       "final_state": "unconfirmed",
@@ -3360,6 +3360,18 @@
     },
     {
       "capture_attempts": 1,
+      "competition": "aus.1",
+      "espn_event_id": "401892129",
+      "final_state": "unconfirmed",
+      "kickoff_passed": false,
+      "lead_time_seconds": null,
+      "observed_before_kickoff": false,
+      "scheduled_kickoff_utc": "2026-12-06T06:00:00+00:00",
+      "source": "espn_site_api",
+      "xi_first_observed_at": null
+    },
+    {
+      "capture_attempts": 2,
       "competition": "chi.1",
       "espn_event_id": "401850709",
       "final_state": "unconfirmed",
@@ -3371,7 +3383,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 1,
+      "capture_attempts": 2,
       "competition": "chi.1",
       "espn_event_id": "401850710",
       "final_state": "unconfirmed",
@@ -3383,7 +3395,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 1,
+      "capture_attempts": 2,
       "competition": "chi.1",
       "espn_event_id": "401850715",
       "final_state": "unconfirmed",
@@ -3395,7 +3407,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 1,
+      "capture_attempts": 2,
       "competition": "chi.1",
       "espn_event_id": "401850713",
       "final_state": "unconfirmed",
@@ -3407,7 +3419,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 1,
+      "capture_attempts": 2,
       "competition": "col.1",
       "espn_event_id": "401937616",
       "final_state": "unconfirmed",
@@ -3419,7 +3431,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 1,
+      "capture_attempts": 2,
       "competition": "col.1",
       "espn_event_id": "401937615",
       "final_state": "unconfirmed",
@@ -3444,6 +3456,18 @@
     },
     {
       "capture_attempts": 1,
+      "competition": "eng.2",
+      "espn_event_id": "401880122",
+      "final_state": "unconfirmed",
+      "kickoff_passed": false,
+      "lead_time_seconds": null,
+      "observed_before_kickoff": false,
+      "scheduled_kickoff_utc": "2026-12-06T12:00:00+00:00",
+      "source": "espn_site_api",
+      "xi_first_observed_at": null
+    },
+    {
+      "capture_attempts": 2,
       "competition": "eng.fa",
       "espn_event_id": "401933791",
       "final_state": "unconfirmed",
@@ -3456,6 +3480,18 @@
     },
     {
       "capture_attempts": 1,
+      "competition": "eng.fa",
+      "espn_event_id": "401933795",
+      "final_state": "unconfirmed",
+      "kickoff_passed": false,
+      "lead_time_seconds": null,
+      "observed_before_kickoff": false,
+      "scheduled_kickoff_utc": "2026-12-06T12:15:00+00:00",
+      "source": "espn_site_api",
+      "xi_first_observed_at": null
+    },
+    {
+      "capture_attempts": 3,
       "competition": "esp.1",
       "espn_event_id": "401882783",
       "final_state": "unconfirmed",
@@ -3467,7 +3503,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 1,
+      "capture_attempts": 2,
       "competition": "esp.2",
       "espn_event_id": "401883095",
       "final_state": "unconfirmed",
@@ -3479,7 +3515,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 1,
+      "capture_attempts": 2,
       "competition": "fra.1",
       "espn_event_id": "401876382",
       "final_state": "unconfirmed",
@@ -3491,7 +3527,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 1,
+      "capture_attempts": 2,
       "competition": "fra.1",
       "espn_event_id": "401876385",
       "final_state": "unconfirmed",
@@ -3503,7 +3539,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 1,
+      "capture_attempts": 2,
       "competition": "fra.1",
       "espn_event_id": "401876381",
       "final_state": "unconfirmed",
@@ -3515,7 +3551,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 1,
+      "capture_attempts": 2,
       "competition": "fra.1",
       "espn_event_id": "401876379",
       "final_state": "unconfirmed",
@@ -3527,7 +3563,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 1,
+      "capture_attempts": 2,
       "competition": "fra.2",
       "espn_event_id": "401876674",
       "final_state": "unconfirmed",
@@ -3539,7 +3575,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 1,
+      "capture_attempts": 2,
       "competition": "ger.2",
       "espn_event_id": "401885036",
       "final_state": "unconfirmed",
@@ -3552,6 +3588,42 @@
     },
     {
       "capture_attempts": 1,
+      "competition": "ger.2",
+      "espn_event_id": "401885037",
+      "final_state": "unconfirmed",
+      "kickoff_passed": false,
+      "lead_time_seconds": null,
+      "observed_before_kickoff": false,
+      "scheduled_kickoff_utc": "2026-12-06T12:30:00+00:00",
+      "source": "espn_site_api",
+      "xi_first_observed_at": null
+    },
+    {
+      "capture_attempts": 1,
+      "competition": "ger.2",
+      "espn_event_id": "401885035",
+      "final_state": "unconfirmed",
+      "kickoff_passed": false,
+      "lead_time_seconds": null,
+      "observed_before_kickoff": false,
+      "scheduled_kickoff_utc": "2026-12-06T12:30:00+00:00",
+      "source": "espn_site_api",
+      "xi_first_observed_at": null
+    },
+    {
+      "capture_attempts": 1,
+      "competition": "ger.2",
+      "espn_event_id": "401885038",
+      "final_state": "unconfirmed",
+      "kickoff_passed": false,
+      "lead_time_seconds": null,
+      "observed_before_kickoff": false,
+      "scheduled_kickoff_utc": "2026-12-06T12:30:00+00:00",
+      "source": "espn_site_api",
+      "xi_first_observed_at": null
+    },
+    {
+      "capture_attempts": 3,
       "competition": "ita.1",
       "espn_event_id": "401874788",
       "final_state": "unconfirmed",
@@ -3564,6 +3636,66 @@
     },
     {
       "capture_attempts": 1,
+      "competition": "ita.1",
+      "espn_event_id": "401875017",
+      "final_state": "unconfirmed",
+      "kickoff_passed": false,
+      "lead_time_seconds": null,
+      "observed_before_kickoff": false,
+      "scheduled_kickoff_utc": "2026-12-06T11:30:00+00:00",
+      "source": "espn_site_api",
+      "xi_first_observed_at": null
+    },
+    {
+      "capture_attempts": 1,
+      "competition": "jpn.1",
+      "espn_event_id": "401877510",
+      "final_state": "unconfirmed",
+      "kickoff_passed": false,
+      "lead_time_seconds": null,
+      "observed_before_kickoff": false,
+      "scheduled_kickoff_utc": "2026-12-06T05:00:00+00:00",
+      "source": "espn_site_api",
+      "xi_first_observed_at": null
+    },
+    {
+      "capture_attempts": 1,
+      "competition": "jpn.1",
+      "espn_event_id": "401877511",
+      "final_state": "unconfirmed",
+      "kickoff_passed": false,
+      "lead_time_seconds": null,
+      "observed_before_kickoff": false,
+      "scheduled_kickoff_utc": "2026-12-06T06:00:00+00:00",
+      "source": "espn_site_api",
+      "xi_first_observed_at": null
+    },
+    {
+      "capture_attempts": 1,
+      "competition": "jpn.1",
+      "espn_event_id": "401877521",
+      "final_state": "unconfirmed",
+      "kickoff_passed": false,
+      "lead_time_seconds": null,
+      "observed_before_kickoff": false,
+      "scheduled_kickoff_utc": "2026-12-06T07:00:00+00:00",
+      "source": "espn_site_api",
+      "xi_first_observed_at": null
+    },
+    {
+      "capture_attempts": 1,
+      "competition": "jpn.1",
+      "espn_event_id": "401877512",
+      "final_state": "unconfirmed",
+      "kickoff_passed": false,
+      "lead_time_seconds": null,
+      "observed_before_kickoff": false,
+      "scheduled_kickoff_utc": "2026-12-06T07:00:00+00:00",
+      "source": "espn_site_api",
+      "xi_first_observed_at": null
+    },
+    {
+      "capture_attempts": 2,
       "competition": "mex.1",
       "espn_event_id": "401931985",
       "final_state": "unconfirmed",
@@ -3575,7 +3707,7 @@
       "xi_first_observed_at": null
     },
     {
-      "capture_attempts": 1,
+      "capture_attempts": 2,
       "competition": "ned.1",
       "espn_event_id": "401875526",
       "final_state": "unconfirmed",
@@ -3588,6 +3720,18 @@
     },
     {
       "capture_attempts": 1,
+      "competition": "ned.1",
+      "espn_event_id": "401875524",
+      "final_state": "unconfirmed",
+      "kickoff_passed": false,
+      "lead_time_seconds": null,
+      "observed_before_kickoff": false,
+      "scheduled_kickoff_utc": "2026-12-06T11:15:00+00:00",
+      "source": "espn_site_api",
+      "xi_first_observed_at": null
+    },
+    {
+      "capture_attempts": 2,
       "competition": "por.1",
       "espn_event_id": "401885382",
       "final_state": "unconfirmed",
@@ -3600,6 +3744,18 @@
     },
     {
       "capture_attempts": 1,
+      "competition": "tur.1",
+      "espn_event_id": "401888229",
+      "final_state": "unconfirmed",
+      "kickoff_passed": false,
+      "lead_time_seconds": null,
+      "observed_before_kickoff": false,
+      "scheduled_kickoff_utc": "2026-12-06T10:30:00+00:00",
+      "source": "espn_site_api",
+      "xi_first_observed_at": null
+    },
+    {
+      "capture_attempts": 2,
       "competition": "usa.1",
       "espn_event_id": "401937601",
       "final_state": "unconfirmed",
@@ -3611,22 +3767,22 @@
       "xi_first_observed_at": null
     }
   ],
-  "fixtures_kickoff_passed": 182,
-  "fixtures_tracked": 283,
+  "fixtures_kickoff_passed": 196,
+  "fixtures_tracked": 296,
   "lead_time_minutes": {
     "max": 57.910687149999994,
-    "median": 23.592717241666666,
+    "median": 24.469218258333335,
     "min": 17.526259383333336,
-    "n": 10,
-    "p10": 21.82259119833333,
-    "p90": 56.66130617500001
+    "n": 12,
+    "p10": 22.304399816666667,
+    "p90": 53.803147856666676
   },
-  "post_kickoff_first_xi": 160,
+  "post_kickoff_first_xi": 167,
   "schema": "lineup_lead_time_v1",
-  "share_pre_kickoff_xi": 0.054945054945054944,
-  "share_xi_ge_20min": 0.04945054945054945,
+  "share_pre_kickoff_xi": 0.061224489795918366,
+  "share_xi_ge_20min": 0.05612244897959184,
   "target": "audit \u00a7I1: >= 90% of priced fixtures with a confirmed XI captured >= 20 min before kickoff",
-  "with_any_xi": 170,
-  "with_pre_kickoff_xi": 10,
-  "with_xi_ge_20min_before_kickoff": 9
+  "with_any_xi": 179,
+  "with_pre_kickoff_xi": 12,
+  "with_xi_ge_20min_before_kickoff": 11
 }
