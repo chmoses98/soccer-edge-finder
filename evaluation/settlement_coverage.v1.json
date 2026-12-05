@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T16:44:47.925751Z",
+  "as_of": "2026-12-05T18:19:55.689856Z",
   "by_competition": {
     "arg.primera": {
       "PENDING_EVIDENCE": 0,
@@ -21,9 +21,9 @@
     },
     "eng.premier_league": {
       "PENDING_EVIDENCE": 2,
-      "PENDING_KICKOFF": 216,
+      "PENDING_KICKOFF": 0,
       "PENDING_MAPPING": 0,
-      "PENDING_RESULT": 0,
+      "PENDING_RESULT": 216,
       "SETTLED": 1392,
       "UNSETTLEABLE": 0,
       "UNSUPPORTED_SETTLEMENT": 0
@@ -57,7 +57,7 @@
     },
     "ita.serie_a": {
       "PENDING_EVIDENCE": 0,
-      "PENDING_KICKOFF": 469,
+      "PENDING_KICKOFF": 472,
       "PENDING_MAPPING": 0,
       "PENDING_RESULT": 0,
       "SETTLED": 0,
@@ -167,9 +167,9 @@
     },
     "match_result_3way": {
       "PENDING_EVIDENCE": 0,
-      "PENDING_KICKOFF": 516,
+      "PENDING_KICKOFF": 303,
       "PENDING_MAPPING": 24,
-      "PENDING_RESULT": 336,
+      "PENDING_RESULT": 552,
       "SETTLED": 297,
       "UNSETTLEABLE": 0,
       "UNSUPPORTED_SETTLEMENT": 0
@@ -213,21 +213,21 @@
   },
   "close_completeness": {
     "kalshi": {
-      "KALSHI_CLOSE": 419,
+      "KALSHI_CLOSE": 611,
       "NEAR_CLOSE": 0,
       "NONE": 126,
-      "STALE": 385,
+      "STALE": 379,
       "TRUE_CLOSE": 0
     },
-    "kalshi_close_share": 0.4505376344086022,
-    "missing_kalshi_close_rate": 0.5494623655913978,
+    "kalshi_close_share": 0.5474910394265233,
+    "missing_kalshi_close_rate": 0.45250896057347667,
     "missing_reference_close_rate": 1.0,
-    "records": 930,
+    "records": 1116,
     "reference": {
       "KALSHI_CLOSE": 0,
       "NEAR_CLOSE": 0,
       "NONE": 564,
-      "STALE": 366,
+      "STALE": 552,
       "TRUE_CLOSE": 0
     },
     "reference_close_share": 0.0,
@@ -537,21 +537,21 @@
       "state": "PENDING_MAPPING"
     }
   ],
-  "pending_kickoff": 1958,
+  "pending_kickoff": 1745,
   "pending_mapping": 552,
-  "pending_result": 336,
-  "predictions_total": 5111,
+  "pending_result": 552,
+  "predictions_total": 5114,
   "reasons": {
     "PENDING_EVIDENCE: period data missing (half-time split, extra time, penalties or first scorer)": 12,
-    "PENDING_KICKOFF: kickoff + grace in the future": 1958,
+    "PENDING_KICKOFF: kickoff + grace in the future": 1745,
     "PENDING_MAPPING: 2 candidate results from espn_site_api": 160,
     "PENDING_MAPPING: 3 candidate results from espn_site_api": 392,
-    "PENDING_RESULT: no result reported yet": 336
+    "PENDING_RESULT: no result reported yet": 552
   },
   "schema": "settlement_coverage_v1",
-  "settleable_now": 3153,
+  "settleable_now": 3369,
   "settled": 2253,
-  "settled_share_of_due": 0.7145575642245481,
+  "settled_share_of_due": 0.6687444345503116,
   "unaccounted_settlement_records": 0,
   "unsettleable": 0,
   "unsupported_settlement": 0

@@ -1,43 +1,43 @@
 {
   "by_horizon": {
     "120": {
-      "achieved_minutes_median": 122.52,
+      "achieved_minutes_median": 122.49,
       "achieved_minutes_p10": 118.16,
-      "achieved_minutes_p90": 126.39,
-      "delivered": 1095,
-      "delivery_rate": 0.9224936815501263,
+      "achieved_minutes_p90": 126.38,
+      "delivered": 1102,
+      "delivery_rate": 0.9229480737018425,
       "lateness_minutes_max": 64.28,
-      "lateness_minutes_median": -2.52,
+      "lateness_minutes_median": -2.49,
       "missed": 92
     },
     "15": {
-      "achieved_minutes_median": 11.82,
+      "achieved_minutes_median": 11.81,
       "achieved_minutes_p10": 9.39,
       "achieved_minutes_p90": 13.28,
-      "delivered": 987,
-      "delivery_rate": 0.8575152041702867,
+      "delivered": 991,
+      "delivery_rate": 0.858008658008658,
       "lateness_minutes_max": 14.64,
-      "lateness_minutes_median": 3.18,
+      "lateness_minutes_median": 3.19,
       "missed": 164
     },
     "30": {
-      "achieved_minutes_median": 26.52,
+      "achieved_minutes_median": 26.48,
       "achieved_minutes_p10": 23.79,
       "achieved_minutes_p90": 28.71,
-      "delivered": 997,
-      "delivery_rate": 0.8617113223854796,
+      "delivered": 1000,
+      "delivery_rate": 0.8620689655172413,
       "lateness_minutes_max": 18.93,
-      "lateness_minutes_median": 3.48,
+      "lateness_minutes_median": 3.53,
       "missed": 160
     },
     "5": {
-      "achieved_minutes_median": 1.93,
+      "achieved_minutes_median": 1.92,
       "achieved_minutes_p10": -0.94,
       "achieved_minutes_p90": 2.57,
-      "delivered": 966,
-      "delivery_rate": 0.8407310704960835,
+      "delivered": 970,
+      "delivery_rate": 0.8412836079791848,
       "lateness_minutes_max": 9.28,
-      "lateness_minutes_median": 3.06,
+      "lateness_minutes_median": 3.07,
       "missed": 183
     },
     "60": {
@@ -51,41 +51,13 @@
       "missed": 137
     }
   },
-  "delivered_total": 5081,
-  "delivery_rate_total": 0.8734742994670792,
-  "fixtures_tracked": 1187,
-  "generated_at": "2026-12-05T16:46:33Z",
+  "delivered_total": 5099,
+  "delivery_rate_total": 0.8738646101113967,
+  "fixtures_tracked": 1194,
+  "generated_at": "2026-12-05T18:21:37Z",
   "missed_total": 736,
-  "n_pending_fixtures": 38,
+  "n_pending_fixtures": 50,
   "pending_fixtures": [
-    {
-      "competition_id": "ita.serie_a",
-      "fixture_id": "fx:ita.serie_a:2026-27:ita.frosinone:ita.inter",
-      "kickoff_utc": "2026-12-05T17:00:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
-    },
-    {
-      "competition_id": "eng.premier_league",
-      "fixture_id": "fx:eng.premier_league:2026-27:eng.nottm_forest:eng.brighton",
-      "kickoff_utc": "2026-12-05T17:30:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
-    },
-    {
-      "competition_id": "esp.la_liga",
-      "fixture_id": "fx:esp.la_liga:2026-27:esp.villarreal:esp.real_sociedad",
-      "kickoff_utc": "2026-12-05T17:30:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
-    },
-    {
-      "competition_id": "ger.bundesliga",
-      "fixture_id": "fx:ger.bundesliga:2026-27:ger.frankfurt:ger.werder_bremen",
-      "kickoff_utc": "2026-12-05T17:30:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
-    },
     {
       "competition_id": "fra.ligue_1",
       "fixture_id": "fx:fra.ligue_1:2026-27:fra.monaco:fra.angers",
@@ -139,15 +111,15 @@
       "competition_id": "usa.mls",
       "fixture_id": "fx:usa.mls:2026:usa.new_england:usa.columbus_crew",
       "kickoff_utc": "2026-12-06T00:30:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
+      "markets_discovered": 83,
+      "source": "run_output"
     },
     {
       "competition_id": "mex.liga_mx",
       "fixture_id": "fx:mex.liga_mx:2026:mex.cruz_azul:mex.toluca",
       "kickoff_utc": "2026-12-06T03:00:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
+      "markets_discovered": 83,
+      "source": "run_output"
     },
     {
       "competition_id": "ita.serie_a",
@@ -155,6 +127,118 @@
       "kickoff_utc": "2026-12-06T11:30:00Z",
       "markets_discovered": 0,
       "source": "espn"
+    },
+    {
+      "competition_id": "esp.la_liga",
+      "fixture_id": "fx:esp.la_liga:2026-27:esp.sevilla:esp.malaga:matchday_15",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 14,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "esp.la_liga",
+      "fixture_id": "fx:esp.la_liga:2026-27:esp.atletico_madrid:esp.real_betis:matchday_15",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 33,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "esp.la_liga",
+      "fixture_id": "fx:esp.la_liga:2026-27:esp.getafe:esp.valencia:matchday_15",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 79,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "esp.la_liga",
+      "fixture_id": "fx:esp.la_liga:2026-27:esp.athletic_bilbao:esp.real_madrid:matchday_15",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 93,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "esp.la_liga",
+      "fixture_id": "fx:esp.la_liga:2026-27:esp.osasuna:esp.elche:matchday_15",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 84,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "esp.la_liga",
+      "fixture_id": "fx:esp.la_liga:2026-27:esp.barcelona:esp.celta_vigo:matchday_15",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 96,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "esp.la_liga",
+      "fixture_id": "fx:esp.la_liga:2026-27:esp.villarreal:esp.real_sociedad:matchday_15",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 33,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "esp.la_liga",
+      "fixture_id": "fx:esp.la_liga:2026-27:esp.rayo_vallecano:esp.levante:matchday_15",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 61,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "ita.serie_a",
+      "fixture_id": "fx:ita.serie_a:2026-27:ita.milan:ita.parma:matchday_14",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 81,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "ita.serie_a",
+      "fixture_id": "fx:ita.serie_a:2026-27:ita.juventus:ita.udinese:matchday_14",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 33,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "ita.serie_a",
+      "fixture_id": "fx:ita.serie_a:2026-27:ita.lazio:ita.atalanta:matchday_14",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 33,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "ita.serie_a",
+      "fixture_id": "fx:ita.serie_a:2026-27:ita.genoa:ita.torino:matchday_14",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 81,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "ita.serie_a",
+      "fixture_id": "fx:ita.serie_a:2026-27:ita.napoli:ita.lecce:matchday_14",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 81,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "ita.serie_a",
+      "fixture_id": "fx:ita.serie_a:2026-27:ita.frosinone:ita.inter:matchday_14",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 33,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "ita.serie_a",
+      "fixture_id": "fx:ita.serie_a:2026-27:ita.fiorentina:ita.cagliari:matchday_14",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 14,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "ita.serie_a",
+      "fixture_id": "fx:ita.serie_a:2026-27:ita.venezia:ita.sassuolo:matchday_14",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
+      "markets_discovered": 14,
+      "source": "run_output"
     },
     {
       "competition_id": "esp.la_liga",
@@ -227,15 +311,15 @@
       "source": "espn"
     },
     {
-      "competition_id": "ita.serie_a",
-      "fixture_id": "fx:ita.serie_a:2026-27:ita.juventus:ita.udinese",
-      "kickoff_utc": "2026-12-06T17:00:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
-    },
-    {
       "competition_id": "usa.mls",
       "fixture_id": "fx:usa.mls:2026:usa.charlotte:usa.cincinnati",
+      "kickoff_utc": "2026-12-06T17:00:00Z",
+      "markets_discovered": 83,
+      "source": "run_output"
+    },
+    {
+      "competition_id": "ita.serie_a",
+      "fixture_id": "fx:ita.serie_a:2026-27:ita.juventus:ita.udinese",
       "kickoff_utc": "2026-12-06T17:00:00Z",
       "markets_discovered": 0,
       "source": "espn"
@@ -272,22 +356,22 @@
       "competition_id": "usa.mls",
       "fixture_id": "fx:usa.mls:2026:usa.fc_dallas:usa.st_louis_city",
       "kickoff_utc": "2026-12-06T20:30:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
+      "markets_discovered": 35,
+      "source": "run_output"
     },
     {
       "competition_id": "arg.primera",
       "fixture_id": "fx:arg.primera:2026:arg.river_plate:arg.independiente",
       "kickoff_utc": "2026-12-06T22:00:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
+      "markets_discovered": 3,
+      "source": "run_output"
     },
     {
       "competition_id": "usa.mls",
       "fixture_id": "fx:usa.mls:2026:usa.vancouver_whitecaps:usa.san_jose_earthquakes",
       "kickoff_utc": "2026-12-06T23:30:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
+      "markets_discovered": 83,
+      "source": "run_output"
     },
     {
       "competition_id": "arg.primera",
@@ -300,8 +384,8 @@
       "competition_id": "mex.liga_mx",
       "fixture_id": "fx:mex.liga_mx:2026:mex.guadalajara:mex.monterrey",
       "kickoff_utc": "2026-12-07T02:07:00Z",
-      "markets_discovered": 0,
-      "source": "espn"
+      "markets_discovered": 83,
+      "source": "run_output"
     },
     {
       "competition_id": "ita.serie_a",
