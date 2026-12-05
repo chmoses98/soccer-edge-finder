@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261205T014216Z-fa066c` · generated 2026-12-05T01:42:16.026992Z · trigger `kalshi_capture:slate_refresh+new_fixtures` · mode `model_refresh_and_reprice`
+slate `slate-20261205T015646Z-ceaa9f` · generated 2026-12-05T01:56:46.527748Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-05T01:38:10.834030Z (CURRENT at publish; CURRENT until 2026-12-05T01:58:10.834030Z, STALE after 2026-12-05T02:08:10.834030Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-05T01:53:10.861747Z (CURRENT at publish; CURRENT until 2026-12-05T02:13:10.861747Z, STALE after 2026-12-05T02:23:10.861747Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-05T01:41:55.199518Z · simulations this update: 41 · Odds API calls this update: 0 (credits 0) · reprice 0.21s
+model board generated 2026-12-05T01:41:55.199518Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.20s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -19,10 +19,10 @@ model board generated 2026-12-05T01:41:55.199518Z · simulations this update: 41
 | 2026-12-05T12:00:00Z | Paris FC vs Le Mans (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | Rennes vs Brest (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | Strasbourg vs Lorient (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
-| 2026-12-05T12:00:00Z | Toulouse vs Paris Saint-Germain (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
+| 2026-12-05T12:00:00Z | Toulouse vs Paris Saint-Germain (fra.ligue_1) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | Troyes vs Lyon (fra.ligue_1) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | FC Augsburg vs 1. FC Köln (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
-| 2026-12-05T12:00:00Z | Bayern Munich vs SC Paderborn 07 (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
+| 2026-12-05T12:00:00Z | Bayern Munich vs SC Paderborn 07 (ger.bundesliga) | VALID (AGING) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | SV Elversberg vs VfB Stuttgart (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | Eintracht Frankfurt vs Werder Bremen (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-05T12:00:00Z | SC Freiburg vs TSG Hoffenheim (ger.bundesliga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
@@ -61,7 +61,7 @@ model board generated 2026-12-05T01:41:55.199518Z · simulations this update: 41
 | 2026-12-06T20:30:00Z | FC Dallas vs St. Louis City SC (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 33 | 0 |
 | 2026-12-06T23:30:00Z | Vancouver Whitecaps vs San Jose Earthquakes (usa.mls) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 80 | 1 |
 
-## Candidates on CURRENT prices (31; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (32; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -89,20 +89,21 @@ model board generated 2026-12-05T01:41:55.199518Z · simulations this update: 41
 | FC Augsburg vs 1. FC Köln | Result: away | no | 0.7200 | 0.829 [0.672, 0.952] | +0.095 | +0.015 | 0.73 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: home | yes | 0.3700 | 0.486 [0.358, 0.612] | +0.099 | +0.014 | 0.38 | - |  | RESEARCH_CANDIDATE |
 | Frosinone vs Inter Milan | Result: home | yes | 0.1700 | 0.344 [0.133, 0.578] | +0.164 | +0.012 | 0.18 | - |  | RESEARCH_CANDIDATE |
-| Cruz Azul vs Toluca | away wins by more than 1.5 | yes | 0.0500 | 0.109 [0.049, 0.181] | +0.056 | +0.011 | 0.06 | - | * | RESEARCH_CANDIDATE |
 | Bournemouth vs Hull City | Result: draw | yes | 0.1900 | 0.270 [0.182, 0.363] | +0.069 | +0.011 | 0.2 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: draw | no | 0.7600 | 0.820 [0.766, 0.877] | +0.048 | +0.011 | 0.77 | - |  | RESEARCH_CANDIDATE |
+| New England Revolution vs Columbus Crew | Exact score 2-2 (home-away) | no | 0.9300 | 0.956 [0.940, 0.970] | +0.022 | +0.011 | 0.94 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs Toluca | Result: away | yes | 0.1600 | 0.255 [0.146, 0.375] | +0.085 | +0.010 | 0.16 | - | * | RESEARCH_CANDIDATE |
-| New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - | * | RESEARCH_CANDIDATE |
+| New England Revolution vs Columbus Crew | Exact score 1-0 (home-away) | yes | 0.0800 | 0.121 [0.078, 0.164] | +0.036 | +0.006 | 0.08 | - |  | RESEARCH_CANDIDATE |
 | New England Revolution vs Columbus Crew | Total goals over 1.5 | no | 0.2000 | 0.301 [0.183, 0.418] | +0.090 | +0.002 | 0.2 | - | * | RESEARCH_CANDIDATE |
 | Cruz Azul vs Toluca | Result: home | no | 0.3600 | 0.476 [0.328, 0.626] | +0.100 | +0.001 | 0.36 | - |  | RESEARCH_CANDIDATE |
+| Cruz Azul vs Toluca | away wins by more than 1.5 | yes | 0.0600 | 0.109 [0.049, 0.181] | +0.045 | +0.001 | 0.06 | - | * | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_NO_EDGE: 584
-action_NO_QUOTE: 65
-action_RESEARCH_CANDIDATE: 31
+action_NO_EDGE: 594
+action_NO_QUOTE: 54
+action_RESEARCH_CANDIDATE: 32
 contract_sides: 680
 fixtures: 48
 fixtures_model_invalidated: 0
