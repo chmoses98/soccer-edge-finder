@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261206T113411Z-120e79` · generated 2026-12-06T11:34:11.025907Z · trigger `kickoff_chain:T-30` · mode `reprice_only`
+slate `slate-20261206T114835Z-23a7e0` · generated 2026-12-06T11:48:35.906141Z · trigger `kickoff_chain:T-15` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-06T11:30:36.841185Z (CURRENT at publish; CURRENT until 2026-12-06T11:50:36.841185Z, STALE after 2026-12-06T12:00:36.841185Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-06T11:45:03.648356Z (CURRENT at publish; CURRENT until 2026-12-06T12:05:03.648356Z, STALE after 2026-12-06T12:15:03.648356Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-06T11:13:28.688645Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.22s
+model board generated 2026-12-06T11:13:28.688645Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.37s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -36,10 +36,12 @@ model board generated 2026-12-06T11:13:28.688645Z · simulations this update: 0 
 | 2026-12-06T23:30:00Z | Vancouver Whitecaps vs San Jose Earthquakes (usa.mls) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
 | 2026-12-07T02:07:00Z | Guadalajara vs Monterrey (mex.liga_mx) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
 
-## Candidates on CURRENT prices (38; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (40; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
+| Genoa vs Torino | Result: away | no | 0.4500 | 0.682 [0.509, 0.831] | +0.215 | +0.120 | 0.56 | - | * | RESEARCH_CANDIDATE |
+| Genoa vs Torino | Result: home | yes | 0.1800 | 0.420 [0.241, 0.605] | +0.229 | +0.115 | 0.29 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: home | yes | 0.4200 | 0.649 [0.498, 0.792] | +0.211 | +0.114 | 0.53 | - | * | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: away | no | 0.3500 | 0.580 [0.392, 0.760] | +0.214 | +0.089 | 0.43 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home wins by more than 1.5 | yes | 0.2200 | 0.433 [0.272, 0.604] | +0.201 | +0.087 | 0.3 | - | * | RESEARCH_CANDIDATE |
@@ -68,12 +70,12 @@ model board generated 2026-12-06T11:13:28.688645Z · simulations this update: 0 
 | Charlotte FC vs FC Cincinnati | Result: draw | no | 0.7500 | 0.820 [0.766, 0.877] | +0.057 | +0.020 | 0.77 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 1-2 (home-away) | no | 0.9200 | 0.956 [0.935, 0.976] | +0.031 | +0.017 | 0.93 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 2.5 | no | 0.9500 | 0.980 [0.961, 0.995] | +0.026 | +0.017 | 0.96 | - |  | RESEARCH_CANDIDATE |
-| Venezia vs Sassuolo | Result: home | no | 0.5600 | 0.715 [0.498, 0.896] | +0.138 | +0.016 | 0.57 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 2-0 (home-away) | yes | 0.0500 | 0.086 [0.056, 0.115] | +0.033 | +0.013 | 0.06 | - |  | RESEARCH_CANDIDATE |
 | Guadalajara vs Monterrey | btts | no | 0.4800 | 0.581 [0.472, 0.687] | +0.083 | +0.010 | 0.49 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 4-1 (home-away) | yes | 0.0200 | 0.042 [0.023, 0.062] | +0.021 | +0.008 | 0.02 | - |  | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: draw | yes | 0.1900 | 0.246 [0.193, 0.306] | +0.045 | +0.008 | 0.19 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 3-0 (home-away) | yes | 0.0400 | 0.067 [0.042, 0.094] | +0.024 | +0.007 | 0.04 | - |  | RESEARCH_CANDIDATE |
+| Venezia vs Sassuolo | Result: home | no | 0.5700 | 0.715 [0.498, 0.896] | +0.128 | +0.006 | 0.57 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half exact score 2-0 (home-away) | yes | 0.0700 | 0.116 [0.059, 0.171] | +0.041 | +0.005 | 0.07 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First half: away wins by more than 1.5 | no | 0.9300 | 0.961 [0.929, 0.991] | +0.027 | +0.005 | 0.93 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home team total over 0.5 | yes | 0.8400 | 0.894 [0.820, 0.956] | +0.045 | +0.002 | 0.84 | - |  | RESEARCH_CANDIDATE |
@@ -82,9 +84,9 @@ model board generated 2026-12-06T11:13:28.688645Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 514
+action_NO_EDGE: 512
 action_NO_QUOTE: 382
-action_RESEARCH_CANDIDATE: 38
+action_RESEARCH_CANDIDATE: 40
 contract_sides: 934
 fixtures: 23
 fixtures_model_invalidated: 0
