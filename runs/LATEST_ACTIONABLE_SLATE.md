@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261206T160347Z-777eb3` · generated 2026-12-06T16:03:47.829647Z · trigger `kickoff_chain:T-60/T-30/T-15` · mode `model_refresh_and_reprice`
+slate `slate-20261206T161329Z-417b43` · generated 2026-12-06T16:13:29.735154Z · trigger `kickoff_chain:T-5` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-06T16:00:00.108245Z (CURRENT at publish; CURRENT until 2026-12-06T16:20:00.108245Z, STALE after 2026-12-06T16:30:00.108245Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-06T16:10:00.076742Z (CURRENT at publish; CURRENT until 2026-12-06T16:30:00.076742Z, STALE after 2026-12-06T16:40:00.076742Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-06T16:03:34.691580Z · simulations this update: 1 · Odds API calls this update: 0 (credits 0) · reprice 0.34s
+model board generated 2026-12-06T16:03:34.691580Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.32s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -12,10 +12,10 @@ model board generated 2026-12-06T16:03:34.691580Z · simulations this update: 1 
 
 | kickoff | fixture | model | lineup | reference | context | priced | no model |
 |---|---|---|---|---|---|---|---|
-| 2026-12-06T17:00:00Z | Charlotte FC vs FC Cincinnati (usa.mls) | VALID (CURRENT) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 80 | 1 |
-| 2026-12-06T20:30:00Z | FC Dallas vs St. Louis City SC (usa.mls) | VALID (AGING) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 35 | 0 |
+| 2026-12-06T17:00:00Z | Charlotte FC vs FC Cincinnati (usa.mls) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 80 | 1 |
+| 2026-12-06T20:30:00Z | FC Dallas vs St. Louis City SC (usa.mls) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 35 | 0 |
 | 2026-12-06T22:00:00Z | River Plate vs Independiente (arg.primera) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
-| 2026-12-06T23:30:00Z | Vancouver Whitecaps vs San Jose Earthquakes (usa.mls) | VALID (AGING) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 82 | 1 |
+| 2026-12-06T23:30:00Z | Vancouver Whitecaps vs San Jose Earthquakes (usa.mls) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
 | 2026-12-07T02:07:00Z | Guadalajara vs Monterrey (mex.liga_mx) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
 
 ## Candidates on CURRENT prices (27; RESEARCH_ONLY = analysis, never a bet)
@@ -26,17 +26,17 @@ model board generated 2026-12-06T16:03:34.691580Z · simulations this update: 1 
 | Charlotte FC vs FC Cincinnati | home wins by more than 1.5 | yes | 0.2100 | 0.433 [0.272, 0.604] | +0.212 | +0.097 | 0.3 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: away | no | 0.6700 | 0.828 [0.728, 0.919] | +0.143 | +0.085 | 0.75 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First team to score: home | yes | 0.5100 | 0.657 [0.538, 0.762] | +0.130 | +0.061 | 0.57 | - | * | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | First team to score: away | no | 0.5500 | 0.692 [0.578, 0.792] | +0.124 | +0.059 | 0.6 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home wins by more than 2.5 | yes | 0.0900 | 0.250 [0.120, 0.401] | +0.154 | +0.054 | 0.14 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Second-half result: home | yes | 0.3700 | 0.534 [0.398, 0.682] | +0.148 | +0.054 | 0.42 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 1.5 | no | 0.8500 | 0.935 [0.886, 0.977] | +0.076 | +0.050 | 0.9 | - |  | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | First team to score: away | no | 0.5600 | 0.692 [0.578, 0.792] | +0.115 | +0.049 | 0.6 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 1.5 | no | 0.5600 | 0.700 [0.575, 0.818] | +0.123 | +0.048 | 0.6 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: away | no | 0.7200 | 0.828 [0.738, 0.912] | +0.094 | +0.046 | 0.76 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home team total over 2.5 | yes | 0.2400 | 0.420 [0.246, 0.606] | +0.167 | +0.045 | 0.28 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First-half result: home | yes | 0.3400 | 0.487 [0.358, 0.612] | +0.131 | +0.044 | 0.38 | - |  | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | Second-half result: away | no | 0.7100 | 0.821 [0.718, 0.912] | +0.097 | +0.044 | 0.75 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home team total over 1.5 | yes | 0.5100 | 0.669 [0.511, 0.820] | +0.142 | +0.040 | 0.55 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 0.5 | no | 0.2200 | 0.345 [0.235, 0.461] | +0.113 | +0.039 | 0.25 | - |  | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | Second-half result: away | no | 0.7200 | 0.821 [0.718, 0.912] | +0.087 | +0.034 | 0.75 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 2.5 | no | 0.9400 | 0.979 [0.961, 0.995] | +0.036 | +0.026 | 0.96 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 2.5 | no | 0.8200 | 0.895 [0.822, 0.956] | +0.064 | +0.026 | 0.84 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First half: home wins by more than 1.5 | yes | 0.1000 | 0.206 [0.108, 0.312] | +0.099 | +0.024 | 0.12 | - | * | RESEARCH_CANDIDATE |
@@ -53,8 +53,8 @@ model board generated 2026-12-06T16:03:34.691580Z · simulations this update: 1 
 ## Counts
 
 ```
-action_NO_EDGE: 454
-action_NO_QUOTE: 105
+action_NO_EDGE: 455
+action_NO_QUOTE: 104
 action_RESEARCH_CANDIDATE: 27
 contract_sides: 586
 fixtures: 5
