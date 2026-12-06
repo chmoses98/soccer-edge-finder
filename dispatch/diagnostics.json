@@ -54,7 +54,929 @@
   "delivered_total": 5255,
   "delivery_rate_total": 0.8771490569187114,
   "fixtures_tracked": 1221,
-  "generated_at": "2026-12-06T16:34:24Z",
+  "generated_at": "2026-12-06T16:38:47Z",
+  "last_tick": {
+    "batches": 30,
+    "summary": [
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "model_refresh:ok:fixtures=20:sim=0:board=11:why=entered_lookahead_unmodelled",
+          "slate_reprice:ok:via_model_refresh"
+        ],
+        "batch_id": "ks-20261206T110949Z",
+        "due": [],
+        "slate_refresh": true
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:1",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=934:sim=0"
+        ],
+        "batch_id": "kd-20261206T111610Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:ita.serie_a:2026-27:ita.genoa:ita.torino",
+            15,
+            13.83
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:1",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=934:sim=0"
+        ],
+        "batch_id": "kd-20261206T112500Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:ita.serie_a:2026-27:ita.genoa:ita.torino",
+            5,
+            5.0
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:2",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=934:sim=0"
+        ],
+        "batch_id": "kd-20261206T113036Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:ita.serie_a:2026-27:ita.fiorentina:ita.cagliari:matchday_14",
+            30,
+            29.39
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.venezia:ita.sassuolo:matchday_14",
+            30,
+            29.39
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.milan:ita.parma:matchday_14",
+            30,
+            29.39
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.juventus:ita.udinese:matchday_14",
+            30,
+            29.39
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.lazio:ita.atalanta:matchday_14",
+            30,
+            29.39
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.genoa:ita.torino:matchday_14",
+            30,
+            29.39
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.sevilla:esp.malaga:matchday_15",
+            30,
+            29.39
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.osasuna:esp.elche:matchday_15",
+            30,
+            29.39
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.athletic_bilbao:esp.real_madrid:matchday_15",
+            30,
+            29.39
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.getafe:esp.valencia:matchday_15",
+            30,
+            29.39
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.atletico_madrid:esp.real_betis:matchday_15",
+            30,
+            29.39
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:sports_list_failed:credits=0:paid=0:rows=0",
+          "lineups:ok:2",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=934:sim=0"
+        ],
+        "batch_id": "kd-20261206T114503Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:ita.serie_a:2026-27:ita.fiorentina:ita.cagliari:matchday_14",
+            15,
+            14.94
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.venezia:ita.sassuolo:matchday_14",
+            15,
+            14.94
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.milan:ita.parma:matchday_14",
+            15,
+            14.94
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.juventus:ita.udinese:matchday_14",
+            15,
+            14.94
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.lazio:ita.atalanta:matchday_14",
+            15,
+            14.94
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.genoa:ita.torino:matchday_14",
+            15,
+            14.94
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.sevilla:esp.malaga:matchday_15",
+            15,
+            14.94
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.osasuna:esp.elche:matchday_15",
+            15,
+            14.94
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.athletic_bilbao:esp.real_madrid:matchday_15",
+            15,
+            14.94
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.getafe:esp.valencia:matchday_15",
+            15,
+            14.94
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.atletico_madrid:esp.real_betis:matchday_15",
+            15,
+            14.94
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:3",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=934:sim=0"
+        ],
+        "batch_id": "kd-20261206T115041Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:eng.premier_league:2026-27:eng.everton:eng.fulham",
+            120,
+            129.31
+          ],
+          [
+            "fx:eng.premier_league:2026-27:eng.newcastle:eng.sunderland",
+            120,
+            129.31
+          ],
+          [
+            "fx:fra.ligue_1:2026-27:fra.troyes:fra.lyon",
+            120,
+            129.31
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.lazio:ita.atalanta",
+            120,
+            129.31
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:sports_list_failed:credits=0:paid=0:rows=0",
+          "lineups:ok:2",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=934:sim=0"
+        ],
+        "batch_id": "kd-20261206T115619Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:ita.serie_a:2026-27:ita.fiorentina:ita.cagliari:matchday_14",
+            5,
+            3.67
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.venezia:ita.sassuolo:matchday_14",
+            5,
+            3.67
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.milan:ita.parma:matchday_14",
+            5,
+            3.67
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.juventus:ita.udinese:matchday_14",
+            5,
+            3.67
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.lazio:ita.atalanta:matchday_14",
+            5,
+            3.67
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.genoa:ita.torino:matchday_14",
+            5,
+            3.67
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.sevilla:esp.malaga:matchday_15",
+            5,
+            3.67
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.osasuna:esp.elche:matchday_15",
+            5,
+            3.67
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.athletic_bilbao:esp.real_madrid:matchday_15",
+            5,
+            3.67
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.getafe:esp.valencia:matchday_15",
+            5,
+            3.67
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.atletico_madrid:esp.real_betis:matchday_15",
+            5,
+            3.67
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.osasuna:esp.elche",
+            60,
+            63.67
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "ks-20261206T121120Z",
+        "due": [],
+        "slate_refresh": true
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:1",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T122620Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:ger.bundesliga:2026-27:ger.schalke:ger.dortmund",
+            120,
+            123.65
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:1",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T123201Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:esp.la_liga:2026-27:esp.osasuna:esp.elche",
+            30,
+            27.98
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:1",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T124501Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:esp.la_liga:2026-27:esp.osasuna:esp.elche",
+            15,
+            14.98
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:4",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T125500Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:esp.la_liga:2026-27:esp.osasuna:esp.elche",
+            5,
+            5.0
+          ],
+          [
+            "fx:eng.premier_league:2026-27:eng.everton:eng.fulham",
+            60,
+            65.0
+          ],
+          [
+            "fx:eng.premier_league:2026-27:eng.newcastle:eng.sunderland",
+            60,
+            65.0
+          ],
+          [
+            "fx:fra.ligue_1:2026-27:fra.troyes:fra.lyon",
+            60,
+            65.0
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.lazio:ita.atalanta",
+            60,
+            65.0
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:1",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T130947Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:esp.la_liga:2026-27:esp.athletic_bilbao:esp.real_madrid",
+            120,
+            125.21
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:1",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T132447Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:ger.bundesliga:2026-27:ger.schalke:ger.dortmund",
+            60,
+            65.21
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:3",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T133052Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:eng.premier_league:2026-27:eng.everton:eng.fulham",
+            30,
+            29.12
+          ],
+          [
+            "fx:eng.premier_league:2026-27:eng.newcastle:eng.sunderland",
+            30,
+            29.12
+          ],
+          [
+            "fx:fra.ligue_1:2026-27:fra.troyes:fra.lyon",
+            30,
+            29.12
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.lazio:ita.atalanta",
+            30,
+            29.12
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:3",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T134501Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:eng.premier_league:2026-27:eng.everton:eng.fulham",
+            15,
+            14.98
+          ],
+          [
+            "fx:eng.premier_league:2026-27:eng.newcastle:eng.sunderland",
+            15,
+            14.98
+          ],
+          [
+            "fx:fra.ligue_1:2026-27:fra.troyes:fra.lyon",
+            15,
+            14.98
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.lazio:ita.atalanta",
+            15,
+            14.98
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:3",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T135500Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:eng.premier_league:2026-27:eng.everton:eng.fulham",
+            5,
+            5.0
+          ],
+          [
+            "fx:eng.premier_league:2026-27:eng.newcastle:eng.sunderland",
+            5,
+            5.0
+          ],
+          [
+            "fx:fra.ligue_1:2026-27:fra.troyes:fra.lyon",
+            5,
+            5.0
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.lazio:ita.atalanta",
+            5,
+            5.0
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:1",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T140036Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:ger.bundesliga:2026-27:ger.schalke:ger.dortmund",
+            30,
+            29.39
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:1",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T140616Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:fra.ligue_1:2026-27:fra.rennes:fra.brest",
+            120,
+            128.72
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:1",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T141153Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:esp.la_liga:2026-27:esp.athletic_bilbao:esp.real_madrid",
+            60,
+            63.11
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:1",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T141731Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:ger.bundesliga:2026-27:ger.schalke:ger.dortmund",
+            15,
+            12.48
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:2",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T142306Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:ger.bundesliga:2026-27:ger.schalke:ger.dortmund",
+            5,
+            6.89
+          ],
+          [
+            "fx:eng.premier_league:2026-27:eng.tottenham:eng.arsenal",
+            120,
+            126.89
+          ],
+          [
+            "fx:ger.bundesliga:2026-27:ger.elversberg:ger.stuttgart",
+            120,
+            126.89
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "ks-20261206T143806Z",
+        "due": [],
+        "slate_refresh": true
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:1",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T144413Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:esp.la_liga:2026-27:esp.athletic_bilbao:esp.real_madrid",
+            30,
+            30.77
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:3",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T145914Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:esp.la_liga:2026-27:esp.athletic_bilbao:esp.real_madrid",
+            15,
+            15.77
+          ],
+          [
+            "fx:usa.mls:2026:usa.charlotte:usa.cincinnati",
+            120,
+            120.77
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.juventus:ita.udinese",
+            120,
+            120.77
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:2",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T151000Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:esp.la_liga:2026-27:esp.athletic_bilbao:esp.real_madrid",
+            5,
+            5.0
+          ],
+          [
+            "fx:fra.ligue_1:2026-27:fra.rennes:fra.brest",
+            60,
+            65.0
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:3",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T152500Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:eng.premier_league:2026-27:eng.tottenham:eng.arsenal",
+            60,
+            64.98
+          ],
+          [
+            "fx:ger.bundesliga:2026-27:ger.elversberg:ger.stuttgart",
+            60,
+            64.98
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.getafe:esp.valencia",
+            120,
+            124.98
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "ks-20261206T154000Z",
+        "due": [],
+        "slate_refresh": true
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:1",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=590:sim=0"
+        ],
+        "batch_id": "kd-20261206T154559Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:fra.ligue_1:2026-27:fra.rennes:fra.brest",
+            30,
+            29.01
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:sports_list_failed:credits=0:paid=0:rows=0",
+          "lineups:ok:5",
+          "model_refresh:ok:fixtures=1:sim=1:cache=0:why=T-60:primary_refresh",
+          "slate_reprice:ok:via_model_refresh"
+        ],
+        "batch_id": "kd-20261206T160000Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:fra.ligue_1:2026-27:fra.rennes:fra.brest",
+            15,
+            15.0
+          ],
+          [
+            "fx:eng.premier_league:2026-27:eng.tottenham:eng.arsenal",
+            30,
+            30.0
+          ],
+          [
+            "fx:ger.bundesliga:2026-27:ger.elversberg:ger.stuttgart",
+            30,
+            30.0
+          ],
+          [
+            "fx:usa.mls:2026:usa.charlotte:usa.cincinnati",
+            60,
+            60.0
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.juventus:ita.udinese",
+            60,
+            60.0
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:1",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=586:sim=0"
+        ],
+        "batch_id": "kd-20261206T161000Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:fra.ligue_1:2026-27:fra.rennes:fra.brest",
+            5,
+            5.0
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:2",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=586:sim=0"
+        ],
+        "batch_id": "kd-20261206T161536Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:eng.premier_league:2026-27:eng.tottenham:eng.arsenal",
+            15,
+            14.4
+          ],
+          [
+            "fx:ger.bundesliga:2026-27:ger.elversberg:ger.stuttgart",
+            15,
+            14.4
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:3",
+          "model_refresh:skipped:selective:no_input_change",
+          "slate_reprice:ok:sides=586:sim=0"
+        ],
+        "batch_id": "kd-20261206T162501Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:eng.premier_league:2026-27:eng.tottenham:eng.arsenal",
+            5,
+            4.98
+          ],
+          [
+            "fx:ger.bundesliga:2026-27:ger.elversberg:ger.stuttgart",
+            5,
+            4.98
+          ],
+          [
+            "fx:esp.la_liga:2026-27:esp.getafe:esp.valencia",
+            60,
+            64.98
+          ]
+        ]
+      },
+      {
+        "actions": [
+          "kalshi_capture:ok",
+          "reference:ok",
+          "odds_api:nothing_eligible:credits=0:paid=0:rows=0",
+          "lineups:ok:2",
+          "model_refresh:ok:fixtures=1:sim=1:cache=0:why=T-30:invalidated",
+          "slate_reprice:ok:via_model_refresh"
+        ],
+        "batch_id": "kd-20261206T163037Z",
+        "captured": true,
+        "due": [
+          [
+            "fx:usa.mls:2026:usa.charlotte:usa.cincinnati",
+            30,
+            29.37
+          ],
+          [
+            "fx:ita.serie_a:2026-27:ita.juventus:ita.udinese",
+            30,
+            29.37
+          ]
+        ]
+      }
+    ]
+  },
   "missed_total": 736,
   "n_pending_fixtures": 14,
   "pending_fixtures": [
