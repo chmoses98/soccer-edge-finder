@@ -1,6 +1,6 @@
 {
  "schema": "uncertainty_coverage_v1",
- "generated_at": "2026-12-05T23:27:23.130802+00:00",
+ "generated_at": "2026-12-06T03:27:02.836370+00:00",
  "estimator": "grouped (bin by fair probability; realised rate vs the bin's mean interval)",
  "band": [
   0.7,
@@ -9,8 +9,8 @@
  "min_n": 30,
  "n_cells": 103,
  "verdict_counts": {
-  "WITHIN_BAND": 2,
-  "OUTSIDE_BAND": 11,
+  "WITHIN_BAND": 1,
+  "OUTSIDE_BAND": 12,
   "INSUFFICIENT": 1
  },
  "cells": [
@@ -1937,12 +1937,12 @@
    "worlds_version": "worlds_v1",
    "market_family": "match_result_3way",
    "horizon": "T-12h",
-   "n_settled": 171,
-   "mean_width": 0.277268514619883,
+   "n_settled": 189,
+   "mean_width": 0.2794109047619048,
    "naive_outcome_inside_share": 0.0,
-   "market_mid_inside_share": 0.8771929824561403,
-   "n_with_market_mid": 171,
-   "grouped_coverage_80": 0.8128654970760234,
+   "market_mid_inside_share": 0.8888888888888888,
+   "n_with_market_mid": 189,
+   "grouped_coverage_80": 0.4074074074074074,
    "bins": [
     {
      "bin": 0,
@@ -1955,29 +1955,29 @@
     },
     {
      "bin": 1,
-     "n": 26,
+     "n": 28,
      "mean_pred": 0.1695,
-     "mean_obs": 0.0769,
-     "mean_lo": 0.0678,
-     "mean_hi": 0.2868,
+     "mean_obs": 0.1071,
+     "mean_lo": 0.0668,
+     "mean_hi": 0.2888,
      "obs_inside": true
     },
     {
      "bin": 2,
-     "n": 68,
-     "mean_pred": 0.2465,
-     "mean_obs": 0.3382,
-     "mean_lo": 0.1513,
-     "mean_hi": 0.3474,
-     "obs_inside": true
+     "n": 76,
+     "mean_pred": 0.2448,
+     "mean_obs": 0.3553,
+     "mean_lo": 0.1491,
+     "mean_hi": 0.3464,
+     "obs_inside": false
     },
     {
      "bin": 3,
-     "n": 27,
-     "mean_pred": 0.3539,
-     "mean_obs": 0.1481,
-     "mean_lo": 0.1924,
-     "mean_hi": 0.5345,
+     "n": 31,
+     "mean_pred": 0.3565,
+     "mean_obs": 0.129,
+     "mean_lo": 0.1937,
+     "mean_hi": 0.538,
      "obs_inside": false
     },
     {
@@ -1991,20 +1991,20 @@
     },
     {
      "bin": 5,
-     "n": 12,
-     "mean_pred": 0.5714,
-     "mean_obs": 0.5,
-     "mean_lo": 0.3728,
-     "mean_hi": 0.7741,
+     "n": 14,
+     "mean_pred": 0.5676,
+     "mean_obs": 0.4286,
+     "mean_lo": 0.3635,
+     "mean_hi": 0.7745,
      "obs_inside": true
     },
     {
      "bin": 6,
-     "n": 11,
-     "mean_pred": 0.6338,
-     "mean_obs": 0.8182,
-     "mean_lo": 0.4306,
-     "mean_hi": 0.8264,
+     "n": 13,
+     "mean_pred": 0.6311,
+     "mean_obs": 0.7692,
+     "mean_lo": 0.4262,
+     "mean_hi": 0.8256,
      "obs_inside": true
     },
     {
@@ -2026,8 +2026,8 @@
      "obs_inside": false
     }
    ],
-   "verdict": "WITHIN_BAND",
-   "direction": "ok"
+   "verdict": "OUTSIDE_BAND",
+   "direction": "too_narrow"
   },
   {
    "model_family": "data_only.world_sim_v2",
@@ -2048,12 +2048,12 @@
    "worlds_version": "worlds_v1",
    "market_family": "match_result_3way",
    "horizon": "T-24h",
-   "n_settled": 420,
-   "mean_width": 0.28618419523809524,
+   "n_settled": 483,
+   "mean_width": 0.2884173913043479,
    "naive_outcome_inside_share": 0.0,
-   "market_mid_inside_share": 0.9404761904761905,
-   "n_with_market_mid": 420,
-   "grouped_coverage_80": 0.8357142857142857,
+   "market_mid_inside_share": 0.94824016563147,
+   "n_with_market_mid": 483,
+   "grouped_coverage_80": 0.34575569358178054,
    "bins": [
     {
      "bin": 0,
@@ -2066,29 +2066,29 @@
     },
     {
      "bin": 1,
-     "n": 74,
-     "mean_pred": 0.1676,
-     "mean_obs": 0.0811,
-     "mean_lo": 0.0636,
-     "mean_hi": 0.2876,
+     "n": 82,
+     "mean_pred": 0.1678,
+     "mean_obs": 0.122,
+     "mean_lo": 0.0627,
+     "mean_hi": 0.2902,
      "obs_inside": true
     },
     {
      "bin": 2,
-     "n": 165,
-     "mean_pred": 0.2427,
-     "mean_obs": 0.3455,
-     "mean_lo": 0.144,
-     "mean_hi": 0.3477,
-     "obs_inside": true
+     "n": 194,
+     "mean_pred": 0.2405,
+     "mean_obs": 0.3608,
+     "mean_lo": 0.1409,
+     "mean_hi": 0.3466,
+     "obs_inside": false
     },
     {
      "bin": 3,
-     "n": 54,
-     "mean_pred": 0.3559,
-     "mean_obs": 0.1111,
-     "mean_lo": 0.1828,
-     "mean_hi": 0.5497,
+     "n": 64,
+     "mean_pred": 0.3587,
+     "mean_obs": 0.0938,
+     "mean_lo": 0.1859,
+     "mean_hi": 0.5513,
      "obs_inside": false
     },
     {
@@ -2102,20 +2102,20 @@
     },
     {
      "bin": 5,
-     "n": 35,
-     "mean_pred": 0.5695,
-     "mean_obs": 0.3714,
-     "mean_lo": 0.3629,
-     "mean_hi": 0.7789,
-     "obs_inside": true
+     "n": 43,
+     "mean_pred": 0.5648,
+     "mean_obs": 0.3023,
+     "mean_lo": 0.3521,
+     "mean_hi": 0.7788,
+     "obs_inside": false
     },
     {
      "bin": 6,
-     "n": 30,
-     "mean_pred": 0.6351,
-     "mean_obs": 0.8,
-     "mean_lo": 0.4214,
-     "mean_hi": 0.8404,
+     "n": 38,
+     "mean_pred": 0.6311,
+     "mean_obs": 0.7368,
+     "mean_lo": 0.4171,
+     "mean_hi": 0.8367,
      "obs_inside": true
     },
     {
@@ -2137,37 +2137,37 @@
      "obs_inside": false
     }
    ],
-   "verdict": "WITHIN_BAND",
-   "direction": "ok"
+   "verdict": "OUTSIDE_BAND",
+   "direction": "too_narrow"
   },
   {
    "model_family": "data_only.world_sim_v2",
    "worlds_version": "worlds_v1",
    "market_family": "match_result_3way",
    "horizon": "T-2h",
-   "n_settled": 60,
-   "mean_width": 0.2597611333333333,
+   "n_settled": 72,
+   "mean_width": 0.2682211944444444,
    "naive_outcome_inside_share": 0.0,
-   "market_mid_inside_share": 0.9166666666666666,
-   "n_with_market_mid": 60,
-   "grouped_coverage_80": 0.6166666666666667,
+   "market_mid_inside_share": 0.9305555555555556,
+   "n_with_market_mid": 72,
+   "grouped_coverage_80": 0.6527777777777778,
    "bins": [
     {
      "bin": 1,
-     "n": 9,
-     "mean_pred": 0.1635,
-     "mean_obs": 0.1111,
-     "mean_lo": 0.0677,
-     "mean_hi": 0.2731,
+     "n": 11,
+     "mean_pred": 0.1646,
+     "mean_obs": 0.1818,
+     "mean_lo": 0.0652,
+     "mean_hi": 0.2809,
      "obs_inside": true
     },
     {
      "bin": 2,
-     "n": 25,
-     "mean_pred": 0.2475,
-     "mean_obs": 0.32,
-     "mean_lo": 0.1534,
-     "mean_hi": 0.3486,
+     "n": 31,
+     "mean_pred": 0.2428,
+     "mean_obs": 0.3226,
+     "mean_lo": 0.1448,
+     "mean_hi": 0.3482,
      "obs_inside": true
     },
     {
@@ -2190,20 +2190,20 @@
     },
     {
      "bin": 5,
-     "n": 5,
-     "mean_pred": 0.5625,
-     "mean_obs": 0.2,
-     "mean_lo": 0.3619,
-     "mean_hi": 0.7667,
+     "n": 7,
+     "mean_pred": 0.5572,
+     "mean_obs": 0.1429,
+     "mean_lo": 0.3464,
+     "mean_hi": 0.7696,
      "obs_inside": false
     },
     {
      "bin": 6,
-     "n": 3,
-     "mean_pred": 0.655,
-     "mean_obs": 0.6667,
-     "mean_lo": 0.4601,
-     "mean_hi": 0.8417,
+     "n": 5,
+     "mean_pred": 0.6394,
+     "mean_obs": 0.6,
+     "mean_lo": 0.4364,
+     "mean_hi": 0.8336,
      "obs_inside": true
     },
     {
@@ -2252,39 +2252,39 @@
    "worlds_version": "worlds_v1",
    "market_family": "match_result_3way",
    "horizon": "T-6h",
-   "n_settled": 111,
-   "mean_width": 0.28628525225225226,
+   "n_settled": 138,
+   "mean_width": 0.2903512101449276,
    "naive_outcome_inside_share": 0.0,
-   "market_mid_inside_share": 0.9369369369369369,
-   "n_with_market_mid": 111,
-   "grouped_coverage_80": 0.4864864864864865,
+   "market_mid_inside_share": 0.9492753623188406,
+   "n_with_market_mid": 138,
+   "grouped_coverage_80": 0.34782608695652173,
    "bins": [
     {
      "bin": 1,
-     "n": 22,
-     "mean_pred": 0.169,
-     "mean_obs": 0.0909,
-     "mean_lo": 0.0655,
-     "mean_hi": 0.2882,
+     "n": 26,
+     "mean_pred": 0.1691,
+     "mean_obs": 0.1538,
+     "mean_lo": 0.0637,
+     "mean_hi": 0.2925,
      "obs_inside": true
     },
     {
      "bin": 2,
-     "n": 43,
-     "mean_pred": 0.2412,
-     "mean_obs": 0.3721,
-     "mean_lo": 0.1399,
-     "mean_hi": 0.3487,
+     "n": 56,
+     "mean_pred": 0.2376,
+     "mean_obs": 0.375,
+     "mean_lo": 0.1343,
+     "mean_hi": 0.3476,
      "obs_inside": false
     },
     {
      "bin": 3,
-     "n": 14,
-     "mean_pred": 0.3546,
-     "mean_obs": 0.2143,
-     "mean_lo": 0.1944,
-     "mean_hi": 0.5328,
-     "obs_inside": true
+     "n": 16,
+     "mean_pred": 0.357,
+     "mean_obs": 0.1875,
+     "mean_lo": 0.1953,
+     "mean_hi": 0.5364,
+     "obs_inside": false
     },
     {
      "bin": 4,
@@ -2297,20 +2297,20 @@
     },
     {
      "bin": 5,
-     "n": 12,
-     "mean_pred": 0.5665,
-     "mean_obs": 0.3333,
-     "mean_lo": 0.3598,
-     "mean_hi": 0.7773,
+     "n": 16,
+     "mean_pred": 0.5609,
+     "mean_obs": 0.25,
+     "mean_lo": 0.3467,
+     "mean_hi": 0.7771,
      "obs_inside": false
     },
     {
      "bin": 6,
-     "n": 8,
-     "mean_pred": 0.6399,
-     "mean_obs": 0.75,
-     "mean_lo": 0.4274,
-     "mean_hi": 0.8448,
+     "n": 12,
+     "mean_pred": 0.632,
+     "mean_obs": 0.6667,
+     "mean_lo": 0.4185,
+     "mean_hi": 0.837,
      "obs_inside": true
     },
     {
@@ -2331,12 +2331,12 @@
    "worlds_version": "worlds_v1",
    "market_family": "match_result_3way",
    "horizon": "any",
-   "n_settled": 780,
-   "mean_width": 0.2804938,
+   "n_settled": 900,
+   "mean_width": 0.28367356555555556,
    "naive_outcome_inside_share": 0.0,
-   "market_mid_inside_share": 0.9256410256410257,
-   "n_with_market_mid": 780,
-   "grouped_coverage_80": 0.8358974358974359,
+   "market_mid_inside_share": 0.9355555555555556,
+   "n_with_market_mid": 900,
+   "grouped_coverage_80": 0.3411111111111111,
    "bins": [
     {
      "bin": 0,
@@ -2349,29 +2349,29 @@
     },
     {
      "bin": 1,
-     "n": 131,
-     "mean_pred": 0.1679,
-     "mean_obs": 0.084,
-     "mean_lo": 0.065,
-     "mean_hi": 0.2866,
+     "n": 147,
+     "mean_pred": 0.1681,
+     "mean_obs": 0.1293,
+     "mean_lo": 0.0638,
+     "mean_hi": 0.2896,
      "obs_inside": true
     },
     {
      "bin": 2,
-     "n": 312,
-     "mean_pred": 0.2442,
-     "mean_obs": 0.3429,
-     "mean_lo": 0.147,
-     "mean_hi": 0.3476,
-     "obs_inside": true
+     "n": 368,
+     "mean_pred": 0.2417,
+     "mean_obs": 0.356,
+     "mean_lo": 0.1431,
+     "mean_hi": 0.3467,
+     "obs_inside": false
     },
     {
      "bin": 3,
-     "n": 105,
-     "mean_pred": 0.3537,
-     "mean_obs": 0.181,
-     "mean_lo": 0.1889,
-     "mean_hi": 0.5375,
+     "n": 121,
+     "mean_pred": 0.3564,
+     "mean_obs": 0.157,
+     "mean_lo": 0.1907,
+     "mean_hi": 0.5405,
      "obs_inside": false
     },
     {
@@ -2385,20 +2385,20 @@
     },
     {
      "bin": 5,
-     "n": 65,
-     "mean_pred": 0.5684,
-     "mean_obs": 0.3692,
-     "mean_lo": 0.3646,
-     "mean_hi": 0.7756,
-     "obs_inside": true
+     "n": 81,
+     "mean_pred": 0.5636,
+     "mean_obs": 0.2963,
+     "mean_lo": 0.353,
+     "mean_hi": 0.776,
+     "obs_inside": false
     },
     {
      "bin": 6,
-     "n": 52,
-     "mean_pred": 0.6367,
-     "mean_obs": 0.7885,
-     "mean_lo": 0.4265,
-     "mean_hi": 0.8382,
+     "n": 68,
+     "mean_pred": 0.6319,
+     "mean_obs": 0.7206,
+     "mean_lo": 0.4205,
+     "mean_hi": 0.8344,
      "obs_inside": true
     },
     {
@@ -2420,8 +2420,8 @@
      "obs_inside": false
     }
    ],
-   "verdict": "WITHIN_BAND",
-   "direction": "ok"
+   "verdict": "OUTSIDE_BAND",
+   "direction": "too_narrow"
   },
   {
    "model_family": "data_only.world_sim_v2",

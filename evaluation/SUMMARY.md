@@ -1,6 +1,6 @@
-# settle-evaluate 2026-12-05 23:26Z
+# settle-evaluate 2026-12-06 03:25Z
 
-- newly settled: 0
+- newly settled: 120
 - cells evaluated: 103
 - authority proposals: 11
 
@@ -74,14 +74,14 @@
 | data_only.world_sim_v2 | handicap | T-6h | 12 | 0.46257 | 0.40584 | 0.1169 | None | -0.0131 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | handicap | any | 264 | 0.36635 | 0.36504 | 0.0678 | 0.909 | 0.0013 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-10m | 3 | 0.77927 | None | 0.3176 | None | 0.0017 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | match_result_3way | T-12h | 171 | 0.58385 | 0.58526 | 0.1145 | 0.813 | -0.0004 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | match_result_3way | T-12h | 189 | 0.59917 | 0.60489 | 0.124 | 0.407 | -0.0003 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-15m | 3 | 0.77927 | None | 0.3176 | None | 0.0025 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | match_result_3way | T-24h | 420 | 0.57244 | 0.57744 | 0.1322 | 0.836 | -0.0019 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | match_result_3way | T-2h | 60 | 0.62103 | 0.58544 | 0.134 | 0.617 | 0.0005 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | match_result_3way | T-24h | 483 | 0.59435 | 0.60567 | 0.1376 | 0.346 | -0.0014 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | match_result_3way | T-2h | 72 | 0.63934 | 0.61801 | 0.1342 | 0.653 | 0.0006 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-30m | 3 | 0.4657 | None | 0.3583 | None | -0.01 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_result_3way | T-60m | 9 | 0.64899 | None | 0.1774 | None | 0.0061 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | match_result_3way | T-6h | 111 | 0.59371 | 0.60515 | 0.1265 | 0.486 | -0.002 | RESEARCH_ONLY |
-| data_only.world_sim_v2 | match_result_3way | any | 780 | 0.58377 | 0.58348 | 0.1135 | 0.836 | -0.0013 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | match_result_3way | T-6h | 138 | 0.62144 | 0.64043 | 0.125 | 0.348 | -0.0013 | RESEARCH_ONLY |
+| data_only.world_sim_v2 | match_result_3way | any | 900 | 0.60446 | 0.61105 | 0.1193 | 0.341 | -0.0009 | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_winner_2way | T-2h | 2 | 0.25886 | None | 0.2231 | None | None | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_winner_2way | T-30m | 2 | 0.54011 | None | 0.4017 | None | None | RESEARCH_ONLY |
 | data_only.world_sim_v2 | match_winner_2way | T-6h | 4 | 0.38818 | None | 0.3053 | None | None | RESEARCH_ONLY |
