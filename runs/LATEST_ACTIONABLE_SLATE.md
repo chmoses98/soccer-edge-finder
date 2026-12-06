@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261206T002836Z-81ad10` · generated 2026-12-06T00:28:36.761390Z · trigger `kickoff_chain:T-5` · mode `reprice_only`
+slate `slate-20261206T004335Z-d37b3f` · generated 2026-12-06T00:43:35.160744Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-06T00:25:05.005237Z (CURRENT at publish; CURRENT until 2026-12-06T00:45:05.005237Z, STALE after 2026-12-06T00:55:05.005237Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-06T00:40:05.065602Z (CURRENT at publish; CURRENT until 2026-12-06T01:00:05.065602Z, STALE after 2026-12-06T01:10:05.065602Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-05T23:55:58.754148Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.29s
+model board generated 2026-12-05T23:55:58.754148Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.36s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -12,7 +12,6 @@ model board generated 2026-12-05T23:55:58.754148Z · simulations this update: 0 
 
 | kickoff | fixture | model | lineup | reference | context | priced | no model |
 |---|---|---|---|---|---|---|---|
-| 2026-12-06T00:30:00Z | New England Revolution vs Columbus Crew (usa.mls) | VALID (CURRENT) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 80 | 1 |
 | 2026-12-06T03:00:00Z | Cruz Azul vs Toluca (mex.liga_mx) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
 | 2026-12-06T12:00:00Z | Athletic Club vs Real Madrid (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
 | 2026-12-06T12:00:00Z | Atlético Madrid vs Real Betis (esp.la_liga) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 3 | 0 |
@@ -38,7 +37,7 @@ model board generated 2026-12-05T23:55:58.754148Z · simulations this update: 0 
 | 2026-12-06T23:30:00Z | Vancouver Whitecaps vs San Jose Earthquakes (usa.mls) | VALID (CURRENT) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 82 | 1 |
 | 2026-12-07T02:07:00Z | Guadalajara vs Monterrey (mex.liga_mx) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 82 | 1 |
 
-## Candidates on CURRENT prices (35; RESEARCH_ONLY = analysis, never a bet)
+## Candidates on CURRENT prices (33; RESEARCH_ONLY = analysis, never a bet)
 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -67,7 +66,6 @@ model board generated 2026-12-05T23:55:58.754148Z · simulations this update: 0 
 | Charlotte FC vs FC Cincinnati | First half: home wins by more than 1.5 | yes | 0.1100 | 0.205 [0.108, 0.322] | +0.088 | +0.021 | 0.13 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: draw | no | 0.7500 | 0.820 [0.766, 0.877] | +0.057 | +0.020 | 0.77 | - |  | RESEARCH_CANDIDATE |
 | Guadalajara vs Monterrey | btts | no | 0.4700 | 0.581 [0.472, 0.687] | +0.093 | +0.020 | 0.49 | - | * | RESEARCH_CANDIDATE |
-| New England Revolution vs Columbus Crew | away team total over 0.5 | no | 0.2500 | 0.359 [0.250, 0.470] | +0.096 | +0.019 | 0.26 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home team total over 2.5 | yes | 0.2700 | 0.420 [0.247, 0.606] | +0.136 | +0.014 | 0.28 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 2-0 (home-away) | yes | 0.0500 | 0.086 [0.056, 0.115] | +0.033 | +0.013 | 0.06 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home team total over 1.5 | yes | 0.5400 | 0.670 [0.512, 0.820] | +0.112 | +0.011 | 0.55 | - |  | RESEARCH_CANDIDATE |
@@ -76,18 +74,19 @@ model board generated 2026-12-05T23:55:58.754148Z · simulations this update: 0 
 | Venezia vs Sassuolo | Result: home | no | 0.5700 | 0.715 [0.499, 0.897] | +0.128 | +0.006 | 0.57 | - |  | RESEARCH_CANDIDATE |
 | Guadalajara vs Monterrey | away team total over 0.5 | no | 0.3600 | 0.457 [0.345, 0.571] | +0.081 | +0.006 | 0.36 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First half: away wins by more than 1.5 | no | 0.9300 | 0.961 [0.929, 0.991] | +0.027 | +0.005 | 0.93 | - |  | RESEARCH_CANDIDATE |
-| New England Revolution vs Columbus Crew | away team total over 1.5 | no | 0.6200 | 0.717 [0.597, 0.825] | +0.080 | +0.003 | 0.62 | - |  | RESEARCH_CANDIDATE |
 
 ## Counts
 
 ```
-action_NO_EDGE: 790
-action_NO_QUOTE: 411
-action_RESEARCH_CANDIDATE: 35
-contract_sides: 1236
-fixtures: 25
+action_NO_EDGE: 651
+action_NO_QUOTE: 392
+action_RESEARCH_CANDIDATE: 33
+contract_sides: 1076
+fixtures: 24
 fixtures_model_invalidated: 0
 fixtures_model_missing: 0
 ```
+
+Removed (kicked off): 1
 
 Each input has its own timestamp and freshness (model, kalshi, reference, lineup, context). Recompute at READ time: a price is CURRENT only before its `action_valid_until` (= kalshi.current_until); after that treat it as STALE_PRICE / NO ACTION and run REFRESH SOCCER SLATE. Only action == ACTIONABLE permits a bet (bet_permitted). Every model family is RESEARCH_ONLY, so RESEARCH_CANDIDATE is analysis only. Never pair a probability from this file with a price from another file or another time.
