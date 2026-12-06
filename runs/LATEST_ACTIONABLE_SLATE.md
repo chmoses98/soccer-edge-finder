@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261206T031248Z-d596d7` · generated 2026-12-06T03:12:48.147802Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261206T032820Z-d7a285` · generated 2026-12-06T03:28:20.216585Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-06T03:09:17.907396Z (CURRENT at publish; CURRENT until 2026-12-06T03:29:17.907396Z, STALE after 2026-12-06T03:39:17.907396Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-06T03:24:49.297038Z (CURRENT at publish; CURRENT until 2026-12-06T03:44:49.297038Z, STALE after 2026-12-06T03:54:49.297038Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-06T02:01:29.942853Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.28s
+model board generated 2026-12-06T02:01:29.942853Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.41s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -32,9 +32,9 @@ model board generated 2026-12-06T02:01:29.942853Z · simulations this update: 0 
 | 2026-12-06T12:00:00Z | Venezia vs Sassuolo (ita.serie_a) | VALID (CURRENT) | unknown (UNAVAILABLE) | UNAVAILABLE | CURRENT | 80 | 0 |
 | 2026-12-06T17:00:00Z | Charlotte FC vs FC Cincinnati (usa.mls) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
 | 2026-12-06T20:30:00Z | FC Dallas vs St. Louis City SC (usa.mls) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 35 | 0 |
-| 2026-12-06T22:00:00Z | River Plate vs Independiente (arg.primera) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
+| 2026-12-06T22:00:00Z | River Plate vs Independiente (arg.primera) | VALID (CURRENT) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 14 | 0 |
 | 2026-12-06T23:30:00Z | Vancouver Whitecaps vs San Jose Earthquakes (usa.mls) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
-| 2026-12-07T02:07:00Z | Guadalajara vs Monterrey (mex.liga_mx) | VALID (CURRENT) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 82 | 1 |
+| 2026-12-07T02:07:00Z | Guadalajara vs Monterrey (mex.liga_mx) | VALID (CURRENT) | unconfirmed (AGING) | UNAVAILABLE | CURRENT | 82 | 1 |
 
 ## Candidates on CURRENT prices (33; RESEARCH_ONLY = analysis, never a bet)
 
@@ -46,8 +46,8 @@ model board generated 2026-12-06T02:01:29.942853Z · simulations this update: 0 
 | Charlotte FC vs FC Cincinnati | Result: away | no | 0.6700 | 0.828 [0.729, 0.918] | +0.143 | +0.085 | 0.75 | - |  | RESEARCH_CANDIDATE |
 | Athletic Club vs Real Madrid | Result: away | no | 0.3700 | 0.579 [0.392, 0.761] | +0.193 | +0.070 | 0.43 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 1.5 | no | 0.5400 | 0.700 [0.575, 0.818] | +0.143 | +0.068 | 0.6 | - | * | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | First team to score: away | no | 0.5500 | 0.692 [0.578, 0.792] | +0.125 | +0.061 | 0.61 | - | * | RESEARCH_CANDIDATE |
 | Fiorentina vs Cagliari | Result: home | no | 0.4400 | 0.622 [0.432, 0.779] | +0.165 | +0.059 | 0.49 | - | * | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | First team to score: away | no | 0.5600 | 0.692 [0.578, 0.792] | +0.115 | +0.051 | 0.61 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First team to score: home | yes | 0.5200 | 0.657 [0.538, 0.772] | +0.120 | +0.051 | 0.57 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 1.5 | no | 0.8500 | 0.935 [0.886, 0.977] | +0.076 | +0.050 | 0.9 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away team total over 0.5 | no | 0.2100 | 0.345 [0.235, 0.461] | +0.123 | +0.049 | 0.25 | - |  | RESEARCH_CANDIDATE |
@@ -64,11 +64,11 @@ model board generated 2026-12-06T02:01:29.942853Z · simulations this update: 0 
 | Fiorentina vs Cagliari | Result: away | yes | 0.1900 | 0.342 [0.181, 0.509] | +0.141 | +0.025 | 0.21 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First half: home wins by more than 1.5 | yes | 0.1100 | 0.205 [0.108, 0.322] | +0.088 | +0.021 | 0.13 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: draw | no | 0.7500 | 0.820 [0.766, 0.877] | +0.057 | +0.020 | 0.77 | - |  | RESEARCH_CANDIDATE |
+| Guadalajara vs Monterrey | btts | no | 0.4700 | 0.581 [0.472, 0.687] | +0.093 | +0.020 | 0.49 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First half: away wins by more than 1.5 | no | 0.9200 | 0.961 [0.929, 0.991] | +0.036 | +0.015 | 0.93 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home team total over 2.5 | yes | 0.2700 | 0.420 [0.247, 0.606] | +0.136 | +0.014 | 0.28 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 2-0 (home-away) | yes | 0.0500 | 0.086 [0.056, 0.115] | +0.033 | +0.013 | 0.06 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home team total over 1.5 | yes | 0.5400 | 0.670 [0.512, 0.820] | +0.112 | +0.011 | 0.55 | - |  | RESEARCH_CANDIDATE |
-| Guadalajara vs Monterrey | btts | no | 0.4800 | 0.581 [0.472, 0.687] | +0.083 | +0.010 | 0.49 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 1-2 (home-away) | no | 0.9300 | 0.956 [0.935, 0.976] | +0.022 | +0.008 | 0.93 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 3-0 (home-away) | yes | 0.0400 | 0.067 [0.042, 0.094] | +0.024 | +0.007 | 0.04 | - |  | RESEARCH_CANDIDATE |
 | Venezia vs Sassuolo | Result: home | no | 0.5700 | 0.715 [0.499, 0.897] | +0.128 | +0.006 | 0.57 | - |  | RESEARCH_CANDIDATE |
@@ -77,8 +77,8 @@ model board generated 2026-12-06T02:01:29.942853Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 515
-action_NO_QUOTE: 1832
+action_NO_EDGE: 514
+action_NO_QUOTE: 1833
 action_RESEARCH_CANDIDATE: 33
 contract_sides: 2380
 fixtures: 23
