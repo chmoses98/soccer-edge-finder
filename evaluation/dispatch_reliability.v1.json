@@ -1,6 +1,6 @@
 {
  "schema": "dispatch_reliability_v1",
- "generated_at": "2026-12-06T13:44:45Z",
+ "generated_at": "2026-12-06T14:01:48Z",
  "cadence": {
   "external_heartbeat_minutes": null,
   "github_backup_minutes": 60
@@ -13,11 +13,11 @@
  },
  "last_24h": {
   "span_hours": 24.0,
-  "heartbeats_actual": 16,
+  "heartbeats_actual": 15,
   "heartbeats_by_source": {
    "chain": 4,
    "github-schedule-backup": 3,
-   "workflow-run": 9
+   "workflow-run": 8
   },
   "heartbeats_failed": 0,
   "heartbeats_no_work_due": 0,
@@ -31,16 +31,16 @@
   "capture_runs_failed": 0,
   "paid_calls": 0,
   "credits_spent": 0,
-  "fixtures_with_horizons": 43,
-  "horizons_eligible": 192,
-  "horizons_delivered": 192,
+  "fixtures_with_horizons": 42,
+  "horizons_eligible": 189,
+  "horizons_delivered": 189,
   "horizons_missed": 0,
   "horizon_states": {
-   "DELIVERED": 192
+   "DELIVERED": 189
   },
   "capture_success_rate": 1.0,
-  "close_fixtures_eligible": 38,
-  "close_fixtures_delivered": 38,
+  "close_fixtures_eligible": 41,
+  "close_fixtures_delivered": 41,
   "close_success_rate": 1.0
  },
  "last_7d": {
@@ -63,19 +63,19 @@
   "capture_runs_failed": 1,
   "paid_calls": 0,
   "credits_spent": 0,
-  "fixtures_with_horizons": 84,
-  "horizons_eligible": 383,
-  "horizons_delivered": 292,
-  "horizons_missed": 91,
+  "fixtures_with_horizons": 82,
+  "horizons_eligible": 377,
+  "horizons_delivered": 301,
+  "horizons_missed": 76,
   "horizon_states": {
-   "DELIVERED": 292,
-   "MISSED_BEFORE_WAKE": 66,
-   "MISSED_EXECUTION_FAILURE": 25
+   "DELIVERED": 301,
+   "MISSED_BEFORE_WAKE": 58,
+   "MISSED_EXECUTION_FAILURE": 18
   },
-  "capture_success_rate": 0.762402088772846,
-  "close_fixtures_eligible": 76,
-  "close_fixtures_delivered": 53,
-  "close_success_rate": 0.6973684210526315
+  "capture_success_rate": 0.7984084880636605,
+  "close_fixtures_eligible": 78,
+  "close_fixtures_delivered": 57,
+  "close_success_rate": 0.7307692307692307
  },
  "definition": "capture_success_rate = delivered / eligible horizons whose window closed in the span (NOT_APPLICABLE excluded); close_success_rate = fixtures with a T-15 or T-5 delivery / fixtures whose close windows closed in the span"
 }

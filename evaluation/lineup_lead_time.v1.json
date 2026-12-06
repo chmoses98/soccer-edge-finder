@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06T13:44:45.007205Z",
+  "as_of": "2026-12-06T14:01:47.908489Z",
   "by_competition": {
     "afc.champions": {
       "fixtures": 8,
@@ -44,10 +44,10 @@
       "with_xi_ge_20min": 0
     },
     "eng.1": {
-      "fixtures": 17,
-      "median_lead_minutes": 26.559894766666666,
-      "with_pre_kickoff_xi": 9,
-      "with_xi_ge_20min": 9
+      "fixtures": 19,
+      "median_lead_minutes": 26.55730768333333,
+      "with_pre_kickoff_xi": 11,
+      "with_xi_ge_20min": 11
     },
     "eng.2": {
       "fixtures": 12,
@@ -98,10 +98,10 @@
       "with_xi_ge_20min": 0
     },
     "fra.1": {
-      "fixtures": 7,
-      "median_lead_minutes": 25.130621266666665,
-      "with_pre_kickoff_xi": 5,
-      "with_xi_ge_20min": 5
+      "fixtures": 8,
+      "median_lead_minutes": 25.131302891666667,
+      "with_pre_kickoff_xi": 6,
+      "with_xi_ge_20min": 6
     },
     "fra.2": {
       "fixtures": 8,
@@ -128,16 +128,16 @@
       "with_xi_ge_20min": 0
     },
     "ita.1": {
-      "fixtures": 8,
-      "median_lead_minutes": 26.007000958333332,
-      "with_pre_kickoff_xi": 6,
-      "with_xi_ge_20min": 6
+      "fixtures": 9,
+      "median_lead_minutes": 25.573586933333335,
+      "with_pre_kickoff_xi": 7,
+      "with_xi_ge_20min": 7
     },
     "ita.2": {
-      "fixtures": 7,
-      "median_lead_minutes": null,
-      "with_pre_kickoff_xi": 0,
-      "with_xi_ge_20min": 0
+      "fixtures": 9,
+      "median_lead_minutes": 20.243413558333334,
+      "with_pre_kickoff_xi": 2,
+      "with_xi_ge_20min": 2
     },
     "ita.coppa_italia": {
       "fixtures": 3,
@@ -3567,7 +3567,7 @@
       "competition": "eng.1",
       "espn_event_id": "401879212",
       "final_state": "confirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": 1535.0648,
       "observed_before_kickoff": true,
       "scheduled_kickoff_utc": "2026-12-06T14:00:00+00:00",
@@ -3579,7 +3579,7 @@
       "competition": "eng.1",
       "espn_event_id": "401878748",
       "final_state": "confirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": 1534.969087,
       "observed_before_kickoff": true,
       "scheduled_kickoff_utc": "2026-12-06T14:00:00+00:00",
@@ -3855,7 +3855,7 @@
       "competition": "fra.1",
       "espn_event_id": "401876377",
       "final_state": "confirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": 1534.860545,
       "observed_before_kickoff": true,
       "scheduled_kickoff_utc": "2026-12-06T14:00:00+00:00",
@@ -3999,7 +3999,7 @@
       "competition": "ita.1",
       "espn_event_id": "401875029",
       "final_state": "confirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": 1534.415216,
       "observed_before_kickoff": true,
       "scheduled_kickoff_utc": "2026-12-06T14:00:00+00:00",
@@ -4035,7 +4035,7 @@
       "competition": "ita.2",
       "espn_event_id": "401899517",
       "final_state": "confirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": 1214.656118,
       "observed_before_kickoff": true,
       "scheduled_kickoff_utc": "2026-12-06T14:00:00+00:00",
@@ -4047,7 +4047,7 @@
       "competition": "ita.2",
       "espn_event_id": "401899519",
       "final_state": "confirmed",
-      "kickoff_passed": false,
+      "kickoff_passed": true,
       "lead_time_seconds": 1214.553509,
       "observed_before_kickoff": true,
       "scheduled_kickoff_utc": "2026-12-06T14:00:00+00:00",
@@ -4511,22 +4511,22 @@
       "xi_first_observed_at": null
     }
   ],
-  "fixtures_kickoff_passed": 305,
+  "fixtures_kickoff_passed": 311,
   "fixtures_tracked": 358,
   "lead_time_minutes": {
     "max": 57.910687149999994,
     "median": 25.579402366666667,
     "min": 17.526259383333336,
-    "n": 41,
-    "p10": 18.57454035,
-    "p90": 29.329103966666665
+    "n": 47,
+    "p10": 19.575351230000003,
+    "p90": 29.094980936666666
   },
   "post_kickoff_first_xi": 244,
   "schema": "lineup_lead_time_v1",
-  "share_pre_kickoff_xi": 0.13442622950819672,
-  "share_xi_ge_20min": 0.1180327868852459,
+  "share_pre_kickoff_xi": 0.15112540192926044,
+  "share_xi_ge_20min": 0.13504823151125403,
   "target": "audit \u00a7I1: >= 90% of priced fixtures with a confirmed XI captured >= 20 min before kickoff",
-  "with_any_xi": 285,
-  "with_pre_kickoff_xi": 41,
-  "with_xi_ge_20min_before_kickoff": 36
+  "with_any_xi": 291,
+  "with_pre_kickoff_xi": 47,
+  "with_xi_ge_20min_before_kickoff": 42
 }
