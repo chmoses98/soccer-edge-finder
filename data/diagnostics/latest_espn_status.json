@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-05T20:39:48.854083+00:00",
-  "events": 520,
-  "events_skipped_unmapped": 264,
-  "fixtures_mapped": 256,
+  "as_of": "2026-12-06T03:18:59.003492+00:00",
+  "events": 546,
+  "events_skipped_unmapped": 283,
+  "fixtures_mapped": 263,
   "health": {
     "reasons": [
       "weather_failures:3",
-      "weather_stopped:consecutive_failures:skipped=49"
+      "weather_stopped:consecutive_failures:skipped=41"
     ],
     "state": "DEGRADED"
   },
@@ -84,12 +84,19 @@
     "captured": 136,
     "events": 150,
     "failures": [],
-    "published_post": 74,
-    "published_pre_kickoff": 4,
+    "published_post": 78,
+    "published_pre_kickoff": 0,
     "unchanged": 14,
     "unpublished": 72
   },
   "map_proposals": {
+    "bel.1": {
+      "ambiguous": {},
+      "proposed": {},
+      "unresolved": {
+        "936": "Sint-Truidense"
+      }
+    },
     "den.1": {
       "ambiguous": {},
       "proposed": {},
@@ -201,91 +208,23 @@
     },
     "esp.2": {
       "ambiguous": {},
-      "proposed": {
-        "17534": "esp.leganes",
-        "3747": "esp.granada",
-        "3842": "esp.cadiz",
-        "6832": "esp.almeria",
-        "84": "esp.mallorca",
-        "95": "esp.valladolid"
-      },
+      "proposed": {},
       "unresolved": {
-        "11487": "CD Sabadell",
-        "12597": "Burgos",
-        "245": "Tenerife",
-        "3752": "Eibar",
-        "3788": "Sporting Gij\u00f3n",
-        "4438": "Castell\u00f3n",
-        "5404": "Ceuta",
-        "7320": "Eldense"
+        "12597": "Burgos"
       }
     },
     "esp.copa_del_rey": {
       "ambiguous": {},
-      "proposed": {
-        "17534": "esp.leganes",
-        "3747": "esp.granada",
-        "3842": "esp.cadiz",
-        "6832": "esp.almeria",
-        "84": "esp.mallorca",
-        "95": "esp.valladolid"
-      },
+      "proposed": {},
       "unresolved": {
-        "10629": "Cultural Leonesa",
-        "11487": "CD Sabadell",
         "12587": "Amorebieta",
         "12597": "Burgos",
-        "17565": "Zamora CF",
         "20821": "Coria",
         "21717": "Atl\u00e9tico Paso",
-        "22080": "Arosa",
         "22439": "Real \u00c1vila",
-        "245": "Tenerife",
-        "3752": "Eibar",
-        "3788": "Sporting Gij\u00f3n",
-        "4438": "Castell\u00f3n",
-        "4515": "Mirand\u00e9s",
         "5401": "Real Jaen CF",
-        "5404": "Ceuta",
-        "5424": "Sant Andreu",
-        "5464": "Portugalete",
-        "6856": "Sestao",
-        "7320": "Eldense",
-        "9028": "Rayo Majadahonda",
         "91": "Real Zaragoza"
       }
-    },
-    "ger.2": {
-      "ambiguous": {},
-      "proposed": {
-        "121": "ger.bochum"
-      },
-      "unresolved": {
-        "130": "Kaiserslautern"
-      }
-    },
-    "ger.dfb_pokal": {
-      "ambiguous": {},
-      "proposed": {
-        "121": "ger.bochum"
-      },
-      "unresolved": {
-        "130": "Kaiserslautern"
-      }
-    },
-    "ita.2": {
-      "ambiguous": {},
-      "proposed": {
-        "4050": "ita.cremonese"
-      },
-      "unresolved": {}
-    },
-    "ita.coppa_italia": {
-      "ambiguous": {},
-      "proposed": {
-        "4050": "ita.cremonese"
-      },
-      "unresolved": {}
     },
     "nor.1": {
       "ambiguous": {},
@@ -338,7 +277,7 @@
     }
   },
   "map_version": "4",
-  "results_appended": 42,
+  "results_appended": 11,
   "scoreboard_failures": [],
   "scoreboard_failures_n": 0,
   "scoreboard_queries": 748,
@@ -364,19 +303,13 @@
   ],
   "unmapped_team_ids": {
     "1010": "OFI Crete",
-    "10629": "Cultural Leonesa",
-    "11487": "CD Sabadell",
-    "121": "VfL Bochum",
     "12587": "Amorebieta",
     "12597": "Burgos",
-    "130": "Kaiserslautern",
     "13083": "Hapoel Be'er",
     "132144": "Salisbury FC",
     "132948": "Plymouth Parkway",
     "133370": "Wimborne Town",
     "13884": "AFC Fylde",
-    "17534": "Legan\u00e9s",
-    "17565": "Zamora CF",
     "19246": "Riga FC",
     "20024": "Ararat-Armenia",
     "20025": "Iberia 1999",
@@ -388,9 +321,7 @@
     "21717": "Atl\u00e9tico Paso",
     "21922": "Sabah FK",
     "21943": "Egnatia",
-    "22080": "Arosa",
     "22439": "Real \u00c1vila",
-    "245": "Tenerife",
     "2567": "Burton Albion",
     "2588": "Guiseley",
     "280": "Barnet",
@@ -418,11 +349,7 @@
     "346": "Blackpool",
     "348": "Port Vale",
     "350": "Wigan Athletic",
-    "3747": "Granada",
     "375": "Leicester City",
-    "3752": "Eibar",
-    "3788": "Sporting Gij\u00f3n",
-    "3842": "C\u00e1diz",
     "386": "Grimsby Town",
     "387": "Bradford City",
     "390": "Milton Keynes Dons",
@@ -430,45 +357,33 @@
     "397": "Barnsley",
     "400": "Stockport County",
     "402": "Rotherham United",
-    "4050": "Cremonese",
-    "4438": "Castell\u00f3n",
-    "4515": "Mirand\u00e9s",
     "489": "Hajduk Split",
     "490": "Levski Sofia",
     "510": "Viking FK",
     "5401": "Real Jaen CF",
-    "5404": "Ceuta",
-    "5424": "Sant Andreu",
-    "5464": "Portugalete",
     "620": "SK Brann",
     "635": "Newport County",
     "642": "Barrow",
-    "6832": "Almer\u00eda",
-    "6856": "Sestao",
-    "7320": "Eldense",
     "7853": "AGF",
     "8089": "Universitatea Craiova",
     "8169": "KuPS Kuopio",
-    "84": "Mallorca",
-    "9028": "Rayo Majadahonda",
     "909": "F.C. K\u00f8benhavn",
     "91": "Real Zaragoza",
     "936": "Sint-Truidense",
-    "95": "Real Valladolid",
     "987": "Lillestrom"
   },
   "weather": {
-    "captured": 9,
-    "events": 62,
+    "captured": 8,
+    "events": 53,
     "failures": [
+      "401937487: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Rosario&count=5&language=en&for",
       "401892131: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Wellington&count=5&language=en&",
-      "401892129: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Sydney&count=5&language=en&form",
-      "401850709: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Quillota&count=5&language=en&fo"
+      "401892129: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Sydney&count=5&language=en&form"
     ],
     "forecast_miss": 0,
     "geocode_miss": 1,
     "no_venue": 0,
-    "skipped": 49,
+    "skipped": 41,
     "stopped": "consecutive_failures"
   }
 }
