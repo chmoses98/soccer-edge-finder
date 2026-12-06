@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261206T125833Z-7cf5e4` · generated 2026-12-06T12:58:33.008916Z · trigger `kickoff_chain:T-60/T-5` · mode `reprice_only`
+slate `slate-20261206T131320Z-d5dbe3` · generated 2026-12-06T13:13:20.247206Z · trigger `kickoff_chain:T-120` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-06T12:55:00.076539Z (CURRENT at publish; CURRENT until 2026-12-06T13:15:00.076539Z, STALE after 2026-12-06T13:25:00.076539Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-06T13:09:48.012081Z (CURRENT at publish; CURRENT until 2026-12-06T13:29:48.012081Z, STALE after 2026-12-06T13:39:48.012081Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-06T11:13:28.688645Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.18s
+model board generated 2026-12-06T00:16:05.438578Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.18s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -62,7 +62,5 @@ fixtures: 5
 fixtures_model_invalidated: 0
 fixtures_model_missing: 0
 ```
-
-Removed (kicked off): 18
 
 Each input has its own timestamp and freshness (model, kalshi, reference, lineup, context). Recompute at READ time: a price is CURRENT only before its `action_valid_until` (= kalshi.current_until); after that treat it as STALE_PRICE / NO ACTION and run REFRESH SOCCER SLATE. Only action == ACTIONABLE permits a bet (bet_permitted). Every model family is RESEARCH_ONLY, so RESEARCH_CANDIDATE is analysis only. Never pair a probability from this file with a price from another file or another time.
