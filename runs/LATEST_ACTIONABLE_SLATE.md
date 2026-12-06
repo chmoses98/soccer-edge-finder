@@ -1,8 +1,8 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261206T141526Z-be3c90` · generated 2026-12-06T14:15:26.802923Z · trigger `kickoff_chain:T-60` · mode `reprice_only`
+slate `slate-20261206T142103Z-9a3df8` · generated 2026-12-06T14:21:03.144943Z · trigger `kickoff_chain:T-15` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-06T14:11:54.463699Z (CURRENT at publish; CURRENT until 2026-12-06T14:31:54.463699Z, STALE after 2026-12-06T14:41:54.463699Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-06T14:17:31.391321Z (CURRENT at publish; CURRENT until 2026-12-06T14:37:31.391321Z, STALE after 2026-12-06T14:47:31.391321Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
 model board generated 2026-12-06T00:16:05.438578Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.18s
 
@@ -23,24 +23,24 @@ model board generated 2026-12-06T00:16:05.438578Z · simulations this update: 0 
 | fixture | contract | side | price | model p [80%] | fee-adj EV | worst case | bet up to | ref p | best | action |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Charlotte FC vs FC Cincinnati | Result: home | yes | 0.4200 | 0.649 [0.498, 0.792] | +0.211 | +0.114 | 0.53 | - | * | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | home wins by more than 1.5 | yes | 0.2200 | 0.433 [0.272, 0.604] | +0.201 | +0.087 | 0.3 | - | * | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | home wins by more than 1.5 | yes | 0.2100 | 0.433 [0.272, 0.604] | +0.212 | +0.097 | 0.3 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: away | no | 0.6700 | 0.828 [0.729, 0.918] | +0.143 | +0.085 | 0.75 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Second-half result: home | yes | 0.3600 | 0.535 [0.388, 0.682] | +0.159 | +0.063 | 0.42 | - | * | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | First-half result: home | yes | 0.3300 | 0.486 [0.358, 0.622] | +0.140 | +0.055 | 0.38 | - | * | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | Second-half result: away | no | 0.7000 | 0.823 [0.718, 0.912] | +0.108 | +0.053 | 0.75 | - |  | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | First team to score: home | yes | 0.5200 | 0.657 [0.538, 0.772] | +0.120 | +0.051 | 0.57 | - | * | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | First team to score: home | yes | 0.5100 | 0.657 [0.538, 0.772] | +0.130 | +0.061 | 0.57 | - | * | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | home wins by more than 2.5 | yes | 0.0900 | 0.250 [0.121, 0.400] | +0.154 | +0.055 | 0.14 | - |  | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | First team to score: away | no | 0.5600 | 0.692 [0.578, 0.792] | +0.115 | +0.051 | 0.61 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | away wins by more than 1.5 | no | 0.8500 | 0.935 [0.886, 0.977] | +0.076 | +0.050 | 0.9 | - |  | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | away team total over 1.5 | no | 0.5600 | 0.700 [0.575, 0.818] | +0.123 | +0.048 | 0.6 | - | * | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | First-half result: away | no | 0.7200 | 0.828 [0.738, 0.902] | +0.094 | +0.046 | 0.76 | - |  | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | home wins by more than 2.5 | yes | 0.1000 | 0.250 [0.121, 0.400] | +0.144 | +0.044 | 0.14 | - |  | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | First team to score: away | no | 0.5700 | 0.692 [0.578, 0.792] | +0.105 | +0.041 | 0.61 | - |  | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | away team total over 0.5 | no | 0.2200 | 0.345 [0.235, 0.461] | +0.113 | +0.039 | 0.25 | - |  | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | home team total over 2.5 | yes | 0.2500 | 0.420 [0.247, 0.606] | +0.157 | +0.035 | 0.28 | - |  | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | home team total over 1.5 | yes | 0.5200 | 0.670 [0.512, 0.820] | +0.132 | +0.031 | 0.55 | - |  | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | away team total over 2.5 | no | 0.8200 | 0.895 [0.822, 0.956] | +0.064 | +0.026 | 0.84 | - |  | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | First half: home wins by more than 1.5 | yes | 0.1100 | 0.205 [0.108, 0.322] | +0.088 | +0.021 | 0.13 | - | * | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | away team total over 0.5 | no | 0.2100 | 0.345 [0.235, 0.461] | +0.123 | +0.049 | 0.25 | - | * | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | away team total over 1.5 | no | 0.5600 | 0.700 [0.575, 0.818] | +0.123 | +0.048 | 0.6 | - |  | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | First-half result: away | no | 0.7200 | 0.828 [0.738, 0.902] | +0.094 | +0.046 | 0.76 | - | * | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | home team total over 2.5 | yes | 0.2400 | 0.420 [0.247, 0.606] | +0.167 | +0.045 | 0.28 | - |  | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | First-half result: home | yes | 0.3400 | 0.486 [0.358, 0.622] | +0.130 | +0.044 | 0.38 | - |  | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | home team total over 1.5 | yes | 0.5100 | 0.670 [0.512, 0.820] | +0.142 | +0.041 | 0.55 | - |  | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | away team total over 2.5 | no | 0.8100 | 0.895 [0.822, 0.956] | +0.074 | +0.035 | 0.84 | - |  | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | Second-half result: away | no | 0.7200 | 0.823 [0.718, 0.912] | +0.089 | +0.034 | 0.75 | - |  | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | First half: home wins by more than 1.5 | yes | 0.1000 | 0.205 [0.108, 0.322] | +0.098 | +0.032 | 0.13 | - | * | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | away wins by more than 2.5 | no | 0.9400 | 0.980 [0.961, 0.995] | +0.036 | +0.026 | 0.96 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: draw | no | 0.7500 | 0.820 [0.766, 0.877] | +0.057 | +0.020 | 0.77 | - |  | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | away wins by more than 2.5 | no | 0.9500 | 0.980 [0.961, 0.995] | +0.026 | +0.017 | 0.96 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 2-0 (home-away) | yes | 0.0500 | 0.086 [0.056, 0.115] | +0.033 | +0.013 | 0.06 | - | * | RESEARCH_CANDIDATE |
 | Guadalajara vs Monterrey | btts | no | 0.4800 | 0.581 [0.472, 0.687] | +0.083 | +0.010 | 0.49 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 1-2 (home-away) | no | 0.9300 | 0.956 [0.935, 0.976] | +0.022 | +0.008 | 0.93 | - |  | RESEARCH_CANDIDATE |
@@ -53,8 +53,8 @@ model board generated 2026-12-06T00:16:05.438578Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 449
-action_NO_QUOTE: 114
+action_NO_EDGE: 446
+action_NO_QUOTE: 117
 action_RESEARCH_CANDIDATE: 27
 contract_sides: 590
 fixtures: 5
