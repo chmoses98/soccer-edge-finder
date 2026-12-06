@@ -1,23 +1,26 @@
 {
-  "as_of": "2026-12-06T16:34:07.406750+00:00",
+  "as_of": "2026-12-06T16:47:35.234107+00:00",
   "events": 7,
   "events_skipped_unmapped": 0,
   "fixtures_mapped": 7,
   "health": {
-    "reasons": [],
-    "state": "HEALTHY"
+    "reasons": [
+      "weather_failures:3",
+      "weather_stopped:consecutive_failures:skipped=3"
+    ],
+    "state": "DEGRADED"
   },
   "leagues": [
     "ita.1",
     "usa.1"
   ],
   "lineups": {
-    "captured": 3,
+    "captured": 0,
     "events": 7,
     "failures": [],
     "published_post": 2,
     "published_pre_kickoff": 2,
-    "unchanged": 4,
+    "unchanged": 7,
     "unpublished": 3
   },
   "map_proposals": {},
@@ -29,13 +32,17 @@
   "unmapped_leagues": [],
   "unmapped_team_ids": {},
   "weather": {
-    "captured": 5,
+    "captured": 0,
     "events": 6,
-    "failures": [],
+    "failures": [
+      "401875029: fetch failed for https://api.open-meteo.com/v1/forecast?latitude=46.0000&longitude=25.0000&hourly=te",
+      "401875006: fetch failed for https://api.open-meteo.com/v1/forecast?latitude=45.0705&longitude=7.6868&hourly=tem",
+      "401874995: fetch failed for https://api.open-meteo.com/v1/forecast?latitude=42.7824&longitude=12.5984&hourly=te"
+    ],
     "forecast_miss": 0,
-    "geocode_miss": 1,
+    "geocode_miss": 0,
     "no_venue": 0,
-    "skipped": 0,
-    "stopped": null
+    "skipped": 3,
+    "stopped": "consecutive_failures"
   }
 }
