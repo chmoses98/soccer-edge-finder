@@ -104,3 +104,263 @@ These pass the robust-edge bar but their model family is RESEARCH_ONLY or SHADOW
   "written": 534,
   "path": "work/snapshots/2026-12-06/cap-20261206T000144Z.jsonl"
 }
+{
+  "reference_probabilities": 230,
+  "observed_at": "2026-12-05 23:55:57.768758+00:00",
+  "groups": 450,
+  "unmapped_fixture_groups": 220,
+  "incomplete_groups": 0,
+  "snapshots": 828,
+  "provider_notes": [
+    "164 rows, 74 skipped (unmapped division/team)",
+    "skipped_by_division={'D2': 9, 'E2': 1, 'E3': 2, 'EC': 8, 'F2': 9, 'G1': 6, 'I2': 10, 'N1': 2, 'SC1': 5, 'SC2': 5, 'SC3': 5, 'SP2': 11, 'T1': 1}",
+    "unknown_teams={'N1:Nijmegen': 1, 'N1:For Sittard': 1, 'T1:Goztep': 1}",
+    "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"
+  ],
+  "written": 0
+}
+[odds_api] {"captured_at": "2026-12-06T00:01:46.200398Z", "batch_id": "kd-20261205T235814Z", "credits_charged": 0, "paid_calls": 0, "snapshots": 0, "no_sport_key": [], "eligible_fixtures": 0, "status": "NOTHING_ELIGIBLE"}
+{
+ "as_of": "2026-12-06T00:01:46.217459+00:00",
+ "leagues": [
+  "usa.1"
+ ],
+ "events": 3,
+ "fixtures_mapped": 3,
+ "events_skipped_unmapped": 0,
+ "unmapped_leagues": [],
+ "scoreboard_queries": 1,
+ "scoreboard_failures_n": 0,
+ "scoreboard_failures": [],
+ "lineups": {
+  "events": 3,
+  "captured": 3,
+  "unchanged": 0,
+  "published_pre_kickoff": 0,
+  "published_post": 0,
+  "unpublished": 3,
+  "failures": []
+ },
+ "results_appended": 0,
+ "weather": {
+  "events": 3,
+  "captured": 2,
+  "no_venue": 0,
+  "geocode_miss": 1,
+  "forecast_miss": 0,
+  "failures": [],
+  "skipped": 0,
+  "stopped": null
+ },
+ "map_version": "4",
+ "health": {
+  "state": "HEALTHY",
+  "reasons": []
+ }
+}
+unmapped teams: 0 | proposals: {}
+[slate] {"slate_id": "slate-20261206T000147Z-2521e1", "mode": "reprice_only", "fixtures": 25, "contract_sides": 1236, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.294, "price_changes_vs_previous": 24}
+[dispatch] holding 9.4 min (next window opens in 9.1 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261206T001644Z",
+  "complete": true,
+  "discovered": 4449,
+  "written": 851,
+  "path": "work/snapshots/2026-12-06/cap-20261206T001644Z.jsonl"
+}
+{
+  "reference_probabilities": 230,
+  "observed_at": "2026-12-05 23:55:57.768758+00:00",
+  "groups": 450,
+  "unmapped_fixture_groups": 220,
+  "incomplete_groups": 0,
+  "snapshots": 828,
+  "provider_notes": [
+    "164 rows, 74 skipped (unmapped division/team)",
+    "skipped_by_division={'D2': 9, 'E2': 1, 'E3': 2, 'EC': 8, 'F2': 9, 'G1': 6, 'I2': 10, 'N1': 2, 'SC1': 5, 'SC2': 5, 'SC3': 5, 'SP2': 11, 'T1': 1}",
+    "unknown_teams={'N1:Nijmegen': 1, 'N1:For Sittard': 1, 'T1:Goztep': 1}",
+    "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"
+  ],
+  "written": 0
+}
+[odds_api] {"captured_at": "2026-12-06T00:16:46.252784Z", "batch_id": "kd-20261206T001314Z", "credits_charged": 0, "paid_calls": 0, "snapshots": 0, "no_sport_key": [], "eligible_fixtures": 1, "status": "SPORTS_LIST_FAILED"}
+{
+ "as_of": "2026-12-06T00:16:46.303659+00:00",
+ "leagues": [
+  "usa.1"
+ ],
+ "events": 3,
+ "fixtures_mapped": 3,
+ "events_skipped_unmapped": 0,
+ "unmapped_leagues": [],
+ "scoreboard_queries": 1,
+ "scoreboard_failures_n": 0,
+ "scoreboard_failures": [],
+ "lineups": {
+  "events": 3,
+  "captured": 0,
+  "unchanged": 3,
+  "published_pre_kickoff": 0,
+  "published_post": 0,
+  "unpublished": 3,
+  "failures": []
+ },
+ "results_appended": 0,
+ "weather": {
+  "events": 3,
+  "captured": 2,
+  "no_venue": 0,
+  "geocode_miss": 1,
+  "forecast_miss": 0,
+  "failures": [],
+  "skipped": 0,
+  "stopped": null
+ },
+ "map_version": "4",
+ "health": {
+  "state": "HEALTHY",
+  "reasons": []
+ }
+}
+unmapped teams: 0 | proposals: {}
+[slate] {"slate_id": "slate-20261206T001646Z-baebba", "mode": "reprice_only", "fixtures": 25, "contract_sides": 1236, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.293, "price_changes_vs_previous": 38}
+[dispatch] holding 2.9 min (next window opens in 3.6 min)
+[dispatch] holding 2.7 min (next window opens in 0.7 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261206T002834Z",
+  "complete": true,
+  "discovered": 4448,
+  "written": 951,
+  "path": "work/snapshots/2026-12-06/cap-20261206T002834Z.jsonl"
+}
+{
+  "reference_probabilities": 230,
+  "observed_at": "2026-12-05 23:55:57.768758+00:00",
+  "groups": 450,
+  "unmapped_fixture_groups": 220,
+  "incomplete_groups": 0,
+  "snapshots": 828,
+  "provider_notes": [
+    "164 rows, 74 skipped (unmapped division/team)",
+    "skipped_by_division={'D2': 9, 'E2': 1, 'E3': 2, 'EC': 8, 'F2': 9, 'G1': 6, 'I2': 10, 'N1': 2, 'SC1': 5, 'SC2': 5, 'SC3': 5, 'SP2': 11, 'T1': 1}",
+    "unknown_teams={'N1:Nijmegen': 1, 'N1:For Sittard': 1, 'T1:Goztep': 1}",
+    "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"
+  ],
+  "written": 0
+}
+[odds_api] {"captured_at": "2026-12-06T00:28:36.490577Z", "batch_id": "kd-20261206T002504Z", "credits_charged": 0, "paid_calls": 0, "snapshots": 0, "no_sport_key": [], "eligible_fixtures": 1, "status": "SPORTS_LIST_FAILED"}
+{
+ "as_of": "2026-12-06T00:28:36.551495+00:00",
+ "leagues": [
+  "usa.1"
+ ],
+ "events": 3,
+ "fixtures_mapped": 3,
+ "events_skipped_unmapped": 0,
+ "unmapped_leagues": [],
+ "scoreboard_queries": 1,
+ "scoreboard_failures_n": 0,
+ "scoreboard_failures": [],
+ "lineups": {
+  "events": 3,
+  "captured": 0,
+  "unchanged": 3,
+  "published_pre_kickoff": 0,
+  "published_post": 0,
+  "unpublished": 3,
+  "failures": []
+ },
+ "results_appended": 0,
+ "weather": {
+  "events": 3,
+  "captured": 2,
+  "no_venue": 0,
+  "geocode_miss": 1,
+  "forecast_miss": 0,
+  "failures": [],
+  "skipped": 0,
+  "stopped": null
+ },
+ "map_version": "4",
+ "health": {
+  "state": "HEALTHY",
+  "reasons": []
+ }
+}
+unmapped teams: 0 | proposals: {}
+[slate] {"slate_id": "slate-20261206T002836Z-81ad10", "mode": "reprice_only", "fixtures": 25, "contract_sides": 1236, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.292, "price_changes_vs_previous": 28}
+[dispatch] holding 9.4 min (next window opens in 19.3 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261206T004334Z",
+  "complete": true,
+  "discovered": 4514,
+  "written": 895,
+  "path": "work/snapshots/2026-12-06/cap-20261206T004334Z.jsonl"
+}
+[slate] {"slate_id": "slate-20261206T004335Z-d37b3f", "mode": "reprice_only", "fixtures": 24, "contract_sides": 1076, "simulations_run": 0, "odds_api_calls": 0, "reprice_runtime_s": 0.357, "price_changes_vs_previous": 21}
+[dispatch] holding 6.6 min (next window opens in 4.3 min)
+[capture] fast mode: 253 series with markets at last full discovery; new series are always swept
+{
+  "batch": "cap-20261206T005547Z",
+  "complete": true,
+  "discovered": 4516,
+  "written": 816,
+  "path": "work/snapshots/2026-12-06/cap-20261206T005547Z.jsonl"
+}
+{
+  "reference_probabilities": 230,
+  "observed_at": "2026-12-05 23:55:57.768758+00:00",
+  "groups": 450,
+  "unmapped_fixture_groups": 220,
+  "incomplete_groups": 0,
+  "snapshots": 828,
+  "provider_notes": [
+    "164 rows, 74 skipped (unmapped division/team)",
+    "skipped_by_division={'D2': 9, 'E2': 1, 'E3': 2, 'EC': 8, 'F2': 9, 'G1': 6, 'I2': 10, 'N1': 2, 'SC1': 5, 'SC2': 5, 'SC3': 5, 'SP2': 11, 'T1': 1}",
+    "unknown_teams={'N1:Nijmegen': 1, 'N1:For Sittard': 1, 'T1:Goztep': 1}",
+    "fixture ids use the match DATE as stage; join to openfootball fixtures by (home, away, date)"
+  ],
+  "written": 0
+}
+[odds_api] {"captured_at": "2026-12-06T00:55:49.460154Z", "batch_id": "kd-20261206T005216Z", "credits_charged": 0, "paid_calls": 0, "snapshots": 0, "no_sport_key": [], "eligible_fixtures": 0, "status": "NOTHING_ELIGIBLE"}
+{
+ "as_of": "2026-12-06T00:55:49.477874+00:00",
+ "leagues": [
+  "mex.1"
+ ],
+ "events": 1,
+ "fixtures_mapped": 1,
+ "events_skipped_unmapped": 0,
+ "unmapped_leagues": [],
+ "scoreboard_queries": 1,
+ "scoreboard_failures_n": 0,
+ "scoreboard_failures": [],
+ "lineups": {
+  "events": 1,
+  "captured": 1,
+  "unchanged": 0,
+  "published_pre_kickoff": 0,
+  "published_post": 0,
+  "unpublished": 1,
+  "failures": []
+ },
+ "results_appended": 0,
+ "weather": {
+  "events": 1,
+  "captured": 1,
+  "no_venue": 0,
+  "geocode_miss": 0,
+  "forecast_miss": 0,
+  "failures": [],
+  "skipped": 0,
+  "stopped": null
+ },
+ "map_version": "4",
+ "health": {
+  "state": "HEALTHY",
+  "reasons": []
+ }
+}
