@@ -1,14 +1,11 @@
 {
-  "as_of": "2026-12-06T03:18:59.003492+00:00",
+  "as_of": "2026-12-06T13:39:08.345442+00:00",
   "events": 546,
   "events_skipped_unmapped": 283,
   "fixtures_mapped": 263,
   "health": {
-    "reasons": [
-      "weather_failures:3",
-      "weather_stopped:consecutive_failures:skipped=41"
-    ],
-    "state": "DEGRADED"
+    "reasons": [],
+    "state": "HEALTHY"
   },
   "leagues": [
     "afc.champions",
@@ -81,13 +78,13 @@
     "usa.usl.1"
   ],
   "lineups": {
-    "captured": 136,
+    "captured": 123,
     "events": 150,
     "failures": [],
-    "published_post": 78,
-    "published_pre_kickoff": 0,
-    "unchanged": 14,
-    "unpublished": 72
+    "published_post": 97,
+    "published_pre_kickoff": 7,
+    "unchanged": 27,
+    "unpublished": 46
   },
   "map_proposals": {
     "bel.1": {
@@ -277,7 +274,7 @@
     }
   },
   "map_version": "4",
-  "results_appended": 11,
+  "results_appended": 4,
   "scoreboard_failures": [],
   "scoreboard_failures_n": 0,
   "scoreboard_queries": 748,
@@ -373,17 +370,13 @@
     "987": "Lillestrom"
   },
   "weather": {
-    "captured": 8,
-    "events": 53,
-    "failures": [
-      "401937487: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Rosario&count=5&language=en&for",
-      "401892131: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Wellington&count=5&language=en&",
-      "401892129: fetch failed for https://geocoding-api.open-meteo.com/v1/search?name=Sydney&count=5&language=en&form"
-    ],
+    "captured": 50,
+    "events": 51,
+    "failures": [],
     "forecast_miss": 0,
     "geocode_miss": 1,
     "no_venue": 0,
-    "skipped": 41,
-    "stopped": "consecutive_failures"
+    "skipped": 0,
+    "stopped": null
   }
 }
