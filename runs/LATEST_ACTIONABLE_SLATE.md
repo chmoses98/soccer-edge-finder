@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261206T081405Z-7142ef` · generated 2026-12-06T08:14:05.225155Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
+slate `slate-20261206T082905Z-e6f36a` · generated 2026-12-06T08:29:05.894042Z · trigger `kalshi_capture:slate_refresh` · mode `reprice_only`
 
-**Kalshi prices observed 2026-12-06T08:10:34.178966Z (CURRENT at publish; CURRENT until 2026-12-06T08:30:34.178966Z, STALE after 2026-12-06T08:40:34.178966Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-06T08:25:35.080793Z (CURRENT at publish; CURRENT until 2026-12-06T08:45:35.080793Z, STALE after 2026-12-06T08:55:35.080793Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-06T05:28:39.103431Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.25s
+model board generated 2026-12-06T05:28:39.103431Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.26s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -60,12 +60,12 @@ model board generated 2026-12-06T05:28:39.103431Z · simulations this update: 0 
 | Charlotte FC vs FC Cincinnati | First-half result: home | yes | 0.3500 | 0.486 [0.358, 0.622] | +0.120 | +0.034 | 0.38 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Second-half result: away | no | 0.7200 | 0.823 [0.718, 0.912] | +0.089 | +0.034 | 0.75 | - |  | RESEARCH_CANDIDATE |
 | Venezia vs Sassuolo | Result: away | yes | 0.2900 | 0.493 [0.260, 0.740] | +0.188 | +0.031 | 0.32 | - | * | RESEARCH_CANDIDATE |
-| Charlotte FC vs FC Cincinnati | away wins by more than 2.5 | no | 0.9400 | 0.980 [0.961, 0.995] | +0.036 | +0.026 | 0.96 | - |  | RESEARCH_CANDIDATE |
+| Athletic Club vs Real Madrid | Result: home | yes | 0.1700 | 0.334 [0.167, 0.526] | +0.154 | +0.031 | 0.19 | - |  | RESEARCH_CANDIDATE |
 | Fiorentina vs Cagliari | Result: away | yes | 0.1900 | 0.342 [0.182, 0.508] | +0.141 | +0.025 | 0.21 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | First half: home wins by more than 1.5 | yes | 0.1100 | 0.205 [0.108, 0.322] | +0.088 | +0.021 | 0.13 | - | * | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Result: draw | no | 0.7500 | 0.820 [0.766, 0.877] | +0.057 | +0.020 | 0.77 | - |  | RESEARCH_CANDIDATE |
-| Athletic Club vs Real Madrid | Result: home | yes | 0.1800 | 0.334 [0.167, 0.526] | +0.143 | +0.020 | 0.19 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 1-2 (home-away) | no | 0.9200 | 0.956 [0.935, 0.976] | +0.031 | +0.017 | 0.93 | - | * | RESEARCH_CANDIDATE |
+| Charlotte FC vs FC Cincinnati | away wins by more than 2.5 | no | 0.9500 | 0.980 [0.961, 0.995] | +0.026 | +0.017 | 0.96 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home team total over 2.5 | yes | 0.2700 | 0.420 [0.247, 0.606] | +0.136 | +0.014 | 0.28 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | Exact score 2-0 (home-away) | yes | 0.0500 | 0.086 [0.056, 0.115] | +0.033 | +0.013 | 0.06 | - |  | RESEARCH_CANDIDATE |
 | Charlotte FC vs FC Cincinnati | home team total over 1.5 | yes | 0.5400 | 0.670 [0.512, 0.820] | +0.112 | +0.011 | 0.55 | - |  | RESEARCH_CANDIDATE |
