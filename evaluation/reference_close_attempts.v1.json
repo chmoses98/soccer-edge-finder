@@ -1,9 +1,9 @@
 {
  "counts": {
-  "DISPATCHER_CLOSE_NO_ATTEMPT": 1030,
+  "DISPATCHER_CLOSE_NO_ATTEMPT": 1035,
   "MISSED_DISPATCHER_CLOSE": 148,
-  "PINNACLE_VALID_CLOSE": 1,
-  "PINNACLE_QUOTED_NOTHING": 2
+  "PINNACLE_QUOTED_NOTHING": 2,
+  "PINNACLE_VALID_CLOSE": 1
  },
  "fixtures": {
   "fx:arg.primera:2026:arg.aldosivi:arg.belgrano": {
@@ -1901,6 +1901,11 @@
    "close_horizon_delivered": true,
    "batch_id": null
   },
+  "fx:eng.premier_league:2026-27:eng.tottenham:eng.arsenal": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
   "fx:eng.premier_league:2026-27:eng.tottenham:eng.coventry": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
@@ -1967,6 +1972,11 @@
    "batch_id": null
   },
   "fx:esp.la_liga:2026-27:esp.athletic_bilbao:esp.getafe:matchday_10": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:esp.la_liga:2026-27:esp.athletic_bilbao:esp.real_madrid": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
    "batch_id": null
@@ -3076,6 +3086,11 @@
    "close_horizon_delivered": true,
    "batch_id": null
   },
+  "fx:fra.ligue_1:2026-27:fra.rennes:fra.brest": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
   "fx:fra.ligue_1:2026-27:fra.rennes:fra.lille": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
@@ -3319,6 +3334,11 @@
   "fx:ger.bundesliga:2026-27:ger.elversberg:ger.mainz:matchday_8": {
    "state": "MISSED_DISPATCHER_CLOSE",
    "close_horizon_delivered": false,
+   "batch_id": null
+  },
+  "fx:ger.bundesliga:2026-27:ger.elversberg:ger.stuttgart": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
    "batch_id": null
   },
   "fx:ger.bundesliga:2026-27:ger.frankfurt:ger.hamburg": {
@@ -3672,6 +3692,11 @@
    "batch_id": null
   },
   "fx:ger.bundesliga:2026-27:ger.paderborn:ger.stuttgart:matchday_5": {
+   "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
+   "close_horizon_delivered": true,
+   "batch_id": null
+  },
+  "fx:ger.bundesliga:2026-27:ger.schalke:ger.dortmund": {
    "state": "DISPATCHER_CLOSE_NO_ATTEMPT",
    "close_horizon_delivered": true,
    "batch_id": null
