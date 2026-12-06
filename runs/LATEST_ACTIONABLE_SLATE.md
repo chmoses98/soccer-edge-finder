@@ -1,10 +1,10 @@
 # ACTIONABLE SOCCER SLATE (latest state, not evidence)
 
-slate `slate-20261206T162831Z-dd5172` · generated 2026-12-06T16:28:31.644963Z · trigger `kickoff_chain:T-60/T-5` · mode `reprice_only`
+slate `slate-20261206T163423Z-55f553` · generated 2026-12-06T16:34:23.969312Z · trigger `kickoff_chain:T-30` · mode `model_refresh_and_reprice`
 
-**Kalshi prices observed 2026-12-06T16:25:01.537074Z (CURRENT at publish; CURRENT until 2026-12-06T16:45:01.537074Z, STALE after 2026-12-06T16:55:01.537074Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
+**Kalshi prices observed 2026-12-06T16:30:37.869334Z (CURRENT at publish; CURRENT until 2026-12-06T16:50:37.869334Z, STALE after 2026-12-06T17:00:37.869334Z).** After that instant every price below is STALE_PRICE / NO ACTION: run REFRESH SOCCER SLATE.
 
-model board generated 2026-12-06T16:03:34.691580Z · simulations this update: 0 · Odds API calls this update: 0 (credits 0) · reprice 0.18s
+model board generated 2026-12-06T16:34:10.627529Z · simulations this update: 1 · Odds API calls this update: 0 (credits 0) · reprice 0.19s
 
 **NO BETS** — every model family x market family x horizon is RESEARCH_ONLY: no contract side is bet_permitted; RESEARCH_CANDIDATE rows are shadow analysis only
 
@@ -12,10 +12,10 @@ model board generated 2026-12-06T16:03:34.691580Z · simulations this update: 0 
 
 | kickoff | fixture | model | lineup | reference | context | priced | no model |
 |---|---|---|---|---|---|---|---|
-| 2026-12-06T17:00:00Z | Charlotte FC vs FC Cincinnati (usa.mls) | VALID (CURRENT) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 80 | 1 |
-| 2026-12-06T20:30:00Z | FC Dallas vs St. Louis City SC (usa.mls) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 35 | 0 |
+| 2026-12-06T17:00:00Z | Charlotte FC vs FC Cincinnati (usa.mls) | VALID (CURRENT) | confirmed (CURRENT) | UNAVAILABLE | CURRENT | 80 | 1 |
+| 2026-12-06T20:30:00Z | FC Dallas vs St. Louis City SC (usa.mls) | VALID (AGING) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 35 | 0 |
 | 2026-12-06T22:00:00Z | River Plate vs Independiente (arg.primera) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 14 | 0 |
-| 2026-12-06T23:30:00Z | Vancouver Whitecaps vs San Jose Earthquakes (usa.mls) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
+| 2026-12-06T23:30:00Z | Vancouver Whitecaps vs San Jose Earthquakes (usa.mls) | VALID (AGING) | unconfirmed (CURRENT) | UNAVAILABLE | CURRENT | 82 | 1 |
 | 2026-12-07T02:07:00Z | Guadalajara vs Monterrey (mex.liga_mx) | VALID (AGING) | unconfirmed (STALE) | UNAVAILABLE | CURRENT | 82 | 1 |
 
 ## Candidates on CURRENT prices (27; RESEARCH_ONLY = analysis, never a bet)
@@ -53,8 +53,8 @@ model board generated 2026-12-06T16:03:34.691580Z · simulations this update: 0 
 ## Counts
 
 ```
-action_NO_EDGE: 455
-action_NO_QUOTE: 104
+action_NO_EDGE: 453
+action_NO_QUOTE: 106
 action_RESEARCH_CANDIDATE: 27
 contract_sides: 586
 fixtures: 5

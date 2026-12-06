@@ -27038,13 +27038,13 @@
       "fixture_id": "fx:usa.mls:2026:usa.charlotte:usa.cincinnati",
       "fixtures_observed_at": "2026-12-06T13:39:08.345442Z",
       "home": "usa.charlotte",
-      "input_fingerprint": "sha256:a2054ca3eb74128e02d6fc5ee4e5ed26e040420f517033a56f1c1002ed6e6d51",
+      "input_fingerprint": "sha256:375c1e9f7be37ee30e2b956ac446944c2a4792a36f5465dcf8cec78e52dad8b3",
       "inputs": {
         "competition_id": "usa.mls",
         "draws_per_world": 100,
         "engine_version": "world_sim_v2",
         "kickoff_utc": "2026-12-06T17:00:00Z",
-        "lineup_key": "none",
+        "lineup_key": "sha256:74007a15ea395bf0991082140eb71ace8b85d1de09fc6d9b11e1027d1d5b872f",
         "model_family": "data_only.world_sim_v2",
         "model_version": "dc_laplace_v1",
         "n_worlds": 1000,
@@ -27055,11 +27055,41 @@
         "worlds_version": "worlds_v1"
       },
       "lineup": {
-        "checked_at": "2026-12-06T16:03:30.195290Z",
-        "key": "none",
-        "last_change_at": "2026-12-06T00:01:46.284555Z",
-        "state": "unconfirmed"
+        "checked_at": "2026-12-06T16:34:07.654447Z",
+        "key": "sha256:74007a15ea395bf0991082140eb71ace8b85d1de09fc6d9b11e1027d1d5b872f",
+        "last_change_at": "2026-12-06T16:34:07.654447Z",
+        "state": "confirmed"
       },
+      "lineup_history": [
+        {
+          "lineup_key": "none",
+          "lineup_state": "unconfirmed",
+          "model_generated_at": "2026-12-06T16:03:34.691580Z",
+          "scripts": {
+            "primary": "HOME_CONTROL",
+            "secondary": "OPEN_END_TO_END",
+            "shares": [
+              0.40823,
+              0.10041,
+              0.15251,
+              0.20008,
+              0.05939,
+              0.07938
+            ],
+            "taxonomy_version": "soccer_scripts_v1"
+          },
+          "sim_key": "sha256:7d5c9f7571d8e07c142f74c30ef49ba4c1c13d122a303ce20338541804e592c0",
+          "summary": {
+            "mean_away_goals": 1.10517,
+            "mean_home_goals": 2.382,
+            "p_away": 0.17374,
+            "p_btts": 0.58365,
+            "p_draw": 0.17924,
+            "p_home": 0.64702,
+            "p_over_2_5": 0.66311
+          }
+        }
+      ],
       "match_context": {
         "aggregate": {
           "source": "no aggregate (not a second leg)",
@@ -27285,8 +27315,8 @@
         "source": "production posterior (dc_laplace_v1) that priced this fixture",
         "version": "dc_matchup_v1"
       },
-      "model_fitted_at": "2026-12-06T16:03:33.793911Z",
-      "model_generated_at": "2026-12-06T16:03:34.691580Z",
+      "model_fitted_at": "2026-12-06T16:34:09.715647Z",
+      "model_generated_at": "2026-12-06T16:34:10.627529Z",
       "results_observed_at": "2026-12-06T11:13:20.166714Z",
       "scripts": {
         "contract_gaps": {},
@@ -27902,8 +27932,8 @@
           }
         }
       },
-      "sim_key": "sha256:7d5c9f7571d8e07c142f74c30ef49ba4c1c13d122a303ce20338541804e592c0",
-      "source_run_id": "run-20261206T160334Z-52b784",
+      "sim_key": "sha256:c271e2a9885c7ecfafff0fee75ceb4ae86f6ac73a4376bfec8659b2841392453",
+      "source_run_id": "run-20261206T163410Z-663fe4",
       "summary": {
         "mean_away_goals": 1.10517,
         "mean_home_goals": 2.382,
@@ -46459,6 +46489,6 @@
       }
     }
   },
-  "generated_at": "2026-12-06T16:03:34.691580Z",
+  "generated_at": "2026-12-06T16:34:10.627529Z",
   "quantile_levels": "(i + 0.5) / 100, i = 0..99"
 }
