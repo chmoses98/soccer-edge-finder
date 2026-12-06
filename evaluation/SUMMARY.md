@@ -1,6 +1,6 @@
-# settle-evaluate 2026-12-06 10:16Z
+# settle-evaluate 2026-12-06 13:43Z
 
-- newly settled: 254
+- newly settled: 0
 - cells evaluated: 103
 - authority proposals: 9
 

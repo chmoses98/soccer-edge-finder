@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06T10:16:41.432933Z",
+  "as_of": "2026-12-06T13:43:15.254635Z",
   "by_competition": {
     "arg.primera": {
       "PENDING_EVIDENCE": 0,
@@ -30,7 +30,7 @@
     },
     "esp.la_liga": {
       "PENDING_EVIDENCE": 0,
-      "PENDING_KICKOFF": 1018,
+      "PENDING_KICKOFF": 1048,
       "PENDING_MAPPING": 0,
       "PENDING_RESULT": 0,
       "SETTLED": 0,
@@ -57,7 +57,7 @@
     },
     "ita.serie_a": {
       "PENDING_EVIDENCE": 0,
-      "PENDING_KICKOFF": 915,
+      "PENDING_KICKOFF": 951,
       "PENDING_MAPPING": 0,
       "PENDING_RESULT": 0,
       "SETTLED": 0,
@@ -65,9 +65,9 @@
       "UNSUPPORTED_SETTLEMENT": 0
     },
     "mex.liga_mx": {
-      "PENDING_EVIDENCE": 4,
+      "PENDING_EVIDENCE": 0,
       "PENDING_KICKOFF": 178,
-      "PENDING_MAPPING": 160,
+      "PENDING_MAPPING": 164,
       "PENDING_RESULT": 0,
       "SETTLED": 655,
       "UNSETTLEABLE": 0,
@@ -167,7 +167,7 @@
     },
     "match_result_3way": {
       "PENDING_EVIDENCE": 0,
-      "PENDING_KICKOFF": 444,
+      "PENDING_KICKOFF": 510,
       "PENDING_MAPPING": 36,
       "PENDING_RESULT": 93,
       "SETTLED": 768,
@@ -175,9 +175,9 @@
       "UNSUPPORTED_SETTLEMENT": 0
     },
     "match_winner_2way": {
-      "PENDING_EVIDENCE": 4,
+      "PENDING_EVIDENCE": 0,
       "PENDING_KICKOFF": 16,
-      "PENDING_MAPPING": 10,
+      "PENDING_MAPPING": 14,
       "PENDING_RESULT": 0,
       "SETTLED": 4,
       "UNSETTLEABLE": 0,
@@ -213,20 +213,20 @@
   },
   "close_completeness": {
     "kalshi": {
-      "KALSHI_CLOSE": 583,
+      "KALSHI_CLOSE": 386,
       "NEAR_CLOSE": 0,
-      "NONE": 261,
-      "STALE": 376,
+      "NONE": 210,
+      "STALE": 370,
       "TRUE_CLOSE": 0
     },
-    "kalshi_close_share": 0.4778688524590164,
-    "missing_kalshi_close_rate": 0.5221311475409836,
+    "kalshi_close_share": 0.3995859213250518,
+    "missing_kalshi_close_rate": 0.6004140786749482,
     "missing_reference_close_rate": 1.0,
-    "records": 1220,
+    "records": 966,
     "reference": {
       "KALSHI_CLOSE": 0,
       "NEAR_CLOSE": 0,
-      "NONE": 1127,
+      "NONE": 873,
       "STALE": 93,
       "TRUE_CLOSE": 0
     },
@@ -234,7 +234,7 @@
     "true_close_share": 0.0
   },
   "grace_hours": 3.0,
-  "pending_evidence": 16,
+  "pending_evidence": 12,
   "pending_examples": [
     {
       "fixture_id": "fx:usa.mls:2026:usa.san_jose_earthquakes:usa.houston_dynamo",
@@ -537,14 +537,14 @@
       "state": "PENDING_MAPPING"
     }
   ],
-  "pending_kickoff": 2662,
-  "pending_mapping": 857,
+  "pending_kickoff": 2728,
+  "pending_mapping": 861,
   "pending_result": 93,
-  "predictions_total": 6594,
+  "predictions_total": 6660,
   "reasons": {
-    "PENDING_EVIDENCE: period data missing (half-time split, extra time, penalties or first scorer)": 16,
-    "PENDING_KICKOFF: kickoff + grace in the future": 2662,
-    "PENDING_MAPPING: 2 candidate results from espn_site_api": 465,
+    "PENDING_EVIDENCE: period data missing (half-time split, extra time, penalties or first scorer)": 12,
+    "PENDING_KICKOFF: kickoff + grace in the future": 2728,
+    "PENDING_MAPPING: 2 candidate results from espn_site_api": 469,
     "PENDING_MAPPING: 3 candidate results from espn_site_api": 392,
     "PENDING_RESULT: no result reported yet": 93
   },
